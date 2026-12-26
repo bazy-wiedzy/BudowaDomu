@@ -17,6 +17,14 @@ Strop spina ściany i na wiele lat ustala, którędy biegną kominy, schody i ka
 7. Betonuj bez przerw i pielęgnuj
 8. Usuwaj podpory dopiero po zgodzie kierownika
 
+## Na zdjęciach
+
+![Drewniane belki i stalowe stemple podpierają świeży strop.](../assets/foto/stemple-1.jpg)
+*Drewniane belki i stalowe stemple podpierają świeży strop.*
+
+![Zbrojenie stropu przed zalaniem. Żółta skrzynka zostawia otwór na przejście instalacji.](../assets/foto/strop-rury-w-betonie.jpg)
+*Zbrojenie stropu przed zalaniem. Żółta skrzynka zostawia otwór na przejście instalacji.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

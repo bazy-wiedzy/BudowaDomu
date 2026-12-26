@@ -16,6 +16,14 @@ Zewnętrzna kurtka domu. Prawie każdy błąd przykryje tynk, więc liczą się 
 6. Zatop siatkę w kleju i wzmocnij naroża okien
 7. Zagruntuj i nałóż tynk bez przerw na jednej ścianie
 
+## Na zdjęciach
+
+![Klejenie grubego styropianu przy ziemi.](../assets/foto/elewacja-wdvs-18cm.jpg)
+*Klejenie grubego styropianu przy ziemi.*
+
+![Dom ocieplony w połowie. Po lewej stara cegła, po prawej ocieplenie z tynkiem.](../assets/foto/elewacja-wdvs-1.jpg)
+*Dom ocieplony w połowie. Po lewej stara cegła, po prawej ocieplenie z tynkiem.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

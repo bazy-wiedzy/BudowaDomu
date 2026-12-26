@@ -24,6 +24,14 @@ Dobry grunt: porównaj koszt całego stanu zero. Słaby lub mokry: zwykle płyta
 | **B. Płyta fundamentowa** | średni | grunt jest słabszy lub woda wysoko |
 | **C. Pale lub studnie** | wysoki | słaba warstwa jest gruba |
 
+## Na zdjęciach
+
+![Układanie ocieplenia na równym kruszywie. Na nim powstanie płyta fundamentowa.](../../assets/foto/szklo-piankowe-plyta.jpg)
+*Układanie ocieplenia na równym kruszywie. Na nim powstanie płyta fundamentowa.*
+
+![Prosty szalunek na ławę: deski, stężenia i podpory.](../../assets/foto/szalunek-wzor-1.jpg)
+*Prosty szalunek na ławę: deski, stężenia i podpory.*
+
 ## A. Ławy i ściany fundamentowe
 
 Betonowe pasy pod ścianami, poniżej granicy przemarzania.

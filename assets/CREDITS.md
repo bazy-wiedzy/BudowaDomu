@@ -42,43 +42,18 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `plyty-gk-stos.jpg` | Christoph Eichhorn at German Wikipedia | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gipskarton_stapel.jpg) |
 | `sufit-gk.jpg` | User:Sambach | CC BY-SA 2.5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gypsum_ceiling1.JPG) |
 | `wiazary-dostawa.jpg` | John Winder | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roof_truss_delivery_-_geograph.org.uk_-_4683454.jpg) |
-| `wiazary-domy.jpg` | Roger A Smith | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roof_trusses_appearing_on_Gibbs_Plantation_-_geograph.org.uk_-_6536730.jpg) |
-| `wiazary-helix.jpg` | John Sutton | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roof_trusses_on_Helix_House_-_geograph.org.uk_-_4717457.jpg) |
 | `dom-budowa-uk.jpg` | Sebastiandoe5 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New-build_Under_Construction.jpg) |
-| `wiezba-bindstrasse.jpg` | Simon Scharfenberger | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bindstra%C3%9Fe_29_am_25._Jan._2017.jpg) |
-| `wiezba-attenham-1.jpg` | Edelmauswaldgeist | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lindenweg_3a,b_Attenham_01.jpg) |
-| `wiezba-attenham-2.jpg` | Edelmauswaldgeist | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lindenweg_3a,b_Attenham_02.jpg) |
-| `siatka-zbrojenie-plyta.jpg` | Khaosaming | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thai_House_Floor_Slab_Rebar_Mesh.JPG) |
-| `siatka-zbrojenie-stopa.jpg` | Khaosaming | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thai_House_Footing_Base_Rebar_Mesh.JPG) |
-| `podkladki-metalowe.jpg` | Bill Bradley User:[1] | CC BY 2.5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Metal-chairs.jpg) |
 | `podkladka-plastikowa.jpg` | Bill Bradley User:[1] | CC BY 2.5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plastic-bar-support.jpg) |
-| `podkladka-liniowa.jpg` | Rebarbeams.JPG: Useradd derivative work: Technyck (talk) | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RebarLinearSpacer.JPG) |
-| `strop-pustaki.jpg` | Mcapdevila | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Suspended-slab-blockwork.jpg) |
 | `strop-rury-w-betonie.jpg` | Helyesen | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bauteilaktivierung_2_2.jpg) |
 | `szklo-piankowe-plyta.jpg` | AutorKrystian | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schaumglasplatten-Bodenplatte-Verlegung.jpg) |
 | `szalunek-wzor-1.jpg` | Patrick Oberdörfer | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LF04-01_Muster_Schalung006_WikiCom.jpg) |
-| `szalunek-wzor-2.jpg` | Patrick Oberdörfer | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LF04-01_Muster_Schalung003_WikiCom.jpg) |
 | `szalunek-fundament.jpg` | August Geyler | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fundament_zur_Errichtung_einer_Treppenanlage_zum_Parkbogen_Ost_2.jpg) |
-| `szalunek-zbrojenie.jpg` | Patrick Oberdörfer | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BGJ_Lernfeld_4_-_Baustelle_Am_Oberwiesenfeld_Stahlbeton_Bewehrung_Schalung.jpg) |
 | `filigran-1.jpg` | picture taken by Störfix | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elementdecke.jpg) |
-| `filigran-2.jpg` | sarang | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elementdecke_1.jpg) |
 | `filigran-3.jpg` | sarang | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elementdecke_3.jpg) |
-| `filigran-4.jpg` | sarang | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elementdecke_4.jpg) |
 | `stemple-1.jpg` | sarang | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Temporary_ceiling_support.jpg) |
-| `stemple-2.jpg` | sarang | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Temporary_ceiling_support2.jpg) |
-| `dachowki-1.jpg` | Lionel Allorge | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pose_de_tuiles_sur_un_toit_%C3%A0_Toussus-le-Noble_en_2013_1.jpg) |
-| `dachowki-2.jpg` | Lionel Allorge | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pose_de_tuiles_sur_un_toit_%C3%A0_Toussus-le-Noble_en_2013_2.jpg) |
 | `dachowki-3.jpg` | Lionel Allorge | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pose_de_tuiles_sur_un_toit_%C3%A0_Toussus-le-Noble_en_2013_3.jpg) |
-| `dachowki-4.jpg` | Lionel Allorge | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pose_de_tuiles_sur_un_toit_%C3%A0_Toussus-le-Noble_en_2013_4.jpg) |
 | `elewacja-wdvs-1.jpg` | Handwerker | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:W%C3%A4rmed%C3%A4mmverbundsystem_(WDVS)_teilweise_auf_Altbau..JPG) |
 | `elewacja-wdvs-18cm.jpg` | Handwerker | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:W%C3%A4rmed%C3%A4mmverbundsystem_18_cm.JPG) |
-| `elewacja-cappotto.jpg` | Hasanisawi at Arabic Wikipedia | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cappotto.jpg) |
-| `elewacja-rovigo-1.jpg` | Threecharlie | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Installazione_cappotto_termico_su_complesso_abitativo_di_via_Fusinato,_Rovigo_01.jpg) |
-| `elewacja-rovigo-2.jpg` | Threecharlie | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Installazione_cappotto_termico_su_complesso_abitativo_di_via_Fusinato,_Rovigo_02.jpg) |
-| `glazurnik-1.jpg` | Lahoucine Boukhanchouch | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tiler.jpg) |
-| `glazurnik-2.jpg` | Modjou | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Un_carreleur_au_travail_1.jpg) |
-| `glazurnik-3.jpg` | Williamsbank | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tiles_work.jpg) |
-| `prysznic-plytki.jpg` | Bart Everson | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mid-City_New_Orleans_Bathroom_-_Tile_in_the_Shower.jpg) |
 | `szambo-montaz.jpg` | Jonathan Billinger | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Septic_tank_installation_-_geograph.org.uk_-_7914060.jpg) |
 | `szambo-zbiornik.jpg` | nieznany autor | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Septic_tank_not_in_ground.jpg) |
 | `pompa-do-betonu.jpg` | Ian S | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Concrete_pump_on_Princess_Royal_Park_-_geograph.org.uk_-_4362772.jpg) |

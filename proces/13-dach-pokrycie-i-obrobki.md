@@ -18,6 +18,9 @@ Dom przestaje moknąć. Przecieki powstają zwykle na stykach, a nie na środku 
 
 ## Na zdjęciach
 
+![Dachówki rozłożone w stosach na łatach, żeby równo obciążyć obie połacie.](../assets/foto/dachowki-3.jpg)
+*Dachówki rozłożone w stosach na łatach, żeby równo obciążyć obie połacie.*
+
 ![Dom w trakcie budowy: jedna połać ma już pokrycie i okno dachowe, a obok widać gołą konstrukcję.](../assets/foto/budowa-zabrze-3.jpg)
 *Dom w trakcie budowy: jedna połać ma już pokrycie i okno dachowe, a obok widać gołą konstrukcję.*
 

@@ -16,6 +16,11 @@ Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
 6. Ułóż sieć, alarm, rolety i kable na zewnątrz
 7. Opisz końce przewodów
 
+## Na zdjęciach
+
+![Duża rozdzielnica: rzędy zabezpieczeń po lewej i część internetowa po prawej.](../assets/foto/rozdzielnica-automatyka.jpg)
+*Duża rozdzielnica: rzędy zabezpieczeń po lewej i część internetowa po prawej.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

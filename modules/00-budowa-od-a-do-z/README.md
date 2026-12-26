@@ -12,6 +12,11 @@ Cała budowa na jednej osi: co po czym następuje, kto za co odpowiada i co znac
 
 ![Instalacje w domu: rozdzielnica elektryczna, przewody elektryczne, pion wody i kanalizacji, odpływ ze spadkiem, kanał wentylacyjny, centrala wentylacyjna, pompa ciepła na zewnątrz, zasobnik ciepłej wody, rury do pompy w ziemi](../../assets/schematy/dom-instalacje.svg)
 
+## Na zdjęciach
+
+![Dom w stanie surowym otwartym: ściany i dach są, okien jeszcze nie ma.](../../assets/foto/dom-zabrze-zonna.jpg)
+*Dom w stanie surowym otwartym: ściany i dach są, okien jeszcze nie ma.*
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

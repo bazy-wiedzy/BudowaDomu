@@ -20,6 +20,11 @@ Nad parterem bez użytkowego poddasza wiązary zwykle są najszybsze i najtańsz
 | **B. Wiązary prefabrykowane** | średni | dom jest parterowy |
 | **C. Strop żelbetowy pod dachem płaskim** | wysoki | dach jest płaski |
 
+## Na zdjęciach
+
+![Wiązary prefabrykowane ustawione jeden obok drugiego.](../../assets/foto/dom-budowa-uk.jpg)
+*Wiązary prefabrykowane ustawione jeden obok drugiego.*
+
 ## A. Więźba tradycyjna
 
 Krokwie, jętki, płatwie montowane przez cieśli.

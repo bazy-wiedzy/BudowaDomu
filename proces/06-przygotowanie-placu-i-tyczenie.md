@@ -17,6 +17,9 @@ Dom zostaje przeniesiony z papieru na grunt.
 
 ## Na zdjęciach
 
+![Rozdzielnica budowlana: gniazda jedno- i trójfazowe z zabezpieczeniami dla ekip.](../assets/foto/rozdzielnica-budowlana.jpg)
+*Rozdzielnica budowlana: gniazda jedno- i trójfazowe z zabezpieczeniami dla ekip.*
+
 ![Tachimetr: tym przyrządem geodeta przenosi osie domu z mapy na grunt.](../assets/foto/geodeta-tachimetr.jpg)
 *Tachimetr: tym przyrządem geodeta przenosi osie domu z mapy na grunt.*
 

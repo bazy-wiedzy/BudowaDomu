@@ -21,6 +21,14 @@ Kanalizacja, gdy jest dostępna. W przeciwnym razie oczyszczalnia na dobrym grun
 | **C. Oczyszczalnia z drenażem** | średni | działka jest duża, a woda gruntowa głęboko |
 | **D. Oczyszczalnia biologiczna** | wysoki | grunt lub miejsce nie pozwala na drenaż |
 
+## Na zdjęciach
+
+![Zbiornik z tworzywa przed zakopaniem. Widać wlot, wylot i właz.](../../assets/foto/szambo-zbiornik.jpg)
+*Zbiornik z tworzywa przed zakopaniem. Widać wlot, wylot i właz.*
+
+![Montaż zbiorników w wykopie. Potrzeba miejsca na ziemię i koparkę.](../../assets/foto/szambo-montaz.jpg)
+*Montaż zbiorników w wykopie. Potrzeba miejsca na ziemię i koparkę.*
+
 ## A. Kanalizacja
 
 Przyłącze do sieci gminnej.

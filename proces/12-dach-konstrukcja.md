@@ -14,6 +14,14 @@ Powstaje więźba lub montowane są wiązary.
 4. Wykonaj stężenia
 5. Przygotuj wymiany przy kominach i oknach dachowych
 
+## Na zdjęciach
+
+![Dach z gotowych wiązarów na ścianach. Na razie widać sam szkielet.](../assets/foto/dom-budowa-uk.jpg)
+*Dach z gotowych wiązarów na ścianach. Na razie widać sam szkielet.*
+
+![Wiązary przyjeżdżają ciężarówką. Droga i brama muszą zmieścić długi transport.](../assets/foto/wiazary-dostawa.jpg)
+*Wiązary przyjeżdżają ciężarówką. Droga i brama muszą zmieścić długi transport.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

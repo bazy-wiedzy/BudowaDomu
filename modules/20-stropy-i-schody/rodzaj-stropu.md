@@ -28,6 +28,14 @@ Monolit daje swobodę i sztywność. Płyty wygrywają czasem. Gęstożebrowy je
 | **D. Płyty typu filigran** | wysoki | chcesz szybkości monolitu |
 | **E. Drewniany** | średni | dom jest szkieletowy lub strop oddziela strych |
 
+## Na zdjęciach
+
+![Płyty typu filigran czekają na montaż. Druty na wierzchu połączą je z betonem lanym na budowie.](../../assets/foto/filigran-3.jpg)
+*Płyty typu filigran czekają na montaż. Druty na wierzchu połączą je z betonem lanym na budowie.*
+
+![Kratownice ze stali na płycie filigran.](../../assets/foto/filigran-1.jpg)
+*Kratownice ze stali na płycie filigran.*
+
 ## A. Monolityczny żelbetowy
 
 Płyta zbrojona i lana na miejscu.

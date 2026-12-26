@@ -19,6 +19,15 @@ Powstaje podstawa domu: ławy ze ścianami albo płyta. Prawie wszystko zostanie
 
 ## Na zdjęciach
 
+![Fundament tuż po częściowym zdjęciu desek. Drewniane zastrzały nie pozwalały betonowi rozepchnąć formy.](../assets/foto/szalunek-fundament.jpg)
+*Fundament tuż po częściowym zdjęciu desek. Drewniane zastrzały nie pozwalały betonowi rozepchnąć formy.*
+
+![Podkładka pod prętami z bliska. Dzięki niej beton otoczy stal także od spodu.](../assets/foto/podkladka-plastikowa.jpg)
+*Podkładka pod prętami z bliska. Dzięki niej beton otoczy stal także od spodu.*
+
+![Pompa do betonu podaje mieszankę wysięgnikiem nad domami. Sprawdź, czy wjedzie na Twoją działkę.](../assets/foto/pompa-do-betonu.jpg)
+*Pompa do betonu podaje mieszankę wysięgnikiem nad domami. Sprawdź, czy wjedzie na Twoją działkę.*
+
 ![Zbrojenie ławy w szalunku tuż przed betonowaniem. To ostatni moment na odbiór przez kierownika.](../assets/foto/zbrojenie-lawy.jpg)
 *Zbrojenie ławy w szalunku tuż przed betonowaniem. To ostatni moment na odbiór przez kierownika.*
 

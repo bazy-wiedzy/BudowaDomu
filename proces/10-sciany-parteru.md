@@ -18,6 +18,9 @@ Dom zaczyna być widoczny. Najważniejsza jest pierwsza warstwa.
 
 ## Na zdjęciach
 
+![Ściany parteru z ceramiki. Czarny pas na dole to izolacja, betonowe słupki wzmacniają mur, a na paletach czekają pustaki.](../assets/foto/dom-zabrze-grunwaldzka.jpg)
+*Ściany parteru z ceramiki. Czarny pas na dole to izolacja, betonowe słupki wzmacniają mur, a na paletach czekają pustaki.*
+
 ![Murowanie z pustaków ceramicznych. Każda warstwa jest przesunięta względem poprzedniej.](../assets/foto/ceramika-murowanie.jpg)
 *Murowanie z pustaków ceramicznych. Każda warstwa jest przesunięta względem poprzedniej.*
 

@@ -16,6 +16,11 @@ Dla typowego domu z nowoczesną rekuperacją zwykle się nie opłaca.
 | **B. Glikolowy** | wysoki | i tak masz duże wykopy |
 | **C. Powietrzny rurowy** | średni | zapewnisz spadek, odpływ i czyszczenie |
 
+## Na zdjęciach
+
+![Rura wymiennika w wykopie przy domu, przed zasypaniem.](../../assets/foto/gruntowy-wymiennik.jpg)
+*Rura wymiennika w wykopie przy domu, przed zasypaniem.*
+
 ## A. Bez wymiennika
 
 Powietrze prosto z czerpni.
