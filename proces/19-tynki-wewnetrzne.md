@@ -15,6 +15,11 @@ Pierwsza duża mokra robota. Do domu trafia bardzo dużo wody.
 5. Zostaw go do schnięcia z kontrolowanym wietrzeniem
 6. Odbierz przed wylewkami
 
+## Na zdjęciach
+
+![Ręczne nakładanie i wygładzanie tynku na ścianie.](../assets/foto/tynkarz.jpg)
+*Ręczne nakładanie i wygładzanie tynku na ścianie.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

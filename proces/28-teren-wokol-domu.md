@@ -16,6 +16,11 @@ Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
 6. Postaw ogrodzenie i bramę
 7. Rozłóż humus, posadź rośliny, załóż trawnik
 
+## Na zdjęciach
+
+![Brukarz osadza kostkę pojedynczo i dobija ją młotkiem. Sznurek lub krawędź trzyma linię.](../assets/foto/brukowanie-1.jpg)
+*Brukarz osadza kostkę pojedynczo i dobija ją młotkiem. Sznurek lub krawędź trzyma linię.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

@@ -19,6 +19,9 @@ Powstaje podstawa domu: ławy ze ścianami albo płyta. Prawie wszystko zostanie
 
 ## Na zdjęciach
 
+![Zbrojenie płyty na dużej budowie. W domu płyta jest mniejsza, ale zasada ta sama: gęsta siatka prętów na całej powierzchni.](../assets/foto/zbrojenie-plyty.jpg)
+*Zbrojenie płyty na dużej budowie. W domu płyta jest mniejsza, ale zasada ta sama: gęsta siatka prętów na całej powierzchni.*
+
 ![Fundament tuż po częściowym zdjęciu desek. Drewniane zastrzały nie pozwalały betonowi rozepchnąć formy.](../assets/foto/szalunek-fundament.jpg)
 *Fundament tuż po częściowym zdjęciu desek. Drewniane zastrzały nie pozwalały betonowi rozepchnąć formy.*
 

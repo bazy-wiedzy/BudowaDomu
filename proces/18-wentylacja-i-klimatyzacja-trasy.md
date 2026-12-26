@@ -15,6 +15,11 @@ Kanały są największe, więc zwykle układa się je przed drobniejszymi instal
 5. Ułóż rury i odpływ skroplin do klimatyzacji
 6. Zostaw dostęp do centrali i filtrów
 
+## Na zdjęciach
+
+![Kratka wentylacji na elewacji z zewnątrz. Żaluzje chronią przed deszczem i cofaniem się powietrza.](../assets/foto/wyrzutnia-powietrza.jpg)
+*Kratka wentylacji na elewacji z zewnątrz. Żaluzje chronią przed deszczem i cofaniem się powietrza.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |
