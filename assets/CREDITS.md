@@ -66,3 +66,11 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `tynkarz.jpg` | Adrian Pingstone (Arpingstone) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plasterer_at_work_on_a_wall_arp.jpg) |
 | `wyrzutnia-powietrza.jpg` | Politikaner | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abluftklappe_au%C3%9Fen_am_Haus_bei_kontrollierter_Hausbel%C3%BCftung_Kontrollierte_Wohnrauml%C3%BCftung_IMG5231.JPG) |
 | `brukowanie-1.jpg` | Andreas Schwarzkopf | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pflasterarbeiten_am_Bertoldsbrunnen_in_Freiburg_2.jpg) |
+| `studnia-wiertnica.jpg` | Mcfly05 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Water_well_drilling_rig.jpg) |
+| `przylacza-w-domu.jpg` | Cschirp | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausanschluss_Fernwaerme_Wasser_Strom_Telefon_FTTH.jpg) |
+| `przylacze-wykop.jpg` | Stefan Oemisch | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024Hausanschluss.jpg) |
+| `przylacze-przepust.jpg` | Cschirp | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mehrsparten_hausanschluss.JPG) |
+| `przylacze-zimpel.jpg` | --Nightflyer (talk) 19:30, 4 October 2015 (UTC) | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sachsen,_Boxberg,_Ortsteil_Zimpel,_Hausanschluss_NIK_5812.JPG) |
+| `ochrona-drzewa.jpg` | Apostoloff | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baumschutz_an_einer_Baustelle_Tree_protection_IMG_8042.JPG) |
+| `tunele-rozsaczajace.jpg` | Raquel Baranow | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Infiltrator_Quick4_leach_field_septic_system.jpg) |
+| `oczyszczalnia-dzwig.jpg` | TM | CC BY-SA 2.0 de | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palfinger_Fahrzeugkran_mit_Kleinkl%C3%A4ranlage.jpg) |
