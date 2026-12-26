@@ -11,6 +11,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 | Dział | Na jakie pytanie odpowiada |
 |-------|-----------------------------|
 | [**Proces budowy**](proces/README.md) | Co się dzieje po kolei? 30 etapów z przebiegiem prac, kontrolą i typowymi błędami |
+| [**Działka od zera**](dzialka-od-zera/README.md) | Pusta działka bez planu, drogi i mediów: co, gdzie, kiedy i za ile załatwić? |
 | [**Wybory**](DECYZJE.md) | A, B czy C? 192 wybory i 650 opisanych opcji: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
@@ -28,6 +29,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 | Sytuacja | Otwórz |
 |----------|--------|
 | Idę pierwszy raz do architekta | [Przygotowanie do spotkania](architekt/przygotowanie.md) i [technologie w pigułce](architekt/technologie.md) |
+| Mam pustą działkę i nie wiem, od czego zacząć | [Działka od zera](dzialka-od-zera/README.md) i [lista do odhaczania](listy-kontrolne/dzialka-od-zera.md) |
 | Oglądam działkę | [Oględziny działki](listy-kontrolne/ogledziny-dzialki.md) |
 | Porównuję wykonawców | [Jak wybrać ekipę](ekipy/jak-wybrac.md) i [arkusz do porównania ofert](arkusze/budzet-oferty-harmonogram.xlsx) |
 | Jadę dziś na budowę | [Plan wizyt](inwestor/plan-wizyt.md) |

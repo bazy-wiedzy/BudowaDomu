@@ -4,6 +4,8 @@
 
 > **Dział:** [Media i przyłącza](README.md) · **Zdecyduj najpóźniej:** kilka miesięcy przed startem
 
+**Jak to załatwić:** [Prąd krok po kroku: od wniosku do licznika](../../dzialka-od-zera/prad.md)
+
 ## Co zwykle warto
 
 Złóż wniosek o przyłącze wcześnie, bo na nie czeka się najdłużej. Agregat traktuj jak plan awaryjny.

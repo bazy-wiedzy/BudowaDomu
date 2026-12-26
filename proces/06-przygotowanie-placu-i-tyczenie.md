@@ -6,6 +6,8 @@ Dom zostaje przeniesiony z papieru na grunt.
 
 ![Etap 6. Tyczenie: dom przeniesiony na grunt: ławy drutowe i sznurek wyznaczają ściany; geodeta podaje osie i poziom zera; przerywana linia: tu stanie dom](../assets/schematy/etap-06.svg)
 
+**Pusta działka bez mediów?** Każdą sprawę opisuje dział [Działka od zera](../dzialka-od-zera/README.md).
+
 ## Co się dzieje po kolei
 
 1. Zawiadom nadzór o rozpoczęciu robót, jeśli dotyczy

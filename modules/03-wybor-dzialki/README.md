@@ -6,6 +6,8 @@ Działka przesądza o projekcie, fundamentach, kosztach przyłączy i codziennym
 
 **Warto przeczytać wcześniej:** [Budowa domu od A do Z](../00-budowa-od-a-do-z/README.md), [Budżet i finansowanie](../01-budzet-i-finansowanie/README.md)
 
+**Krok po kroku na pustej działce:** [Trudne działki](../../dzialka-od-zera/trudne-dzialki.md)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

@@ -4,6 +4,8 @@
 
 > **Dział:** [Media i przyłącza](README.md) · **Zdecyduj najpóźniej:** przy wniosku o przyłączenie
 
+**Jak to załatwić:** [Prąd krok po kroku: od wniosku do licznika](../../dzialka-od-zera/prad.md)
+
 ## Co zwykle warto
 
 Dla domu z pompą ciepła, indukcją i samochodem elektrycznym zamawia się zwykle kilkanaście kilowatów w układzie trójfazowym. Dokładną moc policzy elektryk.

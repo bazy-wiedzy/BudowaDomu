@@ -6,6 +6,8 @@ Kierownik, inspektor, geodeta i ogrodzony plac. Kto pilnuje jakości, gdy Ciebie
 
 **Warto przeczytać wcześniej:** [Pozwolenie na budowę i zgłoszenie](../12-pozwolenie-i-zgloszenie/README.md), [Jak zlecić budowę](../13-system-zlecenia/README.md)
 
+**Krok po kroku na pustej działce:** [Zaplecze budowy](../../dzialka-od-zera/zaplecze.md)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

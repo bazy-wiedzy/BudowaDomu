@@ -37,6 +37,8 @@ Pełny przebieg z kontrolą każdego etapu: [Proces budowy](proces/README.md).
 6. [Media i przyłącza](modules/07-media-i-przylacza/README.md)
 7. [Stan prawny i zakup działki](modules/05-stan-prawny-i-zakup/README.md)
 
+Na pustej działce, gdzie trzeba załatwić wszystko, prowadzi osobny dział: [Działka od zera](dzialka-od-zera/README.md).
+
 Zanim zapłacisz, przejdź listę [Przed zakupem działki](listy-kontrolne/przed-zakupem-dzialki.md).
 
 ### Mam działkę, wybieram projekt

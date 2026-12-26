@@ -6,6 +6,8 @@ Działka jest kupowana dopiero wtedy, gdy wiadomo, że wolno na niej zbudować T
 
 ![Etap 2. Szukanie i sprawdzenie działki: pomarańczowe punkty: odwierty pod przyszłym domem; czerwona i niebieska linia: prąd i woda z drogi; droga, strony świata i spadek terenu](../assets/schematy/etap-02.svg)
 
+**Pusta działka bez mediów?** Każdą sprawę opisuje dział [Działka od zera](../dzialka-od-zera/README.md).
+
 ## Co się dzieje po kolei
 
 1. Obejrzyj działkę dwa razy, także po deszczu

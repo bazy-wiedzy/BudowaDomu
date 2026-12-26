@@ -4,6 +4,8 @@
 
 > **Dział:** [Media i przyłącza](README.md) · **Zdecyduj najpóźniej:** przed projektem instalacji
 
+**Jak to załatwić:** [Gaz krok po kroku](../../dzialka-od-zera/gaz.md)
+
 ## Co zwykle warto
 
 W dobrze ocieplonym nowym domu zwykle można go pominąć. Rozważ go tylko, gdy sieć jest tuż obok i świadomie wybierasz kocioł.

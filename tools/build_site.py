@@ -122,7 +122,7 @@ def glob_md(wzor):
 
 
 shutil.rmtree(OUT, ignore_errors=True)
-DZIALY = [("Proces budowy", "proces"), ("Przykładowy dom", "przyklad"), ("Architekt", "architekt"), ("Ekipy", "ekipy"), ("Kontrola", "inwestor"), ("Materiały", "materialy"), ("Listy kontrolne", "listy-kontrolne")]
+DZIALY = [("Proces budowy", "proces"), ("Działka od zera", "dzialka-od-zera"), ("Przykładowy dom", "przyklad"), ("Architekt", "architekt"), ("Ekipy", "ekipy"), ("Kontrola", "inwestor"), ("Materiały", "materialy"), ("Listy kontrolne", "listy-kontrolne")]
 pliki = PLIKI_GLOWNE + [p for _, k in DZIALY for p in glob_md(f"{k}/*.md")] + glob_md("modules/*/*.md")
 pliki = [p for p in dict.fromkeys(pliki) if os.path.exists(os.path.join(ROOT, p))]
 for p in pliki:

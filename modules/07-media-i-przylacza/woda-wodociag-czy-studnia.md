@@ -4,6 +4,8 @@
 
 > **Dział:** [Media i przyłącza](README.md) · **Zdecyduj najpóźniej:** przed projektem zagospodarowania działki
 
+**Jak to załatwić:** [Woda krok po kroku: wnioski, studnia, odległości](../../dzialka-od-zera/woda.md)
+
 ## Co zwykle warto
 
 Wodociąg, jeśli jest w rozsądnej odległości. Studnia świetnie sprawdza się jako dodatkowe źródło do ogrodu.

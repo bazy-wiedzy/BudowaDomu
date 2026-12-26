@@ -6,6 +6,8 @@ To, co jest pod trawą, wybiera fundament. Kilka odwiertów kosztuje ułamek teg
 
 **Warto przeczytać wcześniej:** [Wybór działki](../03-wybor-dzialki/README.md)
 
+**Krok po kroku na pustej działce:** [Geodeta i badania gruntu](../../dzialka-od-zera/geodeta-i-grunt.md)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

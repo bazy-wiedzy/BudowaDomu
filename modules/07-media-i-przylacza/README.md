@@ -6,6 +6,8 @@ Prąd, woda, ścieki, gaz i internet: skąd je wziąć, ile się na nie czeka i 
 
 **Warto przeczytać wcześniej:** [Wybór działki](../03-wybor-dzialki/README.md)
 
+**Krok po kroku na pustej działce:** [Działka od zera](../../dzialka-od-zera/README.md)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

@@ -1,6 +1,6 @@
 # PDF-y z list kontrolnych: miejsce na notatki + rysunki
-import re,glob,os,subprocess,sys
-R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))+'/'; os.makedirs(R+'pdf',exist_ok=True)
+import re,glob,os,subprocess,sys; sys.path.insert(0,'/home/claude/gen')
+R='/home/claude/budowadomu/'; os.makedirs(R+'pdf',exist_ok=True)
 CSS="""@page{size:A4;margin:16mm 14mm 16mm}body{font:12pt/1.45 Arial,Helvetica,sans-serif;color:#1d2327}h1{font-size:21pt;margin:0 0 4mm}h2{font-size:15pt;margin:7mm 0 2mm;break-after:avoid}h3{font-size:12.5pt;margin:4mm 0 1mm;break-after:avoid}
 .c{display:flex;gap:3mm;margin:2mm 0;break-inside:avoid}.k{flex:0 0 5mm;height:5mm;border:1.6px solid #1d2327;border-radius:1mm;margin-top:.5mm}.n{border-bottom:1px solid #9aa3aa;height:8mm}.g{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin:3mm 0}.g img{width:100%;border:1px solid #ccc;border-radius:2mm;break-inside:avoid}.e{break-before:page}.d{display:flex;gap:8mm;margin:2mm 0 4mm}.d div{flex:1;border-bottom:1px solid #9aa3aa;padding-top:3mm}table{border-collapse:collapse;width:100%;font-size:11pt}td,th{border:1px solid #9aa3aa;padding:1.5mm 2mm;text-align:left}blockquote{margin:2mm 0;padding-left:4mm;border-left:3px solid #9aa3aa}"""
 def il(s):
@@ -28,11 +28,11 @@ def pdf(naz,tyt,body):
     p=f'/tmp/{naz}.html'; open(p,'w').write(f'<!DOCTYPE html><html lang=pl><meta charset=utf-8><title>{tyt}</title><style>{CSS}</style>{body}')
     subprocess.run(['google-chrome','--headless','--no-sandbox','--disable-gpu','--no-pdf-header-footer','--allow-file-access-from-files',f'--print-to-pdf={R}pdf/{naz}.pdf','file://'+p],capture_output=True,timeout=100)
 HD='<div class=d><div>Data:</div><div>Miejsce:</div><div>Kto był:</div></div>'; NT="<h3>Notatki</h3>"+"<div class=n></div>"*7
-for f in ("ogledziny-dzialki","przed-zakupem-dzialki","przed-betonowaniem-fundamentow"):
+for f in ("dzialka-od-zera","ogledziny-dzialki","przed-zakupem-dzialki","przed-betonowaniem-fundamentow"):
     b=html(open(R+f'listy-kontrolne/{f}.md').read()); b=b.replace("</h1>","</h1>"+HD,1)
     if "betonow" in f: b+='<div class="g e">'+"".join(f'<img src="file://{R}assets/schematy/p-{n}.svg">' for n in("otulina","naroze-zbrojenia","wibrowanie","pielegnacja","dno-wykopu","przejscie-rury"))+"</div>"
-    pdf(f,f,b+NT)
-E={"07":"zageszczanie dno-wykopu","08":"otulina naroze-zbrojenia wibrowanie pielegnacja","09":"hydroizolacja-laczenie cokol-ocieplenie przejscie-rury zageszczanie","10":"pierwsza-warstwa przewiazanie nadproze pod-oknem","11":"stemple balkon-prety wieniec naroze-zbrojenia","12":"murlata drewno-komin","13":"membrana-zaklad okap wentylacja-dachu komin-obrobka","14":"przewiazanie drewno-komin","15":"montaz-okna parapet prog-tarasu","16":"przewody bruzdy","17":"spadek-rury otulina-rur bruzdy","18":"kanal-wentylacja kanal-zimno","20":"tasma-brzegowa styropian-podloga","21":"dylatacja tasma-brzegowa wilgoc-wylewki","22":"klej-styropian uklad-styropianu szczelina-styropian siatka okno-elewacja cokol-ocieplenie","23":"welna paroizolacja-sciana plyty-gk","24":"pompa-miejsce","25":"hydroizolacja-lazienka spadek-prysznic klej-plytki silikon","26":"wilgoc-wylewki podloga-szczelina","27":"drzwi-podciecie","28":"spadek-terenu kostka prog-tarasu"}
+    pdf(f,f,b+(NT[:NT.index("<div")]+"<div class=n></div>"*2 if f=="dzialka-od-zera" else NT))
+from wstaw_pary import E
 md=open(R+'listy-kontrolne/odbiory-etapow.md').read(); cz=re.split(r"\n(?=## \d\d)",md)
 b="<h1>Odbiory etapów budowy</h1><p>Każdy etap ma osobną kartkę. Wydrukuj tę, której potrzebujesz, i podpisz ją z wykonawcą. Rysunki pokazują zasadę, a wymiary podaje projekt.</p>"
 for c in cz[1:]:

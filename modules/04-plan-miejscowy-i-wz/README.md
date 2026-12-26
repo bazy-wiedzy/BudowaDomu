@@ -6,6 +6,8 @@ Zanim zapłacisz za działkę, musisz wiedzieć, czy wolno na niej postawić dom
 
 **Warto przeczytać wcześniej:** [Wybór działki](../03-wybor-dzialki/README.md)
 
+**Krok po kroku na pustej działce:** [Plan, warunki zabudowy, odrolnienie, podział](../../dzialka-od-zera/prawo-i-plan.md)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

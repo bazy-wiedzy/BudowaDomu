@@ -4,6 +4,8 @@
 
 > **Dział:** [Media i przyłącza](README.md) · **Zdecyduj najpóźniej:** przed projektem zagospodarowania działki
 
+**Jak to załatwić:** [Ścieki krok po kroku: wnioski, zgłoszenia, odległości](../../dzialka-od-zera/scieki.md)
+
 ## Co zwykle warto
 
 Kanalizacja, gdy jest dostępna. W przeciwnym razie oczyszczalnia na dobrym gruncie, a szambo na małej działce lub przy krótkim czekaniu na sieć.

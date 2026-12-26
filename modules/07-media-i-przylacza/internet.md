@@ -4,6 +4,8 @@
 
 > **Dział:** [Media i przyłącza](README.md) · **Zdecyduj najpóźniej:** przed zasypaniem wykopów
 
+**Jak to załatwić:** [Internet i puste rury krok po kroku](../../dzialka-od-zera/internet-i-deszczowka.md)
+
 ## Co zwykle warto
 
 Niezależnie od dzisiejszej oferty ułóż w ziemi pustą rurę od granicy działki do domu.

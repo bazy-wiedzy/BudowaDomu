@@ -6,6 +6,8 @@ Księga wieczysta, umowa i notariusz: jak kupić działkę bez cudzych długów 
 
 **Warto przeczytać wcześniej:** [Co wolno tu zbudować: plan miejscowy, plan ogólny i WZ](../04-plan-miejscowy-i-wz/README.md)
 
+**Krok po kroku na pustej działce:** [Terminy i dokumenty](../../dzialka-od-zera/terminy-i-dokumenty.md)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |
