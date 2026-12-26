@@ -11,11 +11,13 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 | Dział | Na jakie pytanie odpowiada |
 |-------|-----------------------------|
 | [**Proces budowy**](proces/README.md) | Co się dzieje po kolei? 30 etapów z przebiegiem prac, kontrolą i typowymi błędami |
-| [**Wybory**](DECYZJE.md) | A, B czy C? 192 wyborów i 650 opisanych opcji: czym są, plusy, minusy, kiedy warto |
+| [**Wybory**](DECYZJE.md) | A, B czy C? 192 wybory i 650 opisanych opcji: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
+| [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty |
 | [**Kontrola inwestora**](inwestor/README.md) | Czy postęp jest prawdziwy i czy ekipa zrobiła to dobrze? |
 | [**Materiały**](materialy/README.md) | Co to jest, co znaczą symbole na etykiecie i co sprawdzić przy dostawie? |
+| [Ile to kosztuje](modules/01-budzet-i-finansowanie/ile-to-kosztuje.md) | Ceny za metr w 2026 roku, przykład budżetu i arkusz |
 | [Kiedy zdecydować](KIEDY.md) | O czym myśleć teraz, a co może poczekać? |
 | [Roadmapa](ROADMAP.md) | Od czego zacząć na moim etapie? |
 | [Listy kontrolne](listy-kontrolne/README.md) | Co zabrać na działkę i budowę? |
@@ -27,8 +29,11 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 |----------|--------|
 | Idę pierwszy raz do architekta | [Przygotowanie do spotkania](architekt/przygotowanie.md) i [technologie w pigułce](architekt/technologie.md) |
 | Oglądam działkę | [Oględziny działki](listy-kontrolne/ogledziny-dzialki.md) |
-| Porównuję wykonawców | [Jak wybrać ekipę](ekipy/jak-wybrac.md) |
+| Porównuję wykonawców | [Jak wybrać ekipę](ekipy/jak-wybrac.md) i [arkusz do porównania ofert](arkusze/budzet-oferty-harmonogram.xlsx) |
 | Jadę dziś na budowę | [Plan wizyt](inwestor/plan-wizyt.md) |
+| Chcę porównać robotę z obrazkiem | [Dobrze czy źle: album rysunków](inwestor/dobrze-zle.md) |
+| Dostałem rysunki projektu | [Jak czytać rysunki projektu](architekt/jak-czytac-projekt.md) |
+| Przyjechał materiał | [Jak czytać etykiety](materialy/jak-czytac-etykiety.md) |
 | Coś wygląda źle | [Gdy coś jest źle](inwestor/gdy-cos-jest-zle.md) |
 | Ekipa chce pieniędzy za etap | [Odbiory etapów](listy-kontrolne/odbiory-etapow.md) |
 | Nie wiem, ile krzywizny to norma | [Tolerancje](inwestor/tolerancje.md) |

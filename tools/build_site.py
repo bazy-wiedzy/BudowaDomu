@@ -20,7 +20,7 @@ LINK = re.compile(r"(\]\()([^)\s]+)(\))")
 
 PLIKI_GLOWNE = ["README.md", "ROADMAP.md", "DECYZJE.md", "KIEDY.md", "SLOWNICZEK.md", "RESOURCES.md", "LICENSE.md", "assets/CREDITS.md"]
 # katalogi kopiowane na stronę bez zmian (obrazy, strony HTML, PDF-y) — odnośniki do nich zostają względne
-STATYCZNE = {"assets": (".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp"), "www": (".html",), "pdf": (".pdf",)}
+STATYCZNE = {"assets": (".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp"), "www": (".html",), "pdf": (".pdf",), "arkusze": (".xlsx",)}
 
 
 def cel_strony(sciezka_repo):
@@ -122,7 +122,7 @@ def glob_md(wzor):
 
 
 shutil.rmtree(OUT, ignore_errors=True)
-DZIALY = [("Proces budowy", "proces"), ("Architekt", "architekt"), ("Ekipy", "ekipy"), ("Kontrola", "inwestor"), ("Materiały", "materialy"), ("Listy kontrolne", "listy-kontrolne")]
+DZIALY = [("Proces budowy", "proces"), ("Przykładowy dom", "przyklad"), ("Architekt", "architekt"), ("Ekipy", "ekipy"), ("Kontrola", "inwestor"), ("Materiały", "materialy"), ("Listy kontrolne", "listy-kontrolne")]
 pliki = PLIKI_GLOWNE + [p for _, k in DZIALY for p in glob_md(f"{k}/*.md")] + glob_md("modules/*/*.md")
 pliki = [p for p in dict.fromkeys(pliki) if os.path.exists(os.path.join(ROOT, p))]
 for p in pliki:
