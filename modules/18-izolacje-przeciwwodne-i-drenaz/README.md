@@ -12,6 +12,10 @@ Wody z fundamentu nie da się potem łatwo wygonić. Izolacja musi być ciągła
 
 ![Podłoga na gruncie w domu na ławach: posadzka, wylewka z rurami ogrzewania, folia lub warstwa rozdzielająca, ocieplenie: twardy styropian podłogowy, hydroizolacja, podkład betonowy, „chudziak”, zagęszczona podsypka, grunt rodzimy](../../assets/schematy/w-podloga-na-gruncie.svg)
 
+## Jak to działa
+
+![Dlaczego mur ciągnie wodę z ziemi i co robi pozioma izolacja](../../assets/schematy/jak-podciaganie.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

@@ -6,6 +6,10 @@ Pompa ciepła, gaz, pellet czy prąd. Odpowiedź zależy od tego, ile ciepła po
 
 **Warto przeczytać wcześniej:** [Koncepcja energetyczna](../11-koncepcja-energetyczna/README.md)
 
+## Jak to działa
+
+![Jak działa pompa ciepła: ciepło z powietrza trafia do wody w domu](../../assets/schematy/jak-pompa-ciepla.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

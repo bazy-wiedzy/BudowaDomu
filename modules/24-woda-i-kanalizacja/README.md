@@ -6,6 +6,10 @@ Rury trzeba rozplanować, zanim powstanie podłoga, a baterie wybrać, zanim zos
 
 **Warto przeczytać wcześniej:** [Media i przyłącza](../07-media-i-przylacza/README.md), [Fundamenty](../17-fundamenty/README.md)
 
+## Jak to działa
+
+![Syfon, pion i wywiewka, czyli dlaczego zlew bulgocze](../../assets/schematy/jak-odpowietrzenie.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

@@ -6,6 +6,10 @@ Murowany, szkieletowy czy prefabrykowany, a jeśli murowany, to z czego. Reklamy
 
 **Warto przeczytać wcześniej:** [Fizyka domu po ludzku](../02-fizyka-domu/README.md), [Projekt domu](../10-projekt-domu/README.md)
 
+## Jak to działa
+
+![Którędy ciężar domu schodzi przez ściany nośne do ziemi](../../assets/schematy/jak-ciezar.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

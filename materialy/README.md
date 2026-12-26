@@ -17,6 +17,10 @@
 | [Wykończenie](wykonczenie.md) | Gres i glazura, Kleje do płytek, Fuga i silikon, Panele laminowane, Winyl LVT i SPC, Deska warstwowa, Farby, Płyty meblowe i MDF, Blaty |
 | [Otoczenie domu](otoczenie-domu.md) | Kostka i płyty betonowe, Drewno i kompozyt na taras, Impregnaty i oleje |
 
+## Etykiety na rysunkach
+
+[Jak czytać etykiety](jak-czytac-etykiety.md) styropianu, bloczków, betonu, okien i drewna.
+
 ## Każda dostawa: 5 minut
 
 1. Porównaj nazwę, parametry i ilość z zamówieniem oraz projektem.

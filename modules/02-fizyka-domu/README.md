@@ -35,17 +35,23 @@ Przez ściany, dach, okna, podłogę oraz razem z wymienianym powietrzem. W dobr
 
 Lambda opisuje materiał: im mniejsza, tym lepiej izoluje. R to opór konkretnej warstwy, czyli grubość podzielona przez lambdę. U opisuje całą przegrodę: ile watów ucieka przez 1 m² przy różnicy 1 stopnia. Przykład: 20 cm styropianu o lambdzie 0,032 ma R = 6,25, więc sama ta warstwa daje U około 0,16.
 
+![Ta sama ochrona przed zimnem: 15 cm styropianu grafitowego, 48 cm betonu komórkowego albo prawie 10 m betonu](../../assets/schematy/jak-lambda.svg)
+
 ### Mostki cieplne
 
 *Dlaczego balkon potrafi wychłodzić pokój?*
 
 To miejsca, w których ciepło ma łatwiejszą drogę: płyta balkonu, wieniec, nadproże, styk okna z murem, cokół. Skutkiem jest nie tylko strata, ale i zimna powierzchnia, na której skrapla się woda. Leczy je ciągła izolacja, więc na rysunkach szukaj, czy ocieplenie da się obrysować bez odrywania ołówka.
 
+![Mostek cieplny na balkonie i łącznik termiczny](../../assets/schematy/jak-mostek.svg)
+
 ### Para wodna, punkt rosy i pleśń
 
 *Skąd woda w ścianie, skoro dach nie przecieka?*
 
 Ciepłe powietrze mieści dużo pary. Gdy dotknie zimnej powierzchni, ochładza się i oddaje wodę. Przy 20°C i wilgotności 60% woda pojawia się na powierzchni o temperaturze ok. 12°C, a pleśń może rosnąć już wcześniej. Pomagają trzy rzeczy: ciepłe ściany, sprawna wentylacja i ogrzewanie.
+
+![Skąd woda i pleśń w zimnym rogu pokoju](../../assets/schematy/jak-punkt-rosy.svg)
 
 ### Szczelność powietrzna
 

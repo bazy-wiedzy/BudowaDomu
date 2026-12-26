@@ -42,7 +42,7 @@ Na tłumiącej podstawie.
 
 ## Uwaga
 
-⚠️ Sprawdź minimalną odległość od granicy i wymagania dotyczące hałasu w obowiązujących warunkach technicznych.
+⚠️ Według warunków technicznych z 1 grudnia 2026 r. jednostka stoi co najmniej 3 m od granicy działki ([Murator](https://muratordom.pl/prawo/finanse/nowe-warunki-techniczne-2026-juz-obowiazuja-to-nowa-rzeczywistosc-prawna-dla-budownictwa-co-kiedy-i-jak-musisz-zmienic-aa-Lwbu-XU62-fHQh.html)). Przy projekcie według dotychczasowych przepisów zapytaj projektanta. W obu przypadkach sprawdź hałas przy granicy, zwłaszcza w nocy.
 
 ---
 

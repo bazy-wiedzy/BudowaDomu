@@ -40,6 +40,10 @@ Grzanie wody w południe.
 - **Minusy:** tylko na cele grzewcze
 - **Wybierz, gdy:** masz zasobnik i pompę ciepła
 
+## Uwaga
+
+⚠️ Według warunków technicznych z 1 grudnia 2026 r. magazyn powyżej 2 kWh wymaga wydzielonego pomieszczenia oraz czujek dymu i tlenku węgla. Nie wolno go montować na nieużytkowym strychu ([Murator](https://muratordom.pl/prawo/finanse/nowe-warunki-techniczne-2026-juz-obowiazuja-to-nowa-rzeczywistosc-prawna-dla-budownictwa-co-kiedy-i-jak-musisz-zmienic-aa-Lwbu-XU62-fHQh.html)).
+
 ---
 
 [← Gdzie zamontować panele](gdzie-zamontowac-panele.md) · [wszystkie wybory w dziale](README.md) · [Ładowanie samochodu →](ladowanie-samochodu.md)

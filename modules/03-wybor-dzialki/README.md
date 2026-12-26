@@ -36,7 +36,7 @@ Wygodna działka jest zbliżona do prostokąta i ma co najmniej ok. 20–22 m sz
 
 *Ile działki zostaje mi naprawdę pod dom?*
 
-Podstawowa zasada to 4 m od granicy dla ściany z oknami lub drzwiami i 3 m dla ściany bez otworów, z wyjątkami dla wąskich działek. Osobne odległości dotyczą dróg, lasu, studni, szamba i linii energetycznych. Architekt rysuje z nich „kopertę”, w której dom może stanąć.
+Podstawowa zasada to 4 m od granicy dla ściany z oknami lub drzwiami i 3 m dla ściany bez otworów, z wyjątkami dla wąskich działek. Od 1 grudnia 2026 r. zewnętrzna część pompy ciepła musi stać co najmniej 3 m od granicy ([szczegóły zmian](../11-koncepcja-energetyczna/nowe-czy-dotychczasowe-warunki-techniczne.md)). Osobne odległości dotyczą dróg, lasu, studni, szamba i linii energetycznych. Architekt rysuje z nich „kopertę”, w której dom może stanąć.
 
 ### Spadek terenu, woda i zalewanie
 

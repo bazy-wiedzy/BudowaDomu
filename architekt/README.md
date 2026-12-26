@@ -10,6 +10,7 @@ Po przeczytaniu tego działu pójdziesz na spotkanie z listą potrzeb, będziesz
 | [Technologie w pigułce](technologie.md) | żeby rozumieć propozycje |
 | [Pytania do architekta](pytania.md) | na spotkanie |
 | [Słowa, które padną](slowa.md) | na spotkanie |
+| [Jak czytać rysunki projektu](jak-czytac-projekt.md) | gdy dostaniesz pierwsze rysunki |
 | [Sprawdzenie projektu przed podpisem](sprawdzenie-projektu.md) | przed złożeniem wniosku |
 
 ## Jak wygląda współpraca
