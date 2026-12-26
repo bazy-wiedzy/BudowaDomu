@@ -30,6 +30,16 @@ Dom przestaje moknąć. Przecieki powstają zwykle na stykach, a nie na środku 
 | Rynny mają spadek | wlej wodę | spływa bez kałuż |
 | Obróbki komina są wpuszczone lub uszczelnione systemowo | obejrzyj zdjęcia od dekarza | nie jest to sam silikon |
 
+## Dobrze czy źle
+
+![Łączenie membrany na dachu. Dobrze: Górny pas zachodzi na dolny, jak dachówki. Źle: Dolny pas leży na górnym. Woda spływa pod folię.](../assets/schematy/p-membrana-zaklad.svg)
+
+![Koniec membrany przy rynnie. Dobrze: Membrana wyprowadza wodę na blachę i do rynny. Źle: Membrana kończy się za krótko. Woda trafia w ocieplenie.](../assets/schematy/p-okap.svg)
+
+![Powietrze pod pokryciem. Dobrze: Wlot przy rynnie i wylot w kalenicy. Wilgoć ucieka. Źle: Wloty i wylot zatkane. Pod pokryciem skrapla się woda.](../assets/schematy/p-wentylacja-dachu.svg)
+
+![Uszczelnienie komina na dachu. Dobrze: Blacha wywinięta na komin i wpuszczona w nacięcie. Źle: Sam silikon na styku. Pęka po kilku latach i przecieka.](../assets/schematy/p-komin-obrobka.svg)
+
 ## Typowe błędy
 
 - ⚠️ Silikon zamiast obróbki

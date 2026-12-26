@@ -25,6 +25,14 @@ Powstają podejścia do łazienek, kuchni i ogrodu.
 | Odpływ ma spadek | poziomica | brak odcinków pod górę |
 | Rury są zaizolowane | obejrzyj ciepłą i zimną wodę | brak kontaktu z gołym murem |
 
+## Dobrze czy źle
+
+![Spadek kanalizacji. Dobrze: Równy spadek w stronę wyjścia z domu. Źle: Rura ma dołek. Zbierają się w nim osady i powstaje zator.](../assets/schematy/p-spadek-rury.svg)
+
+![Rury z wodą w ścianie. Dobrze: Każda rura w miękkiej otulinie. Źle: Gołe rury. Ciepła stygnie, na zimnej skrapla się woda.](../assets/schematy/p-otulina-rur.svg)
+
+![Wycinanie rowków w ścianie nośnej. Dobrze: Wąski rowek pionowy, płytki i zgodny z projektem. Źle: Długi i głęboki rowek poziomy. Osłabia całą ścianę.](../assets/schematy/p-bruzdy.svg)
+
 ## Typowe błędy
 
 - ⚠️ Zakrycie rur przed próbą

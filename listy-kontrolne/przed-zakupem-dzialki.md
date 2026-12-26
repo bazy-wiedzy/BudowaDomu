@@ -1,5 +1,7 @@
 # Lista: Przed zakupem działki
 
+[Wersja do druku (PDF)](../pdf/przed-zakupem-dzialki.pdf)
+
 Wszystko, co można sprawdzić, zanim pieniądze zmienią właściciela. [← Listy kontrolne](README.md)
 
 ## Czy wolno zbudować

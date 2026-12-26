@@ -27,6 +27,12 @@ Układ pokoi staje się prawdziwy. Ostatnia tania chwila na drobne korekty.
 | Otwory drzwiowe pasują do wybranych drzwi | porównaj z kartą producenta | znana jest docelowa wysokość podłogi |
 | Ściana nie jest zaklinowana pod stropem | obejrzyj szczelinę | wypełnienie elastyczne |
 
+## Dobrze czy źle
+
+![Przesunięcie bloczków. Dobrze: Spoiny pionowe mijają się. Ściana pracuje jako całość. Źle: Spoiny są prawie jedna nad drugą. Tędy pójdzie pęknięcie.](../assets/schematy/p-przewiazanie.svg)
+
+![Drewno przy kominie. Dobrze: Odstęp wypełniony niepalną wełną. Źle: Belka dotyka komina. Grozi pożarem.](../assets/schematy/p-drewno-komin.svg)
+
 ## Typowe błędy
 
 - ⚠️ Drzwi zaplanowane bez warstw podłogi

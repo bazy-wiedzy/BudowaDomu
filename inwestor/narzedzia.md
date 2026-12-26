@@ -22,18 +22,24 @@
 
 ## Jak mierzyć
 
-**Przekątne.** Zmierz odległość między przeciwległymi narożami prostokąta. Równe przekątne oznaczają kąty proste.
+Tolerancje do porównania wyników są na stronie [Tolerancje](tolerancje.md).
 
-**Kąt prosty bez kątownika.** Odmierz od narożnika 60 cm na jednej ścianie i 80 cm na drugiej. Odległość między punktami powinna wynosić 100 cm.
+![Czy pomieszczenie ma kąty proste](../assets/schematy/m-przekatne.svg)
 
-**Równość ściany.** Przyłóż łatę pionowo, poziomo i po skosie. Mierz największą szczelinę klinem.
+![Kąt prosty bez kątownika: 60, 80 i 100 cm](../assets/schematy/m-kat-prosty.svg)
 
-**Poziom podłogi.** Ustaw laser i zmierz odległość linii od podłogi w narożach, na środku i przy drzwiach. Zapisz różnice na rzucie.
+![Czy ściana jest równa: łata i klin](../assets/schematy/m-lata.svg)
 
-**Pion.** Przyłóż poziomicę do ściany albo zmierz odległość od pionowej linii lasera na dole i na górze.
+![Czy ściana stoi prosto: laser i miarka](../assets/schematy/m-pion.svg)
 
-**Puste miejsca.** Opukaj płytki, tynk i wylewkę. Zmiana dźwięku na głuchy wskazuje na brak przyczepności.
+![Czy podłoga jest równa: laser i miarka](../assets/schematy/m-poziom.svg)
 
-**Światło boczne.** Przystaw lampę do ściany po zmroku. Tak zobaczysz fale, które słońce pokaże po malowaniu.
+![Jaki spadek ma rura lub taras](../assets/schematy/m-spadek.svg)
 
-Przed pomiarem sprawdź poziomicę: przyłóż ją, odczytaj, obróć o 180 stopni i odczytaj ponownie. Wynik powinien być taki sam.
+![Opukiwanie płytek i tynku](../assets/schematy/m-opukiwanie.svg)
+
+![Lampa przy ścianie pokazuje fale gładzi](../assets/schematy/m-swiatlo.svg)
+
+![Sprawdzenie poziomicy przez obrócenie](../assets/schematy/m-poziomica-test.svg)
+
+![Szukanie przewiewu przy oknie](../assets/schematy/m-szczelnosc.svg)

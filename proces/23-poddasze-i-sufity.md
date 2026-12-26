@@ -33,6 +33,14 @@ Najważniejsza warstwa jest cienka i zaraz zniknie: paroizolacja.
 | Dom jest szczelny | próba wentylatorem przed płytami | zalecane n50 do 1,5 przy wentylacji mechanicznej |
 | Płyty mają przesunięte łączenia | obejrzyj przed szpachlą | brak krzyżowych styków |
 
+## Dobrze czy źle
+
+![Wełna między krokwiami. Dobrze: Wypełnia całe pole, a druga warstwa zakrywa krokwie. Źle: Szczeliny przy drewnie. Tędy ucieka ciepło.](../assets/schematy/p-welna.svg)
+
+![Folia paroizolacyjna przy ścianie. Dobrze: Folia przyklejona do muru masą i dociśnięta. Źle: Folia wisi luźno. Para wchodzi w wełnę i zostaje w niej woda.](../assets/schematy/p-paroizolacja-sciana.svg)
+
+![Układ płyt gipsowych. Dobrze: Styki poprzeczne się mijają. Źle: Cztery rogi w jednym punkcie. Tu pojawi się rysa.](../assets/schematy/p-plyty-gk.svg)
+
 ## Typowe błędy
 
 - ⚠️ Dziury pod oprawy w paroizolacji

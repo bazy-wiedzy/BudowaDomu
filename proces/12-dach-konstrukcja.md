@@ -23,6 +23,12 @@ Powstaje więźba lub montowane są wiązary.
 | Połączenia są kompletne | policz gwoździe lub śruby w złączach | złącza są wypełnione według projektu |
 | Drewno nie styka się z kominem | zmierz odstęp | zgodny z instrukcją komina |
 
+## Dobrze czy źle
+
+![Belka na ścianie, czyli murłata. Dobrze: Leży na papie i jest przykręcona do betonu śrubami. Źle: Bez papy i bez śrub. Drewno wilgotnieje, a wiatr może ruszyć dach.](../assets/schematy/p-murlata.svg)
+
+![Drewno przy kominie. Dobrze: Odstęp wypełniony niepalną wełną. Źle: Belka dotyka komina. Grozi pożarem.](../assets/schematy/p-drewno-komin.svg)
+
 ## Typowe błędy
 
 - ⚠️ Mokre drewno prosto z tartaku

@@ -26,6 +26,20 @@ Zewnętrzna kurtka domu. Prawie każdy błąd przykryje tynk, więc liczą się 
 | Naroża okien mają ukośne wzmocnienie | sprawdź przed drugą warstwą | kawałek siatki po skosie w każdym rogu |
 | Parapety mają spadek i zapas | poziomica i miarka | woda spada przed ścianę |
 
+## Dobrze czy źle
+
+![Klej na płycie styropianu. Dobrze: Ramka na brzegu i placki w środku. Źle: Same placki. Powietrze krąży za płytą, a rogi odstają.](../assets/schematy/p-klej-styropian.svg)
+
+![Układ płyt na elewacji. Dobrze: Płyty mijają się w każdym rzędzie. Źle: Styki tworzą krzyże. Tu pęka tynk.](../assets/schematy/p-uklad-styropianu.svg)
+
+![Szczelina między płytami. Dobrze: Wypełniona paskiem styropianu lub pianką. Źle: Zapchana klejem. Klej przewodzi ciepło i widać go na elewacji.](../assets/schematy/p-szczelina-styropian.svg)
+
+![Siatka w warstwie kleju. Dobrze: Siatka zatopiona w kleju, bliżej wierzchu. Źle: Siatka leży na styropianie. Niczego nie wzmacnia.](../assets/schematy/p-siatka.svg)
+
+![Styropian i siatka przy oknie. Dobrze: Płyty wycięte w kształt L, a w rogach ukośne paski siatki. Źle: Styki płyt wychodzą z rogów okna. Tynk pęka na skos.](../assets/schematy/p-okno-elewacja.svg)
+
+![Ocieplenie przy ziemi. Dobrze: Ocieplenie schodzi ze ściany pod ziemię bez przerwy. Źle: Ocieplenie kończy się nad ziemią. Dolny pas ściany jest zimny.](../assets/schematy/p-cokol-ocieplenie.svg)
+
 ## Typowe błędy
 
 - ⚠️ Siatka położona na gołym styropianie

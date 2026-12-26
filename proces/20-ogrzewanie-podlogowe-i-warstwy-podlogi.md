@@ -33,6 +33,12 @@ Pod wylewką znika system, którego naprawa oznacza kucie.
 | Pętle są szczelne | manometr i protokół | ciśnienie utrzymane według instrukcji systemu |
 | Poziomy pasują do podłóg | sprawdź grubości z listą posadzek | gotowa podłoga wyjdzie równo |
 
+## Dobrze czy źle
+
+![Wylewka przy ścianie. Dobrze: Miękka taśma na całym obwodzie. Podłoga ma gdzie się rozszerzyć. Źle: Wylewka dotyka ściany. Pęka i przenosi hałas kroków.](../assets/schematy/p-tasma-brzegowa.svg)
+
+![Ocieplenie podłogi i rury. Dobrze: Rura w dolnej warstwie, puste miejsca wypełnione, druga warstwa równa. Źle: Płyta leży na rurze i się kołysze. Wylewka nad nią pęka.](../assets/schematy/p-styropian-podloga.svg)
+
 ## Typowe błędy
 
 - ⚠️ Wylewanie bez ciśnienia w rurach

@@ -26,6 +26,16 @@ Strop spina ściany i na wiele lat ustala, którędy biegną kominy, schody i ka
 | Otwory są zgodne z projektem | porównaj wymiary i położenie | kanały i schody się mieszczą |
 | Beton ma właściwą pogodę | sprawdź prognozę | co najmniej ok. 5°C, bez ulewy |
 
+## Dobrze czy źle
+
+![Stemple pod stropem. Dobrze: Stoją gęsto na deskach do czasu wskazanego w projekcie. Źle: Zdjęte za wcześnie. Strop się ugina i pęka.](../assets/schematy/p-stemple.svg)
+
+![Balkon: gdzie leżą główne pręty. Dobrze: Główne pręty są u góry, bo tam płyta się rozciąga. Źle: Główne pręty są na dole. Płyta pęka przy ścianie.](../assets/schematy/p-balkon-prety.svg)
+
+![Wieniec i ocieplenie. Dobrze: Beton jest zakryty ociepleniem od zewnątrz. Źle: Beton wychodzi na elewację. Ciepło ucieka na całym obwodzie domu.](../assets/schematy/p-wieniec.svg)
+
+![Zbrojenie w narożniku (widok z góry). Dobrze: Pręty skręcają za róg i zachodzą na pręty drugiej ściany. Źle: Pręty kończą się przy rogu. Narożnik nie jest niczym połączony.](../assets/schematy/p-naroze-zbrojenia.svg)
+
 ## Typowe błędy
 
 - ⚠️ Zdjęcie stempli po kilku dniach

@@ -32,6 +32,10 @@ Dom zaczyna mieć własne ciepło, potrzebne także do suszenia.
 | Skropliny mają odpływ | wlej wodę | odpływają i nie zamarzną |
 | Masz kartę gwarancyjną i protokół | przeczytaj warunki | znasz terminy przeglądów |
 
+## Dobrze czy źle
+
+![Miejsce na pompę ciepła. Dobrze: Stoi na nóżkach, ma wolny wylot powietrza i odpływ wody. Źle: Stoi we wnęce. Wciąga własne zimne powietrze, a woda zamarza.](../assets/schematy/p-pompa-miejsce.svg)
+
 ## Typowe błędy
 
 - ⚠️ Uruchomienie z domyślnymi ustawieniami i brak drugiej wizyty

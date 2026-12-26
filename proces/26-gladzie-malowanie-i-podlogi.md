@@ -25,6 +25,12 @@ Kolejność chroni przed robieniem wszystkiego dwa razy.
 | Podłoga ma szczelinę przy ścianie | zajrzyj pod listwę | wielkość zgodna z instrukcją |
 | Podłoga nie pracuje pod stopą | przejdź każdy pokój | brak uginania i trzasków |
 
+## Dobrze czy źle
+
+![Podłoga na wylewce. Dobrze: Najpierw pomiar wilgotności, potem podłoga. Źle: Podłoga na mokrej wylewce. Wybrzusza się i odkleja.](../assets/schematy/p-wilgoc-wylewki.svg)
+
+![Podłoga drewniana przy ścianie. Dobrze: Zostaje szczelina, którą zakrywa listwa. Źle: Brak szczeliny. Drewno pęcznieje i się wybrzusza.](../assets/schematy/p-podloga-szczelina.svg)
+
 ## Typowe błędy
 
 - ⚠️ Podłoga przed zakończeniem mokrych prac

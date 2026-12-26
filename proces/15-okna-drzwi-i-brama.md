@@ -25,6 +25,14 @@ Dom zostaje zamknięty i można zacząć prace w środku.
 | Skrzydło działa | otwórz do połowy i puść | nie zamyka się ani nie otwiera samo |
 | Szyby są bez wad | oglądaj w dziennym świetle | rysy zgłoszone przed podpisaniem protokołu |
 
+## Dobrze czy źle
+
+![Uszczelnienie okna. Dobrze: Pianka w środku, taśma od dworu i taśma od pokoju. Źle: Sama pianka. Z czasem przepuszcza wiatr i wilgoć.](../assets/schematy/p-montaz-okna.svg)
+
+![Parapet zewnętrzny. Dobrze: Pochylony na zewnątrz i wysunięty przed ścianę. Źle: Pochylony do okna i za krótki. Woda moczy ścianę.](../assets/schematy/p-parapet.svg)
+
+![Próg wyjścia na taras. Dobrze: Taras jest niżej albo przed progiem leży odwodnienie. Źle: Taras równo z ramą. Ulewa i topniejący śnieg wchodzą do domu.](../assets/schematy/p-prog-tarasu.svg)
+
 ## Typowe błędy
 
 - ⚠️ Ciężkie okno wisi tylko na kotwach

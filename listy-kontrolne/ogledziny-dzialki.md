@@ -1,5 +1,7 @@
 # Lista: Oględziny działki
 
+[Wersja do druku (PDF)](../pdf/ogledziny-dzialki.pdf)
+
 Najlepiej być na miejscu dwa razy: raz po deszczu, raz w godzinach dojazdu do pracy. [← Listy kontrolne](README.md)
 
 ## Teren

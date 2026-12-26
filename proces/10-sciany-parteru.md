@@ -34,6 +34,16 @@ Dom zaczyna być widoczny. Najważniejsza jest pierwsza warstwa.
 | Otwory mają właściwy wymiar | zmierz szerokość, wysokość i przekątne | zgodne z zamówieniem okien |
 | Nadproża mają dość podparcia | sprawdź oparcie z obu stron | zgodne z projektem lub instrukcją systemu |
 
+## Dobrze czy źle
+
+![Pierwsza warstwa bloczków. Dobrze: Ułożona na zaprawie wyrównującej i sprawdzona poziomicą. Źle: Krzywa od początku. Każda następna warstwa powiela błąd.](../assets/schematy/p-pierwsza-warstwa.svg)
+
+![Przesunięcie bloczków. Dobrze: Spoiny pionowe mijają się. Ściana pracuje jako całość. Źle: Spoiny są prawie jedna nad drugą. Tędy pójdzie pęknięcie.](../assets/schematy/p-przewiazanie.svg)
+
+![Belka nad oknem. Dobrze: Belka mocno wchodzi w ścianę po obu stronach. Źle: Belka ledwo leży na brzegu. Mur pod nią pęka.](../assets/schematy/p-nadproze.svg)
+
+![Mur pod oknem. Dobrze: W spoinie pod oknem leżą pręty wystające poza otwór. Źle: Brak prętów. Od narożników okna idą ukośne rysy.](../assets/schematy/p-pod-oknem.svg)
+
 ## Typowe błędy
 
 - ⚠️ Spoiny jedna nad drugą

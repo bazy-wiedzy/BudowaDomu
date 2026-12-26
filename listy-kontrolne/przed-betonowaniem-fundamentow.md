@@ -1,5 +1,7 @@
 # Lista: Przed betonowaniem fundamentów
 
+[Wersja do druku (PDF)](../pdf/przed-betonowaniem-fundamentow.pdf)
+
 Po zalaniu betonem niczego z tej listy nie da się już tanio poprawić. Sprawdzenie zbrojenia i zgoda na betonowanie należą do kierownika budowy. [← Listy kontrolne](README.md)
 
 ## Wspólne

@@ -1,5 +1,7 @@
 # Lista: Odbiory wszystkich etapów
 
+[Wersja do druku (PDF)](../pdf/odbiory-etapow.pdf)
+
 Pytania kontrolne z całego procesu, gotowe do odhaczania. Wyjaśnienia są na stronach etapów. [← Listy kontrolne](README.md)
 
 

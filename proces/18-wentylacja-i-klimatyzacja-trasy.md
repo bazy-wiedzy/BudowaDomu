@@ -24,6 +24,12 @@ Kanały są największe, więc zwykle układa się je przed drobniejszymi instal
 | Nawiew jest w pokojach, a wywiew w łazienkach i kuchni | porównaj z projektem | także garderoba i pralnia są ujęte |
 | Centrala ma odpływ i miejsce na serwis | otwórz ją na próbę | filtr da się wyjąć |
 
+## Dobrze czy źle
+
+![Miękki kanał wentylacyjny. Dobrze: Napięty, krótki i dobrze podwieszony. Źle: Zgnieciony i powyginany. Szumi i słabo wieje.](../assets/schematy/p-kanal-wentylacja.svg)
+
+![Kanał w nieogrzewanym miejscu. Dobrze: Kanał owinięty grubą warstwą ocieplenia. Źle: Goły kanał. Para skrapla się w środku i cieknie z sufitu.](../assets/schematy/p-kanal-zimno.svg)
+
 ## Typowe błędy
 
 - ⚠️ Prowadzenie „na oko” bez projektu

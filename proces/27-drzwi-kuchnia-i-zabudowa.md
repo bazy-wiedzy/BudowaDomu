@@ -25,6 +25,10 @@ Pomiar robi się na gotowych ścianach, a projekt powstaje dużo wcześniej.
 | Szuflady domykają się lekko | wysuń wszystkie do końca | nic nie zahacza |
 | Drzwi trzymają pozycję | otwórz do połowy | nie ruszają się same |
 
+## Dobrze czy źle
+
+![Drzwi i wentylacja. Dobrze: Szczelina pod drzwiami przepuszcza powietrze do łazienki. Źle: Drzwi bez szczeliny. Wentylacja nie działa, lustro paruje.](../assets/schematy/p-drzwi-podciecie.svg)
+
 ## Typowe błędy
 
 - ⚠️ Zamówienie z wymiarów projektu bez pomiaru

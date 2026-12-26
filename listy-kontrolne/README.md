@@ -11,3 +11,12 @@ Do wydrukowania albo otwarcia w telefonie na miejscu.
 | [Przed betonowaniem fundamentów](przed-betonowaniem-fundamentow.md) | dzień przed przyjazdem betonu | [17](../modules/17-fundamenty/README.md) |
 | [Odbiory wszystkich etapów](odbiory-etapow.md) | przed zakryciem i zapłatą za każdy etap | [proces](../proces/README.md) |
 | [Sprawdzenie projektu](../architekt/sprawdzenie-projektu.md) | przed złożeniem wniosku | [architekt](../architekt/README.md) |
+
+## Do druku
+
+Kartki A4 z kratkami, miejscem na notatki i rysunkami „dobrze / źle”.
+
+- [Oględziny działki (PDF, 2 strony)](../pdf/ogledziny-dzialki.pdf)
+- [Przed zakupem działki (PDF, 2 strony)](../pdf/przed-zakupem-dzialki.pdf)
+- [Przed betonowaniem fundamentów (PDF, 2 strony)](../pdf/przed-betonowaniem-fundamentow.pdf)
+- [Odbiory wszystkich etapów (PDF, osobna kartka na każdy etap)](../pdf/odbiory-etapow.pdf)

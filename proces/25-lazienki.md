@@ -26,6 +26,16 @@ Najbardziej pracochłonne metry w domu.
 | Woda spływa | wylej wiadro w prysznicu | brak kałuż |
 | Syfon jest dostępny | poproś o zdjęcie rewizji | da się go wyczyścić bez kucia |
 
+## Dobrze czy źle
+
+![Narożnik pod prysznicem. Dobrze: W narożniku pod płytkami jest zatopiona elastyczna taśma. Źle: Sama masa bez taśmy. Pęka w rogu i woda wchodzi w ścianę.](../assets/schematy/p-hydroizolacja-lazienka.svg)
+
+![Podłoga pod prysznicem. Dobrze: Cała podłoga opada do odpływu. Źle: Woda ucieka od odpływu i stoi przy ścianie.](../assets/schematy/p-spadek-prysznic.svg)
+
+![Klej pod płytkami. Dobrze: Klej wypełnia całą przestrzeń. Źle: Placki kleju. Płytka brzmi głucho i pęka pod naciskiem.](../assets/schematy/p-klej-plytki.svg)
+
+![Styk ściany z podłogą. Dobrze: Elastyczny silikon. Przyjmuje ruch ściany i podłogi. Źle: Twarda fuga. Pęka po pierwszej zimie.](../assets/schematy/p-silikon.svg)
+
 ## Typowe błędy
 
 - ⚠️ Fuga w narożach zamiast silikonu

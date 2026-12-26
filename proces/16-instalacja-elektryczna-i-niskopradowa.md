@@ -25,6 +25,12 @@ Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
 | Duże urządzenia mają osobne obwody | poproś o listę obwodów | płyta, piekarnik, pralka, zmywarka i pompa osobno |
 | Puszki są głębokie i równe | sprawdź przy drzwiach i blatach | właściwa wysokość od gotowej podłogi |
 
+## Dobrze czy źle
+
+![Kable w ścianie. Dobrze: Biegną pionowo i poziomo. Łatwo zgadnąć, gdzie są. Źle: Biegną na skos. Wiercenie pod półkę trafia w kabel.](../assets/schematy/p-przewody.svg)
+
+![Wycinanie rowków w ścianie nośnej. Dobrze: Wąski rowek pionowy, płytki i zgodny z projektem. Źle: Długi i głęboki rowek poziomy. Osłabia całą ścianę.](../assets/schematy/p-bruzdy.svg)
+
 ## Typowe błędy
 
 - ⚠️ Łączenia przewodów poza puszkami

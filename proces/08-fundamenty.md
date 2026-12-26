@@ -32,6 +32,16 @@ Powstaje podstawa domu: ławy ze ścianami albo płyta. Prawie wszystko zostanie
 | Odpływy są na miejscu | zmierz od ścian z projektu łazienki | zgodność co do centymetrów |
 | Beton jest pielęgnowany | przyjedź następnego dnia | jest przykryty lub wilgotny |
 
+## Dobrze czy źle
+
+![Zbrojenie i otulina. Dobrze: Pręty na podkładkach. Beton otacza je z każdej strony. Źle: Pręty leżą na gruncie. Woda dochodzi do stali i ją niszczy.](../assets/schematy/p-otulina.svg)
+
+![Zbrojenie w narożniku (widok z góry). Dobrze: Pręty skręcają za róg i zachodzą na pręty drugiej ściany. Źle: Pręty kończą się przy rogu. Narożnik nie jest niczym połączony.](../assets/schematy/p-naroze-zbrojenia.svg)
+
+![Zagęszczanie betonu. Dobrze: Beton zagęszczony wibratorem. Szczelnie otacza pręty. Źle: Beton tylko wylany. Zostają dziury, czyli raki.](../assets/schematy/p-wibrowanie.svg)
+
+![Beton w pierwszych dniach. Dobrze: Beton przykryty i zwilżany zwykle przez co najmniej 7 dni. Źle: Beton schnie na słońcu i wietrze. Pęka i jest słabszy.](../assets/schematy/p-pielegnacja.svg)
+
 ## Typowe błędy
 
 - ⚠️ Dolewanie wody do betonu

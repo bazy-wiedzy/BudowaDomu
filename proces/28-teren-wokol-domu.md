@@ -24,6 +24,14 @@ Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
 | Podbudowa jest gruba i ubita | przyjedź przed kostką | warstwy zgodne z ofertą |
 | Taras jest niżej od izolacji ściany | zmierz przy progu | woda nie podchodzi pod drzwi |
 
+## Dobrze czy źle
+
+![Teren przy domu. Dobrze: Grunt opada od ściany. Deszcz odpływa. Źle: Grunt opada do ściany. Woda stoi przy fundamencie.](../assets/schematy/p-spadek-terenu.svg)
+
+![Co jest pod kostką. Dobrze: Gruba warstwa ubitego kruszywa, podsypka i krawężnik w betonie. Źle: Kostka na piasku i ziemi. Po zimie robią się koleiny.](../assets/schematy/p-kostka.svg)
+
+![Próg wyjścia na taras. Dobrze: Taras jest niżej albo przed progiem leży odwodnienie. Źle: Taras równo z ramą. Ulewa i topniejący śnieg wchodzą do domu.](../assets/schematy/p-prog-tarasu.svg)
+
 ## Typowe błędy
 
 - ⚠️ Kostka na piasku bez podbudowy

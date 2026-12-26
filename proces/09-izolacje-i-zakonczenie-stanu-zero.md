@@ -33,6 +33,16 @@ Fundament dostaje ochronę przed wodą i chłodem, a podłoga parteru swoje pod�
 | Kanalizacja ma spadek | przyłóż poziomicę do rur przed zasypaniem | spadek stały w stronę wyjścia |
 | Powierzchnia jest równa | łata lub niwelator | murarz może zacząć bez grubego wyrównywania |
 
+## Dobrze czy źle
+
+![Izolacja pozioma i pionowa. Dobrze: Izolacja ściany łączy się z izolacją podłogi bez przerwy. Źle: Są dwie przerwy. Przez każdą woda wchodzi w mur.](../assets/schematy/p-hydroizolacja-laczenie.svg)
+
+![Ocieplenie przy ziemi. Dobrze: Ocieplenie schodzi ze ściany pod ziemię bez przerwy. Źle: Ocieplenie kończy się nad ziemią. Dolny pas ściany jest zimny.](../assets/schematy/p-cokol-ocieplenie.svg)
+
+![Rura przez ścianę fundamentową. Dobrze: Rura w tulei, a wokół niej uszczelnienie. Źle: Rura zabetonowana lub obłożona zaprawą. Pracuje i przecieka.](../assets/schematy/p-przejscie-rury.svg)
+
+![Zagęszczanie podsypki. Dobrze: Piasek układany warstwami po ok. 20–30 cm, każda ubita osobno. Źle: Cały piasek wsypany naraz. Zagęszczarka ubija tylko wierzch.](../assets/schematy/p-zageszczanie.svg)
+
 ## Typowe błędy
 
 - ⚠️ Zasypanie wszystkiego na raz

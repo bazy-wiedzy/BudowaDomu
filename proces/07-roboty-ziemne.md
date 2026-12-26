@@ -28,6 +28,12 @@ Znika humus, powstaje wykop, a grunt po raz pierwszy naprawdę widać.
 | Dno jest suche i nienaruszone | obejrzyj po deszczu | brak błota i kałuż |
 | Podsypka jest zagęszczona | poproś o wynik pomiaru płytą lub sondą | wynik zgodny z projektem |
 
+## Dobrze czy źle
+
+![Zagęszczanie podsypki. Dobrze: Piasek układany warstwami po ok. 20–30 cm, każda ubita osobno. Źle: Cały piasek wsypany naraz. Zagęszczarka ubija tylko wierzch.](../assets/schematy/p-zageszczanie.svg)
+
+![Dno wykopu pod fundament. Dobrze: Kopanie do poziomu z projektu. Na dno od razu trafia chudy beton. Źle: Wykop za głęboki i zasypany luźną ziemią. Dom stoi na gąbce.](../assets/schematy/p-dno-wykopu.svg)
+
 ## Typowe błędy
 
 - ⚠️ Zasypanie zbyt głębokiego wykopu luźną ziemią
