@@ -1,0 +1,14 @@
+# Skrypty rysunków
+
+Rysunki w `assets/schematy/` powstają z tych skryptów w Pythonie (bez dodatkowych bibliotek). Uruchamiaj je w tym katalogu.
+
+| Skrypt | Co tworzy |
+|--------|-----------|
+| `rys.py` | wspólne wzory, kolory i funkcje |
+| `rys_warstwy.py`, `rys_dom.py`, `rys_przekroje.py` | warstwy, 30 etapów domu, przekroje |
+| `rys_pary.py` | pary „dobrze / źle” |
+| `rys_mierz.py` | jak mierzyć |
+| `plansze1.py`, `plansze2.py`, `plansze3.py` | plansze z opcjami A/B/C |
+| `rys_jak.py`, `rys_dom_ex.py` | jak to działa, czytanie projektu, etykiety, przykładowy dom |
+| `pdfy.py` | listy kontrolne w PDF (wymaga Google Chrome) |
+| `arkusz_budzet.py` | arkusz budżetu (wymaga `openpyxl`) |
