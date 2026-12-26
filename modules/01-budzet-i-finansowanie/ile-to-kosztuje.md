@@ -35,6 +35,8 @@ Obliczenie: 120 m² × 6 014 zł × 1,08 VAT = ok. 779 tys. zł. Udziały etap�
 
 Dla samego fundamentu źródła różnią się nawet dwukrotnie, bo liczą inny zakres: jedni sam beton, inni także izolacje i podłogę. Zobacz [płyta czy ławy: dokładniej](../17-fundamenty/plyta-czy-lawy-dokladniej.md#koszt).
 
+Ile dopłacasz za droższą opcję: [Ceny opcji obok siebie](ceny-opcji.md).
+
 ## Czego nie ma w cenie za metr
 
 - działka i opłaty przy zakupie

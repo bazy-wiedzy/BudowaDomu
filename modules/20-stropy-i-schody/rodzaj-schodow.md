@@ -21,6 +21,14 @@ Betonowe są ciche i dostępne już podczas budowy. Lekkie wybierz, gdy liczy si
 | **C. Stalowe ze stopniami** | wysoki | schody są ozdobą salonu |
 | **D. Prefabrykowane betonowe** | średni | używasz też prefabrykowanego stropu |
 
+## Ile to kosztuje
+
+![Schody gotowe, tys. zł: Proste samonośne, np. na strych 7–12, Stalowo-drewniane modułowe 8–15, Dębowe na policzkach 28–38, Dębowe dywanowe 42–60](../../assets/schematy/cena-schody.svg)
+
+Różnica między najprostszymi a ozdobnymi schodami to kilkadziesiąt tysięcy złotych. Przy żelbetowych pamiętaj o drugim wydatku: okładzinie i balustradzie.
+
+Źródła: [Murator: schody drewniane, luty 2026](https://muratordom.pl/cenniki-budowlane/drewniane-schody-jakie-drewno-wybrac-i-ile-to-kosztuje-w-lutym-2026-aa-HXDN-EGAc-9wzx.html), [Cenauslug: schody samonośne 2026](https://cenauslug.pl/poradniki/jak-wybrac-schody-samonosne-proste-vs-dywanowe-koszty-montaz-i-trendy). Ceny z internetu, stan na 26 grudnia 2026 r.
+
 ## A. Żelbetowe
 
 Lane razem ze stropem.

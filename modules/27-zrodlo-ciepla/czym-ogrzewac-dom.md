@@ -23,6 +23,23 @@ W nowym, dobrze ocieplonym domu z podłogówką najczęściej wygrywa pompa ciep
 | **C. Kocioł na pellet** | średni | masz miejsce i brak innych możliwości |
 | **D. Ogrzewanie elektryczne bezpośrednie** | niski | zapotrzebowanie jest bardzo małe |
 
+## Ile to kosztuje
+
+![Źródło ciepła, tys. zł: Kocioł gazowy 20–28, Kocioł na pellet 22–32, Pompa ciepła powietrzna 38–55, Pompa ciepła gruntowa 55–85](../../assets/schematy/cena-ogrzewanie.svg)
+
+**Rachunek na 10 lat** dla domu 150 m²: urządzenie plus ogrzewanie, bez serwisu, przyłącza gazu i wymiany części.
+
+| Źródło ciepła | Montaż | Ogrzewanie rocznie | Razem 10 lat |
+|---------------|--------|--------------------|--------------|
+| Kocioł gazowy | 20–28 tys. | 3 600–3 960 zł | 56–68 tys. zł |
+| Pompa powietrzna | 38–55 tys. | 3 120–3 960 zł | 69–95 tys. zł |
+| Pompa gruntowa | 55–85 tys. | 2 400–3 120 zł | 79–116 tys. zł |
+| Kocioł na pellet | 22–32 tys. | 6 200–7 100 zł | 84–103 tys. zł |
+
+Do gazu dolicz przyłącze, komin i stałe opłaty. Od 1 stycznia 2030 r. nowe przepisy nie pozwalają na kotły gazowe w nowych domach. Inne modele podają wyższe rachunki, na przykład GLOBEnergia od 4 256 zł rocznie dla domu według norm z 2017 r., razem z ciepłą wodą, więc patrz na różnice między opcjami, a nie na same kwoty.
+
+Źródła: [Super Express: koszt źródeł ciepła z montażem 2026](https://www.se.pl/wiadomosci/polska/porownanie-technologii-grzewczych-ktora-jest-najbardziej-efektywna-najtansza-czy-najbardziej-przyjazna-dla-srodowiska-sprawdz-aa-5tJo-FqEH-RyRV.html), [Murator: roczny koszt ogrzewania domu 150 m², jesień 2026](https://muratordom.pl/instalacje/ogrzewanie-domu/gaz-pellet-czy-pompa-ciepla-ile-kosztuje-ogrzanie-tego-samego-domu-jesienia-2026-roku-aa-Vsio-h5tD-Br2B.html), [GLOBEnergia: ogrzewanie w sezonie 2026/2027](https://globenergia.pl/ile-zaplacisz-za-ogrzewanie-domu-w-sezonie-2026-2027-porownujemy-pompy-ciepla-pellet-wegiel-i-gaz/). Ceny z internetu, stan na 26 grudnia 2026 r.
+
 ## A. Pompa ciepła
 
 Przenosi ciepło z powietrza lub gruntu.

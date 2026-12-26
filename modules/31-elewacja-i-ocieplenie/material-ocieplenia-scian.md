@@ -17,6 +17,14 @@ Styropian grafitowy to najczęstszy rozsądny wybór. Wełna wygrywa akustyką i
 | **C. Wełna mineralna** | wysoki | przy domu jest hałas lub ściana jest szkieletowa |
 | **D. Płyty PIR** | wysoki | brakuje miejsca |
 
+## Ile to kosztuje
+
+![Ocieplenie ścian, zł/m²: Styropian grafitowy 20 cm 220–295, Styropian, różne rodzaje 220–340, Wełna mineralna 300–450](../../assets/schematy/cena-ocieplenie.svg)
+
+Przy 180 m² ścian wełna jest droższa średnio o ok. 17 tys. zł. Sam materiał to mniejsza część: płacisz głównie za pracę i pozostałe warstwy, więc grubsza płyta podnosi cenę niewiele.
+
+Źródła: [GLOBEnergia: ocieplenie domu 2026](https://globenergia.pl/ile-kosztuje-ocieplenie-domu-w-2026-roku-sprawdzamy-ceny-materialow-i-robocizny-pod-koniec-lata/), [Murator: ocieplenie domu 200 m²](https://muratordom.pl/budowa/elewacja/ile-kosztuje-ocieplenie-domu-200-m2-w-2026-aktualne-ceny-ocieplenia-z-materialami-i-robocizna-aa-taAD-SMhB-aXb3.html). Ceny z internetu, stan na 26 grudnia 2026 r.
+
 ## A. Styropian biały
 
 Klasyczny EPS.

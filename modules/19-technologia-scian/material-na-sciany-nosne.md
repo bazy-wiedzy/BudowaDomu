@@ -13,9 +13,17 @@ Pod ocieplenie każdy z nich będzie dobry. Wybierz według akustyki, wprawy eki
 | Opcja | Koszt | Wybierz, gdy |
 |-------|-------|--------------|
 | **A. Ceramika poryzowana** | średni | ekipa zna ten system |
-| **B. Beton komórkowy** | niski | chcesz prostego i szybkiego muru |
+| **B. Beton komórkowy** | średni | chcesz prostego i szybkiego muru |
 | **C. Silikat** | średni | przy domu jest hałas |
 | **D. Keramzytobeton** | średni | zależy Ci na równowadze cech |
+
+## Ile to kosztuje
+
+![Ściana nośna, zł/m²: Silikat 18 cm 140–230, Ceramika 25 cm 150–270, Beton komórkowy 24 cm 170–250, Ceramika 44 cm, jedna warstwa 250–350, Beton komórkowy 42 cm, jedna warstwa 270–360](../../assets/schematy/cena-sciany.svg)
+
+Trzy popularne materiały kosztują prawie tyle samo. Wybieraj według ciszy, ciepła i ekipy, a nie ceny. Gruby mur jednowarstwowy jest droższy, ale nie potrzebuje ocieplenia, które kosztuje 220–340 zł/m².
+
+Źródła: [Murator: koszt ścian 2026](https://muratordom.pl/cenniki-budowlane/koszt-budowy-scian-domu-2026-aktualne-ceny-za-m2-porownanie-materialow-aa-MhR5-tqwN-ZCa4.html), [GLOBEnergia: ocieplenie domu 2026](https://globenergia.pl/ile-kosztuje-ocieplenie-domu-w-2026-roku-sprawdzamy-ceny-materialow-i-robocizny-pod-koniec-lata/). Ceny z internetu, stan na 26 grudnia 2026 r.
 
 ## Na zdjęciach
 

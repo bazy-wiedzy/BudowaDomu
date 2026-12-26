@@ -26,7 +26,15 @@ Monolit daje swobodę i sztywność. Płyty wygrywają czasem. Gęstożebrowy je
 | **B. Gęstożebrowy** | średni | dojazd jest trudny |
 | **C. Płyty prefabrykowane** | średni | rzut jest prosty |
 | **D. Płyty typu filigran** | wysoki | chcesz szybkości monolitu |
-| **E. Drewniany** | średni | dom jest szkieletowy lub strop oddziela strych |
+| **E. Drewniany** | niski | dom jest szkieletowy lub strop oddziela strych |
+
+## Ile to kosztuje
+
+![Strop, zł/m²: Drewniany 430–600, Gęstożebrowy 550–800, Monolityczny 600–850](../../assets/schematy/cena-strop.svg)
+
+Ceny stropów bardzo się różnią między źródłami. Inne zestawienie tego samego serwisu podaje dla stropów betonowych tylko 280–340 zł/m², bez wyjaśnienia zakresu. Wspólny wniosek: rodzaje betonowe kosztują podobnie. W ofercie sprawdź, czy są stal, beton, stemple i dźwig.
+
+Źródła: [KB.pl: cennik stropów drewnianych i betonowych](https://kb.pl/cenniki/uslugi/cennik-stropow-drewnianych), [KB.pl: koszty stropów](https://kb.pl/aktualnosci/architektura-i-budownictwo/ile-kosztuje-budowa-stropu-aktualne-ceny/). Ceny z internetu, stan na 26 grudnia 2026 r.
 
 ## Na zdjęciach
 

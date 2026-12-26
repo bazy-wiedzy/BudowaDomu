@@ -19,6 +19,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 | [**Kontrola inwestora**](inwestor/README.md) | Czy postęp jest prawdziwy i czy ekipa zrobiła to dobrze? |
 | [**Materiały**](materialy/README.md) | Co to jest, co znaczą symbole na etykiecie i co sprawdzić przy dostawie? |
 | [Ile to kosztuje](modules/01-budzet-i-finansowanie/ile-to-kosztuje.md) | Ceny za metr w 2026 roku, przykład budżetu i arkusz |
+| [Ceny opcji](modules/01-budzet-i-finansowanie/ceny-opcji.md) | Dach, okna, ściany, ogrzewanie i podłogi na wykresach obok siebie |
 | [Kiedy zdecydować](KIEDY.md) | O czym myśleć teraz, a co może poczekać? |
 | [Roadmapa](ROADMAP.md) | Od czego zacząć na moim etapie? |
 | [Listy kontrolne](listy-kontrolne/README.md) | Co zabrać na działkę i budowę? |

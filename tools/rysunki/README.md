@@ -7,6 +7,7 @@ Rysunki w `assets/schematy/` powstają z tych skryptów w Pythonie (bez dodatkow
 | `rys.py` | wspólne wzory, kolory i funkcje |
 | `rys_warstwy.py`, `rys_dom.py`, `rys_przekroje.py` | warstwy, 30 etapów domu, przekroje |
 | `rys_pary.py` | pary „dobrze / źle” |
+| `rys_ceny.py` | wykresy cen opcji i sekcje „Ile to kosztuje” |
 | `rys_dzialka.py` | pusta działka: media, zjazd, wykopy, odległości |
 | `rys_mierz.py` | jak mierzyć |
 | `plansze1.py`, `plansze2.py`, `plansze3.py` | plansze z opcjami A/B/C |

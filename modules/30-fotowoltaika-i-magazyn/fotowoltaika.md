@@ -16,6 +16,12 @@ Minimum to pusta rura z dachu do rozdzielnicy i miejsce na falownik. Panele dobi
 | **B. Przygotowanie na przyszłość** | niski | budżet się kończy |
 | **C. Bez fotowoltaiki** | niski | dach jest zacieniony |
 
+## Ile to kosztuje
+
+Instalacja 6 kWp bez magazynu kosztuje ok. 25–30 tys. zł z montażem. Magazyn 10 kWh to kolejne 20–30 tys. zł, więc te dwa wydatki licz osobno. Samo przygotowanie (rura z dachu do rozdzielnicy i miejsce na falownik) podczas budowy kosztuje niewiele, a później wymaga kucia.
+
+Źródła: [RynekPierwotny: instalacje 2026](https://rynekpierwotny.pl/wiadomosci-mieszkaniowe/odnawialne-zrodla-energii-w-domu-jednorodzinnym/11939/), [Murator: magazyn energii, listopad 2026](https://muratordom.pl/instalacje/fotowoltaika/fotowoltaika-bez-magazynu-energii-traci-sens-w-tych-domach-magazyn-zwroci-sie-najszybciej-aa-Zgkv-DFoj-qt6W.html). Ceny z internetu, stan na 26 grudnia 2026 r.
+
 ## A. Od razu
 
 Instalacja razem z budową.

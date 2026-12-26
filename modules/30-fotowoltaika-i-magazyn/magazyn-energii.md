@@ -16,6 +16,12 @@ Przygotuj miejsce i trasę, a decyzję podejmij po roku pomiarów. Opłacalnoś�
 | **B. Magazyn domowy** | wysoki | wieczorem zużycie jest wysokie |
 | **C. Magazynowanie w cieple** | niski | masz zasobnik i pompę ciepła |
 
+## Ile to kosztuje
+
+Sam magazyn 10 kWh kosztuje ok. 6–18 tys. zł, a z montażem 20–30 tys. zł. Skoro urządzenie bywa mniejszą częścią rachunku, poproś o rozpisanie oferty: magazyn, falownik, zabezpieczenia, robocizna.
+
+Źródła: [Murator: magazyn energii, listopad 2026](https://muratordom.pl/instalacje/fotowoltaika/fotowoltaika-bez-magazynu-energii-traci-sens-w-tych-domach-magazyn-zwroci-sie-najszybciej-aa-Zgkv-DFoj-qt6W.html). Ceny z internetu, stan na 26 grudnia 2026 r.
+
 ## A. Bez magazynu
 
 Nadwyżki trafiają do sieci.

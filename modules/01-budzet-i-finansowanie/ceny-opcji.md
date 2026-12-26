@@ -1,0 +1,81 @@
+# Ceny opcji obok siebie
+
+[← Budżet i finansowanie](README.md) · [Ile kosztuje cały dom](ile-to-kosztuje.md) · [Koszty poza domem](koszty-poza-domem.md)
+
+> **Stan na 26 grudnia 2026 r.** Widełki z cenników internetowych. Służą do porównania opcji, a nie do podpisania umowy. Źródła są na stronie każdego wyboru.
+
+## Gdzie wybór naprawdę zmienia budżet
+
+Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
+
+| Decyzja | Założenie | Różnica w cenie |
+|---------|-----------|-----------------|
+| Pompa ciepła gruntowa zamiast powietrznej | jedno urządzenie | ok. 24 tys. zł |
+| Schody dębowe na policzkach zamiast stalowo-drewnianych | jeden komplet | ok. 22 tys. zł |
+| Wełna zamiast styropianu na elewacji | 180 m² ścian | ok. 17 tys. zł |
+| Dachówka ceramiczna zamiast blachy na rąbek | 170 m² dachu | ok. 11 tys. zł |
+| Kostka zamiast żwiru na podjeździe | 60 m² | ok. 12 tys. zł |
+| Drewno zamiast laminatu w pokojach | 80 m² | ok. 10 tys. zł |
+| Beton komórkowy, ceramika czy silikat | 180 m² ścian | kilka tys. zł, mniej niż rozrzut ofert |
+| Tynk gipsowy czy cementowo-wapienny | cały dom | praktycznie zero |
+
+**Wniosek:** o ściany i tynki nie warto się spierać z powodu ceny. Więcej oszczędzisz na metrażu, prostym dachu, wykończeniu i porównaniu trzech ofert.
+
+## Konstrukcja i dach
+
+### [Ściana nośna](../19-technologia-scian/material-na-sciany-nosne.md)
+
+![Ściana nośna, zł/m²: Silikat 18 cm 140–230, Ceramika 25 cm 150–270, Beton komórkowy 24 cm 170–250, Ceramika 44 cm, jedna warstwa 250–350, Beton komórkowy 42 cm, jedna warstwa 270–360](../../assets/schematy/cena-sciany.svg)
+
+### [Strop](../20-stropy-i-schody/rodzaj-stropu.md)
+
+![Strop, zł/m²: Drewniany 430–600, Gęstożebrowy 550–800, Monolityczny 600–850](../../assets/schematy/cena-strop.svg)
+
+### [Pokrycie dachu](../21-dach/pokrycie-dachu.md)
+
+![Pokrycie dachu, zł/m²: Gont bitumiczny 70–140, Blacha na rąbek 110–210, Dachówka betonowa 120–240, Blachodachówka 125–235, Dachówka ceramiczna 145–310](../../assets/schematy/cena-dach.svg)
+
+### [Schody gotowe](../20-stropy-i-schody/rodzaj-schodow.md)
+
+![Schody gotowe, tys. zł: Proste samonośne, np. na strych 7–12, Stalowo-drewniane modułowe 8–15, Dębowe na policzkach 28–38, Dębowe dywanowe 42–60](../../assets/schematy/cena-schody.svg)
+
+## Ciepły dom
+
+### [Okna](../22-okna-drzwi-brama/material-okien.md)
+
+![Okna, zł/m²: PVC, trzy szyby 650–1 350, Drewno 900–1 500](../../assets/schematy/cena-okna.svg)
+
+### [Ocieplenie ścian](../31-elewacja-i-ocieplenie/material-ocieplenia-scian.md)
+
+![Ocieplenie ścian, zł/m²: Styropian grafitowy 20 cm 220–295, Styropian, różne rodzaje 220–340, Wełna mineralna 300–450](../../assets/schematy/cena-ocieplenie.svg)
+
+### [Źródło ciepła](../27-zrodlo-ciepla/czym-ogrzewac-dom.md)
+
+![Źródło ciepła, tys. zł: Kocioł gazowy 20–28, Kocioł na pellet 22–32, Pompa ciepła powietrzna 38–55, Pompa ciepła gruntowa 55–85](../../assets/schematy/cena-ogrzewanie.svg)
+
+### [Klimatyzacja](../28-ogrzewanie-i-chlodzenie/chlodzenie-domu.md)
+
+![Klimatyzacja, tys. zł: Jeden split 3,5 kW 4,5–7, Większy zestaw na kilka pokoi 20–30](../../assets/schematy/cena-chlodzenie.svg)
+
+## Wykończenie i otoczenie
+
+### [Tynk wewnętrzny](../33-tynki-i-wylewki/tynki-wewnetrzne.md)
+
+![Tynk wewnętrzny, zł/m²: Gipsowy 46–70, Cementowo-wapienny 47–70](../../assets/schematy/cena-tynki.svg)
+
+### [Podłoga](../35-podlogi-drzwi-malowanie/podloga-w-pokojach.md)
+
+![Podłoga, zł/m²: Panele laminowane 110–180, Panele winylowe 165–290, Płytki gresowe 160–350, Drewno 200–350](../../assets/schematy/cena-podlogi.svg)
+
+### [Podjazd](../38-podjazd-taras-ogrodzenie/nawierzchnia-podjazdu.md)
+
+![Podjazd, zł/m²: Żwir, kruszywo 100–200, Płyty ażurowe 220–380, Kostka betonowa 250–450, Płyty premium 500–900](../../assets/schematy/cena-podjazd.svg)
+
+## Jak czytać takie ceny
+
+1. Sprawdź **zakres**: sam materiał, robocizna czy całość.
+2. Sprawdź **VAT**: 8% z montażem, zwykle 23% przy samodzielnym zakupie.
+3. Porównuj oferty na ten sam opis i te same ilości.
+4. Najtańsza oferta często nie obejmuje wywozu, rusztowań, obróbek albo dojazdu.
+
+Fundament ma własne wyliczenie: [płyta czy ławy: dokładniej](../17-fundamenty/plyta-czy-lawy-dokladniej.md#koszt). Media i zjazd: [koszty przygotowania działki](../../dzialka-od-zera/koszty.md).

@@ -21,6 +21,12 @@ Z pompą ciepła wybierz podłogówkę w całym domu, a w łazience dodaj grzejn
 | **C. Podłogówka na dole, grzejniki na górze** | średni | dom ma kocioł |
 | **D. Ogrzewanie ścienne lub sufitowe** | wysoki | podłoga ma być z grubego drewna |
 
+## Ile to kosztuje
+
+Podłogówka wodna kosztuje ok. 170–260 zł/m² z materiałem i montażem, bez wylewki. Dla 100 m² to 17–26 tys. zł. Zapytaj, czy oferta obejmuje izolację, rozdzielacze, sterowanie i próbę szczelności. Dla grzejników porównaj ofertę od tego samego instalatora.
+
+Źródła: [Murator: ogrzewanie podłogowe na 100 m²](https://muratordom.pl/cenniki-budowlane/wodne-ogrzewanie-podlogowe-w-2026-roku-ile-kosztuje-wykonanie-instalacji-na-100-m2-aa-zFkV-FECU-T5mj.html). Ceny z internetu, stan na 26 grudnia 2026 r.
+
 ## Na zdjęciach
 
 ![Rury ogrzewania podłogowego przed wylewką.](../../assets/foto/rury-podlogowki.jpg)

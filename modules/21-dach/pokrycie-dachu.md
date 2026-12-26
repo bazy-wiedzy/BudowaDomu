@@ -18,9 +18,17 @@ Dachówka dla ciszy i trwałości, blacha na rąbek dla prostych, nowoczesnych i
 |-------|-------|--------------|
 | **A. Dachówka ceramiczna** | wysoki | dach jest stromy i dom na dekady |
 | **B. Dachówka betonowa** | średni | chcesz wyglądu dachówki taniej |
-| **C. Blachodachówka** | niski | budżet jest ograniczony |
+| **C. Blachodachówka** | średni | dach ma być lekki, a więźba tańsza |
 | **D. Blacha na rąbek** | średni | dach jest prosty i o małym spadku |
 | **E. Gont bitumiczny** | niski | kryjesz altanę lub mały dach |
+
+## Ile to kosztuje
+
+![Pokrycie dachu, zł/m²: Gont bitumiczny 70–140, Blacha na rąbek 110–210, Dachówka betonowa 120–240, Blachodachówka 125–235, Dachówka ceramiczna 145–310](../../assets/schematy/cena-dach.svg)
+
+Kwoty to suma ceny materiału i osobno podanego montażu. Do gontu dolicz pełne deskowanie, a do dachówki mocniejszą więźbę. Skomplikowany dach podnosi koszt bardziej niż zmiana materiału.
+
+Źródła: [Murator: dach dwuspadowy 2026, ceny materiałów](https://muratordom.pl/budowa/dach/koszt-dachu-dwuspadowego-2025-ile-kosztuje-m2-pokrycia-dachu-cena-robocizny-dachu-za-m2-aa-kmwE-pztb-EQHe.html), [KB.pl: montaż pokryć dachowych](https://kb.pl/dachy/ceny-dachow/cennik-pokryc-dachowych-blacha-trapezowa-blachodachowka-dachowka-ceramiczna-gont-bitumiczny/). Ceny z internetu, stan na 26 grudnia 2026 r.
 
 ## A. Dachówka ceramiczna
 
@@ -42,9 +50,9 @@ Barwiony beton.
 
 Profilowana blacha.
 
-- **Plusy:** lekka, szybka, tania
+- **Plusy:** lekka, szybki montaż, lżejsza więźba
 - **Minusy:** głośniejsza w deszczu, wrażliwa na zarysowania
-- **Wybierz, gdy:** budżet jest ograniczony
+- **Wybierz, gdy:** dach ma być lekki, a więźba tańsza
 
 ## D. Blacha na rąbek
 
@@ -68,7 +76,7 @@ Elastyczne płytki na deskowaniu.
 |----------|-----------------|
 | Stromy dach i sypialnie na poddaszu | dachówka |
 | Mały spadek i prosta bryła | blacha na rąbek |
-| Ograniczony budżet | blachodachówka z dobrym wyciszeniem |
+| Ograniczony budżet | dachówka betonowa lub blacha: poproś o obie wyceny razem z więźbą |
 | Dach w lesie, pełen igieł i mchu | gładkie pokrycie, łatwe do czyszczenia |
 
 ## Przykład

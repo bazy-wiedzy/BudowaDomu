@@ -13,9 +13,17 @@ Gipsowe w pokojach, cementowo-wapienne w łazience, pralni i garażu.
 | Opcja | Koszt | Wybierz, gdy |
 |-------|-------|--------------|
 | **A. Gipsowy maszynowy** | niski | wykańczasz pokoje |
-| **B. Cementowo-wapienny** | średni | wykańczasz łazienkę i garaż |
+| **B. Cementowo-wapienny** | niski | wykańczasz łazienkę i garaż |
 | **C. Suchy tynk z płyt** | średni | termin jest krótki |
 | **D. Gliniany** | wysoki | cenisz naturalne wnętrza |
+
+## Ile to kosztuje
+
+![Tynk wewnętrzny, zł/m²: Gipsowy 46–70, Cementowo-wapienny 47–70](../../assets/schematy/cena-tynki.svg)
+
+Cena jest praktycznie taka sama. O wyborze decyduje miejsce: gipsowy jest gładki, cementowo-wapienny lepiej znosi wilgoć i uderzenia.
+
+Źródła: [Murator: tynki i wylewki 2026](https://muratordom.pl/cenniki-budowlane/tynki-wewnetrzne-i-wylewki-cementowe-2026-aktualny-cennik-z-robocizna-i-materialem-aa-vXme-fR3P-VUmt.html). Ceny z internetu, stan na 26 grudnia 2026 r.
 
 ## A. Gipsowy maszynowy
 

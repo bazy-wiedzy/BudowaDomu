@@ -1,0 +1,109 @@
+"""Wykresy cen opcji i wstawki "Ile to kosztuje". Ceny: 26.12.2026."""
+import re,sys
+from rys_jak import *
+from rys_mierz import jeden
+R0='/home/claude/budowadomu/'
+f=lambda v:f"{v:,}".replace(","," ")
+M='https://muratordom.pl/'
+S={
+'mur':('Murator: koszt ścian 2026',M+'cenniki-budowlane/koszt-budowy-scian-domu-2026-aktualne-ceny-za-m2-porownanie-materialow-aa-MhR5-tqwN-ZCa4.html'),
+'str':('KB.pl: cennik stropów drewnianych i betonowych','https://kb.pl/cenniki/uslugi/cennik-stropow-drewnianych'),
+'str2':('KB.pl: koszty stropów','https://kb.pl/aktualnosci/architektura-i-budownictwo/ile-kosztuje-budowa-stropu-aktualne-ceny/'),
+'da1':('Murator: dach dwuspadowy 2026, ceny materiałów',M+'budowa/dach/koszt-dachu-dwuspadowego-2025-ile-kosztuje-m2-pokrycia-dachu-cena-robocizny-dachu-za-m2-aa-kmwE-pztb-EQHe.html'),
+'da2':('KB.pl: montaż pokryć dachowych','https://kb.pl/dachy/ceny-dachow/cennik-pokryc-dachowych-blacha-trapezowa-blachodachowka-dachowka-ceramiczna-gont-bitumiczny/'),
+'ok1':('Murator: ceny okien 2026',M+'cenniki-budowlane/ile-kosztuje-wymiana-okien-w-2026-roku-przewodnik-po-cenach-rodzajach-i-montazu-aa-7cjp-aPgq-svoW.html'),
+'ok2':('Murator: montaż okien, marzec 2026',M+'budowa/okna/ile-kosztuje-montaz-okien-w-marcu-2026-przewodnik-po-cenach-w-warszawie-krakowie-i-mniejszych-miejscowosciach-aa-RWFM-wiBb-Abpq.html'),
+'oc1':('GLOBEnergia: ocieplenie domu 2026','https://globenergia.pl/ile-kosztuje-ocieplenie-domu-w-2026-roku-sprawdzamy-ceny-materialow-i-robocizny-pod-koniec-lata/'),
+'oc2':('Murator: ocieplenie domu 200 m²',M+'budowa/elewacja/ile-kosztuje-ocieplenie-domu-200-m2-w-2026-aktualne-ceny-ocieplenia-z-materialami-i-robocizna-aa-taAD-SMhB-aXb3.html'),
+'ty':('Murator: tynki i wylewki 2026',M+'cenniki-budowlane/tynki-wewnetrzne-i-wylewki-cementowe-2026-aktualny-cennik-z-robocizna-i-materialem-aa-vXme-fR3P-VUmt.html'),
+'og1':('Super Express: koszt źródeł ciepła z montażem 2026','https://www.se.pl/wiadomosci/polska/porownanie-technologii-grzewczych-ktora-jest-najbardziej-efektywna-najtansza-czy-najbardziej-przyjazna-dla-srodowiska-sprawdz-aa-5tJo-FqEH-RyRV.html'),
+'og2':('Murator: roczny koszt ogrzewania domu 150 m², jesień 2026',M+'instalacje/ogrzewanie-domu/gaz-pellet-czy-pompa-ciepla-ile-kosztuje-ogrzanie-tego-samego-domu-jesienia-2026-roku-aa-Vsio-h5tD-Br2B.html'),
+'og3':('GLOBEnergia: ogrzewanie w sezonie 2026/2027','https://globenergia.pl/ile-zaplacisz-za-ogrzewanie-domu-w-sezonie-2026-2027-porownujemy-pompy-ciepla-pellet-wegiel-i-gaz/'),
+'pd':('Murator: ogrzewanie podłogowe na 100 m²',M+'cenniki-budowlane/wodne-ogrzewanie-podlogowe-w-2026-roku-ile-kosztuje-wykonanie-instalacji-na-100-m2-aa-zFkV-FECU-T5mj.html'),
+'kl1':('BiznesRadar: klimatyzator split, IV kwartał 2026','https://www.biznesradar.pl/a/175161,czy-elektryczne-ogrzewanie-podlogowe-sie-oplaca'),
+'kl2':('GLOBEnergia: klimatyzacja 2026','https://globenergia.pl/ile-kosztuje-klimatyzacja-w-2026-roku-sprawdzilismy-ceny-urzadzen-i-montazu/'),
+'pv1':('RynekPierwotny: instalacje 2026','https://rynekpierwotny.pl/wiadomosci-mieszkaniowe/odnawialne-zrodla-energii-w-domu-jednorodzinnym/11939/'),
+'pv2':('Murator: magazyn energii, listopad 2026',M+'instalacje/fotowoltaika/fotowoltaika-bez-magazynu-energii-traci-sens-w-tych-domach-magazyn-zwroci-sie-najszybciej-aa-Zgkv-DFoj-qt6W.html'),
+'po1':('KB.pl: panele i montaż','https://kb.pl/cenniki/uslugi/cennik-ukladania-paneli-podlogowych-w-calej-polsce/'),
+'po2':('KB.pl: podłogi drewniane','https://kb.pl/cenniki/uslugi/podlogi-drewniane/'),
+'po3':('Murator: układanie płytek i paneli',M+'cenniki-budowlane/tyle-kosztuje-ukladanie-podlogi-ceny-za-montaz-paneli-parkietu-gresu-czy-wykonanie-posadzki-zywicznej-aa-7dHp-crnw-Swvv.html'),
+'po4':('Cenauslug: ceny gresu','https://cenauslug.pl/poradniki/czy-warto-inwestowac-w-podlogi-winylowe-porownanie-z-panelami-i-gresem'),
+'bj1':('Murator: nawierzchnia podjazdu 2026',M+'ogrod/nawierzchnie/koszt-wymiany-nawierzchni-podjazdu-2026-ile-zaplacisz-za-remont-podjazdu-aa-aXPy-YQpN-YoJM.html'),
+'sc1':('Murator: schody drewniane, luty 2026',M+'cenniki-budowlane/drewniane-schody-jakie-drewno-wybrac-i-ile-to-kosztuje-w-lutym-2026-aa-HXDN-EGAc-9wzx.html'),
+'sc2':('Cenauslug: schody samonośne 2026','https://cenauslug.pl/poradniki/jak-wybrac-schody-samonosne-proste-vs-dywanowe-koszty-montaz-i-trendy'),
+}
+# nazwa, strona, tytuł, jednostka, zakres, wiersze, wniosek, źródła
+D=[
+('sciany','19-technologia-scian/material-na-sciany-nosne','Ściana nośna','zł/m²','materiał i murowanie, bez ocieplenia i tynku',
+ [('Silikat 18 cm',140,230),('Ceramika 25 cm',150,270),('Beton komórkowy 24 cm',170,250),('Ceramika 44 cm, jedna warstwa',250,350),('Beton komórkowy 42 cm, jedna warstwa',270,360)],
+ 'Trzy popularne materiały kosztują prawie tyle samo. Wybieraj według ciszy, ciepła i ekipy, a nie ceny. Gruby mur jednowarstwowy jest droższy, ale nie potrzebuje ocieplenia, które kosztuje 220–340 zł/m².',['mur','oc1']),
+('strop','20-stropy-i-schody/rodzaj-stropu','Strop','zł/m²','materiał i robocizna',
+ [('Drewniany',430,600),('Gęstożebrowy',550,800),('Monolityczny',600,850)],
+ 'Ceny stropów bardzo się różnią między źródłami. Inne zestawienie tego samego serwisu podaje dla stropów betonowych tylko 280–340 zł/m², bez wyjaśnienia zakresu. Wspólny wniosek: rodzaje betonowe kosztują podobnie. W ofercie sprawdź, czy są stal, beton, stemple i dźwig.',['str','str2']),
+('dach','21-dach/pokrycie-dachu','Pokrycie dachu','zł/m²','materiał i montaż, bez więźby, membrany, rynien i obróbek',
+ [('Gont bitumiczny',70,140),('Blacha na rąbek',110,210),('Dachówka betonowa',120,240),('Blachodachówka',125,235),('Dachówka ceramiczna',145,310)],
+ 'Kwoty to suma ceny materiału i osobno podanego montażu. Do gontu dolicz pełne deskowanie, a do dachówki mocniejszą więźbę. Skomplikowany dach podnosi koszt bardziej niż zmiana materiału.',['da1','da2']),
+('okna','22-okna-drzwi-brama/material-okien','Okna','zł/m²','same okna, bez montażu',
+ [('PVC, trzy szyby',650,1350),('Drewno',900,1500)],
+ 'Dla aluminium nie ma tu porównywalnej ceny, dlatego poproś o ofertę na te same wymiary. Montaż okien aluminiowych jest droższy o ok. 20%, a montaż warstwowy o 30–40% od zwykłego. Na montażu nie oszczędzaj.',['ok1','ok2']),
+('ocieplenie','31-elewacja-i-ocieplenie/material-ocieplenia-scian','Ocieplenie ścian','zł/m²','cały system z robocizną',
+ [('Styropian grafitowy 20 cm',220,295),('Styropian, różne rodzaje',220,340),('Wełna mineralna',300,450)],
+ 'Przy 180 m² ścian wełna jest droższa średnio o ok. 17 tys. zł. Sam materiał to mniejsza część: płacisz głównie za pracę i pozostałe warstwy, więc grubsza płyta podnosi cenę niewiele.',['oc1','oc2']),
+('tynki','33-tynki-i-wylewki/tynki-wewnetrzne','Tynk wewnętrzny','zł/m²','materiał i robocizna, maszynowo',
+ [('Gipsowy',46,70),('Cementowo-wapienny',47,70)],
+ 'Cena jest praktycznie taka sama. O wyborze decyduje miejsce: gipsowy jest gładki, cementowo-wapienny lepiej znosi wilgoć i uderzenia.',['ty']),
+('ogrzewanie','27-zrodlo-ciepla/czym-ogrzewac-dom','Źródło ciepła','tys. zł','urządzenie z montażem',
+ [('Kocioł gazowy',20,28),('Kocioł na pellet',22,32),('Pompa ciepła powietrzna',38,55),('Pompa ciepła gruntowa',55,85)],None,['og1','og2','og3']),
+('podlogowka','28-ogrzewanie-i-chlodzenie/jak-rozprowadzic-cieplo','Ogrzewanie podłogowe','zł/m²','materiał i montaż, bez wylewki',
+ [('Podłogówka wodna',170,260)],
+ 'Podłogówka wodna kosztuje ok. 170–260 zł/m² z materiałem i montażem, bez wylewki. Dla 100 m² to 17–26 tys. zł. Zapytaj, czy oferta obejmuje izolację, rozdzielacze, sterowanie i próbę szczelności. Dla grzejników porównaj ofertę od tego samego instalatora.',['pd']),
+('chlodzenie','28-ogrzewanie-i-chlodzenie/chlodzenie-domu','Klimatyzacja','tys. zł','urządzenia z montażem',
+ [('Jeden split 3,5 kW',4.5,7),('Większy zestaw na kilka pokoi',20,30)],
+ 'Jeden dobrze ustawiony split na piętrze często wystarcza. Rury i odpływ skroplin przygotuj przed tynkami, nawet jeśli klimatyzator kupisz później.',['kl1','kl2']),
+('schody','20-stropy-i-schody/rodzaj-schodow','Schody gotowe','tys. zł','komplet, zwykle z montażem',
+ [('Proste samonośne, np. na strych',7,12),('Stalowo-drewniane modułowe',8,15),('Dębowe na policzkach',28,38),('Dębowe dywanowe',42,60)],
+ 'Różnica między najprostszymi a ozdobnymi schodami to kilkadziesiąt tysięcy złotych. Przy żelbetowych pamiętaj o drugim wydatku: okładzinie i balustradzie.',['sc1','sc2']),
+('podlogi','35-podlogi-drzwi-malowanie/podloga-w-pokojach','Podłoga','zł/m²','materiał i ułożenie, bez podkładu i listew',
+ [('Panele laminowane',110,180),('Panele winylowe',165,290),('Płytki gresowe',160,350),('Drewno',200,350)],
+ 'Kwoty to suma ceny materiału i osobno podanego montażu; dla winylu przyjęto stawkę jak za panele. Przy 80 m² pokoi drewno zamiast laminatu to średnio ok. 10 tys. zł więcej.',['po1','po2','po3','po4']),
+('podjazd','38-podjazd-taras-ogrodzenie/nawierzchnia-podjazdu','Podjazd','zł/m²','komplet z materiałem i robocizną',
+ [('Żwir, kruszywo',100,200),('Płyty ażurowe',220,380),('Kostka betonowa',250,450),('Płyty premium',500,900)],
+ 'Źródło podaje ceny remontu podjazdu, więc na nowym gruncie poproś o osobną pozycję na podbudowę. To ona decyduje, czy podjazd się nie zapadnie.',['bj1']),
+('pv','30-fotowoltaika-i-magazyn/fotowoltaika','Fotowoltaika','tys. zł','z montażem',[],
+ 'Instalacja 6 kWp bez magazynu kosztuje ok. 25–30 tys. zł z montażem. Magazyn 10 kWh to kolejne 20–30 tys. zł, więc te dwa wydatki licz osobno. Samo przygotowanie (rura z dachu do rozdzielnicy i miejsce na falownik) podczas budowy kosztuje niewiele, a później wymaga kucia.',['pv1','pv2']),
+('mag','30-fotowoltaika-i-magazyn/magazyn-energii','Magazyn energii','tys. zł','z montażem',[],
+ 'Sam magazyn 10 kWh kosztuje ok. 6–18 tys. zł, a z montażem 20–30 tys. zł. Skoro urządzenie bywa mniejszą częścią rachunku, poproś o rozpisanie oferty: magazyn, falownik, zabezpieczenia, robocizna.',['pv2']),
+]
+OG='''**Rachunek na 10 lat** dla domu 150 m²: urządzenie plus ogrzewanie, bez serwisu, przyłącza gazu i wymiany części.
+
+| Źródło ciepła | Montaż | Ogrzewanie rocznie | Razem 10 lat |
+|---------------|--------|--------------------|--------------|
+| Kocioł gazowy | 20–28 tys. | 3 600–3 960 zł | 56–68 tys. zł |
+| Pompa powietrzna | 38–55 tys. | 3 120–3 960 zł | 69–95 tys. zł |
+| Pompa gruntowa | 55–85 tys. | 2 400–3 120 zł | 79–116 tys. zł |
+| Kocioł na pellet | 22–32 tys. | 6 200–7 100 zł | 84–103 tys. zł |
+
+Do gazu dolicz przyłącze, komin i stałe opłaty. Od 1 stycznia 2030 r. nowe przepisy nie pozwalają na kotły gazowe w nowych domach. Inne modele podają wyższe rachunki, na przykład GLOBEnergia od 4 256 zł rocznie dla domu według norm z 2017 r., razem z ciepłą wodą, więc patrz na różnice między opcjami, a nie na same kwoty.'''
+def num(v): return (f"{v:.1f}".rstrip('0').rstrip('.').replace('.',',') if isinstance(v,float) else f(v))
+def rys(n,_p,t,j,z,w,*r):
+    mx=max(x[2] for x in w); st=next(s for s in (1,2,5,10,20,50,100,200,300) if mx/s<=6); X0,W=24,540; k=W/(mx*1.12)
+    b="";h=66*len(w)+34
+    for i in range(0,int(mx*1.12/st)+1): b+=Ln(X0+i*st*k,8,X0+i*st*k,h-22,"#dee2e6",1.5)+T(X0+i*st*k,h-4,f(i*st),"m","middle")
+    for i,(a,lo,hi) in enumerate(w):
+        y=14+66*i; b+=T(X0,y+14,a,"m b")+R(X0+lo*k,y+23,max((hi-lo)*k,4),22,"#1c7ed6","#1864ab",1,'rx="4"')
+        e=X0+hi*k+8; tx=f"{num(lo)}–{num(hi)}"
+        b+=T(e,y+40,tx,"m b") if e+len(tx)*11<640 else T(X0+lo*k-8,y+40,tx,"m b","end")
+    jeden("cena-"+n,f"{t}: {j}",b,[z[0].upper()+z[1:]+". Pasek pokazuje typowe widełki ze źródeł.","Stan na 26 grudnia 2026 r."],h)
+def src(l): return "Źródła: "+", ".join(f"[{S[i][0]}]({S[i][1]})" for i in l)+". Ceny z internetu, stan na 26 grudnia 2026 r."
+def alt(d): return f"{d[2]}, {d[3]}: "+", ".join(f"{a} {num(l)}–{num(h)}" for a,l,h in d[5])
+if __name__=="__main__":
+    for d in D:
+        if len(d[5])>1: rys(*d)
+    if "wstaw" in sys.argv:
+        for d in D:
+            p=R0+'modules/'+d[1]+'.md'; s=open(p).read()
+            if '## Ile to kosztuje' in s: s=re.sub(r"## Ile to kosztuje\n.*?(?=\n## )","",s,flags=re.S)
+            o=f"![{alt(d)}](../../assets/schematy/cena-{d[0]}.svg)\n\n" if len(d[5])>1 else ""
+            sec=f"## Ile to kosztuje\n\n{o}{d[6] or OG}\n\n{src(d[7])}\n"
+            i=s.index("\n## ",s.index("## Opcje w skrócie")+5)+1; s=s[:i]+sec+"\n"+s[i:]
+            open(p,'w').write(re.sub(r"\n{3,}","\n\n",s))
