@@ -12,6 +12,10 @@ Strefa bez progu jest wygodna przez całe życie, ale wymaga miejsca w podłodze
 
 ![Podłoga łazienki na piętrze: płytki, elastyczny klej, hydroizolacja z taśmą przy ścianach, wylewka z rurami, w prysznicu ze spadkiem, folia, ocieplenie i izolacja od kroków, strop](../../assets/schematy/w-podloga-lazienki.svg)
 
+## Opcje na rysunku
+
+![Odpływ pod prysznicem: A Brodzik, B Odpływ liniowy, C Odpływ punktowy, D Płaski brodzik zlicowany](../../assets/schematy/abc-prysznic.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

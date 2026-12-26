@@ -8,6 +8,10 @@
 
 Najtaniej osłoni samochód wiata. Garaż w bryle wybierz dla wygody suchego przejścia do domu.
 
+## Opcje na rysunku
+
+![Gdzie garaż: A W bryle domu, B Dobudowany, C Wolnostojący, D Wiata](../../assets/schematy/abc-garaz.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

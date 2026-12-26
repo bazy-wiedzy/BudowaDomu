@@ -8,6 +8,10 @@
 
 Do szerokiego wyjścia używanego codziennie najlepszy jest system podnoszono-przesuwny.
 
+## Opcje na rysunku
+
+![Wyjście na taras z góry: A Drzwi balkonowe, B Uchylno-przesuwne PSK, C Podnoszono-przesuwne HS, D Harmonijkowe](../../assets/schematy/abc-wyjscie-na-taras.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

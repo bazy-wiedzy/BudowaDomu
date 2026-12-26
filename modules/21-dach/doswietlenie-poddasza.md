@@ -8,6 +8,10 @@
 
 Okna dachowe dają najwięcej światła za najmniejsze pieniądze. Od południa dodaj zewnętrzne rolety.
 
+## Opcje na rysunku
+
+![Światło na poddaszu: A Okna dachowe, B Lukarny, C Okna w ścianach szczytowych](../../assets/schematy/abc-doswietlenie-poddasza.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

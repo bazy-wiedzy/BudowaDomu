@@ -8,6 +8,10 @@
 
 Dachówka dla ciszy i trwałości, blacha na rąbek dla prostych, nowoczesnych i lżejszych dachów. Kąt dachu może przesądzić sprawę.
 
+## Opcje na rysunku
+
+![Pokrycie dachu z bliska: A Dachówka ceramiczna, B Dachówka betonowa, C Blachodachówka, D Blacha na rąbek, E Gont bitumiczny](../../assets/schematy/abc-pokrycie-dachu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

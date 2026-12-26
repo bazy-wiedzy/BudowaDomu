@@ -12,6 +12,10 @@ Dobry grunt: porównaj koszt całego stanu zero. Słaby lub mokry: zwykle płyta
 
 ![Przekrój przez ławę fundamentową i przez płytę fundamentową](../../assets/schematy/16-lawy-a-plyta.svg)
 
+## Opcje na rysunku
+
+![Na czym stoi dom: A Ławy i ściany fundamentowe, B Płyta fundamentowa, C Pale lub studnie](../../assets/schematy/abc-plyta-fundamentowa-czy-lawy.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

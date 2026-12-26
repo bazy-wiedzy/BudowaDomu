@@ -8,6 +8,10 @@
 
 Montaż z taśmami to dobry standard. Wysunięcie w warstwę ocieplenia wybierz w domu energooszczędnym.
 
+## Opcje na rysunku
+
+![Jak osadzić okno: A W murze na pianę, B W murze z taśmami, C W warstwie ocieplenia](../../assets/schematy/abc-sposob-montazu-okien.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

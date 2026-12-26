@@ -12,6 +12,10 @@ O trwałości decyduje podbudowa, a nie wierzch. Nawierzchnia przepuszczalna uł
 
 ![Podjazd z kostki: kostka, dla samochodów zwykle 8 cm, podsypka, górna podbudowa z drobnego kruszywa, dolna podbudowa z grubego kruszywa, geowłóknina, gdy grunt jest słaby, grunt](../../assets/schematy/w-podjazd.svg)
 
+## Opcje na rysunku
+
+![Podjazd z góry: A Kostka betonowa, B Płyty wielkoformatowe, C Żwir w kratce, D Płyty ażurowe z trawą, E Beton lany](../../assets/schematy/abc-nawierzchnia-podjazdu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

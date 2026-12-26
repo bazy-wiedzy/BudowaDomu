@@ -8,6 +8,10 @@
 
 Salon na południe lub południowy zachód z osłoną przed słońcem, sypialnie na wschód, technika i garaż na północ.
 
+## Opcje na rysunku
+
+![Salon a słońce: A Salon na południe, B Salon na zachód, C Salon na wschód lub północ](../../assets/schematy/abc-ustawienie-domu-wzgledem-slonca.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

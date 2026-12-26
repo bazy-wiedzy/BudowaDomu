@@ -14,6 +14,10 @@ Murowany jest najbezpieczniejszy pod względem dostępności ekip. Szkielet i pr
 
 ![Ściana szkieletowa (przykład): elewacja z desek lub płyt, szczelina wentylacyjna, wiatroizolacja: przepuszcza parę, zatrzymuje wiatr i wodę, płyta usztywniająca, drewniane słupki, a między nimi wełna, paroizolacja, sklejona taśmą, miejsce na kable, płyta gipsowa](../../assets/schematy/w-sciana-szkieletowa.svg)
 
+## Opcje na rysunku
+
+![Z czego zbudować dom: A Murowany, B Szkielet drewniany, C Prefabrykat drewniany, D Prefabrykat betonowy lub keramzytowy, E Bale](../../assets/schematy/abc-technologia-budowy-domu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

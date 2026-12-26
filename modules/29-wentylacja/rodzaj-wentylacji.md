@@ -8,6 +8,10 @@
 
 W nowym szczelnym domu najlepszym wyborem jest zwykle wentylacja z odzyskiem ciepła. Grawitacyjna działa słabo, gdy na dworze jest ciepło.
 
+## Opcje na rysunku
+
+![Jak dom oddycha: A Grawitacyjna, B Mechaniczna wywiewna, C Nawiewno-wywiewna z odzyskiem, D Rekuperatory ścienne](../../assets/schematy/abc-rodzaj-wentylacji.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

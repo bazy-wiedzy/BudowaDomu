@@ -8,6 +8,10 @@
 
 Najłatwiej o dobry układ, gdy wjazd jest od północy lub wschodu, bo ogród i salon trafiają na słoneczną stronę.
 
+## Opcje na rysunku
+
+![Skąd wjazd na działkę: A Wjazd od północy, B Wjazd od południa, C Wjazd z boku](../../assets/schematy/abc-wjazd-od-polnocy-czy-od-poludnia.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

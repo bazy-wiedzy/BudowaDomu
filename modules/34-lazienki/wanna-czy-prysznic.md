@@ -8,6 +8,10 @@
 
 W domu z dwiema łazienkami: jedna z wanną, druga z prysznicem.
 
+## Opcje na rysunku
+
+![Wanna i prysznic z góry: A Tylko prysznic, B Tylko wanna, C Wanna i prysznic, D Wanna wolnostojąca](../../assets/schematy/abc-wanna-czy-prysznic.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

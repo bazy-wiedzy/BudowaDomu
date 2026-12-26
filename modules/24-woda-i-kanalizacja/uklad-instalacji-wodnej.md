@@ -8,6 +8,10 @@
 
 Rozdzielacz upraszcza naprawy i ogranicza złączki pod podłogą.
 
+## Opcje na rysunku
+
+![Jak rozprowadzić wodę: A Trójnikowy, B Rozdzielaczowy, C Pętlowy](../../assets/schematy/abc-uklad-instalacji-wodnej.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

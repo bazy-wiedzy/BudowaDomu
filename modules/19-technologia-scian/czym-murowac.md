@@ -8,6 +8,10 @@
 
 Rób to, co przewiduje producent bloczka. Pierwsza warstwa zawsze na zaprawie i idealnie w poziomie.
 
+## Opcje na rysunku
+
+![Czym skleić bloczki: A Zaprawa zwykła, B Zaprawa klejowa, C Piana murarska](../../assets/schematy/abc-czym-murowac.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

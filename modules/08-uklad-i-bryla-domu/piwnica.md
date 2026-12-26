@@ -8,6 +8,10 @@
 
 W większości nowych domów lepiej powiększyć parter lub postawić schowek. Piwnica ma sens na skarpie i suchym gruncie.
 
+## Opcje na rysunku
+
+![Piwnica: A Bez piwnicy, B Częściowa, C Pełna](../../assets/schematy/abc-piwnica.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

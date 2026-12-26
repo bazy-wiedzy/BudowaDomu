@@ -8,6 +8,10 @@
 
 Najpierw zbiornik na podlewanie, a nadmiar do rozsączania. Rozwiązanie zależy od przepuszczalności gruntu.
 
+## Opcje na rysunku
+
+![Dokąd z deszczówką: A Zbiornik naziemny, B Zbiornik podziemny, C Skrzynki lub studnia chłonna, D Ogród deszczowy, E Kanalizacja deszczowa](../../assets/schematy/abc-woda-z-dachu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Szyna daje największą elastyczność, a oprawy wpuszczane wymagają sufitu podwieszanego i stałego układu mebli.
 
+## Opcje na rysunku
+
+![Rodzaje lamp: A Oprawy wpuszczane, B Szynoprzewody, C Natynkowe i wiszące, D Taśmy LED w profilach](../../assets/schematy/abc-rodzaj-opraw.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

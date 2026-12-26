@@ -8,6 +8,10 @@
 
 Do nastroju i awaryjnego grzania wystarczy szczelna koza z dopływem powietrza z zewnątrz. Najpierw sprawdź lokalne przepisy.
 
+## Opcje na rysunku
+
+![Kominek: A Bez kominka, B Wolnostojący piecyk, C Kominek w zabudowie, D Piec akumulacyjny, E Biokominek](../../assets/schematy/abc-kominek.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Wodociąg, jeśli jest w rozsądnej odległości. Studnia świetnie sprawdza się jako dodatkowe źródło do ogrodu.
 
+## Opcje na rysunku
+
+![Skąd woda: A Wodociąg, B Studnia głębinowa, C Wodociąg i studnia do ogrodu](../../assets/schematy/abc-woda-wodociag-czy-studnia.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Powietrzna wystarcza w większości nowych domów. Gruntowa kosztuje więcej, ale pracuje ciszej i równiej.
 
+## Opcje na rysunku
+
+![Skąd pompa bierze ciepło: A Powietrze–woda, B Gruntowa z odwiertami, C Gruntowa z kolektorem poziomym, D Powietrze–powietrze](../../assets/schematy/abc-rodzaj-pompy-ciepla.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

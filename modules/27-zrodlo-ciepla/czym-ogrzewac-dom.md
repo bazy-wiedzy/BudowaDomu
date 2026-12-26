@@ -8,6 +8,10 @@
 
 W nowym, dobrze ocieplonym domu z podłogówką najczęściej wygrywa pompa ciepła. W bardzo małym lub pasywnym sens może mieć prosty system elektryczny.
 
+## Opcje na rysunku
+
+![Źródło ciepła: A Pompa ciepła, B Kocioł gazowy kondensacyjny, C Kocioł na pellet, D Ogrzewanie elektryczne bezpośrednie](../../assets/schematy/abc-czym-ogrzewac-dom.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Z pompą ciepła wybierz podłogówkę w całym domu, a w łazience dodaj grzejnik na ręczniki.
 
+## Opcje na rysunku
+
+![Jak ciepło trafia do pokoju: A Ogrzewanie podłogowe, B Grzejniki, C Podłogówka na dole, grzejniki na górze, D Ogrzewanie ścienne lub sufitowe](../../assets/schematy/abc-jak-rozprowadzic-cieplo.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Betonowe są ciche i dostępne już podczas budowy. Lekkie wybierz, gdy liczy się wygląd i miejsce.
 
+## Opcje na rysunku
+
+![Z czego schody: A Żelbetowe, B Drewniane samonośne, C Stalowe ze stopniami, D Prefabrykowane betonowe](../../assets/schematy/abc-rodzaj-schodow.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

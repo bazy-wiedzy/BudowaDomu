@@ -8,6 +8,10 @@
 
 Najlepszy moment jest przed zalaniem fundamentu. Przy płycie na styropianie zaplanuj uziom w gruncie pod nią lub wokół.
 
+## Opcje na rysunku
+
+![Uziom: A Fundamentowy, B Otokowy, C Pionowy](../../assets/schematy/abc-uziom.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -12,6 +12,10 @@ Najmniej kłopotów sprawiają płyty 2 cm na podsypce lub wspornikach. Płytki 
 
 ![Taras z płyt na gruncie: płyty gresowe 2 cm lub betonowe, podsypka, podbudowa z kruszywa ubijana warstwami, geowłóknina, grunt](../../assets/schematy/w-taras-na-gruncie.svg)
 
+## Opcje na rysunku
+
+![Taras w przekroju: A Płytki klejone na betonie, B Gres 2 cm na podsypce lub wspornikach, C Deska drewniana, D Deska kompozytowa, E Kostka lub płyty betonowe](../../assets/schematy/abc-taras.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

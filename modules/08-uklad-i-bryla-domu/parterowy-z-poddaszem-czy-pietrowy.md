@@ -8,6 +8,10 @@
 
 Mała działka lub ograniczony budżet: piętro albo poddasze. Duża działka i wygoda na lata: parter.
 
+## Opcje na rysunku
+
+![Ile poziomów: A Parterowy, B Z poddaszem użytkowym, C Piętrowy, D Z poddaszem do adaptacji](../../assets/schematy/abc-parterowy-z-poddaszem-czy-pietrowy.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

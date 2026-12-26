@@ -8,6 +8,10 @@
 
 Kanalizacja, gdy jest dostępna. W przeciwnym razie oczyszczalnia na dobrym gruncie, a szambo na małej działce lub przy krótkim czekaniu na sieć.
 
+## Opcje na rysunku
+
+![Dokąd idą ścieki: A Kanalizacja, B Zbiornik, czyli szambo, C Oczyszczalnia z drenażem, D Oczyszczalnia biologiczna](../../assets/schematy/abc-scieki-kanalizacja-szambo-czy-oczyszczalnia.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

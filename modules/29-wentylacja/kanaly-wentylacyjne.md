@@ -8,6 +8,10 @@
 
 Najpopularniejszy jest układ rozdzielaczowy z małymi rurami. Unikaj długich odcinków luźnego przewodu aluminiowego.
 
+## Opcje na rysunku
+
+![Kanały rekuperacji: A Rozdzielacz i rury tworzywowe, B Stalowe kanały spiro, C Kanały płaskie](../../assets/schematy/abc-kanaly-wentylacyjne.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

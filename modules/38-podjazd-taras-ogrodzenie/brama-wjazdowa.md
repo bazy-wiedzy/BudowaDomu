@@ -8,6 +8,10 @@
 
 Przesuwna, gdy jest miejsce wzdłuż ogrodzenia. Kabel do napędu połóż w każdym wariancie.
 
+## Opcje na rysunku
+
+![Brama wjazdowa z góry: A Przesuwna, B Dwuskrzydłowa, C Bez bramy](../../assets/schematy/abc-brama-wjazdowa.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

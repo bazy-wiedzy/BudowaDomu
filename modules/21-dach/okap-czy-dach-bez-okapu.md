@@ -8,6 +8,10 @@
 
 Okap chroni elewację i okna przed deszczem oraz słońcem. Brak okapu wymaga lepszych materiałów i detali.
 
+## Opcje na rysunku
+
+![Okap: A Okap 60–90 cm, B Bez okapu](../../assets/schematy/abc-okap-czy-dach-bez-okapu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

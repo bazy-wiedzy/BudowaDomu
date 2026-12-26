@@ -8,6 +8,10 @@
 
 Przy rekuperacji zwykle stosuje się pochłaniacz z filtrem węglowym. Wyciąg wymaga dopływu powietrza z zewnątrz.
 
+## Opcje na rysunku
+
+![Okap: A Pochłaniacz, B Wyciąg na zewnątrz, C Okap w płycie](../../assets/schematy/abc-okap.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

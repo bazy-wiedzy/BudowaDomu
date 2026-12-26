@@ -8,6 +8,10 @@
 
 Stały dach ogranicza światło w salonie. Pergola z ruchomymi lamelami jest wygodna, ale droga.
 
+## Opcje na rysunku
+
+![Cień na tarasie: A Markiza, B Pergola bioklimatyczna, C Stały dach, D Żagiel lub parasol](../../assets/schematy/abc-zadaszenie-tarasu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

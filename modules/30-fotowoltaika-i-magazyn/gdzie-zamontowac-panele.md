@@ -8,6 +8,10 @@
 
 Połać skierowana na południe daje najwięcej energii rocznie, a wschód i zachód lepiej rozkładają produkcję w ciągu dnia.
 
+## Opcje na rysunku
+
+![Gdzie panele: A Dach skośny, B Dach płaski, C Grunt, D Wiata lub pergola](../../assets/schematy/abc-gdzie-zamontowac-panele.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

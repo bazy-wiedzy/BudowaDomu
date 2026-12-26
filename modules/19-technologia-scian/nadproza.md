@@ -8,6 +8,10 @@
 
 Do typowych okien gotowe belki. Do szerokich przeszkleń rozwiązanie konstruktora.
 
+## Opcje na rysunku
+
+![Belka nad oknem: A Belki prefabrykowane, B Kształtki U zalane betonem, C Żelbet lany, D Belka stalowa](../../assets/schematy/abc-nadproza.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

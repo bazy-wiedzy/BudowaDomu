@@ -8,6 +8,10 @@
 
 Żywopłot potrzebuje kilku lat. Na taras dodaj punktową osłonę, zamiast grodzić całą działkę.
 
+## Opcje na rysunku
+
+![Osłona od sąsiadów: A Żywopłot zimozielony, B Pnącza na siatce, C Panele osłonowe, D Drzewa](../../assets/schematy/abc-oslona-od-sasiadow.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

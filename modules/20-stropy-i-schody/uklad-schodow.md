@@ -8,6 +8,10 @@
 
 Najbezpieczniejsze są schody ze spocznikiem. Kręcone traktuj jako dodatkowe.
 
+## Opcje na rysunku
+
+![Schody z góry: A Jednobiegowe, B Dwubiegowe ze spocznikiem, C Zabiegowe, D Kręcone](../../assets/schematy/abc-uklad-schodow.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

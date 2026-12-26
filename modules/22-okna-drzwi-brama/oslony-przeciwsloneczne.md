@@ -8,6 +8,10 @@
 
 Osłona musi być na zewnątrz szyby. Żaluzje fasadowe najlepiej łączą cień ze światłem.
 
+## Opcje na rysunku
+
+![Czym zatrzymać słońce: A Żaluzje fasadowe, B Rolety zewnętrzne, C Screeny, D Okap lub pergola, E Rolety wewnętrzne](../../assets/schematy/abc-oslony-przeciwsloneczne.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Front reprezentacyjny, boki i tył z paneli lub siatki z żywopłotem to najlepszy stosunek ceny do efektu.
 
+## Opcje na rysunku
+
+![Ogrodzenie: A Siatka, B Panele, C Przęsła metalowe lub aluminiowe, D Murowane lub gabiony, E Drewno](../../assets/schematy/abc-ogrodzenie.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

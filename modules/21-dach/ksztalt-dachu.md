@@ -8,6 +8,10 @@
 
 Najtańszy i najmniej kłopotliwy jest dwuspadowy bez lukarn. Najpierw sprawdź, na co pozwala plan.
 
+## Opcje na rysunku
+
+![Kształt dachu: A Dwuspadowy, B Czterospadowy, C Wielospadowy z koszami, D Płaski, E Jednospadowy](../../assets/schematy/abc-ksztalt-dachu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

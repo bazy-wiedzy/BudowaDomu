@@ -8,6 +8,10 @@
 
 W nowym domu standardem są trzy szyby. Od południa sprawdź też, ile słońca wpuszczają.
 
+## Opcje na rysunku
+
+![Szyby w oknie: A Dwie szyby, B Trzy szyby, C Trzy szyby z powłoką przeciwsłoneczną](../../assets/schematy/abc-dwie-czy-trzy-szyby.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

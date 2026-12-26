@@ -8,6 +8,10 @@
 
 Zasobnik dla całego domu, a cyrkulacja sterowana czasowo lub przyciskiem, gdy łazienki są daleko.
 
+## Opcje na rysunku
+
+![Ciepła woda: A Zasobnik bez cyrkulacji, B Zasobnik z cyrkulacją, C Ogrzewacze przepływowe, D Osobna pompa ciepła do wody](../../assets/schematy/abc-ciepla-woda.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

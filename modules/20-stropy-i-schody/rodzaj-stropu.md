@@ -14,6 +14,10 @@ Monolit daje swobodę i sztywność. Płyty wygrywają czasem. Gęstożebrowy je
 
 ![Strop drewniany: posadzka, suchy jastrych lub wylewka, mata tłumiąca kroki, płyta na belkach, belki, a między nimi wełna, elastyczne zawiesia i pusta przestrzeń, płyty gipsowe](../../assets/schematy/w-strop-drewniany.svg)
 
+## Opcje na rysunku
+
+![Strop w przekroju: A Monolityczny żelbetowy, B Gęstożebrowy, C Płyty prefabrykowane, D Płyty typu filigran, E Drewniany](../../assets/schematy/abc-rodzaj-stropu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

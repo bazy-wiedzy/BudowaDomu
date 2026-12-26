@@ -8,6 +8,10 @@
 
 Efekt uzyskuj materiałem i proporcjami, a nie załamaniami ścian i dachu.
 
+## Opcje na rysunku
+
+![Kształt domu z góry: A Prostokąt, B Litera L, C Bryła rozczłonkowana](../../assets/schematy/abc-bryla-domu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

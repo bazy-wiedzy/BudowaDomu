@@ -8,6 +8,10 @@
 
 Rury i zawór ogrodowy połóż przed założeniem trawnika. System możesz rozbudowywać etapami.
 
+## Opcje na rysunku
+
+![Podlewanie: A Wąż, B Automatyczne zraszacze, C Linia kroplująca](../../assets/schematy/abc-podlewanie-ogrodu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

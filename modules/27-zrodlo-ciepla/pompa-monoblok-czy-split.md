@@ -8,6 +8,10 @@
 
 Monoblok ma prostszy montaż, bo układ chłodniczy jest zamknięty fabrycznie. Zadbaj o ochronę przed zamarznięciem.
 
+## Opcje na rysunku
+
+![Monoblok czy split: A Monoblok, B Split](../../assets/schematy/abc-pompa-monoblok-czy-split.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

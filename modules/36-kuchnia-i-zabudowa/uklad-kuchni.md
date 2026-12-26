@@ -8,6 +8,10 @@
 
 Zacznij od drogi lodówka–zlew–płyta. Wyspa potrzebuje przejść szerokości co najmniej ok. metra.
 
+## Opcje na rysunku
+
+![Układ kuchni z góry: A Jednorzędowa, B W kształcie L, C W kształcie U, D Z wyspą](../../assets/schematy/abc-uklad-kuchni.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

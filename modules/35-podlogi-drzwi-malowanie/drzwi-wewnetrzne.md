@@ -8,6 +8,10 @@
 
 Bezprzylgowe z regulowaną ościeżnicą dają nowoczesny wygląd bez ryzyka ukrytych systemów.
 
+## Opcje na rysunku
+
+![Drzwi w przekroju z góry: A Przylgowe, B Bezprzylgowe, C Z ukrytą ościeżnicą, D Przesuwne w ścianie](../../assets/schematy/abc-drzwi-wewnetrzne.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

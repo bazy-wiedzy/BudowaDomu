@@ -8,6 +8,10 @@
 
 Cienka słaba warstwa to kłopot do rozwiązania. Kilka metrów torfu to powód, by szukać innej działki.
 
+## Opcje na rysunku
+
+![Słaby grunt: co można zrobić: A Przesunąć dom, B Wymiana gruntu, C Wzmocnienie podłoża, D Pale](../../assets/schematy/abc-co-zrobic-ze-slabym-gruntem.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

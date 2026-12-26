@@ -8,6 +8,10 @@
 
 Płaska jest najtańsza w budowie. Spadek wybierz dla widoku lub piwnicy z wyjściem na ogród, a nie dla niższej ceny.
 
+## Opcje na rysunku
+
+![Spadek działki: A Płaska, B Lekki spadek, C Duży spadek](../../assets/schematy/abc-dzialka-plaska-czy-ze-spadkiem.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

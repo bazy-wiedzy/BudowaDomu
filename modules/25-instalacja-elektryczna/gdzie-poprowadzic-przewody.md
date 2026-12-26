@@ -8,6 +8,10 @@
 
 Najczytelniejsze są trasy w ścianach w stałych strefach. Podłogę zostaw przede wszystkim dla ogrzewania i wody.
 
+## Opcje na rysunku
+
+![Trasy kabli: A W ścianach pod tynkiem, B W podłodze w rurach, C Nad sufitem podwieszanym](../../assets/schematy/abc-gdzie-poprowadzic-przewody.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

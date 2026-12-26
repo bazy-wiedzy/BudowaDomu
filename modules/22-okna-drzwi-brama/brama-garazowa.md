@@ -8,6 +8,10 @@
 
 Segmentowa z napędem to najczęściej najlepszy wybór. Zostaw odpowiednie nadproże.
 
+## Opcje na rysunku
+
+![Brama garażowa: A Segmentowa, B Uchylna, C Rolowana, D Rozwierna](../../assets/schematy/abc-brama-garazowa.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

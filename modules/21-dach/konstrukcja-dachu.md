@@ -8,6 +8,10 @@
 
 Nad parterem bez użytkowego poddasza wiązary zwykle są najszybsze i najtańsze.
 
+## Opcje na rysunku
+
+![Co trzyma dach: A Więźba tradycyjna, B Wiązary prefabrykowane, C Strop żelbetowy](../../assets/schematy/abc-konstrukcja-dachu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Bez miejsca, do którego woda odpłynie, drenaż nie działa. Decyzję opieraj na opinii geotechnicznej.
 
+## Opcje na rysunku
+
+![Drenaż wokół domu: A Bez drenażu, B Drenaż z odpływem, C Drenaż z przepompownią](../../assets/schematy/abc-drenaz-opaskowy.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

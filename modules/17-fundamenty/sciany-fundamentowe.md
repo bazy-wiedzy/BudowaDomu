@@ -8,6 +8,10 @@
 
 Bloczki betonowe wystarczą w typowym domu bez piwnicy. Beton lany wybierz przy piwnicy i parciu wody lub gruntu.
 
+## Opcje na rysunku
+
+![Ściana fundamentowa: A Bloczki betonowe, B Pustaki szalunkowe, C Ściana żelbetowa](../../assets/schematy/abc-sciany-fundamentowe.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

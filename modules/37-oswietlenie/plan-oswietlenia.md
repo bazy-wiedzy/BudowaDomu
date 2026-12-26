@@ -8,6 +8,10 @@
 
 W każdym pokoju przewidź światło ogólne, do pracy i nastrojowe. Osobne obwody łączników kosztują mało na etapie kabli.
 
+## Opcje na rysunku
+
+![Światło w pokoju: A Jeden punkt na środku, B Kilka warstw, C Projekt oświetlenia](../../assets/schematy/abc-plan-oswietlenia.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

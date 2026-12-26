@@ -8,6 +8,10 @@
 
 Podwieszana ze stelażem ułatwia sprzątanie i jest dziś standardem.
 
+## Opcje na rysunku
+
+![Toaleta: A Podwieszana, B Stojąca kompaktowa, C Myjąca](../../assets/schematy/abc-toaleta.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |
