@@ -62,3 +62,15 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `gruntowy-wymiennik.jpg` | Sven Anders (Benutzer:Tabacha) | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erdreichw%C3%A4rmetauscher_vor_dem_Einbau.jpg) |
 | `dom-zabrze-zonna.jpg` | Tomasz "Nemo5576" Górny | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zabrze_Zonna_budowa_domu_jednorodzinnego_07_01_2011_P1076074.jpg) |
 | `dom-zabrze-grunwaldzka.jpg` | Tomasz Górny (Nemo5576) | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zabrze_Grunwaldzka_budowa_domu_DSC_8786.jpg) |
+| `zbrojenie-plyty.jpg` | Erkaha | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bewehrung_einer_Bodenplatte.jpg) |
+| `tynkowanie-1.jpg` | Abdul Aziz Issah | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wall_Plastering.jpg) |
+| `tynkowanie-2.jpg` | Abdul Aziz Issah | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wall_Plastering_1.jpg) |
+| `tynkarz.jpg` | Adrian Pingstone (Arpingstone) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plasterer_at_work_on_a_wall_arp.jpg) |
+| `pompa-do-zaprawy.jpg` | Achim Hering | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Putzmeister_moertelpumpe2.jpg) |
+| `wyrzutnia-powietrza.jpg` | Politikaner | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abluftklappe_au%C3%9Fen_am_Haus_bei_kontrollierter_Hausbel%C3%BCftung_Kontrollierte_Wohnrauml%C3%BCftung_IMG5231.JPG) |
+| `krokwie-nowe.jpg` | NPS photo | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2._New_Rafters_and_Garage_Demolition._(00e0b820-e592-464f-abda-fd996c5267e9).jpg) |
+| `gont-ukladanie.jpg` | NPS photo | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:16._Roof_and_Shingle_Installation._(0d226d67-1199-4a26-9034-069c919440a4).jpg) |
+| `brukowanie-1.jpg` | Andreas Schwarzkopf | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pflasterarbeiten_am_Bertoldsbrunnen_in_Freiburg_2.jpg) |
+| `brukowanie-2.jpg` | Usien | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Munich_001_Hansastrasse_138_Pflasterarbeiten_nach_Kabelverlegung.JPG) |
+| `okno-montaz-1.jpg` | Forest Service - Northern Region | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Window_Installation_(5105188223).jpg) |
+| `okno-montaz-2.jpg` | Johnnybam | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Window_Installation_in_Building_Construction_In_Awka.jpg) |
