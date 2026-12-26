@@ -40,6 +40,29 @@ Sieci daleko lub ich brak.
 - **Minusy:** studnia, szambo lub oczyszczalnia, długi kabel
 - **Wybierz, gdy:** akceptujesz dom samodzielny i masz czas
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz budować w tym roku | uzbrojona |
+| Media są w ulicy, masz pisma od dostawców | media w drodze |
+| Cena jest bardzo niska, a do sieci jest kilkaset metrów | najpierw wycena przyłączy, potem decyzja |
+| Szukasz ciszy i godzisz się na studnię oraz własne ścieki | bez mediów, po sprawdzeniu gruntu i wody |
+
+## Przykład
+
+Działka A kosztuje 200 tys. zł i ma wszystko. Działka B kosztuje 150 tys. zł, ale potrzebuje studni, oczyszczalni i długiego kabla. Do ceny B dolicz te trzy pozycje i czas czekania. Dopiero wtedy porównuj.
+
+## O co zapytać
+
+1. Kto zapłaci za przedłużenie sieci: gmina, dostawca czy ja?
+2. Jaki termin przyłączenia prądu wpiszą do umowy?
+3. Czy rura przejdzie przez cudzą działkę i czy właściciel się zgadza?
+
+## Najczęstsza pomyłka
+
+⚠️ Wiara w zdanie „media są przy działce”. Słup przy drodze nie oznacza wolnej mocy, a rura w ulicy nie oznacza zgody na podłączenie. Liczy się pismo od dostawcy.
+
 ---
 
 [← Działka płaska czy ze spadkiem](dzialka-plaska-czy-ze-spadkiem.md) · [wszystkie wybory w dziale](README.md) · [Droga dojazdowa →](droga-dojazdowa.md)

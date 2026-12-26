@@ -6,6 +6,10 @@ Ile to naprawdę kosztuje, czego nie ma w ofertach i jak nie skończyć budowy n
 
 **Warto przeczytać wcześniej:** [Budowa domu od A do Z](../00-budowa-od-a-do-z/README.md)
 
+## Ceny i arkusz
+
+[Ile to kosztuje w 2026 roku](ile-to-kosztuje.md): ceny za metr, podział na etapy, przykład całego budżetu i arkusz do własnych obliczeń.
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

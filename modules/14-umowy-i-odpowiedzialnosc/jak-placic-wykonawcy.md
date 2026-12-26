@@ -49,6 +49,29 @@ Bank wypłaca po spełnieniu warunków.
 - **Minusy:** koszt i formalności
 - **Wybierz, gdy:** wartość umowy jest wysoka
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Każda większa praca | płatność za odebrane etapy |
+| Duża umowa na cały dom | etapy i kaucja gwarancyjna |
+| Wykonawca prosi o pieniądze na materiał | zapłać za materiał, który już leży na Twojej działce |
+| Prośba o połowę kwoty przed startem | szukaj innej firmy |
+
+## Przykład
+
+Umowa na 100 tys. zł: 5 tys. na start, trzy raty po odbiorach i ostatnie 10 tys. po poprawkach. Kwoty są przykładem, a zasada jest stała: w każdej chwili wartość wykonanej pracy przewyższa to, co już zapłacono.
+
+## O co zapytać
+
+1. Co dokładnie musi być zrobione, żebym zapłacił tę ratę?
+2. Ile zatrzymuję do usunięcia usterek i do kiedy?
+3. Na czyje konto płacę i jaki dostanę dokument?
+
+## Najczęstsza pomyłka
+
+⚠️ Płacenie „do przodu”, żeby ekipa miała motywację. Działa odwrotnie: gdy pieniądze są już wypłacone, Twoja budowa przestaje być najpilniejsza.
+
 ---
 
 [← Ryczałt czy kosztorys](ryczalt-czy-kosztorys.md) · [wszystkie wybory w dziale](README.md) · [Ubezpieczenie budowy →](ubezpieczenie-budowy.md)

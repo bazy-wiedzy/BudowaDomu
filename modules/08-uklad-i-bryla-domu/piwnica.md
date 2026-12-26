@@ -44,6 +44,29 @@ Cała kondygnacja pod ziemią.
 - **Minusy:** droga hydroizolacja i wykop
 - **Wybierz, gdy:** działka jest na skarpie, a woda głęboko
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Woda gruntowa jest wysoko | bez piwnicy |
+| Potrzebujesz schowka i pralni | bez piwnicy, z większym pomieszczeniem na parterze |
+| Działka mocno opada | częściowa, z wyjściem na ogród |
+| Mała działka, suchy grunt i duży budżet | pełna |
+
+## Przykład
+
+Jeśli piwnica ma mieścić rowery, narzędzia i przetwory, porównaj jej koszt z garażem większym o kilkanaście metrów.
+
+## O co zapytać
+
+1. Jak wysoko podnosi się woda po mokrej zimie?
+2. Jaki rodzaj izolacji przewidziano i kto daje na nią gwarancję?
+3. Ile kosztuje ten sam metraż dobudowany na parterze?
+
+## Najczęstsza pomyłka
+
+⚠️ Traktowanie piwnicy jak taniego metrażu. Pod ziemią potrzebujesz wykopu, mocniejszych ścian, izolacji przeciwwodnej i wentylacji.
+
 ---
 
 [← Bryła domu](bryla-domu.md) · [wszystkie wybory w dziale](README.md) · [Wysokość pomieszczeń →](wysokosc-pomieszczen.md)

@@ -76,6 +76,29 @@ Gotowe ciężkie ściany.
 - **Minusy:** osiadanie, konserwacja, trudniej o wymagania cieplne
 - **Wybierz, gdy:** kochasz ten styl
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz dużego wyboru ekip w okolicy | murowany |
+| Zależy Ci na czasie i masz sprawdzoną firmę | szkielet lub prefabrykat drewniany |
+| Projekt jest zamknięty i nic już nie zmienisz | prefabrykat |
+| Marzysz o widocznym drewnie i lubisz o nie dbać | bale |
+
+## Przykład
+
+Dwie oferty: murowany bez instalacji i prefabrykat z instalacjami. Sprowadź je do tego samego stanu, np. deweloperskiego, zanim powiesz, co jest droższe.
+
+## O co zapytać
+
+1. Czy mogę odwiedzić dom, który ma już pięć lat?
+2. Kto robi próbę szczelności i co się stanie, gdy wyjdzie źle?
+3. Co dokładnie zawiera cena: fundament, instalacje, transport, dźwig?
+
+## Najczęstsza pomyłka
+
+⚠️ Ocenianie technologii zamiast wykonawcy. Dobrze zrobiony szkielet jest lepszy niż źle zrobiony mur i odwrotnie. Najpierw sprawdź, kto w Twojej okolicy robi to naprawdę dobrze.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Materiał na ściany nośne →](material-na-sciany-nosne.md)

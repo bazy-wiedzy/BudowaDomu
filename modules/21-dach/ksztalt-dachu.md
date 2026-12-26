@@ -62,6 +62,29 @@ Jedna połać.
 - **Minusy:** nierówne wysokości ścian
 - **Wybierz, gdy:** działka ma wyraźny kierunek widoku
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz taniego i trwałego dachu | dwuspadowy |
+| Plan nakazuje cztery spadki | czterospadowy |
+| Nowoczesna bryła i pełne piętro | płaski |
+| Zakochałeś się w projekcie z lukarnami | policz kosze i zapytaj o cenę wersji uproszczonej |
+
+## Przykład
+
+Ten sam dom z prostym dachem i z trzema lukarnami. Lukarny doświetlają pokoje, ale można to często osiągnąć oknami dachowymi za część tej kwoty.
+
+## O co zapytać
+
+1. Ile metrów koszy ma ten dach?
+2. Czy plan miejscowy dopuszcza dach płaski?
+3. Gdzie zmieści się fotowoltaika bez cienia?
+
+## Najczęstsza pomyłka
+
+⚠️ Patrzenie tylko na wygląd z przodu. Policz załamania: każde to dodatkowe cięcie materiału, blacha i miejsce, w którym za kilka lat może kapać.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Konstrukcja dachu →](konstrukcja-dachu.md)

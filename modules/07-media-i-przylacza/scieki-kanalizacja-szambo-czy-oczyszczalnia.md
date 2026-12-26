@@ -53,6 +53,29 @@ Bakterie i napowietrzanie w zbiorniku.
 - **Minusy:** prąd, serwis, wrażliwa na chemię
 - **Wybierz, gdy:** grunt lub miejsce nie pozwala na drenaż
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Kanalizacja jest w ulicy | kanalizacja |
+| Mała działka i mało mieszkańców | szczelne szambo |
+| Duża działka i przepuszczalny grunt | oczyszczalnia z drenażem |
+| Średnia działka, stałe zamieszkanie, trudniejszy grunt | oczyszczalnia biologiczna |
+
+## Przykład
+
+Weź rachunek za wodę. Prawie tyle samo metrów sześciennych trafi do zbiornika. Podziel przez jego pojemność i zobaczysz, ile razy w roku przyjedzie beczkowóz.
+
+## O co zapytać
+
+1. Czy gmina planuje kanalizację i kiedy?
+2. Jakie odległości od studni, okien i granicy obowiązują na mojej działce?
+3. Ile kosztuje jeden wywóz i jak często będzie potrzebny?
+
+## Najczęstsza pomyłka
+
+⚠️ Liczenie samego zakupu zbiornika. Szambo jest tanie w budowie, ale płacisz za każdy wywóz przez wszystkie lata.
+
 ## Uwaga
 
 ⚠️ Sprawdź plan miejscowy, bo część gmin ogranicza oczyszczalnie. Uwzględnij odległości od studni, także sąsiada.

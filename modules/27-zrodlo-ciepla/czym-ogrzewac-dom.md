@@ -53,6 +53,29 @@ Maty, folie lub grzejniki.
 - **Minusy:** najdroższa kilowatogodzina ciepła
 - **Wybierz, gdy:** zapotrzebowanie jest bardzo małe
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Nowy, dobrze ocieplony dom z podłogówką | pompa ciepła |
+| Gaz jest już na działce, a dom ma grzejniki | policz pompę i kocioł gazowy na 15 lat |
+| Tanie własne drewno lub pellet i chęć do obsługi | kocioł na pellet |
+| Mały dom o bardzo niskim zużyciu ciepła | ogrzewanie elektryczne z fotowoltaiką, po obliczeniu rachunków |
+
+## Przykład
+
+Porównaj trzy liczby: koszt zakupu z przyłączem i kominem, roczny rachunek oraz przeglądy. Pomnóż dwie ostatnie przez 15 lat i dodaj do pierwszej.
+
+## O co zapytać
+
+1. Jakie jest obliczone zapotrzebowanie domu na moc w mrozie?
+2. Jaka będzie temperatura wody w podłogówce?
+3. Kto serwisuje urządzenie w mojej okolicy i jak szybko przyjeżdża?
+
+## Najczęstsza pomyłka
+
+⚠️ Dobór mocy „z metra” i kupno za dużego urządzenia. Zbyt mocna pompa ciągle się włącza i wyłącza, więc szybciej się zużywa. Moc wynika z obliczeń, a nie z powierzchni.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Rodzaj pompy ciepła →](rodzaj-pompy-ciepla.md)

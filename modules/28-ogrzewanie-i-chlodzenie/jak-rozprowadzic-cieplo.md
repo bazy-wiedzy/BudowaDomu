@@ -61,6 +61,28 @@ Rury w tynku lub panelach.
 - **Minusy:** nie wolno wiercić na ślepo
 - **Wybierz, gdy:** podłoga ma być z grubego drewna
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pompa ciepła | ogrzewanie podłogowe |
+| Szybkie zmiany temperatury w sypialni | podłogówka na dole, grzejniki na górze |
+| Ogrzewanie i chłodzenie bez klimatyzatorów | podłoga, ściany lub sufit według projektu |
+
+## Przykład
+
+Zanim zaleją rury, sfotografuj każdy pokój z miarką przy ścianie. Za dziesięć lat to zdjęcie uratuje podłogę przed wiertarką.
+
+## O co zapytać
+
+1. Jaki jest rozstaw rur w każdym pokoju i skąd się wziął?
+2. Jaka podłoga będzie na wierzchu i czy dobrze przewodzi ciepło?
+3. Gdzie stanie rozdzielacz i czy da się do niego dojść?
+
+## Najczęstsza pomyłka
+
+⚠️ Wybór grubego drewna lub dywanu na podłogówkę po wykonaniu projektu. Podłoga działa wtedy jak koc na grzejniku i trzeba podnosić temperaturę wody.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Sterowanie temperaturą →](sterowanie-temperatura.md)

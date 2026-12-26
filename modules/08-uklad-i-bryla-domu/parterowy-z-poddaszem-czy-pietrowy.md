@@ -53,6 +53,29 @@ Strop i dach gotowe na późniejsze pokoje.
 - **Minusy:** płacisz za coś, czego możesz nigdy nie użyć
 - **Wybierz, gdy:** rodzina ma się powiększyć
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Działka duża i płaska, chcesz mieszkać tu na starość | parterowy |
+| Działka mała, plan nakazuje stromy dach | z poddaszem |
+| Działka mała, plan pozwala na dwie pełne kondygnacje | piętrowy |
+| Budżet na dziś jest mniejszy niż potrzeby | parterowy z poddaszem do adaptacji |
+
+## Przykład
+
+Dom parterowy 120 m² ma dach i fundament na całej tej powierzchni. Dom piętrowy 120 m² ma je na połowie, ale dochodzi strop i schody.
+
+## O co zapytać
+
+1. Ile poziomów i jaki kąt dachu dopuszcza plan miejscowy?
+2. Ile metrów na poddaszu ma więcej niż 2,2 m wysokości?
+3. Ile kosztują schody i ile miejsca zabierają na obu poziomach?
+
+## Najczęstsza pomyłka
+
+⚠️ Porównywanie domów tylko po metrach. Dwa domy po 120 m² mogą mieć zupełnie inny dach, fundament i ilość miejsca do życia. Schody zjadają po kilka metrów na każdym poziomie, a pod skosem nie stanie szafa.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Metraż →](metraz.md)

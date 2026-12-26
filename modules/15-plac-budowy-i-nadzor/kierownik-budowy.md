@@ -40,6 +40,28 @@ Podpis bez obecności.
 - **Minusy:** brak realnej kontroli
 - **Kiedy wybrać:** nigdy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Buduje firma, której nie znasz | własny, niezależny |
+| Generalny wykonawca ma swojego kierownika | jego kierownik i dodatkowo Twój inspektor na kluczowe odbiory |
+| Ktoś oferuje sam podpis | zrezygnuj |
+
+## Przykład
+
+Poproś o listę wizyt przed podpisaniem umowy: wykop, zbrojenie ław, stan zero, strop, wieniec, więźba, dach, izolacje. Jeśli ktoś proponuje dwie wizyty, wiesz już, na co się godzisz.
+
+## O co zapytać
+
+1. Ile razy przyjedzie i na które etapy na pewno?
+2. Jak szybko odpowiada na telefon z budowy?
+3. Czy odbierze zbrojenie przed każdym betonowaniem i zostawi ślad na piśmie?
+
+## Najczęstsza pomyłka
+
+⚠️ Wybór najtańszego. Kierownik, który nie przyjeżdża, oszczędza ułamek kosztu domu, a odpowiada za wszystko, co zniknie pod betonem.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Inspektor nadzoru →](inspektor-nadzoru.md)

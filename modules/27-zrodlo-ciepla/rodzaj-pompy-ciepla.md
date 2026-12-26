@@ -61,6 +61,29 @@ Klimatyzator z grzaniem.
 - **Minusy:** nie grzeje wody, nawiew, głównie pokoje otwarte
 - **Wybierz, gdy:** dom jest mały lub to źródło pomocnicze
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowa działka | powietrze–woda |
+| Duży dom i długi horyzont | gruntowa z odwiertami, po wycenie |
+| Duży ogród bez drzew nad rurami | gruntowa z kolektorem poziomym |
+| Mały dom bez instalacji wodnej ogrzewania | powietrze–powietrze i osobna ciepła woda |
+
+## Przykład
+
+Na planie działki narysuj jednostkę, 3 m od granicy i okna sypialni swoje oraz sąsiada. Często zostaje jedno dobre miejsce.
+
+## O co zapytać
+
+1. Jaka jest moc przy −15 lub −20°C, a nie tylko przy +7°C?
+2. Co przejmie ogrzewanie w największy mróz?
+3. Gdzie stanie jednostka i jak głośna będzie nocą przy granicy?
+
+## Najczęstsza pomyłka
+
+⚠️ Porównywanie jednej liczby z reklamy. Sprawność przy +7°C zawsze wygląda świetnie. Pytaj o wynik sezonowy i o moc w mrozie.
+
 ---
 
 [← Czym ogrzewać dom](czym-ogrzewac-dom.md) · [wszystkie wybory w dziale](README.md) · [Pompa monoblok czy split →](pompa-monoblok-czy-split.md)

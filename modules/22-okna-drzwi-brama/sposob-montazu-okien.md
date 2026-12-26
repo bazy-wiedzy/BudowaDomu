@@ -44,6 +44,28 @@ Okno na konsolach lub systemowych profilach.
 - **Minusy:** koszt, wytrzymałość mocowań
 - **Wybierz, gdy:** celujesz w wysoki standard
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Zwykły nowy dom | w murze z taśmami |
+| Dom bardzo energooszczędny lub pasywny | w warstwie ocieplenia |
+| Bardzo duże i ciężkie szyby | sposób z projektu producenta okien |
+
+## Przykład
+
+Poproś o ofertę w dwóch wierszach: okna osobno, montaż osobno. Zobaczysz, że dopłata do taśm to niewielka część całości.
+
+## O co zapytać
+
+1. Jakich taśm użyjecie od środka i od zewnątrz?
+2. Na czym stoi okno i co przenosi jego ciężar?
+3. Kto odbiera montaż, zanim zakryje go tynk?
+
+## Najczęstsza pomyłka
+
+⚠️ Kupno drogich okien i oszczędzanie na montażu. Najlepsze okno nie pomoże, jeśli zimno wchodzi szczeliną obok ramy.
+
 ---
 
 [← Dwie czy trzy szyby](dwie-czy-trzy-szyby.md) · [wszystkie wybory w dziale](README.md) · [Osłony przeciwsłoneczne →](oslony-przeciwsloneczne.md)

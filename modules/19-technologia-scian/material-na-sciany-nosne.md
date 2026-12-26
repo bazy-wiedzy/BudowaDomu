@@ -60,6 +60,29 @@ Pustaki z lekkim kruszywem.
 - **Minusy:** mniejsza dostępność
 - **Wybierz, gdy:** zależy Ci na równowadze cech
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Cicha ulica, ekipa zna beton komórkowy | beton komórkowy |
+| Ruchliwa droga lub lotnisko | silikat |
+| Ekipa od lat muruje z ceramiki | ceramika |
+| Liczy się szybki montaż większych elementów | keramzytobeton |
+
+## Przykład
+
+Ściana z 20 cm styropianu pozostaje ciepła niezależnie od tego, czy za nim stoi silikat, czy beton komórkowy. Różnicę usłyszysz, gdy pod domem przejedzie ciężarówka.
+
+## O co zapytać
+
+1. Jaką klasę wytrzymałości i gęstości podaje projekt?
+2. Czym wieszać ciężkie szafki w tym materiale?
+3. Czy ekipa ma narzędzia i doświadczenie właśnie w tym systemie?
+
+## Najczęstsza pomyłka
+
+⚠️ Szukanie „najcieplejszego” bloczka do ściany z ociepleniem. Za ciepło odpowiada tam prawie w całości styropian lub wełna. Mur ma być mocny, cichy i równo wymurowany.
+
 ---
 
 [← Technologia budowy domu](technologia-budowy-domu.md) · [wszystkie wybory w dziale](README.md) · [Ile warstw ma mieć ściana →](ile-warstw-ma-miec-sciana.md)

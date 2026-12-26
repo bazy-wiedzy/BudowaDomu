@@ -68,6 +68,29 @@ Belki lub kratownice z poszyciem.
 - **Minusy:** słabsza akustyka, drgania
 - **Wybierz, gdy:** dom jest szkieletowy lub strop oddziela strych
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Nietypowy kształt i duże otwory | monolityczny |
+| Prosty dom i niewielki dojazd dla dźwigu | gęstożebrowy |
+| Liczy się czas, a dźwig dojedzie | płyty prefabrykowane lub filigran |
+| Dom szkieletowy lub lekkie poddasze | drewniany |
+
+## Przykład
+
+Zanim zamówisz strop, połóż rzut parteru na rzucie piętra i zaznacz długopisem każdą rurę, która przechodzi w górę.
+
+## O co zapytać
+
+1. Ile dni po betonowaniu wolno iść wyżej i kiedy zdjąć stemple?
+2. Gdzie przejdą kanały wentylacji i piony?
+3. Czy strop udźwignie ściany działowe, wannę i wyspę?
+
+## Najczęstsza pomyłka
+
+⚠️ Zamawianie stropu przed ustaleniem instalacji. Otwór na kanał wycięty później w betonie to kosztowna robota, na którą potrzeba zgody konstruktora.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Rodzaj schodów →](rodzaj-schodow.md)

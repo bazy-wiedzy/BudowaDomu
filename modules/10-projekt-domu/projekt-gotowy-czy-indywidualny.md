@@ -49,6 +49,29 @@ Zestaw bezpłatnych projektów małych domów.
 - **Minusy:** mały wybór, nadal potrzebne dostosowanie
 - **Wybierz, gdy:** mały dom Ci wystarczy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowa działka i typowe potrzeby | gotowy z adaptacją |
+| Projekt pasuje w 80% | gotowy z niewielkimi zmianami |
+| Działka wąska, ze skarpą albo z trudnym planem | indywidualny |
+| Bardzo mały budżet i mały dom | projekty rządowe do 70 m² |
+
+## Przykład
+
+Policz zmiany. Przesunięcie jednej ścianki działowej jest tanie. Gdy zmieniasz dach, schody i układ parteru, projekt indywidualny może wyjść podobnie, a będzie dokładnie dla Ciebie.
+
+## O co zapytać
+
+1. Ile kosztuje adaptacja razem ze zmianami, które chcę?
+2. Czy projekt spełnia warunki techniczne, według których złożę wniosek?
+3. Czy zawiera szczegóły: okna, cokół, wieniec, okap?
+
+## Najczęstsza pomyłka
+
+⚠️ Kupno gotowego projektu przed sprawdzeniem planu miejscowego. Dach może mieć zły kąt, a budynek złą szerokość.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Jak szczegółowy projekt →](jak-szczegolowy-projekt.md)

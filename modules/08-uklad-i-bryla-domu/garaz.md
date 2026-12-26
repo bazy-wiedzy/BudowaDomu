@@ -53,6 +53,29 @@ Dach na słupach.
 - **Minusy:** mniejsza ochrona i brak schowka
 - **Wybierz, gdy:** budżet jest ograniczony
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Codziennie wozisz małe dzieci i zakupy | w bryle domu lub dobudowany |
+| Masz warsztat, motocykl i hałaśliwe narzędzia | wolnostojący |
+| Najważniejszy jest budżet | wiata |
+| Działka jest wąska | w bryle lub przy granicy, jeśli pozwalają na to przepisy |
+
+## Przykład
+
+Weź kredę i narysuj na parkingu prostokąt o wymiarach garażu z projektu. Zaparkuj w nim i spróbuj wysiąść.
+
+## O co zapytać
+
+1. Jak ocieplona jest ściana i strop między garażem a domem?
+2. Czy drzwi do domu są szczelne i odporne na ogień?
+3. Czy przy aucie zostaje miejsce na otwarcie drzwi i rowery?
+
+## Najczęstsza pomyłka
+
+⚠️ Zbyt wąski garaż. Zmierz swój samochód z otwartymi drzwiami. Garaż 3 m szerokości mieści auto, ale już nie człowieka z fotelikiem.
+
 ---
 
 [← Wysokość pomieszczeń](wysokosc-pomieszczen.md) · [wszystkie wybory w dziale](README.md) · [Ustawienie domu względem słońca →](ustawienie-domu-wzgledem-slonca.md)

@@ -53,6 +53,29 @@ Pojedyncze urządzenia w ścianie.
 - **Minusy:** hałas, nierówna wymiana
 - **Wybierz, gdy:** dom już stoi
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Nowy szczelny dom | nawiewno-wywiewna z odzyskiem |
+| Bardzo mały budżet i prosty dom | grawitacyjna, z nawiewnikami w oknach |
+| Ktoś w domu źle znosi pyłki lub smog | nawiewno-wywiewna z dobrymi filtrami |
+| Gotowy dom bez miejsca na kanały | rekuperatory ścienne |
+
+## Przykład
+
+Przyłóż kartkę papieru do kratki w obecnym mieszkaniu przy zamkniętych oknach. Jeśli spada, wentylacja nie działa. Tak samo wygląda nowy dom z wentylacją grawitacyjną bez nawiewników.
+
+## O co zapytać
+
+1. Jaki jest obliczony przepływ powietrza w każdym pokoju?
+2. Ile decybeli będzie w sypialni nocą?
+3. Gdzie są filtry i ile kosztuje ich wymiana?
+
+## Najczęstsza pomyłka
+
+⚠️ Szczelne okna i sama kratka w łazience. Powietrze nie ma którędy wejść, więc nie wyjdzie. Efekt to zaparowane szyby i pleśń.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Kanały wentylacyjne →](kanaly-wentylacyjne.md)

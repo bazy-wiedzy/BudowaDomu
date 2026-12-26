@@ -40,6 +40,28 @@ Dom z dużym zapasem.
 - **Minusy:** sprzątanie, ogrzewanie, wykończenie
 - **Wybierz, gdy:** budżet ma wyraźną rezerwę
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dwie osoby, praca poza domem | do 100 m² |
+| Rodzina z dwójką dzieci | 110–140 m² |
+| Trzy pokolenia albo gabinet do przyjmowania klientów | powyżej 160 m² |
+
+## Przykład
+
+Zmierz taśmą swoje obecne mieszkanie i zapisz, czego w nim brakuje. Często brakuje nie metrów, tylko schowka, drugiej toalety i miejsca na buty.
+
+## O co zapytać
+
+1. Które pomieszczenie będzie puste przez większość tygodnia?
+2. Czy ten pokój może mieć dwie funkcje?
+3. Ile zapłacę za ogrzanie i sprzątanie dodatkowych metrów?
+
+## Najczęstsza pomyłka
+
+⚠️ Dodawanie metrów „na wszelki wypadek”. Każdy metr kosztuje na budowie, w podatku, ogrzewaniu i sprzątaniu.
+
 ---
 
 [← Parterowy, z poddaszem czy piętrowy](parterowy-z-poddaszem-czy-pietrowy.md) · [wszystkie wybory w dziale](README.md) · [Bryła domu →](bryla-domu.md)
