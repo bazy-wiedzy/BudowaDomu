@@ -8,6 +8,12 @@
 
 Na gruncie liczy się ciepło i twardość, na piętrze tłumienie kroków. To dwa różne materiały.
 
+## Jak to wygląda
+
+![Podłoga na gruncie w domu na ławach: posadzka, wylewka z rurami ogrzewania, folia lub warstwa rozdzielająca, ocieplenie: twardy styropian podłogowy, hydroizolacja, podkład betonowy, „chudziak”, zagęszczona podsypka, grunt rodzimy](../../assets/schematy/w-podloga-na-gruncie.svg)
+
+![Strop między piętrami: posadzka, wylewka z rurami ogrzewania, folia, materiał tłumiący kroki, np. styropian akustyczny, strop żelbetowy, tynk na suficie](../../assets/schematy/w-strop-miedzy-pietrami.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

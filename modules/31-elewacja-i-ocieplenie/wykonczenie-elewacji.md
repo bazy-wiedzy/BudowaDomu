@@ -8,6 +8,14 @@
 
 Tynk na większości i trwalszy materiał przy wejściu oraz cokole dają dobry efekt za rozsądne pieniądze.
 
+## Jak to wygląda
+
+![Ściana dwuwarstwowa: najpopularniejsza: cienki tynk na siatce zatopionej w kleju, ocieplenie: styropian lub wełna, zwykle 15–20 cm, klej, mur nośny, zwykle 18–25 cm, tynk wewnętrzny](../../assets/schematy/w-sciana-dwuwarstwowa.svg)
+
+![Ściana trójwarstwowa z klinkierem: cegła klinkierowa, ok. 12 cm, szczelina powietrzna z odpływem wody u dołu, ocieplenie z wełny, mur nośny, tynk wewnętrzny](../../assets/schematy/w-sciana-trojwarstwowa.svg)
+
+![Elewacja z desek na murze: deski elewacyjne, szczelina wentylacyjna z rusztem, wiatroizolacja, wełna mineralna, mur nośny, tynk wewnętrzny](../../assets/schematy/w-elewacja-wentylowana.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

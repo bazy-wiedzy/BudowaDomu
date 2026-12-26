@@ -4,6 +4,8 @@
 
 Najbardziej pracochłonne metry w domu.
 
+![Etap 25. Łazienka: hydroizolacja, potem płytki; wanna, prysznic i podłączenia](../assets/schematy/etap-25.svg)
+
 ## Co się dzieje po kolei
 
 1. Sprawdź równość i suchość podłoża

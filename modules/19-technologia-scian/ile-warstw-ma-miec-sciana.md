@@ -8,6 +8,14 @@
 
 Dwuwarstwowa to najlepszy wybór dla większości: mur niesie, ocieplenie grzeje.
 
+## Jak to wygląda
+
+![Ściana jednowarstwowa: tynk zewnętrzny, gruby mur z ciepłych pustaków lub bloczków, często 36–48 cm, tynk wewnętrzny](../../assets/schematy/w-sciana-jednowarstwowa.svg)
+
+![Ściana dwuwarstwowa: najpopularniejsza: cienki tynk na siatce zatopionej w kleju, ocieplenie: styropian lub wełna, zwykle 15–20 cm, klej, mur nośny, zwykle 18–25 cm, tynk wewnętrzny](../../assets/schematy/w-sciana-dwuwarstwowa.svg)
+
+![Ściana trójwarstwowa z klinkierem: cegła klinkierowa, ok. 12 cm, szczelina powietrzna z odpływem wody u dołu, ocieplenie z wełny, mur nośny, tynk wewnętrzny](../../assets/schematy/w-sciana-trojwarstwowa.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

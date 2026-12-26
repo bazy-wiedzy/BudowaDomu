@@ -4,6 +4,8 @@
 
 Znika humus, powstaje wykop, a grunt po raz pierwszy naprawdę widać.
 
+![Etap 7. Roboty ziemne: wykop do głębokości z projektu; humus i ziemia na osobnych hałdach](../assets/schematy/etap-07.svg)
+
 ## Co się dzieje po kolei
 
 1. Zdejmij humus i odłóż go osobno

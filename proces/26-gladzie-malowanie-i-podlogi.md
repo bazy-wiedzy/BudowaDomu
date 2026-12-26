@@ -4,6 +4,8 @@
 
 Kolejność chroni przed robieniem wszystkiego dwa razy.
 
+![Etap 26. Gładzie, malowanie i podłogi: malowanie ścian; podłogi po pomiarze wilgotności](../assets/schematy/etap-26.svg)
+
 ## Co się dzieje po kolei
 
 1. Wykonaj gładzie i szlifowanie

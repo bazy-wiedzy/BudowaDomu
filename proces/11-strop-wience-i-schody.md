@@ -4,6 +4,8 @@
 
 Strop spina ściany i na wiele lat ustala, którędy biegną kominy, schody i kanały.
 
+![Etap 11. Strop, wieńce i schody: strop spina wszystkie ściany; stemple zostają, aż pozwoli kierownik; schody i ścianki kolankowe poddasza](../assets/schematy/etap-11.svg)
+
 ## Co się dzieje po kolei
 
 1. Ustaw podpory na stabilnym podłożu

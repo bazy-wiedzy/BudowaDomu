@@ -4,6 +4,8 @@
 
 Powstaje komplet dokumentów, a urząd sprawdza zgodność z przepisami i planem.
 
+![Etap 4. Projekt budowlany i formalności: mapa od geodety, projekt od architekta, decyzja z urzędu; do budowy potrzebny jest też projekt techniczny](../assets/schematy/etap-04.svg)
+
 ## Co się dzieje po kolei
 
 1. Geodeta wykonuje mapę do celów projektowych

@@ -6,6 +6,12 @@ Wody z fundamentu nie da się potem łatwo wygonić. Izolacja musi być ciągła
 
 **Warto przeczytać wcześniej:** [Fundamenty](../17-fundamenty/README.md)
 
+## Jak to wygląda
+
+![Ściana fundamentowa pod ziemią: grunt, folia kubełkowa: osłona, a nie hydroizolacja, ocieplenie odporne na wodę, np. XPS, hydroizolacja: to ona zatrzymuje wodę, ściana z bloczków betonowych, zasypka zagęszczona warstwami](../../assets/schematy/w-sciana-fundamentowa.svg)
+
+![Podłoga na gruncie w domu na ławach: posadzka, wylewka z rurami ogrzewania, folia lub warstwa rozdzielająca, ocieplenie: twardy styropian podłogowy, hydroizolacja, podkład betonowy, „chudziak”, zagęszczona podsypka, grunt rodzimy](../../assets/schematy/w-podloga-na-gruncie.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

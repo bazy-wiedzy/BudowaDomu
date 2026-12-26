@@ -4,6 +4,8 @@
 
 Fundament dostaje ochronę przed wodą i chłodem, a podłoga parteru swoje podłoże.
 
+![Etap 9. Izolacje i koniec stanu zero: zasypka i podkład betonowy; czarna linia: hydroizolacja pod całym domem; ocieplenie ścian fundamentowych](../assets/schematy/etap-09.svg)
+
 ## Co się dzieje po kolei
 
 1. Wyrównaj i zagruntuj ściany fundamentowe

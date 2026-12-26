@@ -4,6 +4,8 @@
 
 Układ pokoi staje się prawdziwy. Ostatnia tania chwila na drobne korekty.
 
+![Etap 14. Ściany działowe i komin: ściany dzielące pokoje; komin od podłogi ponad dach, jeśli jest potrzebny](../assets/schematy/etap-14.svg)
+
 ## Co się dzieje po kolei
 
 1. Narysuj ściany na podłodze i przejdź się po domu

@@ -22,6 +22,10 @@ Skrót najważniejszych decyzji, o które zapyta architekt. Każda nazwa prowadz
 | [Osłony przeciwsłoneczne](../modules/22-okna-drzwi-brama/oslony-przeciwsloneczne.md) | jak nie przegrzać domu | osłony zewnętrzne od południa i zachodu | |
 | [Garaż](../modules/08-uklad-i-bryla-domu/garaz.md) | wygoda a mostki cieplne i koszt | poza ciepłą bryłą | wąska działka |
 
+## Zanim zaczniesz: dwie linie
+
+![Dwie linie, które nie mogą mieć przerw: okna i drzwi: styk ramy z ocieploną ścianą, cokół: styk ściany, podłogi i fundamentu, okap: styk ściany z dachem](../assets/schematy/dom-dwie-linie.svg)
+
 ## Trzy spójne zestawy
 
 **Rozsądny i popularny.** Mur z ociepleniem, prosty dach dwuspadowy, trzy szyby, rekuperacja, pompa ciepła powietrzna, podłogówka. Łatwo o ekipy, przewidywalny koszt.

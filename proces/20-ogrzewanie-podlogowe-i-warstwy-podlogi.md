@@ -4,6 +4,8 @@
 
 Pod wylewką znika system, którego naprawa oznacza kucie.
 
+![Etap 20. Ogrzewanie podłogowe: ocieplenie podłogi; rury grzewcze pod ciśnieniem](../assets/schematy/etap-20.svg)
+
 ## Co się dzieje po kolei
 
 1. Oczyść podłoże i ułóż izolację przeciwwilgociową na gruncie

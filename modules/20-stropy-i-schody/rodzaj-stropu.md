@@ -8,6 +8,12 @@
 
 Monolit daje swobodę i sztywność. Płyty wygrywają czasem. Gęstożebrowy jest dobry tam, gdzie nie wjedzie dźwig.
 
+## Jak to wygląda
+
+![Strop między piętrami: posadzka, wylewka z rurami ogrzewania, folia, materiał tłumiący kroki, np. styropian akustyczny, strop żelbetowy, tynk na suficie](../../assets/schematy/w-strop-miedzy-pietrami.svg)
+
+![Strop drewniany: posadzka, suchy jastrych lub wylewka, mata tłumiąca kroki, płyta na belkach, belki, a między nimi wełna, elastyczne zawiesia i pusta przestrzeń, płyty gipsowe](../../assets/schematy/w-strop-drewniany.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

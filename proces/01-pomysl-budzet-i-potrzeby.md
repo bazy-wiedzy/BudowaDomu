@@ -4,6 +4,8 @@
 
 Zanim padnie słowo „projekt”, trzeba wiedzieć, ile można wydać i czego naprawdę potrzebują domownicy.
 
+![Etap 1. Pomysł, budżet i potrzeby: budżet obejmuje całość: od działki po rezerwę; podział jest przykładowy, u Ciebie będzie inny](../assets/schematy/etap-01.svg)
+
 ## Co się dzieje po kolei
 
 1. Spisz domowników, ich nawyki i plany na 10–20 lat

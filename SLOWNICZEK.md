@@ -4,6 +4,10 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 
 [← README](README.md)
 
+![Z czego składa się dom: kalenica: szczyt dachu, krokiew, jętka, murłata, okap z rynną, ścianka kolankowa, strop, wieniec, nadproże nad oknem, ściana nośna, ściana działowa, hydroizolacja i podkład, ściana fundamentowa, ława fundamentowa, zasypka, komin](assets/schematy/dom-z-czego-sie-sklada.svg)
+
+![Dach z zewnątrz: jak nazywają się części: kalenica, połać, okap i rynna, rura spustowa, kosz: styk dwóch połaci, lukarna, okno dachowe, ściana szczytowa, komin z obróbką](assets/schematy/dach-nazwy.svg)
+
 | Słowo | Po ludzku | Moduł |
 |-------|-----------|-------|
 | **Adaptacja** | Dopasowanie gotowego projektu do działki przez uprawnionego projektanta | [10](modules/10-projekt-domu/README.md) |

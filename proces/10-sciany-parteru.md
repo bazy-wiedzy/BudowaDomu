@@ -4,6 +4,8 @@
 
 Dom zaczyna być widoczny. Najważniejsza jest pierwsza warstwa.
 
+![Etap 10. Ściany parteru: ściany nośne: dwie zewnętrzne i środkowa; otwór na okno z nadprożem](../assets/schematy/etap-10.svg)
+
 ## Co się dzieje po kolei
 
 1. Ułóż izolację pod ścianą

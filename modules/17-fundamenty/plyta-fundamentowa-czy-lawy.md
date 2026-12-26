@@ -8,6 +8,10 @@
 
 Dobry grunt: porównaj koszt całego stanu zero. Słaby lub mokry: zwykle płyta. Stromy: zwykle ławy schodkowe.
 
+## Jak to wygląda
+
+![Przekrój przez ławę fundamentową i przez płytę fundamentową](../../assets/schematy/16-lawy-a-plyta.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

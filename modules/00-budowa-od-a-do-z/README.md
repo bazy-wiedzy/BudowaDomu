@@ -4,6 +4,14 @@
 
 Cała budowa na jednej osi: co po czym następuje, kto za co odpowiada i co znaczą słowa, którymi od pierwszego dnia będą mówić wszyscy dookoła.
 
+## Jak to wygląda
+
+![Z czego składa się dom: kalenica: szczyt dachu, krokiew, jętka, murłata, okap z rynną, ścianka kolankowa, strop, wieniec, nadproże nad oknem, ściana nośna, ściana działowa, hydroizolacja i podkład, ściana fundamentowa, ława fundamentowa, zasypka, komin](../../assets/schematy/dom-z-czego-sie-sklada.svg)
+
+![Dach z zewnątrz: jak nazywają się części: kalenica, połać, okap i rynna, rura spustowa, kosz: styk dwóch połaci, lukarna, okno dachowe, ściana szczytowa, komin z obróbką](../../assets/schematy/dach-nazwy.svg)
+
+![Instalacje w domu: rozdzielnica elektryczna, przewody elektryczne, pion wody i kanalizacji, odpływ ze spadkiem, kanał wentylacyjny, centrala wentylacyjna, pompa ciepła na zewnątrz, zasobnik ciepłej wody, rury do pompy w ziemi](../../assets/schematy/dom-instalacje.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

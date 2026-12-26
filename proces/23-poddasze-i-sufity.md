@@ -4,6 +4,8 @@
 
 Najważniejsza warstwa jest cienka i zaraz zniknie: paroizolacja.
 
+![Etap 23. Poddasze i sufity: wełna między krokwiami i pod nimi; pod nią szczelna paroizolacja i płyty](../assets/schematy/etap-23.svg)
+
 ## Co się dzieje po kolei
 
 1. Ułóż pierwszą warstwę ocieplenia między krokwiami

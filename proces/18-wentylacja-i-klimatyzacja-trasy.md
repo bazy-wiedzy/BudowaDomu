@@ -4,6 +4,8 @@
 
 Kanały są największe, więc zwykle układa się je przed drobniejszymi instalacjami.
 
+![Etap 18. Wentylacja: trasy: kanały do pokoi i łazienki; centrala z odzyskiem ciepła](../assets/schematy/etap-18.svg)
+
 ## Co się dzieje po kolei
 
 1. Sprawdź projekt z przepływami dla pokoi

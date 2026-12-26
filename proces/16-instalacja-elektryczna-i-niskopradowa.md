@@ -4,6 +4,8 @@
 
 Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
 
+![Etap 16. Instalacja elektryczna: rozdzielnica i przewody do gniazd i lamp; trasy pionowe i poziome, bez skosów](../assets/schematy/etap-16.svg)
+
 ## Co się dzieje po kolei
 
 1. Oznacz sprayem każde gniazdo, łącznik i lampę

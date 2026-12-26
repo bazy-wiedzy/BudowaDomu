@@ -8,6 +8,10 @@
 
 Najmniej kłopotów sprawiają płyty 2 cm na podsypce lub wspornikach. Płytki klejone na zewnątrz wymagają bezbłędnych warstw.
 
+## Jak to wygląda
+
+![Taras z płyt na gruncie: płyty gresowe 2 cm lub betonowe, podsypka, podbudowa z kruszywa ubijana warstwami, geowłóknina, grunt](../../assets/schematy/w-taras-na-gruncie.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

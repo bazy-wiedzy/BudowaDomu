@@ -7,6 +7,8 @@ Podane czasy są orientacyjne dla typowego domu murowanego. Nie sumuj ich, bo cz
 [← README](../README.md)
 
 
+![Z czego składa się dom: kalenica: szczyt dachu, krokiew, jętka, murłata, okap z rynną, ścianka kolankowa, strop, wieniec, nadproże nad oknem, ściana nośna, ściana działowa, hydroizolacja i podkład, ściana fundamentowa, ława fundamentowa, zasypka, komin](../assets/schematy/dom-z-czego-sie-sklada.svg)
+
 ## I. Plan i przygotowania
 
 | # | Etap | Czas | Kto |

@@ -8,6 +8,14 @@
 
 Między krokwiami i druga warstwa pod nimi to rozsądny standard. Ocieplenie nakrokwiowe jest najlepsze cieplnie, ale najdroższe.
 
+## Jak to wygląda
+
+![Dach skośny z membraną: dachówka lub blacha, łaty: na nich leży pokrycie, kontrłaty: między nimi płynie powietrze, membrana: zatrzymuje wodę, wypuszcza parę, krokwie, a między nimi wełna, druga warstwa wełny pod krokwiami, paroizolacja, szczelnie sklejona, miejsce na kable, płyta gipsowa](../../assets/schematy/w-dach-membrana.svg)
+
+![Ocieplenie nad krokwiami: pokrycie dachu, łaty i kontrłaty, membrana, twarde płyty ocieplenia bez przerw, paroizolacja, deski widoczne w pokoju, odsłonięte krokwie](../../assets/schematy/w-dach-nakrokwiowy.svg)
+
+![Sufit pod zimnym strychem: pomost z desek, jeśli chodzisz po strychu, dwie warstwy wełny lub celulozy, zwykle 30 cm i więcej, paroizolacja, sklejona ze ścianami, ruszt i miejsce na kable, płyty gipsowe](../../assets/schematy/w-strop-poddasze-nieuzytkowe.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

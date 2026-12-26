@@ -8,6 +8,12 @@
 
 Między sypialniami i przy łazience wybierz ścianę ciężką albo porządną zabudowę z podwójnym poszyciem. Najtańsze cienkie ściany słychać codziennie.
 
+## Jak to wygląda
+
+![Ściana działowa murowana: tynk, bloczek lub pustak, 8–12 cm, tynk](../../assets/schematy/w-dzialowa-murowana.svg)
+
+![Ściana działowa z płyt gipsowych: dwie płyty gipsowe z przesuniętymi łączeniami, stalowe profile, a między nimi wełna, dwie płyty gipsowe](../../assets/schematy/w-dzialowa-gk.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

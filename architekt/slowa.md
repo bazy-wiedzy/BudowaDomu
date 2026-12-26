@@ -2,6 +2,10 @@
 
 [← Rozmowy z architektem](README.md) · [pełny słowniczek](../SLOWNICZEK.md)
 
+![Z czego składa się dom: kalenica: szczyt dachu, krokiew, jętka, murłata, okap z rynną, ścianka kolankowa, strop, wieniec, nadproże nad oknem, ściana nośna, ściana działowa, hydroizolacja i podkład, ściana fundamentowa, ława fundamentowa, zasypka, komin](../assets/schematy/dom-z-czego-sie-sklada.svg)
+
+![Dach z zewnątrz: jak nazywają się części: kalenica, połać, okap i rynna, rura spustowa, kosz: styk dwóch połaci, lukarna, okno dachowe, ściana szczytowa, komin z obróbką](../assets/schematy/dach-nazwy.svg)
+
 | Usłyszysz | Znaczy | Zapytaj |
 |-----------|--------|---------|
 | Bryła zwarta | mało ścian w stosunku do metrażu | ile mamy ścian zewnętrznych na metr podłogi? |

@@ -4,6 +4,8 @@
 
 Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego pomysłu, przez działkę, architekta, wybór ekip i całą budowę, po ostatnie wykończenie i pierwszy rok w domu.
 
+![Z czego składa się dom: kalenica: szczyt dachu, krokiew, jętka, murłata, okap z rynną, ścianka kolankowa, strop, wieniec, nadproże nad oknem, ściana nośna, ściana działowa, hydroizolacja i podkład, ściana fundamentowa, ława fundamentowa, zasypka, komin](assets/schematy/dom-z-czego-sie-sklada.svg)
+
 ## Co tu znajdziesz
 
 | Dział | Na jakie pytanie odpowiada |

@@ -4,6 +4,8 @@
 
 Powstaje podstawa domu: ławy ze ścianami albo płyta. Prawie wszystko zostanie zakryte.
 
+![Etap 8. Fundamenty: ławy ze zbrojeniem, poniżej granicy mrozu; ściany fundamentowe z bloczków](../assets/schematy/etap-08.svg)
+
 ## Co się dzieje po kolei
 
 1. Wykonaj podkład z chudego betonu lub warstwy pod płytą

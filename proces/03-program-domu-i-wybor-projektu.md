@@ -4,6 +4,8 @@
 
 Tutaj zapada większość decyzji, które później kosztują najwięcej: bryła, technologia, instalacje.
 
+![Etap 3. Program domu i wybór projektu: rzut z meblami w skali od razu pokazuje złe przejścia; niebieskie odcinki to okna, łuk to otwierane drzwi](../assets/schematy/etap-03.svg)
+
 ## Co się dzieje po kolei
 
 1. Przygotuj brief dla architekta

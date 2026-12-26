@@ -4,6 +4,8 @@
 
 Pomiar robi się na gotowych ścianach, a projekt powstaje dużo wcześniej.
 
+![Etap 27. Drzwi, kuchnia i zabudowa: szafki, blat i sprzęty; pomiar był robiony na gotowych ścianach](../assets/schematy/etap-27.svg)
+
 ## Co się dzieje po kolei
 
 1. Zamów pomiar po tynkach i ustaleniu podłóg

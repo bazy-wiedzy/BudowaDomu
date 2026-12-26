@@ -4,6 +4,8 @@
 
 Powstaje więźba lub montowane są wiązary.
 
+![Etap 12. Dach: konstrukcja: krokwie oparte na murłatach; jętka spina krokwie w połowie wysokości](../assets/schematy/etap-12.svg)
+
 ## Co się dzieje po kolei
 
 1. Zakotw murłatę w wieńcu i odizoluj ją od betonu

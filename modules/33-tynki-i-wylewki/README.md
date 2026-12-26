@@ -6,6 +6,12 @@ Mokre roboty, które wnoszą do domu tony wody. Kolejność i schnięcie decyduj
 
 **Warto przeczytać wcześniej:** [Woda i kanalizacja w domu](../24-woda-i-kanalizacja/README.md), [Instalacja elektryczna](../25-instalacja-elektryczna/README.md), [Rozprowadzenie ciepła i chłodzenie](../28-ogrzewanie-i-chlodzenie/README.md)
 
+## Jak to wygląda
+
+![Podłoga na gruncie w domu na ławach: posadzka, wylewka z rurami ogrzewania, folia lub warstwa rozdzielająca, ocieplenie: twardy styropian podłogowy, hydroizolacja, podkład betonowy, „chudziak”, zagęszczona podsypka, grunt rodzimy](../../assets/schematy/w-podloga-na-gruncie.svg)
+
+![Strop między piętrami: posadzka, wylewka z rurami ogrzewania, folia, materiał tłumiący kroki, np. styropian akustyczny, strop żelbetowy, tynk na suficie](../../assets/schematy/w-strop-miedzy-pietrami.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

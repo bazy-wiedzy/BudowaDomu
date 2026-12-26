@@ -4,6 +4,8 @@
 
 Dom zostaje zamknięty i można zacząć prace w środku.
 
+![Etap 15. Okna i drzwi: okno w ścianie i okno dachowe; drzwi: dom jest zamknięty](../assets/schematy/etap-15.svg)
+
 ## Co się dzieje po kolei
 
 1. Dostawca mierzy gotowe otwory

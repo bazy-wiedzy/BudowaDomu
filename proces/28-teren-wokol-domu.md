@@ -4,6 +4,8 @@
 
 Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
 
+![Etap 28. Teren wokół domu: taras, trawnik i ogrodzenie; teren opada od domu](../assets/schematy/etap-28.svg)
+
 ## Co się dzieje po kolei
 
 1. Ukształtuj spadki od domu

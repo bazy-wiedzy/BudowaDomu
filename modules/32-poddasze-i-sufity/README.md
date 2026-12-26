@@ -6,6 +6,12 @@ Ocieplenie skosów i zabudowa z płyt. Tu najłatwiej o dziury w szczelności, k
 
 **Warto przeczytać wcześniej:** [Fizyka domu po ludzku](../02-fizyka-domu/README.md), [Dach](../21-dach/README.md)
 
+## Jak to wygląda
+
+![Dach skośny z membraną: dachówka lub blacha, łaty: na nich leży pokrycie, kontrłaty: między nimi płynie powietrze, membrana: zatrzymuje wodę, wypuszcza parę, krokwie, a między nimi wełna, druga warstwa wełny pod krokwiami, paroizolacja, szczelnie sklejona, miejsce na kable, płyta gipsowa](../../assets/schematy/w-dach-membrana.svg)
+
+![Sufit pod zimnym strychem: pomost z desek, jeśli chodzisz po strychu, dwie warstwy wełny lub celulozy, zwykle 30 cm i więcej, paroizolacja, sklejona ze ścianami, ruszt i miejsce na kable, płyty gipsowe](../../assets/schematy/w-strop-poddasze-nieuzytkowe.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

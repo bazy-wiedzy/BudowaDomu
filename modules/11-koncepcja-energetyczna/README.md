@@ -6,6 +6,10 @@ Ocieplenie, okna, wentylacja i źródło ciepła to jeden układ. Wybierane osob
 
 **Warto przeczytać wcześniej:** [Fizyka domu po ludzku](../02-fizyka-domu/README.md), [Układ i bryła domu](../08-uklad-i-bryla-domu/README.md)
 
+## Jak to wygląda
+
+![Dwie linie, które nie mogą mieć przerw: okna i drzwi: styk ramy z ocieploną ścianą, cokół: styk ściany, podłogi i fundamentu, okap: styk ściany z dachem](../../assets/schematy/dom-dwie-linie.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

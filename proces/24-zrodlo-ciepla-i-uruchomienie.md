@@ -4,6 +4,8 @@
 
 Dom zaczyna mieć własne ciepło, potrzebne także do suszenia.
 
+![Etap 24. Źródło ciepła: jednostka zewnętrzna pompy ciepła; zasobnik ciepłej wody w środku](../assets/schematy/etap-24.svg)
+
 ## Co się dzieje po kolei
 
 1. Zamontuj źródło ciepła i zasobnik

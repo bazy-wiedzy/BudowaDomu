@@ -4,6 +4,8 @@
 
 Podłoga dostaje równą warstwę. Potem najtrudniejszym zadaniem jest cierpliwość.
 
+![Etap 21. Wylewki: równa warstwa nad rurami; tygodnie schnięcia, zanim wejdą podłogi](../assets/schematy/etap-21.svg)
+
 ## Co się dzieje po kolei
 
 1. Ustal poziomy w każdym pokoju

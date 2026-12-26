@@ -14,4 +14,5 @@ Możesz kopiować, rozpowszechniać i przerabiać materiały, także komercyjnie
 
 - **Przepisy prawa** nie podlegają prawu autorskiemu; są przywoływane z oznaczeniem aktu i jednostki redakcyjnej.
 - **Normy** są chronione prawem autorskim PKN i nie są tu kopiowane.
+- **Zdjęcia w `assets/foto/`** mają własne licencje autorów, spisane w [assets/CREDITS.md](assets/CREDITS.md).
 - **Kod w `tools/`** jest dostępny na licencji MIT.

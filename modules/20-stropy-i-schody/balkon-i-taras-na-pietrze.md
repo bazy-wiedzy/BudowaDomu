@@ -8,6 +8,10 @@
 
 Zastanów się, czy będziesz z niego korzystać. Jeśli tak, konstrukcja dostawiana omija najgorszy mostek cieplny.
 
+## Jak to wygląda
+
+![Taras nad ogrzewanym pokojem: płyty, wsporniki, pod płytami spływa woda, hydroizolacja, ocieplenie ze spadkiem, paroizolacja, strop, tynk](../../assets/schematy/w-taras-nad-pokojem.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

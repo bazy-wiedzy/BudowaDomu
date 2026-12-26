@@ -4,6 +4,8 @@
 
 Powstają podejścia do łazienek, kuchni i ogrodu.
 
+![Etap 17. Woda i kanalizacja: pion z łazienki pod podłogę; odpływ na zewnątrz ze spadkiem](../assets/schematy/etap-17.svg)
+
 ## Co się dzieje po kolei
 
 1. Pracuj według projektu łazienek i kuchni

@@ -8,6 +8,12 @@
 
 Murowany jest najbezpieczniejszy pod względem dostępności ekip. Szkielet i prefabrykat wygrywają czasem, pod warunkiem naprawdę dobrej firmy.
 
+## Jak to wygląda
+
+![Ściana dwuwarstwowa: najpopularniejsza: cienki tynk na siatce zatopionej w kleju, ocieplenie: styropian lub wełna, zwykle 15–20 cm, klej, mur nośny, zwykle 18–25 cm, tynk wewnętrzny](../../assets/schematy/w-sciana-dwuwarstwowa.svg)
+
+![Ściana szkieletowa (przykład): elewacja z desek lub płyt, szczelina wentylacyjna, wiatroizolacja: przepuszcza parę, zatrzymuje wiatr i wodę, płyta usztywniająca, drewniane słupki, a między nimi wełna, paroizolacja, sklejona taśmą, miejsce na kable, płyta gipsowa](../../assets/schematy/w-sciana-szkieletowa.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

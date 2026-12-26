@@ -4,6 +4,8 @@
 
 Pierwsza duża mokra robota. Do domu trafia bardzo dużo wody.
 
+![Etap 19. Tynki wewnętrzne: ściany i sufit dostają równą warstwę; kable i rury znikają: zdjęcia muszą być wcześniej](../assets/schematy/etap-19.svg)
+
 ## Co się dzieje po kolei
 
 1. Zabezpiecz okna, puszki i rury

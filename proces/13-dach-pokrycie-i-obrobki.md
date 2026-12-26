@@ -4,6 +4,8 @@
 
 Dom przestaje moknąć. Przecieki powstają zwykle na stykach, a nie na środku połaci.
 
+![Etap 13. Dach: pokrycie i obróbki: pokrycie z łatami i membraną pod spodem; rynny na okapach](../assets/schematy/etap-13.svg)
+
 ## Co się dzieje po kolei
 
 1. Ułóż membranę lub deskowanie

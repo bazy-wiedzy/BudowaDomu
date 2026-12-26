@@ -8,6 +8,10 @@
 
 Ogrzewanie w wylewce na płycie jest łatwiejsze w sterowaniu. Płyta grzewcza sprawdza się przy stałej temperaturze i bardzo dobrym ociepleniu.
 
+## Jak to wygląda
+
+![Płyta fundamentowa: posadzka z podkładem lub wylewką, płyta żelbetowa, folia, ocieplenie o dużej wytrzymałości na ściskanie, zagęszczona podbudowa z kruszywa, grunt rodzimy](../../assets/schematy/w-plyta-fundamentowa.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

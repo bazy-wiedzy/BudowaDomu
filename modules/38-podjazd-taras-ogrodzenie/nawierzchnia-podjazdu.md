@@ -8,6 +8,10 @@
 
 O trwałości decyduje podbudowa, a nie wierzch. Nawierzchnia przepuszczalna ułatwia zagospodarowanie deszczu.
 
+## Jak to wygląda
+
+![Podjazd z kostki: kostka, dla samochodów zwykle 8 cm, podsypka, górna podbudowa z drobnego kruszywa, dolna podbudowa z grubego kruszywa, geowłóknina, gdy grunt jest słaby, grunt](../../assets/schematy/w-podjazd.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Beton zacierany z impregnatem jest tani i trwały. Zadbaj o spadek i odpływ wody z topniejącego śniegu.
 
+## Jak to wygląda
+
+![Podłoga garażu: utwardzona powierzchnia ze spadkiem do odpływu, płyta betonowa ze zbrojeniem, folia lub hydroizolacja, twarde ocieplenie, jeśli jest w projekcie, zagęszczona podbudowa, grunt](../../assets/schematy/w-podloga-garazu.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -4,6 +4,8 @@
 
 Dobre ekipy mają długie kolejki, więc szukasz ich równolegle z formalnościami.
 
+![Etap 5. Wybór wykonawców i umowy: oferty porównuje się wiersz po wierszu; najtańsza bywa ta, w której czegoś brakuje](../assets/schematy/etap-05.svg)
+
 ## Co się dzieje po kolei
 
 1. Zdecyduj: jedna firma czy osobne ekipy

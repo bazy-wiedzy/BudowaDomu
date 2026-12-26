@@ -6,6 +6,10 @@ Kształt, więźba, pokrycie i warstwy pod nim. Dach ma nie przeciekać przez ki
 
 **Warto przeczytać wcześniej:** [Układ i bryła domu](../08-uklad-i-bryla-domu/README.md), [Technologia ścian](../19-technologia-scian/README.md)
 
+## Jak to wygląda
+
+![Dach z zewnątrz: jak nazywają się części: kalenica, połać, okap i rynna, rura spustowa, kosz: styk dwóch połaci, lukarna, okno dachowe, ściana szczytowa, komin z obróbką](../../assets/schematy/dach-nazwy.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

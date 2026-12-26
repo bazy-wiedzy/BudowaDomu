@@ -4,6 +4,8 @@
 
 Dom schnie, osiada i jest regulowany.
 
+![Etap 30. Przeprowadzka i pierwszy rok: dom żyje, schnie i lekko osiada; regulacja ogrzewania, notowanie rys](../assets/schematy/etap-30.svg)
+
 ## Co się dzieje po kolei
 
 1. Sprawdź czujniki dymu i czadu

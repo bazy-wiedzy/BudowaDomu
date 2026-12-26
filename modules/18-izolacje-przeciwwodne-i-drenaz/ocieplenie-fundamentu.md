@@ -8,6 +8,10 @@
 
 Ocieplenie powinno łączyć się z ociepleniem ściany. Pod ziemię stosuj materiał o niskiej nasiąkliwości.
 
+## Jak to wygląda
+
+![Ściana fundamentowa pod ziemią: grunt, folia kubełkowa: osłona, a nie hydroizolacja, ocieplenie odporne na wodę, np. XPS, hydroizolacja: to ona zatrzymuje wodę, ściana z bloczków betonowych, zasypka zagęszczona warstwami](../../assets/schematy/w-sciana-fundamentowa.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

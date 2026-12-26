@@ -8,6 +8,12 @@
 
 Każdy system będzie szczelny przy dobrym wykonaniu i spadku. Wybierz firmę, która robi go na co dzień.
 
+## Jak to wygląda
+
+![Dach płaski: papa wierzchnia i podkładowa albo membrana, ocieplenie ułożone ze spadkiem, paroizolacja, strop żelbetowy, tynk na suficie](../../assets/schematy/w-dach-plaski.svg)
+
+![Dach zielony: rośliny, podłoże dla roślin, włóknina filtrująca, warstwa drenażowa, hydroizolacja odporna na korzenie, ocieplenie, paroizolacja, strop policzony na dodatkowy ciężar](../../assets/schematy/w-dach-zielony.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

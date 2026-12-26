@@ -8,6 +8,12 @@
 
 Membrana wystarcza przy typowym dachu i szybkim ułożeniu pokrycia. Deskowanie wybierz, gdy dach długo poczeka lub ma mały kąt.
 
+## Jak to wygląda
+
+![Dach skośny z membraną: dachówka lub blacha, łaty: na nich leży pokrycie, kontrłaty: między nimi płynie powietrze, membrana: zatrzymuje wodę, wypuszcza parę, krokwie, a między nimi wełna, druga warstwa wełny pod krokwiami, paroizolacja, szczelnie sklejona, miejsce na kable, płyta gipsowa](../../assets/schematy/w-dach-membrana.svg)
+
+![Dach skośny z pełnym deskowaniem: pokrycie dachu, łaty i kontrłaty: pierwsza szczelina, papa, deski, druga szczelina wentylacyjna, ok. 3 cm, krokwie i wełna, druga warstwa wełny, paroizolacja, płyta gipsowa](../../assets/schematy/w-dach-deskowanie.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -4,6 +4,8 @@
 
 Dokumenty zamieniają budowę w dom, w którym wolno mieszkać.
 
+![Etap 29. Odbiór końcowy i zakończenie budowy: protokoły, pomiar geodety i oświadczenie kierownika; dopiero po formalnościach wolno zamieszkać](../assets/schematy/etap-29.svg)
+
 ## Co się dzieje po kolei
 
 1. Geodeta robi inwentaryzację powykonawczą

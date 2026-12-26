@@ -6,6 +6,12 @@ Najdroższe metry w domu i najtrudniejsze do poprawienia. Projekt powstaje przed
 
 **Warto przeczytać wcześniej:** [Woda i kanalizacja w domu](../24-woda-i-kanalizacja/README.md)
 
+## Jak to wygląda
+
+![Ściana w prysznicu: płytka, elastyczny klej, bez pustek, hydroizolacja: dwie warstwy, w narożach taśma, grunt i równe podłoże, np. tynk cementowy, mur](../../assets/schematy/w-lazienka-sciana.svg)
+
+![Podłoga łazienki na piętrze: płytki, elastyczny klej, hydroizolacja z taśmą przy ścianach, wylewka z rurami, w prysznicu ze spadkiem, folia, ocieplenie i izolacja od kroków, strop](../../assets/schematy/w-podloga-lazienki.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

@@ -8,6 +8,10 @@
 
 Strefa bez progu jest wygodna przez całe życie, ale wymaga miejsca w podłodze i pewnej hydroizolacji.
 
+## Jak to wygląda
+
+![Podłoga łazienki na piętrze: płytki, elastyczny klej, hydroizolacja z taśmą przy ścianach, wylewka z rurami, w prysznicu ze spadkiem, folia, ocieplenie i izolacja od kroków, strop](../../assets/schematy/w-podloga-lazienki.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

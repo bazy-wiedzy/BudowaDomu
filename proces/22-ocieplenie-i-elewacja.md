@@ -4,6 +4,8 @@
 
 Zewnętrzna kurtka domu. Prawie każdy błąd przykryje tynk, więc liczą się kontrole w trakcie.
 
+![Etap 22. Ocieplenie i elewacja: ocieplenie otacza ściany bez przerw; zachodzi na ramy okien i cokół](../assets/schematy/etap-22.svg)
+
 ## Co się dzieje po kolei
 
 1. Sprawdź, czy mury są suche
