@@ -1,0 +1,45 @@
+# Plan oświetlenia
+
+**Jedna lampa czy kilka warstw?**
+
+> **Dział:** [Oświetlenie](README.md) · **Zdecyduj najpóźniej:** przed układaniem przewodów
+
+## Co zwykle warto
+
+W każdym pokoju przewidź światło ogólne, do pracy i nastrojowe. Osobne obwody łączników kosztują mało na etapie kabli.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Jeden punkt na środku** | niski | pomieszczenie jest pomocnicze |
+| **B. Kilka warstw** | średni | urządzasz salon, kuchnię lub sypialnię |
+| **C. Projekt oświetlenia** | wysoki | dom jest duży lub otwarty |
+
+## A. Jeden punkt na środku
+
+Lampa sufitowa.
+
+- **Plusy:** tanio
+- **Minusy:** cienie i płaskie światło
+- **Wybierz, gdy:** pomieszczenie jest pomocnicze
+
+## B. Kilka warstw
+
+Sufit, ściany, blaty, lampy stojące.
+
+- **Plusy:** wygoda i nastrój
+- **Minusy:** więcej przewodów i decyzji
+- **Wybierz, gdy:** urządzasz salon, kuchnię lub sypialnię
+
+## C. Projekt oświetlenia
+
+Dobór mocy, kątów i scen.
+
+- **Plusy:** przemyślany efekt
+- **Minusy:** koszt projektanta
+- **Wybierz, gdy:** dom jest duży lub otwarty
+
+---
+
+[wszystkie wybory w dziale](README.md) · [Rodzaj opraw →](rodzaj-opraw.md)

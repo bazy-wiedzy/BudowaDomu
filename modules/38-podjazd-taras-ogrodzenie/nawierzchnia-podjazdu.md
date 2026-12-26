@@ -1,0 +1,63 @@
+# Nawierzchnia podjazdu
+
+**Kostka, płyty, żwir czy beton?**
+
+> **Dział:** [Podjazd, taras i ogrodzenie](README.md) · **Zdecyduj najpóźniej:** po budowie, warstwy w projekcie działki
+
+## Co zwykle warto
+
+O trwałości decyduje podbudowa, a nie wierzch. Nawierzchnia przepuszczalna ułatwia zagospodarowanie deszczu.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Kostka betonowa** | średni | auta wjeżdżają codziennie |
+| **B. Płyty wielkoformatowe** | wysoki | podbudowa jest mocna |
+| **C. Żwir w kratce** | niski | podjazd jest płaski |
+| **D. Płyty ażurowe z trawą** | niski | potrzebujesz miejsca dodatkowego |
+| **E. Beton lany** | średni | masz dobrą ekipę |
+
+## A. Kostka betonowa
+
+Elementy na podsypce.
+
+- **Plusy:** trwała, naprawialna
+- **Minusy:** chwasty, plamy
+- **Wybierz, gdy:** auta wjeżdżają codziennie
+
+## B. Płyty wielkoformatowe
+
+Duże betonowe płyty.
+
+- **Plusy:** nowoczesny wygląd
+- **Minusy:** grubość i podbudowa, pękanie
+- **Wybierz, gdy:** podbudowa jest mocna
+
+## C. Żwir w kratce
+
+Kruszywo stabilizowane.
+
+- **Plusy:** tani, przepuszcza wodę
+- **Minusy:** przemieszczanie, trudne odśnieżanie
+- **Wybierz, gdy:** podjazd jest płaski
+
+## D. Płyty ażurowe z trawą
+
+Beton z otworami.
+
+- **Plusy:** zielony i przepuszczalny
+- **Minusy:** nierówny do chodzenia
+- **Wybierz, gdy:** potrzebujesz miejsca dodatkowego
+
+## E. Beton lany
+
+Płyta zacierana lub szczotkowana.
+
+- **Plusy:** jednolity
+- **Minusy:** rysy, dylatacje, brak wsiąkania
+- **Wybierz, gdy:** masz dobrą ekipę
+
+---
+
+[wszystkie wybory w dziale](README.md) · [Taras →](taras.md)

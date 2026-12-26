@@ -1,0 +1,63 @@
+# Technologia budowy domu
+
+**Murowany, szkieletowy, prefabrykowany czy z bali?**
+
+> **Dział:** [Technologia ścian](README.md) · **Zdecyduj najpóźniej:** przed wyborem projektu
+
+## Co zwykle warto
+
+Murowany jest najbezpieczniejszy pod względem dostępności ekip. Szkielet i prefabrykat wygrywają czasem, pod warunkiem naprawdę dobrej firmy.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Murowany** | średni | nie spieszysz się i chcesz standardu |
+| **B. Szkielet drewniany** | średni | masz sprawdzoną firmę |
+| **C. Prefabrykat drewniany** | wysoki | liczy się termin |
+| **D. Prefabrykat betonowy lub keramzytowy** | wysoki | projekt jest ostateczny |
+| **E. Bale** | wysoki | kochasz ten styl |
+
+## A. Murowany
+
+Ściany z pustaków lub bloczków.
+
+- **Plusy:** akustyka, trwałość, powszechne ekipy
+- **Minusy:** mokre prace, długi czas
+- **Wybierz, gdy:** nie spieszysz się i chcesz standardu
+
+## B. Szkielet drewniany
+
+Konstrukcja wypełniona ociepleniem.
+
+- **Plusy:** szybki, ciepły przy cienkiej ścianie
+- **Minusy:** wrażliwy na błędy i wilgoć, słabsza akumulacja
+- **Wybierz, gdy:** masz sprawdzoną firmę
+
+## C. Prefabrykat drewniany
+
+Ściany z fabryki.
+
+- **Plusy:** montaż w kilka dni, kontrola jakości
+- **Minusy:** zmiany niemożliwe, dźwig i dojazd
+- **Wybierz, gdy:** liczy się termin
+
+## D. Prefabrykat betonowy lub keramzytowy
+
+Gotowe ciężkie ściany.
+
+- **Plusy:** szybko i masywnie
+- **Minusy:** logistyka, wczesne decyzje o gniazdach
+- **Wybierz, gdy:** projekt jest ostateczny
+
+## E. Bale
+
+Ściany z litego drewna.
+
+- **Plusy:** klimat i wygląd
+- **Minusy:** osiadanie, konserwacja, trudniej o wymagania cieplne
+- **Wybierz, gdy:** kochasz ten styl
+
+---
+
+[wszystkie wybory w dziale](README.md) · [Materiał na ściany nośne →](material-na-sciany-nosne.md)

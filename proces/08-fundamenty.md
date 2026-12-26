@@ -1,0 +1,46 @@
+# 08. Fundamenty
+
+> **Czas:** 2–5 tygodni · **Kto:** ekipa, kierownik, elektryk, hydraulik
+
+Powstaje podstawa domu: ławy ze ścianami albo płyta. Prawie wszystko zostanie zakryte.
+
+## Co się dzieje po kolei
+
+1. Wykonaj podkład z chudego betonu lub warstwy pod płytą
+2. Ułóż kanalizację i przepusty, gdy przewiduje to kolejność
+3. Ułóż zbrojenie na podkładkach
+4. Elektryk wykonuje uziom
+5. Kierownik odbiera zbrojenie
+6. Przyjedzie beton z wytwórni: sprawdź dokument dostawy
+7. Zagęść beton i pielęgnuj go
+8. Wymuruj ściany fundamentowe albo zatrzyj płytę
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Zbrojenie zgadza się z rysunkiem | policz pręty, zmierz rozstaw i zakłady | zgodność z projektem |
+| Pręty nie leżą na ziemi | zajrzyj pod siatkę | widać podkładki, otulina jest zachowana |
+| Klasa betonu jest właściwa | przeczytaj dokument z betoniarki | taka jak w projekcie |
+| Odpływy są na miejscu | zmierz od ścian z projektu łazienki | zgodność co do centymetrów |
+| Beton jest pielęgnowany | przyjedź następnego dnia | jest przykryty lub wilgotny |
+
+## Typowe błędy
+
+- ⚠️ Dolewanie wody do betonu
+- ⚠️ Pręty ułożone wprost na folii lub ziemi
+- ⚠️ Brak wibrowania, puste miejsca w betonie
+- ⚠️ Zapomniany przepust na prąd lub internet
+
+## Sfotografuj, zanim zniknie
+
+Całe zbrojenie, naroża, uziom, każda rura z miarką.
+
+## Wybory związane z tym etapem
+
+- **[Fundamenty](../modules/17-fundamenty/README.md):** [płyta fundamentowa czy ławy](../modules/17-fundamenty/plyta-fundamentowa-czy-lawy.md), [ściany fundamentowe](../modules/17-fundamenty/sciany-fundamentowe.md), [beton z wytwórni czy z betoniarki](../modules/17-fundamenty/beton-z-wytworni-czy-z-betoniarki.md), [beton zwykły czy wodoszczelny](../modules/17-fundamenty/beton-zwykly-czy-wodoszczelny.md), [płyta z ogrzewaniem czy bez](../modules/17-fundamenty/plyta-z-ogrzewaniem-czy-bez.md)
+- **[Instalacja elektryczna](../modules/25-instalacja-elektryczna/README.md):** [podejście do liczby gniazd](../modules/25-instalacja-elektryczna/podejscie-do-liczby-gniazd.md), [gdzie rozdzielnica i jak duża](../modules/25-instalacja-elektryczna/gdzie-rozdzielnica-i-jak-duza.md), [gdzie poprowadzić przewody](../modules/25-instalacja-elektryczna/gdzie-poprowadzic-przewody.md), [uziom](../modules/25-instalacja-elektryczna/uziom.md), [ochrona odgromowa](../modules/25-instalacja-elektryczna/ochrona-odgromowa.md), [zasilanie awaryjne](../modules/25-instalacja-elektryczna/zasilanie-awaryjne.md)
+
+---
+
+[← Roboty ziemne](07-roboty-ziemne.md) · [cały proces](README.md) · [Izolacje i zakończenie stanu zero →](09-izolacje-i-zakonczenie-stanu-zero.md)

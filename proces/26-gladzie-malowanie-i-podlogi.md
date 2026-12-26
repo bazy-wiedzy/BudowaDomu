@@ -1,0 +1,38 @@
+# 26. Gładzie, malowanie i podłogi
+
+> **Czas:** 3–6 tygodni · **Kto:** malarze, parkieciarze
+
+Kolejność chroni przed robieniem wszystkiego dwa razy.
+
+## Co się dzieje po kolei
+
+1. Wykonaj gładzie i szlifowanie
+2. Odkurz i zagruntuj
+3. Pomaluj sufity i pierwszą warstwę ścian
+4. Zmierz wilgotność wylewki i powietrza
+5. Ułóż podłogi z dylatacją przy ścianach
+6. Zamontuj drzwi i listwy
+7. Wykonaj ostatnie malowanie
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Ściany są gładkie | lampa ustawiona równolegle do ściany | standard uzgodniony przed pracą |
+| Farba kryje równomiernie | światło dzienne | brak pasów i łączeń |
+| Podłoga ma szczelinę przy ścianie | zajrzyj pod listwę | wielkość zgodna z instrukcją |
+| Podłoga nie pracuje pod stopą | przejdź każdy pokój | brak uginania i trzasków |
+
+## Typowe błędy
+
+- ⚠️ Podłoga przed zakończeniem mokrych prac
+- ⚠️ Malowanie bez gruntu
+- ⚠️ Brak wyniku pomiaru wilgotności
+
+## Wybory związane z tym etapem
+
+- **[Podłogi, drzwi wewnętrzne i malowanie](../modules/35-podlogi-drzwi-malowanie/README.md):** [podłoga w pokojach](../modules/35-podlogi-drzwi-malowanie/podloga-w-pokojach.md), [układ jednej podłogi czy podział](../modules/35-podlogi-drzwi-malowanie/uklad-jednej-podlogi-czy-podzial.md), [drzwi wewnętrzne](../modules/35-podlogi-drzwi-malowanie/drzwi-wewnetrzne.md), [farba](../modules/35-podlogi-drzwi-malowanie/farba.md), [gładź](../modules/35-podlogi-drzwi-malowanie/gladz.md), [listwy przypodłogowe](../modules/35-podlogi-drzwi-malowanie/listwy-przypodlogowe.md)
+
+---
+
+[← Łazienki](25-lazienki.md) · [cały proces](README.md) · [Drzwi, kuchnia i zabudowa →](27-drzwi-kuchnia-i-zabudowa.md)

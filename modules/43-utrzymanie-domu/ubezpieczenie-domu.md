@@ -1,0 +1,45 @@
+# Ubezpieczenie domu
+
+**Podstawowe, szerokie czy z OC?**
+
+> **Dział:** [Utrzymanie domu](README.md) · **Zdecyduj najpóźniej:** w dniu przejęcia lub odbioru
+
+## Co zwykle warto
+
+Sprawdź sumę odbudowy, zalanie, przepięcia i OC w życiu prywatnym. Najtańsza polisa często pomija to, co zdarza się najczęściej.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Tylko mury** | niski | dom jest jeszcze niewykończony |
+| **B. Mury, stałe elementy i wyposażenie** | średni | mieszkasz w domu |
+| **C. Pełne z OC i assistance** | średni | masz fotowoltaikę, drzewa lub zwierzęta |
+
+## A. Tylko mury
+
+Pożar i żywioły.
+
+- **Plusy:** spełnia wymagania banku
+- **Minusy:** nie obejmuje wyposażenia
+- **Wybierz, gdy:** dom jest jeszcze niewykończony
+
+## B. Mury, stałe elementy i wyposażenie
+
+Szerszy zakres szkód.
+
+- **Plusy:** realna ochrona
+- **Minusy:** wyższa składka
+- **Wybierz, gdy:** mieszkasz w domu
+
+## C. Pełne z OC i assistance
+
+Także szkody u innych i pomoc fachowca.
+
+- **Plusy:** wygoda
+- **Minusy:** czytanie wyłączeń
+- **Wybierz, gdy:** masz fotowoltaikę, drzewa lub zwierzęta
+
+---
+
+[← Kto dba o przeglądy](kto-dba-o-przeglady.md) · [wszystkie wybory w dziale](README.md)

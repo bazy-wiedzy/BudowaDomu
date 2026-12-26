@@ -1,0 +1,58 @@
+# Skąd wziąć pieniądze na budowę
+
+**Kredyt czy budowa za gotówkę?**
+
+> **Dział:** [Budżet i finansowanie](README.md) · **Zdecyduj najpóźniej:** przed zakupem działki
+
+## Co zwykle warto
+
+Kredyt daje tempo, gotówka daje spokój. Najgorszy wariant to start bez policzonego finansowania do przeprowadzki.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Kredyt w transzach** | wysoki | dziś płacisz za wynajem albo zależy Ci na czasie |
+| **B. Oszczędności etapami** | niski | masz gdzie mieszkać i nie ma pośpiechu |
+| **C. Gotówka do stanu surowego, potem kredyt** | średni | masz część kwoty i stabilne dochody |
+| **D. Sprzedaż mieszkania** | średni | możesz przeczekać u rodziny lub w wynajmie |
+
+## A. Kredyt w transzach
+
+Bank wypłaca pieniądze po kolejnych etapach.
+
+- **Plusy:** szybka budowa, przeprowadzka wcześniej
+- **Minusy:** odsetki, terminy, kontrole, wymagany wkład
+- **Wybierz, gdy:** dziś płacisz za wynajem albo zależy Ci na czasie
+
+## B. Oszczędności etapami
+
+Budowa w tempie odkładania.
+
+- **Plusy:** brak długu
+- **Minusy:** kilka lat budowy, rosnące ceny, zimowanie konstrukcji
+- **Wybierz, gdy:** masz gdzie mieszkać i nie ma pośpiechu
+
+## C. Gotówka do stanu surowego, potem kredyt
+
+Własne środki na początek, bank na wykończenie.
+
+- **Plusy:** mniejszy kredyt, wkład widoczny w murach
+- **Minusy:** zdolność kredytowa może się zmienić po drodze
+- **Wybierz, gdy:** masz część kwoty i stabilne dochody
+
+## D. Sprzedaż mieszkania
+
+Dom finansowany z obecnego lokum.
+
+- **Plusy:** mały lub żaden kredyt
+- **Minusy:** trzeba gdzieś mieszkać w trakcie
+- **Wybierz, gdy:** możesz przeczekać u rodziny lub w wynajmie
+
+## Uwaga
+
+⚠️ Bank ocenia wartość działki i budowy po swojemu. Zapytaj o zasady, zanim kupisz działkę. To informacja ogólna, a nie doradztwo finansowe.
+
+---
+
+[wszystkie wybory w dziale](README.md) · [Jak oszacować koszt →](jak-oszacowac-koszt.md)

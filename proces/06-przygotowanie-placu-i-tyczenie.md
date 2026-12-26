@@ -1,0 +1,39 @@
+# 06. Przygotowanie placu i tyczenie
+
+> **Czas:** 1–2 tygodnie · **Kto:** geodeta, kierownik, ekipa
+
+Dom zostaje przeniesiony z papieru na grunt.
+
+## Co się dzieje po kolei
+
+1. Zawiadom nadzór o rozpoczęciu robót, jeśli dotyczy
+2. Załóż dziennik budowy i wywieś tablicę informacyjną, jeśli są wymagane
+3. Ogrodź teren, zapewnij prąd, wodę i toaletę
+4. Wyznacz drogę dla ciężkich aut i miejsce na materiały
+5. Geodeta tyczy budynek i ustala poziom zera
+6. Ekipa zakłada ławy drutowe poza wykopem
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Położenie domu zgadza się z projektem | zmierz taśmą odległości od granic | zgodność z projektem zagospodarowania |
+| Budynek jest prostokątny | zmierz przekątne | są równe |
+| Poziom zera jest oznaczony trwale | poproś geodetę o wskazanie | punkt odniesienia nie zniknie w wykopie |
+
+## Typowe błędy
+
+- ⚠️ Tyczenie „od płotu” bez geodety
+- ⚠️ Brak dojazdu dla betoniarki
+
+## Sfotografuj, zanim zniknie
+
+Punkty geodety, ławy drutowe, stan drogi i ogrodzeń sąsiadów.
+
+## Wybory związane z tym etapem
+
+- **[Plac budowy, nadzór i bezpieczeństwo](../modules/15-plac-budowy-i-nadzor/README.md):** [kierownik budowy](../modules/15-plac-budowy-i-nadzor/kierownik-budowy.md), [inspektor nadzoru](../modules/15-plac-budowy-i-nadzor/inspektor-nadzoru.md), [ogrodzenie placu](../modules/15-plac-budowy-i-nadzor/ogrodzenie-placu.md), [zaplecze i ochrona budowy](../modules/15-plac-budowy-i-nadzor/zaplecze-i-ochrona-budowy.md)
+
+---
+
+[← Wybór wykonawców i umowy](05-wybor-wykonawcow-i-umowy.md) · [cały proces](README.md) · [Roboty ziemne →](07-roboty-ziemne.md)

@@ -1,0 +1,43 @@
+# 36 — Kuchnia i zabudowa stała
+
+> **Część VIII** — Wykończenie · **Kiedy to potrzebne:** projekt przed instalacjami
+
+Kuchnię projektuje się przed elektrykiem i hydraulikiem, a zamawia dopiero po pomiarze gotowych ścian.
+
+**Warto przeczytać wcześniej:** [Woda i kanalizacja w domu](../24-woda-i-kanalizacja/README.md), [Instalacja elektryczna](../25-instalacja-elektryczna/README.md)
+
+## Wybory
+
+| Wybór | Opcje | Co zwykle warto | Najpóźniej |
+|-------|-------|-----------------|------------|
+| [Układ kuchni](uklad-kuchni.md) | Jednorzędowa / W kształcie L / W kształcie U / Z wyspą | Zacznij od drogi lodówka–zlew–płyta. Wyspa potrzebuje przejść szerokości co najmniej ok. metra. | przed instalacjami |
+| [Kto wykona kuchnię](kto-wykona-kuchnie.md) | Stolarz / Studio kuchenne / Meble modułowe | Porównuj oferty na identyczne okucia i blaty, bo to one robią różnicę w cenie i trwałości. | kilka miesięcy przed przeprowadzką |
+| [Blat](blat.md) | Laminat / Drewno / Konglomerat kwarcowy / Granit / Spiek | Laminat dobrej jakości jest praktyczny. Kamień i konglomerat wybierz dla trwałości i podwieszanego zlewu. | przed pomiarem kuchni |
+| [Fronty](fronty.md) | Płyta laminowana / MDF foliowany / MDF lakierowany / Fornir | Matowy laminat lub folia dobrej jakości dobrze znosi codzienność. Lakier wygląda najlepiej, ale łatwiej go uszkodzić. | przed zamówieniem kuchni |
+| [Okap](okap.md) | Pochłaniacz / Wyciąg na zewnątrz / Okap w płycie | Przy rekuperacji zwykle stosuje się pochłaniacz z filtrem węglowym. Wyciąg wymaga dopływu powietrza z zewnątrz. | przed projektem wentylacji |
+| [Płyta grzewcza](plyta-grzewcza.md) | Indukcja / Gazowa / Ceramiczna | Indukcja jest dziś domyślnym wyborem: szybka, sprawna i nie wymaga gazu. | przed instalacją elektryczną |
+
+## Co jeszcze warto wiedzieć
+
+### Ergonomia kuchni
+
+*Jak ustawić sprzęty, żeby nie biegać?*
+
+Ustaw kolejno: lodówka, blat, zlew, największy blat, płyta, miejsce odkładcze. Wysokość blatu dopasuj do osoby, która gotuje najczęściej, zwykle ok. 88–94 cm. Szuflady są wygodniejsze od dolnych szafek z półkami. Zmywarka powinna otwierać się bez blokowania przejścia.
+
+### Punkty instalacyjne w kuchni
+
+*Gdzie dokładnie prąd, woda i odpływ?*
+
+Projekt wskazuje wysokość i położenie wody, odpływu, płyty, piekarnika, zmywarki, lodówki, okapu, oświetlenia i gniazd nad blatem. Gniazda sprzętów umieszcza się w sąsiedniej szafce, a nie bezpośrednio za urządzeniem. Na wyspę kabel i odpływ idą w podłodze.
+
+### Fronty, blaty, okucia
+
+*Za co warto dopłacić?*
+
+Najczęściej psują się prowadnice i zawiasy oraz puchną krawędzie przy zlewie. Dopłać do pełnego wysuwu, sprawdzonych okuć i starannego uszczelnienia. Efektowny front można później wymienić, a słaby korpus i układ zostają.
+
+
+---
+
+[← Podłogi, drzwi wewnętrzne i malowanie](../35-podlogi-drzwi-malowanie/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Oświetlenie →](../37-oswietlenie/README.md)

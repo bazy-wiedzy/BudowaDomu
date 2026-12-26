@@ -1,0 +1,442 @@
+# Wszystkie wybory
+
+192 wyborów i 650 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+
+[← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
+
+
+## I. Obraz całości
+
+### Budowa domu od A do Z
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Budować, kupić gotowy dom czy kupić od dewelopera](modules/00-budowa-od-a-do-z/budowac-kupic-gotowy-dom-czy-kupic-od-dewelopera.md) | Budowa własna / Dom z rynku wtórnego / Dom od dewelopera | przed szukaniem działki |
+| [Dom całoroczny, etapowany czy mały na start](modules/00-budowa-od-a-do-z/dom-caloroczny-etapowany-czy-maly-na-start.md) | Całość od razu / Cała bryła, wykończenie etapami / Mały dom z możliwością rozbudowy | przed wyborem projektu |
+| [Kiedy zacząć budowę](modules/00-budowa-od-a-do-z/kiedy-zaczac-budowe.md) | Start wiosną / Start latem lub jesienią / Budowa przez zimę | przed umową z wykonawcą |
+
+### Budżet i finansowanie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Skąd wziąć pieniądze na budowę](modules/01-budzet-i-finansowanie/skad-wziac-pieniadze-na-budowe.md) | Kredyt w transzach / Oszczędności etapami / Gotówka do stanu surowego, potem kredyt / Sprzedaż mieszkania | przed zakupem działki |
+| [Jak oszacować koszt](modules/01-budzet-i-finansowanie/jak-oszacowac-koszt.md) | Wskaźnik za metr / Kosztorys inwestorski / Oferty wykonawców | przed zakupem projektu |
+| [Ile rezerwy odłożyć](modules/01-budzet-i-finansowanie/ile-rezerwy-odlozyc.md) | Rezerwa ok. 10% / Rezerwa 15–20% / Bez rezerwy | przed podpisaniem pierwszej umowy |
+| [Na czym ciąć koszty](modules/01-budzet-i-finansowanie/na-czym-ciac-koszty.md) | Mniejszy metraż / Prostsza bryła / Tańsze wykończenie na start / Praca własna | przed wyborem projektu |
+
+
+## II. Działka
+
+### Wybór działki
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Gdzie szukać działki](modules/03-wybor-dzialki/gdzie-szukac-dzialki.md) | Miasto / Przedmieścia / Wieś | przed zakupem działki |
+| [Wielkość działki](modules/03-wybor-dzialki/wielkosc-dzialki.md) | Do ok. 600 m² / Ok. 800–1200 m² / Ponad 1500 m² | przed zakupem działki |
+| [Wjazd od północy czy od południa](modules/03-wybor-dzialki/wjazd-od-polnocy-czy-od-poludnia.md) | Wjazd od północy / Wjazd od południa / Wjazd od wschodu lub zachodu | przed zakupem działki |
+| [Działka płaska czy ze spadkiem](modules/03-wybor-dzialki/dzialka-plaska-czy-ze-spadkiem.md) | Płaska / Lekki spadek / Duży spadek | przed zakupem działki |
+| [Działka z mediami czy tańsza bez mediów](modules/03-wybor-dzialki/dzialka-z-mediami-czy-tansza-bez-mediow.md) | Uzbrojona / Media w drodze / Bez mediów | przed zakupem działki |
+| [Droga dojazdowa](modules/03-wybor-dzialki/droga-dojazdowa.md) | Droga publiczna / Udział w drodze prywatnej / Służebność przejazdu | przed podpisaniem umowy |
+| [Szukać samodzielnie czy z pośrednikiem](modules/03-wybor-dzialki/szukac-samodzielnie-czy-z-posrednikiem.md) | Samodzielnie / Pośrednik / Przetarg gminny | na początku poszukiwań |
+
+### Co wolno tu zbudować: plan miejscowy, plan ogólny i WZ
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Działka z planem, z WZ czy bez niczego](modules/04-plan-miejscowy-i-wz/dzialka-z-planem-z-wz-czy-bez-niczego.md) | Z planem miejscowym / Z prawomocną WZ / Bez planu i WZ | przed zakupem działki |
+| [Gdy projekt nie pasuje do planu](modules/04-plan-miejscowy-i-wz/gdy-projekt-nie-pasuje-do-planu.md) | Inny projekt / Przeróbka projektu / Odstępstwo lub zmiana planu / Inna działka | przed zakupem projektu |
+| [Działka budowlana, rolna czy leśna](modules/04-plan-miejscowy-i-wz/dzialka-budowlana-rolna-czy-lesna.md) | Budowlana / Rolna / Leśna | przed zakupem działki |
+
+### Stan prawny i zakup działki
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Forma umowy przedwstępnej](modules/05-stan-prawny-i-zakup/forma-umowy-przedwstepnej.md) | Pisemna / Akt notarialny / Od razu umowa przyrzeczona | przed wpłatą pieniędzy |
+| [Zadatek czy zaliczka](modules/05-stan-prawny-i-zakup/zadatek-czy-zaliczka.md) | Zaliczka / Zadatek / Depozyt notarialny | przed podpisaniem umowy przedwstępnej |
+| [Kto sprawdza dokumenty](modules/05-stan-prawny-i-zakup/kto-sprawdza-dokumenty.md) | Samodzielnie / Notariusz / Prawnik od nieruchomości | przed podpisaniem umowy |
+
+### Grunt i woda: badania geotechniczne
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kiedy zrobić badania gruntu](modules/06-grunt-i-woda/kiedy-zrobic-badania-gruntu.md) | Przed zakupem / Warunek w umowie przedwstępnej / Po zakupie | przed zakupem działki |
+| [Zakres badań](modules/06-grunt-i-woda/zakres-badan.md) | 2–3 płytkie odwierty / 3–5 odwiertów pod domem / Sondowania i badania laboratoryjne | przed projektem |
+| [Co zrobić ze słabym gruntem](modules/06-grunt-i-woda/co-zrobic-ze-slabym-gruntem.md) | Przesunąć dom / Wymiana gruntu / Wzmocnienie podłoża / Pale lub mikropale | przed zakupem działki |
+
+### Media i przyłącza
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Woda: wodociąg czy studnia](modules/07-media-i-przylacza/woda-wodociag-czy-studnia.md) | Wodociąg / Studnia głębinowa / Wodociąg i studnia do ogrodu | przed projektem zagospodarowania działki |
+| [Ścieki: kanalizacja, szambo czy oczyszczalnia](modules/07-media-i-przylacza/scieki-kanalizacja-szambo-czy-oczyszczalnia.md) | Kanalizacja / Zbiornik bezodpływowy / Oczyszczalnia z drenażem / Oczyszczalnia biologiczna | przed projektem zagospodarowania działki |
+| [Gaz: przyłączać czy zrezygnować](modules/07-media-i-przylacza/gaz-przylaczac-czy-zrezygnowac.md) | Gaz z sieci / Gaz płynny ze zbiornika / Dom bez gazu | przed projektem instalacji |
+| [Moc przyłączeniowa](modules/07-media-i-przylacza/moc-przylaczeniowa.md) | Moc na styk / Moc z zapasem / Mniejsza moc i sterowanie obciążeniem | przy wniosku o przyłączenie |
+| [Prąd na czas budowy](modules/07-media-i-przylacza/prad-na-czas-budowy.md) | Przyłącze docelowe z rozdzielnicą budowlaną / Tymczasowe przyłącze / Od sąsiada / Agregat | kilka miesięcy przed startem |
+| [Internet](modules/07-media-i-przylacza/internet.md) | Światłowód / Internet komórkowy / Satelitarny | przed zasypaniem wykopów |
+
+
+## III. Projekt i formalności
+
+### Układ i bryła domu
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Parterowy, z poddaszem czy piętrowy](modules/08-uklad-i-bryla-domu/parterowy-z-poddaszem-czy-pietrowy.md) | Parterowy / Z poddaszem użytkowym / Piętrowy / Parterowy z poddaszem do adaptacji | przed wyborem projektu |
+| [Metraż](modules/08-uklad-i-bryla-domu/metraz.md) | Do 100 m² / 110–140 m² / Ponad 160 m² | przed wyborem projektu |
+| [Bryła domu](modules/08-uklad-i-bryla-domu/bryla-domu.md) | Prostokąt / Litera L / Bryła rozczłonkowana | przed wyborem projektu |
+| [Piwnica](modules/08-uklad-i-bryla-domu/piwnica.md) | Bez piwnicy / Częściowa / Pełna | przed wyborem projektu |
+| [Wysokość pomieszczeń](modules/08-uklad-i-bryla-domu/wysokosc-pomieszczen.md) | Ok. 2,5–2,6 m / Ok. 2,7–2,8 m / 3 m i więcej lub salon na dwie kondygnacje | przed projektem technicznym |
+| [Garaż](modules/08-uklad-i-bryla-domu/garaz.md) | W bryle domu / Dobudowany / Wolnostojący / Wiata | przed wyborem projektu |
+| [Ustawienie domu względem słońca](modules/08-uklad-i-bryla-domu/ustawienie-domu-wzgledem-slonca.md) | Salon na południe / Salon na zachód / Salon na wschód lub północ | przed wyborem projektu |
+
+### Pomieszczenia i codzienne życie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kuchnia otwarta czy zamknięta](modules/09-pomieszczenia/kuchnia-otwarta-czy-zamknieta.md) | Otwarta / Półotwarta / Zamknięta / Z przesuwną ścianą | przed wyborem projektu |
+| [Spiżarnia](modules/09-pomieszczenia/spizarnia.md) | Osobna spiżarnia / Szafa spiżarniana / Bez spiżarni | przed wyborem projektu |
+| [Pralnia](modules/09-pomieszczenia/pralnia.md) | Osobna pralnia / W pomieszczeniu technicznym / W łazience | przed wyborem projektu |
+| [Ile łazienek](modules/09-pomieszczenia/ile-lazienek.md) | Jedna / Pełna i mała z prysznicem / Dodatkowa przy sypialni | przed wyborem projektu |
+| [Garderoba czy szafy](modules/09-pomieszczenia/garderoba-czy-szafy.md) | Garderoba / Szafa na wymiar / Szafy wolnostojące | przed wyborem projektu |
+| [Pokój na parterze](modules/09-pomieszczenia/pokoj-na-parterze.md) | Gabinet i pokój gościnny / Sypialnia główna na parterze / Bez dodatkowego pokoju | przed wyborem projektu |
+| [Wiatrołap](modules/09-pomieszczenia/wiatrolap.md) | Zamknięty wiatrołap / Otwarty hol / Wejście przez pomieszczenie gospodarcze | przed wyborem projektu |
+
+### Projekt domu
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Projekt gotowy czy indywidualny](modules/10-projekt-domu/projekt-gotowy-czy-indywidualny.md) | Gotowy z adaptacją / Gotowy ze zmianami / Indywidualny / Darmowe projekty rządowe do 70 m² | po badaniach gruntu, przed wnioskiem |
+| [Jak szczegółowy projekt](modules/10-projekt-domu/jak-szczegolowy-projekt.md) | Minimum wymagane przepisami / Projekt z detalami / Pełny projekt z wnętrzami | przy umowie z projektantem |
+| [Kto prowadzi projekt](modules/10-projekt-domu/kto-prowadzi-projekt.md) | Lokalny architekt / Biuro z internetu / Projektant od wykonawcy | przed zakupem projektu |
+| [BIM i model 3D czy rysunki 2D](modules/10-projekt-domu/bim-i-model-3d-czy-rysunki-2d.md) | Tylko rysunki 2D / Wizualizacje / Model 3D z instalacjami | przy umowie z projektantem |
+
+### Koncepcja energetyczna
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Standard energetyczny](modules/11-koncepcja-energetyczna/standard-energetyczny.md) | Minimum z przepisów / Energooszczędny / Pasywny | przed projektem |
+| [Nowe czy dotychczasowe warunki techniczne](modules/11-koncepcja-energetyczna/nowe-czy-dotychczasowe-warunki-techniczne.md) | Nowe przepisy / Dotychczasowe przepisy | przed zleceniem projektu |
+| [Na co dopłacić najpierw](modules/11-koncepcja-energetyczna/na-co-doplacic-najpierw.md) | Ocieplenie i szczelność / Lepsze okna i osłony / Rekuperacja / Fotowoltaika | przed projektem |
+| [Skąd wziąć moc grzewczą](modules/11-koncepcja-energetyczna/skad-wziac-moc-grzewcza.md) | Przelicznik z metrażu / Projektowa charakterystyka energetyczna / Obliczenie obciążenia cieplnego | przed wyborem źródła ciepła |
+
+### Pozwolenie na budowę i zgłoszenie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Pozwolenie, zgłoszenie czy dom do 70 m²](modules/12-pozwolenie-i-zgloszenie/pozwolenie-zgloszenie-czy-dom-do-70-m2.md) | Pozwolenie na budowę / Zgłoszenie z projektem / Dom do 70 m² na własne potrzeby | przed zleceniem projektu |
+| [Kto załatwia formalności](modules/12-pozwolenie-i-zgloszenie/kto-zalatwia-formalnosci.md) | Samodzielnie / Architekt / Zewnętrzny pełnomocnik | przed złożeniem wniosku |
+| [Wniosek papierowy czy elektroniczny](modules/12-pozwolenie-i-zgloszenie/wniosek-papierowy-czy-elektroniczny.md) | Elektronicznie / Papierowo | przed złożeniem wniosku |
+
+
+## IV. Organizacja budowy
+
+### Jak zlecić budowę
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kto prowadzi budowę](modules/13-system-zlecenia/kto-prowadzi-budowe.md) | Generalny wykonawca / Osobne ekipy / System gospodarczy / Zastępstwo inwestycyjne | po uzyskaniu projektu |
+| [Do jakiego stanu zlecić](modules/13-system-zlecenia/do-jakiego-stanu-zlecic.md) | Stan surowy otwarty lub zamknięty / Stan deweloperski / Pod klucz | przed zapytaniem ofertowym |
+| [Kto kupuje materiały](modules/13-system-zlecenia/kto-kupuje-materialy.md) | Wykonawca / Inwestor / Podział | przed umową z wykonawcą |
+| [Skąd wziąć wykonawcę](modules/13-system-zlecenia/skad-wziac-wykonawce.md) | Polecenie / Portal z ofertami / Lokalna firma budowlana | co najmniej pół roku przed startem |
+
+### Umowy, płatności i odpowiedzialność
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Ryczałt czy kosztorys](modules/14-umowy-i-odpowiedzialnosc/ryczalt-czy-kosztorys.md) | Ryczałt / Kosztorys powykonawczy / Stawka godzinowa / Mieszana | przed podpisaniem umowy |
+| [Jak płacić wykonawcy](modules/14-umowy-i-odpowiedzialnosc/jak-placic-wykonawcy.md) | Duża zaliczka / Płatność za etapy / Etapy i kaucja gwarancyjna / Rachunek powierniczy | przed podpisaniem umowy |
+| [Ubezpieczenie budowy](modules/14-umowy-i-odpowiedzialnosc/ubezpieczenie-budowy.md) | Bez ubezpieczenia / Polisa na mury i żywioły / Rozszerzona z kradzieżą i OC | przed rozpoczęciem robót |
+
+### Plac budowy, nadzór i bezpieczeństwo
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kierownik budowy](modules/15-plac-budowy-i-nadzor/kierownik-budowy.md) | Własny, niezależny / Od wykonawcy / Znajomy „do papierów” | przed rozpoczęciem robót |
+| [Inspektor nadzoru](modules/15-plac-budowy-i-nadzor/inspektor-nadzoru.md) | Bez inspektora / Wizyty przy kluczowych etapach / Stały nadzór | przed rozpoczęciem robót |
+| [Ogrodzenie placu](modules/15-plac-budowy-i-nadzor/ogrodzenie-placu.md) | Siatka lub panele tymczasowe / Docelowe z boków i z tyłu / Panele z wynajmu | przed rozpoczęciem robót |
+| [Zaplecze i ochrona budowy](modules/15-plac-budowy-i-nadzor/zaplecze-i-ochrona-budowy.md) | Blaszak / Kontener / Kamera z kartą SIM | przed pierwszą dostawą |
+
+
+## V. Stan zero
+
+### Roboty ziemne
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Ziemia z wykopu](modules/16-roboty-ziemne/ziemia-z-wykopu.md) | Zostawić humus i część ziemi / Wywieźć nadmiar / Podnieść teren działki | przed rozpoczęciem wykopów |
+| [Materiał na podsypkę i zasypkę](modules/16-roboty-ziemne/material-na-podsypke-i-zasypke.md) | Piasek zasypowy / Pospółka / Kruszywo łamane / Ziemia z wykopu | przed robotami ziemnymi |
+| [Poziom podłogi parteru](modules/16-roboty-ziemne/poziom-podlogi-parteru.md) | Kilkadziesiąt cm nad terenem / Prawie równo z terenem / Wyniesienie z nasypem | w projekcie, ostatecznie przy tyczeniu |
+
+### Fundamenty
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Płyta fundamentowa czy ławy](modules/17-fundamenty/plyta-fundamentowa-czy-lawy.md) | Ławy i ściany fundamentowe / Płyta fundamentowa / Pale lub studnie | przed projektem konstrukcji |
+| [Ściany fundamentowe](modules/17-fundamenty/sciany-fundamentowe.md) | Bloczki betonowe / Pustaki szalunkowe / Ściana żelbetowa | przed budową ław |
+| [Beton z wytwórni czy z betoniarki](modules/17-fundamenty/beton-z-wytworni-czy-z-betoniarki.md) | Beton z wytwórni / Mieszany na budowie | przed betonowaniem |
+| [Beton zwykły czy wodoszczelny](modules/17-fundamenty/beton-zwykly-czy-wodoszczelny.md) | Zwykły z izolacją / Beton wodoszczelny | przed projektem konstrukcji |
+| [Płyta z ogrzewaniem czy bez](modules/17-fundamenty/plyta-z-ogrzewaniem-czy-bez.md) | Rury w płycie / Rury w wylewce na płycie | przed projektem płyty |
+
+### Hydroizolacja, ocieplenie fundamentów i drenaż
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Rodzaj hydroizolacji](modules/18-izolacje-przeciwwodne-i-drenaz/rodzaj-hydroizolacji.md) | Przeciwwilgociowa / Średnia / Przeciwwodna | w projekcie |
+| [Materiał hydroizolacji](modules/18-izolacje-przeciwwodne-i-drenaz/material-hydroizolacji.md) | Papa termozgrzewalna / Masa bitumiczna grubowarstwowa / Szlam mineralny / Folia kubełkowa | przed izolowaniem fundamentów |
+| [Ocieplenie fundamentu](modules/18-izolacje-przeciwwodne-i-drenaz/ocieplenie-fundamentu.md) | XPS / Styropian o obniżonej nasiąkliwości / Bez ocieplenia | w projekcie |
+| [Drenaż opaskowy](modules/18-izolacje-przeciwwodne-i-drenaz/drenaz-opaskowy.md) | Bez drenażu / Drenaż z odpływem / Drenaż z przepompownią | przed zasypaniem fundamentów |
+
+
+## VI. Stan surowy
+
+### Technologia ścian
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Technologia budowy domu](modules/19-technologia-scian/technologia-budowy-domu.md) | Murowany / Szkielet drewniany / Prefabrykat drewniany / Prefabrykat betonowy lub keramzytowy / Bale | przed wyborem projektu |
+| [Materiał na ściany nośne](modules/19-technologia-scian/material-na-sciany-nosne.md) | Ceramika poryzowana / Beton komórkowy / Silikat / Keramzytobeton | przed projektem technicznym |
+| [Ile warstw ma mieć ściana](modules/19-technologia-scian/ile-warstw-ma-miec-sciana.md) | Jednowarstwowa / Dwuwarstwowa / Trójwarstwowa | przed projektem technicznym |
+| [Grubość muru nośnego](modules/19-technologia-scian/grubosc-muru-nosnego.md) | Ok. 18 cm / 24–25 cm | przed projektem technicznym |
+| [Czym murować](modules/19-technologia-scian/czym-murowac.md) | Zaprawa zwykła / Zaprawa klejowa / Piana murarska | przed murowaniem |
+| [Nadproża](modules/19-technologia-scian/nadproza.md) | Belki prefabrykowane / Kształtki U zalane betonem / Żelbet lany / Belka stalowa | w projekcie konstrukcji |
+| [Ściany działowe](modules/19-technologia-scian/sciany-dzialowe.md) | Beton komórkowy / Silikat lub ceramika / Płyta g-k na profilach | przed stanem surowym zamkniętym |
+
+### Stropy i schody
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Rodzaj stropu](modules/20-stropy-i-schody/rodzaj-stropu.md) | Monolityczny żelbetowy / Gęstożebrowy / Płyty prefabrykowane / Płyty typu filigran / Drewniany | przed projektem konstrukcji |
+| [Rodzaj schodów](modules/20-stropy-i-schody/rodzaj-schodow.md) | Żelbetowe / Drewniane samonośne / Stalowe ze stopniami / Prefabrykowane betonowe | przed betonowaniem stropu |
+| [Układ schodów](modules/20-stropy-i-schody/uklad-schodow.md) | Jednobiegowe / Dwubiegowe ze spocznikiem / Zabiegowe / Kręcone | przed wyborem projektu |
+| [Balkon i taras na piętrze](modules/20-stropy-i-schody/balkon-i-taras-na-pietrze.md) | Bez balkonu / Płyta z łącznikiem termicznym / Balkon dostawiany / Taras nad pomieszczeniem | przed projektem konstrukcji |
+
+### Dach
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kształt dachu](modules/21-dach/ksztalt-dachu.md) | Dwuspadowy / Czterospadowy / Wielospadowy z koszami / Płaski / Jednospadowy | przed wyborem projektu |
+| [Konstrukcja dachu](modules/21-dach/konstrukcja-dachu.md) | Więźba tradycyjna / Wiązary prefabrykowane / Strop żelbetowy pod dachem płaskim | przed projektem konstrukcji |
+| [Pokrycie dachu](modules/21-dach/pokrycie-dachu.md) | Dachówka ceramiczna / Dachówka betonowa / Blachodachówka / Blacha na rąbek / Gont bitumiczny | przed projektem więźby |
+| [Warstwa pod pokryciem](modules/21-dach/warstwa-pod-pokryciem.md) | Membrana / Deskowanie z papą / Płyty z membraną | przed zamówieniem więźby |
+| [Hydroizolacja dachu płaskiego](modules/21-dach/hydroizolacja-dachu-plaskiego.md) | Papa modyfikowana dwuwarstwowa / Membrana PVC lub TPO / Membrana EPDM / Dach zielony | przed projektem |
+| [Ocieplenie dachu skośnego](modules/21-dach/ocieplenie-dachu-skosnego.md) | Tylko między krokwiami / Między i pod krokwiami / Nad krokwiami / Na stropie nad parterem | w projekcie |
+| [Rynny](modules/21-dach/rynny.md) | PVC / Stal powlekana / Tytan-cynk lub miedź / Rynny ukryte | przed pracami dekarskimi |
+| [Okap czy dach bez okapu](modules/21-dach/okap-czy-dach-bez-okapu.md) | Okap 60–90 cm / Bez okapu | przed wyborem projektu |
+| [Doświetlenie poddasza](modules/21-dach/doswietlenie-poddasza.md) | Okna dachowe / Lukarny / Okna w ścianach szczytowych | przed wyborem projektu |
+
+### Okna, drzwi i brama
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Materiał okien](modules/22-okna-drzwi-brama/material-okien.md) | PVC / Drewno / Drewno i aluminium / Aluminium | przed zamówieniem okien |
+| [Dwie czy trzy szyby](modules/22-okna-drzwi-brama/dwie-czy-trzy-szyby.md) | Dwie szyby / Trzy szyby / Trzy szyby z powłoką przeciwsłoneczną | przed zamówieniem okien |
+| [Sposób montażu okien](modules/22-okna-drzwi-brama/sposob-montazu-okien.md) | W murze na pianę / W murze z taśmami / W warstwie ocieplenia | przed zamówieniem okien |
+| [Osłony przeciwsłoneczne](modules/22-okna-drzwi-brama/oslony-przeciwsloneczne.md) | Żaluzje fasadowe / Rolety zewnętrzne / Screeny / Okap lub pergola / Rolety wewnętrzne | przed wykonaniem nadproży |
+| [Wyjście na taras](modules/22-okna-drzwi-brama/wyjscie-na-taras.md) | Drzwi balkonowe / Uchylno-przesuwne PSK / Podnoszono-przesuwne HS / Harmonijkowe | przed zamówieniem okien |
+| [Drzwi wejściowe](modules/22-okna-drzwi-brama/drzwi-wejsciowe.md) | Stalowe / Drewniane / Aluminiowe | przed zamówieniem stolarki |
+| [Brama garażowa](modules/22-okna-drzwi-brama/brama-garazowa.md) | Segmentowa / Uchylna / Rolowana / Rozwierna | przed wykonaniem nadproża garażu |
+
+### Kominy i kominek
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Czy budować komin](modules/23-kominy-i-kominek/czy-budowac-komin.md) | Bez komina / Jeden komin systemowy / Komin zewnętrzny stalowy | przed projektem |
+| [Kominek](modules/23-kominy-i-kominek/kominek.md) | Bez kominka / Wolnostojący piecyk / Kominek w zabudowie / Piec akumulacyjny / Biokominek | przed projektem |
+
+
+## VII. Instalacje
+
+### Woda i kanalizacja w domu
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Rury do wody](modules/24-woda-i-kanalizacja/rury-do-wody.md) | PEX wielowarstwowy / Polipropylen / Miedź | przed instalacją wodną |
+| [Układ instalacji wodnej](modules/24-woda-i-kanalizacja/uklad-instalacji-wodnej.md) | Trójnikowy / Rozdzielaczowy / Pętlowy | przed instalacją wodną |
+| [Ciepła woda](modules/24-woda-i-kanalizacja/ciepla-woda.md) | Zasobnik bez cyrkulacji / Zasobnik z cyrkulacją / Ogrzewacze przepływowe / Osobna pompa ciepła do wody | przed projektem instalacji |
+| [Uzdatnianie wody](modules/24-woda-i-kanalizacja/uzdatnianie-wody.md) | Filtr mechaniczny / Zmiękczacz / Stacja do studni / Odwrócona osmoza pod zlewem | przed tynkami |
+| [Kanalizacja niskoszumowa czy zwykła](modules/24-woda-i-kanalizacja/kanalizacja-niskoszumowa-czy-zwykla.md) | Zwykłe PVC / Rury niskoszumowe / Zwykłe rury w izolowanej zabudowie | przed instalacją kanalizacji |
+| [Szara woda i deszczówka w domu](modules/24-woda-i-kanalizacja/szara-woda-i-deszczowka-w-domu.md) | Bez odzysku / Deszczówka do ogrodu / Deszczówka do toalet i pralki | przed projektem instalacji |
+
+### Instalacja elektryczna
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Podejście do liczby gniazd](modules/25-instalacja-elektryczna/podejscie-do-liczby-gniazd.md) | Minimum / Plan pod meble i sprzęty / Plan i puste rury | przed układaniem przewodów |
+| [Gdzie rozdzielnica i jak duża](modules/25-instalacja-elektryczna/gdzie-rozdzielnica-i-jak-duza.md) | Jedna centralna / Główna i piętrowa / Duża z miejscem na automatykę | przed układaniem przewodów |
+| [Gdzie poprowadzić przewody](modules/25-instalacja-elektryczna/gdzie-poprowadzic-przewody.md) | W ścianach pod tynkiem / W podłodze w rurach / Nad sufitem podwieszanym | przed tynkami |
+| [Uziom](modules/25-instalacja-elektryczna/uziom.md) | Fundamentowy / Otokowy / Pionowy | przed betonowaniem fundamentów |
+| [Ochrona odgromowa](modules/25-instalacja-elektryczna/ochrona-odgromowa.md) | Same ograniczniki przepięć / Instalacja odgromowa i ograniczniki | przed ociepleniem elewacji |
+| [Zasilanie awaryjne](modules/25-instalacja-elektryczna/zasilanie-awaryjne.md) | Brak / Agregat z przełącznikiem / Magazyn energii z funkcją awaryjną / UPS dla wybranych urządzeń | przed montażem rozdzielnicy |
+
+### Inteligentny dom, sieć i bezpieczeństwo
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Dom tradycyjny czy inteligentny](modules/26-smart-i-bezpieczenstwo/dom-tradycyjny-czy-inteligentny.md) | Tradycyjna / Bezprzewodowa / Przewodowa magistrala | przed układaniem przewodów |
+| [Sieć domowa](modules/26-smart-i-bezpieczenstwo/siec-domowa.md) | Jeden router / System mesh / Skrętka i punkty dostępowe | przed tynkami |
+| [Alarm](modules/26-smart-i-bezpieczenstwo/alarm.md) | Przewodowy / Bezprzewodowy / Tylko kamery / Zabezpieczenia mechaniczne | przed tynkami |
+| [Wejście do domu](modules/26-smart-i-bezpieczenstwo/wejscie-do-domu.md) | Klucz / Klawiatura lub czytnik / Zamek sterowany telefonem | przed zamówieniem drzwi |
+| [Wykrywanie zagrożeń](modules/26-smart-i-bezpieczenstwo/wykrywanie-zagrozen.md) | Czujki bateryjne / Czujki połączone / System z odcięciem wody | przed tynkami |
+
+### Źródło ciepła
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Czym ogrzewać dom](modules/27-zrodlo-ciepla/czym-ogrzewac-dom.md) | Pompa ciepła / Kocioł gazowy kondensacyjny / Kocioł na pellet / Ogrzewanie elektryczne bezpośrednie | przed projektem instalacji |
+| [Rodzaj pompy ciepła](modules/27-zrodlo-ciepla/rodzaj-pompy-ciepla.md) | Powietrze–woda / Gruntowa z odwiertami / Gruntowa z kolektorem poziomym / Powietrze–powietrze | przed zagospodarowaniem działki |
+| [Pompa monoblok czy split](modules/27-zrodlo-ciepla/pompa-monoblok-czy-split.md) | Monoblok / Split | przed zamówieniem pompy |
+| [Gdzie postawić jednostkę zewnętrzną](modules/27-zrodlo-ciepla/gdzie-postawic-jednostke-zewnetrzna.md) | Przy ścianie technicznej / W ogrodzie / Na dachu płaskim | w projekcie zagospodarowania działki |
+| [Bufor ciepła](modules/27-zrodlo-ciepla/bufor-ciepla.md) | Bez bufora / Mały bufor szeregowy / Bufor równoległy | przed projektem instalacji |
+
+### Rozprowadzenie ciepła i chłodzenie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak rozprowadzić ciepło](modules/28-ogrzewanie-i-chlodzenie/jak-rozprowadzic-cieplo.md) | Ogrzewanie podłogowe / Grzejniki / Podłogówka na dole, grzejniki na górze / Ogrzewanie ścienne lub sufitowe | przed projektem instalacji |
+| [Sterowanie temperaturą](modules/28-ogrzewanie-i-chlodzenie/sterowanie-temperatura.md) | Krzywa grzewcza bez siłowników / Termostaty w wybranych pokojach / Pełne sterowanie pokojowe | przed układaniem przewodów |
+| [Chłodzenie domu](modules/28-ogrzewanie-i-chlodzenie/chlodzenie-domu.md) | Zacienienie i nocne wietrzenie / Klimatyzacja split / Klimatyzacja kanałowa / Chłodzenie podłogowe / Klimakonwektory | trasy przed tynkami |
+
+### Wentylacja
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Rodzaj wentylacji](modules/29-wentylacja/rodzaj-wentylacji.md) | Grawitacyjna / Mechaniczna wywiewna / Nawiewno-wywiewna z odzyskiem / Rekuperatory ścienne | przed projektem |
+| [Kanały wentylacyjne](modules/29-wentylacja/kanaly-wentylacyjne.md) | Rozdzielacz i rury tworzywowe / Stalowe kanały spiro / Kanały płaskie | przed projektem |
+| [Rodzaj wymiennika](modules/29-wentylacja/rodzaj-wymiennika.md) | Przeciwprądowy standardowy / Entalpiczny / Obrotowy | przed zakupem centrali |
+| [Gruntowy wymiennik ciepła](modules/29-wentylacja/gruntowy-wymiennik-ciepla.md) | Bez wymiennika / Glikolowy / Powietrzny rurowy | przed zagospodarowaniem działki |
+
+### Fotowoltaika, magazyn energii i ładowarka
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Fotowoltaika](modules/30-fotowoltaika-i-magazyn/fotowoltaika.md) | Od razu / Przygotowanie na przyszłość / Bez fotowoltaiki | trasy przed tynkami |
+| [Gdzie zamontować panele](modules/30-fotowoltaika-i-magazyn/gdzie-zamontowac-panele.md) | Dach skośny / Dach płaski / Grunt / Wiata lub pergola | przed projektem dachu |
+| [Magazyn energii](modules/30-fotowoltaika-i-magazyn/magazyn-energii.md) | Bez magazynu / Magazyn domowy / Magazynowanie w cieple | miejsce w projekcie |
+| [Ładowanie samochodu](modules/30-fotowoltaika-i-magazyn/ladowanie-samochodu.md) | Sam kabel na przyszłość / Gniazdo jednofazowe / Wallbox | przed tynkami i podjazdem |
+
+
+## VIII. Wykończenie
+
+### Ocieplenie i elewacja
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Materiał ocieplenia ścian](modules/31-elewacja-i-ocieplenie/material-ocieplenia-scian.md) | Styropian biały / Styropian grafitowy / Wełna mineralna / Płyty PIR | w projekcie, ostatecznie przed zakupem |
+| [Grubość ocieplenia](modules/31-elewacja-i-ocieplenie/grubosc-ocieplenia.md) | Ok. 15 cm / Ok. 20 cm / 25 cm i więcej | w projekcie |
+| [Wykończenie elewacji](modules/31-elewacja-i-ocieplenie/wykonczenie-elewacji.md) | Tynk cienkowarstwowy / Klinkier lub płytki / Drewno / Włóknocement lub blacha / Imitacje drewna | w projekcie |
+| [Rodzaj tynku elewacyjnego](modules/31-elewacja-i-ocieplenie/rodzaj-tynku-elewacyjnego.md) | Akrylowy / Silikonowy / Silikatowy / Mineralny | przed zakupem systemu |
+| [Cokół](modules/31-elewacja-i-ocieplenie/cokol.md) | Tynk mozaikowy / Płytki klinkierowe lub kamień / Cofnięty cokół z tynkiem | przed elewacją |
+
+### Poddasze i sufity
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Czym ocieplić poddasze](modules/32-poddasze-i-sufity/czym-ocieplic-poddasze.md) | Wełna mineralna / Piana otwartokomórkowa / Celuloza / Płyty drzewne | po ułożeniu pokrycia |
+| [Paroizolacja](modules/32-poddasze-i-sufity/paroizolacja.md) | Folia PE / Folia aktywna / Płyty OSB z klejonymi stykami | przed zabudową poddasza |
+| [Wykończenie sufitu](modules/32-poddasze-i-sufity/wykonczenie-sufitu.md) | Tynk na stropie / Sufit z płyt / Sufit napinany | przed instalacjami |
+
+### Tynki i wylewki
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Tynki wewnętrzne](modules/33-tynki-i-wylewki/tynki-wewnetrzne.md) | Gipsowy maszynowy / Cementowo-wapienny / Suchy tynk z płyt / Gliniany | po instalacjach w ścianach |
+| [Wylewka](modules/33-tynki-i-wylewki/wylewka.md) | Cementowa / Anhydrytowa / Suchy jastrych | przed zakryciem podłogówki |
+| [Izolacja podłogi i akustyka stropu](modules/33-tynki-i-wylewki/izolacja-podlogi-i-akustyka-stropu.md) | Twardy styropian podłogowy / Styropian akustyczny lub wełna podłogowa / Płyty PIR | przed wylewkami |
+| [Przyspieszanie schnięcia](modules/33-tynki-i-wylewki/przyspieszanie-schniecia.md) | Naturalne schnięcie / Osuszacze / Wygrzewanie podłogówką | po wylewkach |
+
+### Łazienki
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Prysznic](modules/34-lazienki/prysznic.md) | Brodzik / Odpływ liniowy / Odpływ punktowy / Płaski brodzik zlicowany | przed wylewkami |
+| [Wanna czy prysznic](modules/34-lazienki/wanna-czy-prysznic.md) | Tylko prysznic / Tylko wanna / Wanna i prysznic / Wanna wolnostojąca | przed instalacją wodną |
+| [Toaleta](modules/34-lazienki/toaleta.md) | Podwieszana / Stojąca kompaktowa / Myjąca | przed instalacją wodną |
+| [Czym wykończyć ściany łazienki](modules/34-lazienki/czym-wykonczyc-sciany-lazienki.md) | Płytki na wszystkich ścianach / Płytki w strefie mokrej i farba / Mikrocement lub żywica / Panele ścienne | przed projektem łazienki |
+| [Rozmiar i rodzaj płytek](modules/34-lazienki/rozmiar-i-rodzaj-plytek.md) | Glazura ścienna / Gres średniego formatu / Wielki format / Mozaika | przed zakupem płytek |
+| [Baterie](modules/34-lazienki/baterie.md) | Natynkowe / Podtynkowe / Termostatyczne | przed tynkami |
+
+### Podłogi, drzwi wewnętrzne i malowanie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Podłoga w pokojach](modules/35-podlogi-drzwi-malowanie/podloga-w-pokojach.md) | Deska lita / Deska warstwowa / Panele laminowane / Winyl / Gres | grubość znana przed wylewkami |
+| [Układ jednej podłogi czy podział](modules/35-podlogi-drzwi-malowanie/uklad-jednej-podlogi-czy-podzial.md) | Jeden materiał / Dwa materiały | przed wylewkami |
+| [Drzwi wewnętrzne](modules/35-podlogi-drzwi-malowanie/drzwi-wewnetrzne.md) | Przylgowe / Bezprzylgowe / Z ukrytą ościeżnicą / Przesuwne w ścianie | przed ścianami działowymi |
+| [Farba](modules/35-podlogi-drzwi-malowanie/farba.md) | Akrylowa podstawowa / Lateksowa zmywalna / Ceramiczna / Wapienna lub silikatowa | przed malowaniem |
+| [Gładź](modules/35-podlogi-drzwi-malowanie/gladz.md) | Bez gładzi / Gładź szlifowana / Tapeta lub flizelina | przed malowaniem |
+| [Listwy przypodłogowe](modules/35-podlogi-drzwi-malowanie/listwy-przypodlogowe.md) | Listwa MDF lub drewno / Listwa wodoodporna / Cokół zlicowany | przed tynkami lub montażem podłogi |
+
+### Kuchnia i zabudowa stała
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Układ kuchni](modules/36-kuchnia-i-zabudowa/uklad-kuchni.md) | Jednorzędowa / W kształcie L / W kształcie U / Z wyspą | przed instalacjami |
+| [Kto wykona kuchnię](modules/36-kuchnia-i-zabudowa/kto-wykona-kuchnie.md) | Stolarz / Studio kuchenne / Meble modułowe | kilka miesięcy przed przeprowadzką |
+| [Blat](modules/36-kuchnia-i-zabudowa/blat.md) | Laminat / Drewno / Konglomerat kwarcowy / Granit / Spiek | przed pomiarem kuchni |
+| [Fronty](modules/36-kuchnia-i-zabudowa/fronty.md) | Płyta laminowana / MDF foliowany / MDF lakierowany / Fornir | przed zamówieniem kuchni |
+| [Okap](modules/36-kuchnia-i-zabudowa/okap.md) | Pochłaniacz / Wyciąg na zewnątrz / Okap w płycie | przed projektem wentylacji |
+| [Płyta grzewcza](modules/36-kuchnia-i-zabudowa/plyta-grzewcza.md) | Indukcja / Gazowa / Ceramiczna | przed instalacją elektryczną |
+
+### Oświetlenie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Plan oświetlenia](modules/37-oswietlenie/plan-oswietlenia.md) | Jeden punkt na środku / Kilka warstw / Projekt oświetlenia | przed układaniem przewodów |
+| [Rodzaj opraw](modules/37-oswietlenie/rodzaj-opraw.md) | Oprawy wpuszczane / Szynoprzewody / Natynkowe i wiszące / Taśmy LED w profilach | przed sufitami |
+| [Barwa światła](modules/37-oswietlenie/barwa-swiatla.md) | Ciepła / Neutralna / Zmienna | przed zakupem opraw |
+| [Oświetlenie zewnętrzne](modules/37-oswietlenie/oswietlenie-zewnetrzne.md) | Czujnik ruchu / Wyłącznik zmierzchowy / Lampy solarne / Oprawy ogrodowe na kablu | przed zasypaniem kabli w ogrodzie |
+
+
+## IX. Otoczenie domu
+
+### Podjazd, taras i ogrodzenie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Nawierzchnia podjazdu](modules/38-podjazd-taras-ogrodzenie/nawierzchnia-podjazdu.md) | Kostka betonowa / Płyty wielkoformatowe / Żwir w kratce / Płyty ażurowe z trawą / Beton lany | po budowie, warstwy w projekcie działki |
+| [Taras](modules/38-podjazd-taras-ogrodzenie/taras.md) | Płytki klejone na betonie / Gres 2 cm na podsypce lub wspornikach / Deska drewniana / Deska kompozytowa / Kostka lub płyty betonowe | próg i warstwy przed fundamentami |
+| [Zadaszenie tarasu](modules/38-podjazd-taras-ogrodzenie/zadaszenie-tarasu.md) | Markiza / Pergola bioklimatyczna / Stały dach / Żagiel lub parasol | przed projektem tarasu |
+| [Ogrodzenie](modules/38-podjazd-taras-ogrodzenie/ogrodzenie.md) | Siatka / Panele / Przęsła metalowe lub aluminiowe / Murowane lub gabiony / Drewno | po ciężkim sprzęcie |
+| [Brama wjazdowa](modules/38-podjazd-taras-ogrodzenie/brama-wjazdowa.md) | Przesuwna / Dwuskrzydłowa / Bez bramy | przed fundamentem ogrodzenia |
+
+### Garaż, budynki gospodarcze i basen
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Budynek gospodarczy](modules/39-garaz-i-budynki/budynek-gospodarczy.md) | Schowek przy garażu / Drewniany domek / Blaszak / Murowany | w projekcie zagospodarowania działki |
+| [Posadzka garażu](modules/39-garaz-i-budynki/posadzka-garazu.md) | Beton zacierany / Farba lub żywica epoksydowa / Gres techniczny / Płytki PVC na zatrzask | przed wylewką w garażu |
+| [Ogrzewać garaż](modules/39-garaz-i-budynki/ogrzewac-garaz.md) | Nieogrzewany / Temperowany / W pełni ogrzewany | przed ociepleniem i instalacjami |
+| [Basen](modules/39-garaz-i-budynki/basen.md) | Rozporowy lub stelażowy / Wkopany z tworzywa lub kompozytu / Betonowy / Staw kąpielowy | w projekcie zagospodarowania działki |
+
+### Deszczówka i ogród
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Woda z dachu](modules/40-woda-opadowa-i-ogrod/woda-z-dachu.md) | Zbiornik naziemny / Zbiornik podziemny / Skrzynki lub studnia chłonna / Ogród deszczowy / Kanalizacja deszczowa | w projekcie zagospodarowania |
+| [Trawnik](modules/40-woda-opadowa-i-ogrod/trawnik.md) | Z siewu / Z rolki / Łąka kwietna / Rośliny okrywowe | po robotach ziemnych |
+| [Podlewanie ogrodu](modules/40-woda-opadowa-i-ogrod/podlewanie-ogrodu.md) | Wąż / Automatyczne zraszacze / Linia kroplująca | przed trawnikiem |
+| [Osłona od sąsiadów](modules/40-woda-opadowa-i-ogrod/oslona-od-sasiadow.md) | Żywopłot zimozielony / Pnącza na siatce / Panele osłonowe / Drzewa | po ogrodzeniu |
+
+
+## X. Odbiory i mieszkanie
+
+### Zakończenie budowy
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kiedy się wprowadzić](modules/41-zakonczenie-budowy/kiedy-sie-wprowadzic.md) | Po odbiorze całości / Po odbiorze częściowym / Przed formalnościami | przed przeprowadzką |
+| [Kto odbiera prace](modules/41-zakonczenie-budowy/kto-odbiera-prace.md) | Samodzielnie / Kierownik budowy / Niezależny inspektor | przed końcową zapłatą |
+
+### Przeprowadzka i pierwszy rok
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kiedy wykańczać poddasze i zabudowy](modules/42-pierwszy-rok/kiedy-wykanczac-poddasze-i-zabudowy.md) | Wszystko od razu / Malowanie docelowe po roku / Część pokoi później | przed przeprowadzką |
+| [Ustawienia ogrzewania w pierwszej zimie](modules/42-pierwszy-rok/ustawienia-ogrzewania-w-pierwszej-zimie.md) | Ustawienia fabryczne / Regulacja z instalatorem / Samodzielne strojenie | przed pierwszym sezonem |
+
+### Utrzymanie domu
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kto dba o przeglądy](modules/43-utrzymanie-domu/kto-dba-o-przeglady.md) | Własny kalendarz / Umowy serwisowe / Firma opiekująca się domem | po przeprowadzce |
+| [Ubezpieczenie domu](modules/43-utrzymanie-domu/ubezpieczenie-domu.md) | Tylko mury / Mury, stałe elementy i wyposażenie / Pełne z OC i assistance | w dniu przejęcia lub odbioru |

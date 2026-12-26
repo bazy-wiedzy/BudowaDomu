@@ -1,0 +1,44 @@
+# 10. Ściany parteru
+
+> **Czas:** 2–4 tygodnie · **Kto:** murarze, kierownik
+
+Dom zaczyna być widoczny. Najważniejsza jest pierwsza warstwa.
+
+## Co się dzieje po kolei
+
+1. Ułóż izolację pod ścianą
+2. Wymuruj pierwszą warstwę idealnie w poziomie
+3. Muruj z przewiązaniem spoin, łącz ściany w narożach
+4. Zbrój strefy pod oknami, jeśli przewiduje to projekt
+5. Zostaw otwory o wymiarach pod wybrane okna
+6. Osadź nadproża
+7. Zabezpieczaj wierzch muru przed deszczem
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Pierwsza warstwa trzyma poziom | długa poziomica lub laser | różnice wyrównano zaprawą, nie dalszymi warstwami |
+| Spoiny się mijają | patrz na mur z boku | przesunięcie widoczne w każdej warstwie |
+| Ściany są w pionie | poziomica 2 m lub pion | brak widocznego wychylenia, a wątpliwości ocenia kierownik |
+| Otwory mają właściwy wymiar | zmierz szerokość, wysokość i przekątne | zgodne z zamówieniem okien |
+| Nadproża mają dość podparcia | sprawdź oparcie z obu stron | zgodne z projektem lub instrukcją systemu |
+
+## Typowe błędy
+
+- ⚠️ Spoiny jedna nad drugą
+- ⚠️ Dziury wypełniane pianą lub gruzem
+- ⚠️ Mur moknący tygodniami
+- ⚠️ Pionowe spoiny puste tam, gdzie system wymaga wypełnienia
+
+## Sfotografuj, zanim zniknie
+
+Pierwsza warstwa, zbrojenie, oparcia nadproży.
+
+## Wybory związane z tym etapem
+
+- **[Technologia ścian](../modules/19-technologia-scian/README.md):** [technologia budowy domu](../modules/19-technologia-scian/technologia-budowy-domu.md), [materiał na ściany nośne](../modules/19-technologia-scian/material-na-sciany-nosne.md), [ile warstw ma mieć ściana](../modules/19-technologia-scian/ile-warstw-ma-miec-sciana.md), [grubość muru nośnego](../modules/19-technologia-scian/grubosc-muru-nosnego.md), [czym murować](../modules/19-technologia-scian/czym-murowac.md), [nadproża](../modules/19-technologia-scian/nadproza.md)
+
+---
+
+[← Izolacje i zakończenie stanu zero](09-izolacje-i-zakonczenie-stanu-zero.md) · [cały proces](README.md) · [Strop, wieńce i schody →](11-strop-wience-i-schody.md)

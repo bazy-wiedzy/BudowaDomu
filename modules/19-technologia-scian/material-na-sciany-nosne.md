@@ -1,0 +1,54 @@
+# Materiał na ściany nośne
+
+**Ceramika, beton komórkowy, silikat czy keramzyt?**
+
+> **Dział:** [Technologia ścian](README.md) · **Zdecyduj najpóźniej:** przed projektem technicznym
+
+## Co zwykle warto
+
+Pod ocieplenie każdy z nich będzie dobry. Wybierz według akustyki, wprawy ekipy i ceny całej ściany.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Ceramika poryzowana** | średni | ekipa zna ten system |
+| **B. Beton komórkowy** | niski | chcesz prostego i szybkiego muru |
+| **C. Silikat** | średni | przy domu jest hałas |
+| **D. Keramzytobeton** | średni | zależy Ci na równowadze cech |
+
+## A. Ceramika poryzowana
+
+Pustaki z otworami.
+
+- **Plusy:** lekka, szybka w murowaniu
+- **Minusy:** krucha przy wierceniu, wymaga dobrych kołków
+- **Wybierz, gdy:** ekipa zna ten system
+
+## B. Beton komórkowy
+
+Lekkie, gładkie bloczki.
+
+- **Plusy:** łatwy w obróbce, ciepły, równy
+- **Minusy:** słabsza akustyka i mocowanie ciężkich rzeczy
+- **Wybierz, gdy:** chcesz prostego i szybkiego muru
+
+## C. Silikat
+
+Ciężkie bloczki z piasku i wapna.
+
+- **Plusy:** świetna akustyka i nośność, magazynuje ciepło
+- **Minusy:** ciężki, zimny bez ocieplenia
+- **Wybierz, gdy:** przy domu jest hałas
+
+## D. Keramzytobeton
+
+Pustaki z lekkim kruszywem.
+
+- **Plusy:** dobra akustyka, odporny na wilgoć
+- **Minusy:** mniejsza dostępność
+- **Wybierz, gdy:** zależy Ci na równowadze cech
+
+---
+
+[← Technologia budowy domu](technologia-budowy-domu.md) · [wszystkie wybory w dziale](README.md) · [Ile warstw ma mieć ściana →](ile-warstw-ma-miec-sciana.md)

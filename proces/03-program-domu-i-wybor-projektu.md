@@ -1,0 +1,41 @@
+# 03. Program domu i wybór projektu
+
+> **Czas:** 1–6 miesięcy · **Kto:** architekt
+
+Tutaj zapada większość decyzji, które później kosztują najwięcej: bryła, technologia, instalacje.
+
+## Co się dzieje po kolei
+
+1. Przygotuj brief dla architekta
+2. Wybierz projekt gotowy albo zacznij indywidualny
+3. Sprawdź zgodność z planem i ustawienie na działce
+4. Ustal technologię ścian, stropu i dachu
+5. Ustal ogrzewanie, wentylację i standard ocieplenia
+6. Rozrysuj meble na rzucie, żeby sprawdzić układ
+7. Zamknij listę zmian przed projektem technicznym
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Układ działa z meblami | narysuj meble w skali | przejścia mają co najmniej ok. 90 cm |
+| Okna pasują do stron świata | nałóż rzut na mapę działki | salon ma słońce, a od zachodu jest osłona |
+| Kanały i rury mają swoje miejsce | poproś o wskazanie pionów i tras | są narysowane, a nie „jakoś się zmieści” |
+| Projekt mieści się w budżecie | wstępny kosztorys | zostaje rezerwa |
+
+## Typowe błędy
+
+- ⚠️ Zmiany po złożeniu wniosku
+- ⚠️ Wybór wentylacji i ogrzewania „w trakcie budowy”
+- ⚠️ Pokój techniczny za mały na urządzenia
+
+## Wybory związane z tym etapem
+
+- **[Projekt domu](../modules/10-projekt-domu/README.md):** [projekt gotowy czy indywidualny](../modules/10-projekt-domu/projekt-gotowy-czy-indywidualny.md), [jak szczegółowy projekt](../modules/10-projekt-domu/jak-szczegolowy-projekt.md), [kto prowadzi projekt](../modules/10-projekt-domu/kto-prowadzi-projekt.md), [bIM i model 3D czy rysunki 2D](../modules/10-projekt-domu/bim-i-model-3d-czy-rysunki-2d.md)
+- **[Pomieszczenia i codzienne życie](../modules/09-pomieszczenia/README.md):** [kuchnia otwarta czy zamknięta](../modules/09-pomieszczenia/kuchnia-otwarta-czy-zamknieta.md), [spiżarnia](../modules/09-pomieszczenia/spizarnia.md), [pralnia](../modules/09-pomieszczenia/pralnia.md), [ile łazienek](../modules/09-pomieszczenia/ile-lazienek.md), [garderoba czy szafy](../modules/09-pomieszczenia/garderoba-czy-szafy.md), [pokój na parterze](../modules/09-pomieszczenia/pokoj-na-parterze.md)
+- **[Koncepcja energetyczna](../modules/11-koncepcja-energetyczna/README.md):** [standard energetyczny](../modules/11-koncepcja-energetyczna/standard-energetyczny.md), [nowe czy dotychczasowe warunki techniczne](../modules/11-koncepcja-energetyczna/nowe-czy-dotychczasowe-warunki-techniczne.md), [na co dopłacić najpierw](../modules/11-koncepcja-energetyczna/na-co-doplacic-najpierw.md), [skąd wziąć moc grzewczą](../modules/11-koncepcja-energetyczna/skad-wziac-moc-grzewcza.md)
+- **[Technologia ścian](../modules/19-technologia-scian/README.md):** [technologia budowy domu](../modules/19-technologia-scian/technologia-budowy-domu.md), [materiał na ściany nośne](../modules/19-technologia-scian/material-na-sciany-nosne.md), [ile warstw ma mieć ściana](../modules/19-technologia-scian/ile-warstw-ma-miec-sciana.md), [grubość muru nośnego](../modules/19-technologia-scian/grubosc-muru-nosnego.md), [czym murować](../modules/19-technologia-scian/czym-murowac.md), [nadproża](../modules/19-technologia-scian/nadproza.md)
+
+---
+
+[← Szukanie i sprawdzenie działki](02-szukanie-i-sprawdzenie-dzialki.md) · [cały proces](README.md) · [Projekt budowlany i formalności →](04-projekt-budowlany-i-formalnosci.md)

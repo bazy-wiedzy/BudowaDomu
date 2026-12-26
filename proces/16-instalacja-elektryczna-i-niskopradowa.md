@@ -1,0 +1,44 @@
+# 16. Instalacja elektryczna i niskoprądowa
+
+> **Czas:** 2–4 tygodnie · **Kto:** elektryk
+
+Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
+
+## Co się dzieje po kolei
+
+1. Oznacz sprayem każde gniazdo, łącznik i lampę
+2. Przejdź dom z elektrykiem
+3. Ułóż przewody w pionie i poziomie
+4. Zostaw rezerwowe rury
+5. Osadź puszki i skrzynkę rozdzielnicy
+6. Ułóż sieć, alarm, rolety i kable na zewnątrz
+7. Opisz końce przewodów
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Każdy punkt z planu istnieje | odhacz na rzucie | brak „dorobimy później” |
+| Trasy są proste | patrz na ściany z daleka | brak skosów |
+| Duże urządzenia mają osobne obwody | poproś o listę obwodów | płyta, piekarnik, pralka, zmywarka i pompa osobno |
+| Puszki są głębokie i równe | sprawdź przy drzwiach i blatach | właściwa wysokość od gotowej podłogi |
+
+## Typowe błędy
+
+- ⚠️ Łączenia przewodów poza puszkami
+- ⚠️ Kable na skos
+- ⚠️ Brak przewodów do rolet i bramy
+
+## Sfotografuj, zanim zniknie
+
+Każda ściana z miarką, sufit i podłoga.
+
+## Wybory związane z tym etapem
+
+- **[Instalacja elektryczna](../modules/25-instalacja-elektryczna/README.md):** [podejście do liczby gniazd](../modules/25-instalacja-elektryczna/podejscie-do-liczby-gniazd.md), [gdzie rozdzielnica i jak duża](../modules/25-instalacja-elektryczna/gdzie-rozdzielnica-i-jak-duza.md), [gdzie poprowadzić przewody](../modules/25-instalacja-elektryczna/gdzie-poprowadzic-przewody.md), [uziom](../modules/25-instalacja-elektryczna/uziom.md), [ochrona odgromowa](../modules/25-instalacja-elektryczna/ochrona-odgromowa.md), [zasilanie awaryjne](../modules/25-instalacja-elektryczna/zasilanie-awaryjne.md)
+- **[Inteligentny dom, sieć i bezpieczeństwo](../modules/26-smart-i-bezpieczenstwo/README.md):** [dom tradycyjny czy inteligentny](../modules/26-smart-i-bezpieczenstwo/dom-tradycyjny-czy-inteligentny.md), [sieć domowa](../modules/26-smart-i-bezpieczenstwo/siec-domowa.md), [alarm](../modules/26-smart-i-bezpieczenstwo/alarm.md), [wejście do domu](../modules/26-smart-i-bezpieczenstwo/wejscie-do-domu.md), [wykrywanie zagrożeń](../modules/26-smart-i-bezpieczenstwo/wykrywanie-zagrozen.md)
+- **[Oświetlenie](../modules/37-oswietlenie/README.md):** [plan oświetlenia](../modules/37-oswietlenie/plan-oswietlenia.md), [rodzaj opraw](../modules/37-oswietlenie/rodzaj-opraw.md), [barwa światła](../modules/37-oswietlenie/barwa-swiatla.md), [oświetlenie zewnętrzne](../modules/37-oswietlenie/oswietlenie-zewnetrzne.md)
+
+---
+
+[← Okna, drzwi i brama](15-okna-drzwi-i-brama.md) · [cały proces](README.md) · [Instalacja wodna i kanalizacyjna →](17-instalacja-wodna-i-kanalizacyjna.md)

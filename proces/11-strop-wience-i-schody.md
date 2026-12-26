@@ -1,0 +1,43 @@
+# 11. Strop, wieńce i schody
+
+> **Czas:** 2–5 tygodni z przerwą na beton · **Kto:** cieśle szalunkowi, zbrojarze, kierownik
+
+Strop spina ściany i na wiele lat ustala, którędy biegną kominy, schody i kanały.
+
+## Co się dzieje po kolei
+
+1. Ustaw podpory na stabilnym podłożu
+2. Wykonaj deskowanie albo ułóż belki i pustaki lub płyty
+3. Ułóż zbrojenie stropu, wieńców i schodów
+4. Zostaw otwory na schody, kominy i kanały
+5. Ułóż rury instalacyjne, jeśli są w stropie
+6. Kierownik odbiera zbrojenie
+7. Betonuj bez przerw i pielęgnuj
+8. Usuwaj podpory dopiero po zgodzie kierownika
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Podpory stoją pewnie | obejrzyj ich stopy | nie na luźnych cegłach ani błocie |
+| Górne zbrojenie nie jest zdeptane | spójrz na wysokość prętów nad ścianami | leżą na podpórkach |
+| Otwory są zgodne z projektem | porównaj wymiary i położenie | kanały i schody się mieszczą |
+| Beton ma właściwą pogodę | sprawdź prognozę | co najmniej ok. 5°C, bez ulewy |
+
+## Typowe błędy
+
+- ⚠️ Zdjęcie stempli po kilku dniach
+- ⚠️ Brak pielęgnacji w upał
+- ⚠️ Wycinanie prętów, żeby zmieścić rurę
+
+## Sfotografuj, zanim zniknie
+
+Całe zbrojenie z góry, wieńce, rury i przepusty w stropie.
+
+## Wybory związane z tym etapem
+
+- **[Stropy i schody](../modules/20-stropy-i-schody/README.md):** [rodzaj stropu](../modules/20-stropy-i-schody/rodzaj-stropu.md), [rodzaj schodów](../modules/20-stropy-i-schody/rodzaj-schodow.md), [układ schodów](../modules/20-stropy-i-schody/uklad-schodow.md), [balkon i taras na piętrze](../modules/20-stropy-i-schody/balkon-i-taras-na-pietrze.md)
+
+---
+
+[← Ściany parteru](10-sciany-parteru.md) · [cały proces](README.md) · [Dach: konstrukcja →](12-dach-konstrukcja.md)

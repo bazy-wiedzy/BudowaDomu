@@ -1,0 +1,58 @@
+# Czym ocieplić poddasze
+
+**Wełna, piana czy celuloza?**
+
+> **Dział:** [Poddasze i sufity](README.md) · **Zdecyduj najpóźniej:** po ułożeniu pokrycia
+
+## Co zwykle warto
+
+Wełna w dwóch warstwach jest sprawdzona i naprawialna. Piana przyspiesza pracę, ale wymaga rzetelnej firmy.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Wełna mineralna** | niski | robi to staranna ekipa |
+| **B. Piana otwartokomórkowa** | średni | kształt dachu jest skomplikowany |
+| **C. Celuloza** | średni | strop lub ściana są szkieletowe |
+| **D. Płyty drzewne** | wysoki | zależy Ci na naturalnych materiałach |
+
+## A. Wełna mineralna
+
+Maty między i pod krokwiami.
+
+- **Plusy:** niepalna, tania, możliwa kontrola
+- **Minusy:** dokładne docinanie, pylenie
+- **Wybierz, gdy:** robi to staranna ekipa
+
+## B. Piana otwartokomórkowa
+
+Natrysk wypełniający szczeliny.
+
+- **Plusy:** szybko, szczelnie dla wiatru
+- **Minusy:** palna, trudna do usunięcia, zależna od wykonawcy
+- **Wybierz, gdy:** kształt dachu jest skomplikowany
+
+## C. Celuloza
+
+Włókna wdmuchiwane.
+
+- **Plusy:** bez szczelin, dobra w upał
+- **Minusy:** wymaga komory i firmy
+- **Wybierz, gdy:** strop lub ściana są szkieletowe
+
+## D. Płyty drzewne
+
+Twarde lub elastyczne włókno drzewne.
+
+- **Plusy:** ochrona przed upałem i hałasem
+- **Minusy:** cena, grubość
+- **Wybierz, gdy:** zależy Ci na naturalnych materiałach
+
+## Uwaga
+
+⚠️ Przed pianą sprawdź, czy producent membrany i systemu dopuszcza takie połączenie.
+
+---
+
+[wszystkie wybory w dziale](README.md) · [Paroizolacja →](paroizolacja.md)

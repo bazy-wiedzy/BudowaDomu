@@ -1,0 +1,37 @@
+# 24. Źródło ciepła i uruchomienie
+
+> **Czas:** 2–5 dni · **Kto:** instalator, elektryk, serwis
+
+Dom zaczyna mieć własne ciepło, potrzebne także do suszenia.
+
+## Co się dzieje po kolei
+
+1. Zamontuj źródło ciepła i zasobnik
+2. Przepłucz i napełnij instalację
+3. Podłącz zasilanie i automatykę
+4. Ustaw przepływy w pętlach
+5. Uruchom z serwisem
+6. Przeszkol domowników i odbierz dokumenty
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Moc odpowiada obliczeniom | porównaj z projektem | brak „większej na wszelki wypadek” |
+| Instalacja ma filtr i odpowietrzenie | poproś o pokazanie | dostępne do czyszczenia |
+| Skropliny mają odpływ | wlej wodę | odpływają i nie zamarzną |
+| Masz kartę gwarancyjną i protokół | przeczytaj warunki | znasz terminy przeglądów |
+
+## Typowe błędy
+
+- ⚠️ Uruchomienie z domyślnymi ustawieniami i brak drugiej wizyty
+- ⚠️ Brak filtra
+- ⚠️ Jednostka pod oknem sypialni
+
+## Wybory związane z tym etapem
+
+- **[Źródło ciepła](../modules/27-zrodlo-ciepla/README.md):** [czym ogrzewać dom](../modules/27-zrodlo-ciepla/czym-ogrzewac-dom.md), [rodzaj pompy ciepła](../modules/27-zrodlo-ciepla/rodzaj-pompy-ciepla.md), [pompa monoblok czy split](../modules/27-zrodlo-ciepla/pompa-monoblok-czy-split.md), [gdzie postawić jednostkę zewnętrzną](../modules/27-zrodlo-ciepla/gdzie-postawic-jednostke-zewnetrzna.md), [bufor ciepła](../modules/27-zrodlo-ciepla/bufor-ciepla.md)
+
+---
+
+[← Poddasze i sufity](23-poddasze-i-sufity.md) · [cały proces](README.md) · [Łazienki →](25-lazienki.md)

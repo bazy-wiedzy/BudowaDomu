@@ -1,0 +1,42 @@
+# 09. Izolacje i zakończenie stanu zero
+
+> **Czas:** 1–3 tygodnie · **Kto:** ekipa, hydraulik
+
+Fundament dostaje ochronę przed wodą i chłodem, a podłoga parteru swoje podłoże.
+
+## Co się dzieje po kolei
+
+1. Wyrównaj i zagruntuj ściany fundamentowe
+2. Połóż izolację poziomą i pionową
+3. Przyklej ocieplenie i osłoń je
+4. Zasyp wnętrze warstwami i zagęść
+5. Ułóż kanalizację podposadzkową i sprawdź szczelność
+6. Wykonaj podkład betonowy
+7. Połącz izolację podłogi z izolacją ścian
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Izolacja jest ciągła | obejdź dom, szukaj dziur i pęcherzy | pozioma i pionowa się łączą |
+| Zasypka jest zagęszczana warstwami | przyjedź w trakcie, a nie po | warstwy ok. 20–30 cm lub według projektu |
+| Kanalizacja ma spadek | przyłóż poziomicę do rur przed zasypaniem | spadek stały w stronę wyjścia |
+| Powierzchnia jest równa | łata lub niwelator | murarz może zacząć bez grubego wyrównywania |
+
+## Typowe błędy
+
+- ⚠️ Zasypanie wszystkiego na raz
+- ⚠️ Podarta izolacja po zasypaniu gruzem
+- ⚠️ Folia kubełkowa zamiast hydroizolacji
+
+## Sfotografuj, zanim zniknie
+
+Ściany z izolacją, narożniki, trasy kanalizacji.
+
+## Wybory związane z tym etapem
+
+- **[Hydroizolacja, ocieplenie fundamentów i drenaż](../modules/18-izolacje-przeciwwodne-i-drenaz/README.md):** [rodzaj hydroizolacji](../modules/18-izolacje-przeciwwodne-i-drenaz/rodzaj-hydroizolacji.md), [materiał hydroizolacji](../modules/18-izolacje-przeciwwodne-i-drenaz/material-hydroizolacji.md), [ocieplenie fundamentu](../modules/18-izolacje-przeciwwodne-i-drenaz/ocieplenie-fundamentu.md), [drenaż opaskowy](../modules/18-izolacje-przeciwwodne-i-drenaz/drenaz-opaskowy.md)
+
+---
+
+[← Fundamenty](08-fundamenty.md) · [cały proces](README.md) · [Ściany parteru →](10-sciany-parteru.md)

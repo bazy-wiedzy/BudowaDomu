@@ -1,0 +1,54 @@
+# Rodzaj pompy ciepła
+
+**Powietrzna czy gruntowa?**
+
+> **Dział:** [Źródło ciepła](README.md) · **Zdecyduj najpóźniej:** przed zagospodarowaniem działki
+
+## Co zwykle warto
+
+Powietrzna wystarcza w większości nowych domów. Gruntowa kosztuje więcej, ale pracuje ciszej i równiej.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Powietrze–woda** | średni | budujesz typowy dom |
+| **B. Gruntowa z odwiertami** | wysoki | dom jest duży, a działka mała |
+| **C. Gruntowa z kolektorem poziomym** | wysoki | działka jest duża |
+| **D. Powietrze–powietrze** | niski | dom jest mały lub to źródło pomocnicze |
+
+## A. Powietrze–woda
+
+Jednostka zewnętrzna i instalacja wodna.
+
+- **Plusy:** rozsądna cena, prosty montaż
+- **Minusy:** hałas, spadek wydajności w mróz
+- **Wybierz, gdy:** budujesz typowy dom
+
+## B. Gruntowa z odwiertami
+
+Ciepło z głębokich sond.
+
+- **Plusy:** stabilna, cicha, pasywne chłodzenie
+- **Minusy:** koszt i formalności odwiertów
+- **Wybierz, gdy:** dom jest duży, a działka mała
+
+## C. Gruntowa z kolektorem poziomym
+
+Rury na dużej powierzchni ogrodu.
+
+- **Plusy:** tańsza od odwiertów
+- **Minusy:** ogranicza sadzenie i zabudowę
+- **Wybierz, gdy:** działka jest duża
+
+## D. Powietrze–powietrze
+
+Klimatyzator z grzaniem.
+
+- **Plusy:** tanio grzeje i chłodzi
+- **Minusy:** nie grzeje wody, nawiew, głównie pokoje otwarte
+- **Wybierz, gdy:** dom jest mały lub to źródło pomocnicze
+
+---
+
+[← Czym ogrzewać dom](czym-ogrzewac-dom.md) · [wszystkie wybory w dziale](README.md) · [Pompa monoblok czy split →](pompa-monoblok-czy-split.md)

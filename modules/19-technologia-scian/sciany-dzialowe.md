@@ -1,0 +1,45 @@
+# Ściany działowe
+
+**Murowane czy z płyt?**
+
+> **Dział:** [Technologia ścian](README.md) · **Zdecyduj najpóźniej:** przed stanem surowym zamkniętym
+
+## Co zwykle warto
+
+Między sypialniami i przy łazience wybierz ścianę ciężką albo porządną zabudowę z podwójnym poszyciem. Najtańsze cienkie ściany słychać codziennie.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Beton komórkowy** | niski | dzielisz garderobę lub spiżarnię |
+| **B. Silikat lub ceramika** | średni | oddzielasz sypialnie i łazienkę |
+| **C. Płyta g-k na profilach** | średni | ściana stoi na poddaszu |
+
+## A. Beton komórkowy
+
+Lekkie bloczki 8–12 cm.
+
+- **Plusy:** tanio i szybko
+- **Minusy:** słaba akustyka
+- **Wybierz, gdy:** dzielisz garderobę lub spiżarnię
+
+## B. Silikat lub ceramika
+
+Cięższy mur.
+
+- **Plusy:** cisza, mocne wieszanie szafek
+- **Minusy:** ciężar na stropie
+- **Wybierz, gdy:** oddzielasz sypialnie i łazienkę
+
+## C. Płyta g-k na profilach
+
+Lekka ściana z wełną.
+
+- **Plusy:** sucha, łatwe instalacje, dobra akustyka przy podwójnym poszyciu
+- **Minusy:** wzmocnienia pod szafki trzeba zaplanować
+- **Wybierz, gdy:** ściana stoi na poddaszu
+
+---
+
+[← Nadproża](nadproza.md) · [wszystkie wybory w dziale](README.md)

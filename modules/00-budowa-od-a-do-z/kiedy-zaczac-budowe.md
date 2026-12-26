@@ -1,0 +1,49 @@
+# Kiedy zacząć budowę
+
+**Wiosna, lato czy jesień?**
+
+> **Dział:** [Budowa domu od A do Z](README.md) · **Zdecyduj najpóźniej:** przed umową z wykonawcą
+
+## Co zwykle warto
+
+Najbezpieczniej ruszyć wczesną wiosną i zamknąć dach przed zimą. Ważniejsza od miesiąca jest jednak dostępność dobrej ekipy.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Start wiosną** | średni | formalności skończysz zimą |
+| **B. Start latem lub jesienią** | średni | masz dobrą ekipę wolną właśnie wtedy |
+| **C. Budowa przez zimę** | średni | technologia jest sucha, np. szkielet lub prefabrykat |
+
+## A. Start wiosną
+
+Fundamenty po przymrozkach, dach jesienią.
+
+- **Plusy:** długi sezon, zapas na opóźnienia
+- **Minusy:** największy popyt na ekipy
+- **Wybierz, gdy:** formalności skończysz zimą
+
+## B. Start latem lub jesienią
+
+Stan zero przed zimą, mury wiosną.
+
+- **Plusy:** łatwiej o termin
+- **Minusy:** fundament trzeba zabezpieczyć na zimę, mało zapasu
+- **Wybierz, gdy:** masz dobrą ekipę wolną właśnie wtedy
+
+## C. Budowa przez zimę
+
+Prace przy niskich temperaturach z dodatkami i osłonami.
+
+- **Plusy:** krótszy czas całości
+- **Minusy:** ryzyko błędów w betonie i murowaniu
+- **Wybierz, gdy:** technologia jest sucha, np. szkielet lub prefabrykat
+
+## Uwaga
+
+⚠️ Niezasypany lub nieocieplony fundament na gruncie wysadzinowym może ucierpieć przez zimę.
+
+---
+
+[← Dom całoroczny, etapowany czy mały na start](dom-caloroczny-etapowany-czy-maly-na-start.md) · [wszystkie wybory w dziale](README.md)

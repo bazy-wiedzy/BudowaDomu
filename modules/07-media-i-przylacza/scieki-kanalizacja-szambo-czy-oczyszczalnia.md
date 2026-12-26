@@ -1,0 +1,58 @@
+# Ścieki: kanalizacja, szambo czy oczyszczalnia
+
+**Gdzie trafią ścieki?**
+
+> **Dział:** [Media i przyłącza](README.md) · **Zdecyduj najpóźniej:** przed projektem zagospodarowania działki
+
+## Co zwykle warto
+
+Kanalizacja, gdy jest dostępna. W przeciwnym razie oczyszczalnia na dobrym gruncie, a szambo na małej działce lub przy krótkim czekaniu na sieć.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Kanalizacja** | średni | sieć jest dostępna, wtedy podłączenie bywa obowiązkowe |
+| **B. Zbiornik bezodpływowy** | niski | mieszkają 1–2 osoby albo sieć powstanie wkrótce |
+| **C. Oczyszczalnia z drenażem** | średni | działka jest duża, a woda gruntowa głęboko |
+| **D. Oczyszczalnia biologiczna** | wysoki | grunt lub miejsce nie pozwala na drenaż |
+
+## A. Kanalizacja
+
+Przyłącze do sieci gminnej.
+
+- **Plusy:** brak obsługi
+- **Minusy:** opłaty, czasem potrzebna przepompownia
+- **Wybierz, gdy:** sieć jest dostępna, wtedy podłączenie bywa obowiązkowe
+
+## B. Zbiornik bezodpływowy
+
+Szczelne szambo opróżniane wozem.
+
+- **Plusy:** tanie na start, mało miejsca
+- **Minusy:** wysoki koszt wywozu przez lata
+- **Wybierz, gdy:** mieszkają 1–2 osoby albo sieć powstanie wkrótce
+
+## C. Oczyszczalnia z drenażem
+
+Osadnik i rozsączanie w gruncie.
+
+- **Plusy:** niskie koszty, prosta
+- **Minusy:** potrzebuje miejsca i przepuszczalnego gruntu
+- **Wybierz, gdy:** działka jest duża, a woda gruntowa głęboko
+
+## D. Oczyszczalnia biologiczna
+
+Bakterie i napowietrzanie w zbiorniku.
+
+- **Plusy:** mała, wyższy stopień oczyszczenia
+- **Minusy:** prąd, serwis, wrażliwa na chemię
+- **Wybierz, gdy:** grunt lub miejsce nie pozwala na drenaż
+
+## Uwaga
+
+⚠️ Sprawdź plan miejscowy, bo część gmin ogranicza oczyszczalnie. Uwzględnij odległości od studni, także sąsiada.
+
+---
+
+[← Woda: wodociąg czy studnia](woda-wodociag-czy-studnia.md) · [wszystkie wybory w dziale](README.md) · [Gaz: przyłączać czy zrezygnować →](gaz-przylaczac-czy-zrezygnowac.md)

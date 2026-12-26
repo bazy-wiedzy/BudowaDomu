@@ -1,0 +1,39 @@
+# 27. Drzwi, kuchnia i zabudowa
+
+> **Czas:** 1–2 tygodnie montażu, zamówienie 2–4 miesiące wcześniej · **Kto:** stolarze, monterzy
+
+Pomiar robi się na gotowych ścianach, a projekt powstaje dużo wcześniej.
+
+## Co się dzieje po kolei
+
+1. Zamów pomiar po tynkach i ustaleniu podłóg
+2. Zatwierdź rysunki z wymiarami
+3. Przygotuj zasilanie, wodę i odpływ
+4. Zamontuj szafki i blaty
+5. Podłącz sprzęty
+6. Wyreguluj fronty
+7. Zamontuj drzwi i okucia
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Fronty są równe | spójrz wzdłuż szczelin | jednakowe odstępy |
+| Blat jest podparty i uszczelniony | obejrzyj wycięcia i ścianę | brak surowej płyty |
+| Szuflady domykają się lekko | wysuń wszystkie do końca | nic nie zahacza |
+| Drzwi trzymają pozycję | otwórz do połowy | nie ruszają się same |
+
+## Typowe błędy
+
+- ⚠️ Zamówienie z wymiarów projektu bez pomiaru
+- ⚠️ Gniazdo za szufladą
+- ⚠️ Brak dostępu do zaworów
+
+## Wybory związane z tym etapem
+
+- **[Kuchnia i zabudowa stała](../modules/36-kuchnia-i-zabudowa/README.md):** [układ kuchni](../modules/36-kuchnia-i-zabudowa/uklad-kuchni.md), [kto wykona kuchnię](../modules/36-kuchnia-i-zabudowa/kto-wykona-kuchnie.md), [blat](../modules/36-kuchnia-i-zabudowa/blat.md), [fronty](../modules/36-kuchnia-i-zabudowa/fronty.md), [okap](../modules/36-kuchnia-i-zabudowa/okap.md), [płyta grzewcza](../modules/36-kuchnia-i-zabudowa/plyta-grzewcza.md)
+- **[Podłogi, drzwi wewnętrzne i malowanie](../modules/35-podlogi-drzwi-malowanie/README.md):** [podłoga w pokojach](../modules/35-podlogi-drzwi-malowanie/podloga-w-pokojach.md), [układ jednej podłogi czy podział](../modules/35-podlogi-drzwi-malowanie/uklad-jednej-podlogi-czy-podzial.md), [drzwi wewnętrzne](../modules/35-podlogi-drzwi-malowanie/drzwi-wewnetrzne.md), [farba](../modules/35-podlogi-drzwi-malowanie/farba.md), [gładź](../modules/35-podlogi-drzwi-malowanie/gladz.md), [listwy przypodłogowe](../modules/35-podlogi-drzwi-malowanie/listwy-przypodlogowe.md)
+
+---
+
+[← Gładzie, malowanie i podłogi](26-gladzie-malowanie-i-podlogi.md) · [cały proces](README.md) · [Teren wokół domu →](28-teren-wokol-domu.md)

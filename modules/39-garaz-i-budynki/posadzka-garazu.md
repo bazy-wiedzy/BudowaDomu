@@ -1,0 +1,54 @@
+# Posadzka garażu
+
+**Beton, żywica czy płytki?**
+
+> **Dział:** [Garaż, budynki gospodarcze i basen](README.md) · **Zdecyduj najpóźniej:** przed wylewką w garażu
+
+## Co zwykle warto
+
+Beton zacierany z impregnatem jest tani i trwały. Zadbaj o spadek i odpływ wody z topniejącego śniegu.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Beton zacierany** | niski | liczy się prostota |
+| **B. Farba lub żywica epoksydowa** | średni | podłoże jest suche i przygotowane |
+| **C. Gres techniczny** | średni | klejenie jest bez pustek |
+| **D. Płytki PVC na zatrzask** | średni | posadzka już jest zniszczona |
+
+## A. Beton zacierany
+
+Utwardzona powierzchnia.
+
+- **Plusy:** mocny
+- **Minusy:** plamy z oleju bez impregnatu
+- **Wybierz, gdy:** liczy się prostota
+
+## B. Farba lub żywica epoksydowa
+
+Powłoka na betonie.
+
+- **Plusy:** łatwe mycie
+- **Minusy:** odspajanie na wilgotnym betonie
+- **Wybierz, gdy:** podłoże jest suche i przygotowane
+
+## C. Gres techniczny
+
+Twarde płytki.
+
+- **Plusy:** trwały, zmywalny
+- **Minusy:** śliski mokry, pękanie na pustkach
+- **Wybierz, gdy:** klejenie jest bez pustek
+
+## D. Płytki PVC na zatrzask
+
+Luźna podłoga.
+
+- **Plusy:** wymiana sztuki, izolacja
+- **Minusy:** woda pod spodem
+- **Wybierz, gdy:** posadzka już jest zniszczona
+
+---
+
+[← Budynek gospodarczy](budynek-gospodarczy.md) · [wszystkie wybory w dziale](README.md) · [Ogrzewać garaż →](ogrzewac-garaz.md)

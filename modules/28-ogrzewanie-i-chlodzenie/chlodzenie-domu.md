@@ -1,0 +1,63 @@
+# Chłodzenie domu
+
+**Klimatyzacja, podłoga czy tylko cień?**
+
+> **Dział:** [Rozprowadzenie ciepła i chłodzenie](README.md) · **Zdecyduj najpóźniej:** trasy przed tynkami
+
+## Co zwykle warto
+
+Najpierw zatrzymaj słońce na zewnątrz. Do sypialni przygotuj trasy pod klimatyzację, nawet jeśli dziś jej nie chcesz.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Zacienienie i nocne wietrzenie** | niski | dom jest masywny i osłonięty |
+| **B. Klimatyzacja split** | średni | w sypialniach jest gorąco |
+| **C. Klimatyzacja kanałowa** | wysoki | masz sufit podwieszany |
+| **D. Chłodzenie podłogowe** | niski | masz pompę ciepła z tą funkcją |
+| **E. Klimakonwektory** | wysoki | planujesz wszystko od początku |
+
+## A. Zacienienie i nocne wietrzenie
+
+Osłony i chłodne powietrze.
+
+- **Plusy:** brak kosztów pracy
+- **Minusy:** może nie wystarczyć w fali upałów
+- **Wybierz, gdy:** dom jest masywny i osłonięty
+
+## B. Klimatyzacja split
+
+Jednostki w pokojach.
+
+- **Plusy:** skuteczna, osusza powietrze
+- **Minusy:** nawiew, jednostka zewnętrzna
+- **Wybierz, gdy:** w sypialniach jest gorąco
+
+## C. Klimatyzacja kanałowa
+
+Ukryta w suficie.
+
+- **Plusy:** dyskretna
+- **Minusy:** miejsce, koszt, projekt
+- **Wybierz, gdy:** masz sufit podwieszany
+
+## D. Chłodzenie podłogowe
+
+Chłodna woda w podłogówce.
+
+- **Plusy:** bez nawiewu, tanio
+- **Minusy:** mała moc, ryzyko skroplenia, nie osusza
+- **Wybierz, gdy:** masz pompę ciepła z tą funkcją
+
+## E. Klimakonwektory
+
+Jednostki na wodę z pompy.
+
+- **Plusy:** grzeją i chłodzą
+- **Minusy:** odpływ skroplin, wentylator
+- **Wybierz, gdy:** planujesz wszystko od początku
+
+---
+
+[← Sterowanie temperaturą](sterowanie-temperatura.md) · [wszystkie wybory w dziale](README.md)

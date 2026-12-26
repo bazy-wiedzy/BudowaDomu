@@ -1,0 +1,41 @@
+# 13 — Jak zlecić budowę
+
+> **Część IV** — Organizacja budowy · **Kiedy to potrzebne:** przed szukaniem wykonawcy
+
+Jedna firma, kilka ekip czy własne ręce. Od tego zależy cena, ilość nerwów i to, kto odpowiada za błędy.
+
+**Warto przeczytać wcześniej:** [Budżet i finansowanie](../01-budzet-i-finansowanie/README.md), [Projekt domu](../10-projekt-domu/README.md)
+
+## Wybory
+
+| Wybór | Opcje | Co zwykle warto | Najpóźniej |
+|-------|-------|-----------------|------------|
+| [Kto prowadzi budowę](kto-prowadzi-budowe.md) | Generalny wykonawca / Osobne ekipy / System gospodarczy / Zastępstwo inwestycyjne | Im mniej masz czasu i wiedzy, tym bardziej opłaca się jedna firma. Osobne ekipy są tańsze tylko wtedy, gdy ktoś je dobrze koordynuje. | po uzyskaniu projektu |
+| [Do jakiego stanu zlecić](do-jakiego-stanu-zlecic.md) | Stan surowy otwarty lub zamknięty / Stan deweloperski / Pod klucz | Stan deweloperski u jednego wykonawcy to dobry punkt podziału. Zakres opisz listą, bo nazwy nie mają jednej definicji. | przed zapytaniem ofertowym |
+| [Kto kupuje materiały](kto-kupuje-materialy.md) | Wykonawca / Inwestor / Podział | Konstrukcję i chemię najczęściej lepiej zostawić wykonawcy, a wybierać samodzielnie okna, płytki i wyposażenie. | przed umową z wykonawcą |
+| [Skąd wziąć wykonawcę](skad-wziac-wykonawce.md) | Polecenie / Portal z ofertami / Lokalna firma budowlana | Najwięcej mówi obejrzana budowa i rozmowa z inwestorem sprzed dwóch lat. | co najmniej pół roku przed startem |
+
+## Co jeszcze warto wiedzieć
+
+### Zapytanie ofertowe i porównanie ofert
+
+*Jak sprawić, by oferty dało się porównać?*
+
+Wyślij wszystkim ten sam projekt i tę samą listę robót. Poproś o cenę każdej pozycji, materiały z nazwy, czas i warunki płatności. W tabeli zaznacz braki i dolicz je do niższych ofert. Oferta wyraźnie tańsza od reszty wymaga wyjaśnienia, a nie radości.
+
+### Weryfikacja wykonawcy
+
+*Jak odróżnić dobrą ekipę od tej, która zniknie z zaliczką?*
+
+Sprawdź firmę w CEIDG lub KRS, na białej liście VAT, w rejestrach dłużników i w opiniach. Poproś o polisę OC. Obejrzyj budowę w toku i zadzwoń do inwestorów sprzed roku lub dwóch. Szczegóły dla każdego fachu są w dziale [Wybór ekip](../../ekipy/README.md).
+
+### Harmonogram i sezonowość
+
+*Kiedy zacząć, żeby zdążyć z dachem przed zimą?*
+
+Zacznij od ekip z najdłuższą kolejką: stan surowy, dach, okna. Między etapami zostaw 2–3 tygodnie zapasu. Uwzględnij dojrzewanie betonu i schnięcie wylewek. Nie umawiaj dwóch mokrych i suchych prac w tym samym pomieszczeniu.
+
+
+---
+
+[← Pozwolenie na budowę i zgłoszenie](../12-pozwolenie-i-zgloszenie/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Umowy, płatności i odpowiedzialność →](../14-umowy-i-odpowiedzialnosc/README.md)

@@ -1,0 +1,40 @@
+# 07. Roboty ziemne
+
+> **Czas:** kilka dni · **Kto:** operator koparki, ekipa, geotechnik
+
+Znika humus, powstaje wykop, a grunt po raz pierwszy naprawdę widać.
+
+## Co się dzieje po kolei
+
+1. Zdejmij humus i odłóż go osobno
+2. Wykonaj wykop do głębokości z projektu
+3. Zostaw ostatnie centymetry do wybrania tuż przed betonem
+4. Porównaj grunt z opinią geotechniczną
+5. Chroń dno przed wodą, mrozem i rozjeżdżeniem
+6. Ułóż podsypkę i zagęść ją warstwami, jeśli przewiduje ją projekt
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Grunt jest taki jak w opinii | poproś geotechnika lub kierownika o odbiór wykopu | wpis lub notatka z odbioru |
+| Dno jest suche i nienaruszone | obejrzyj po deszczu | brak błota i kałuż |
+| Podsypka jest zagęszczona | poproś o wynik pomiaru płytą lub sondą | wynik zgodny z projektem |
+
+## Typowe błędy
+
+- ⚠️ Zasypanie zbyt głębokiego wykopu luźną ziemią
+- ⚠️ Betonowanie na rozmoczonej glinie
+- ⚠️ Humus pod podłogą
+
+## Sfotografuj, zanim zniknie
+
+Dno wykopu, warstwy gruntu na skarpie, każda warstwa podsypki z miarką.
+
+## Wybory związane z tym etapem
+
+- **[Roboty ziemne](../modules/16-roboty-ziemne/README.md):** [ziemia z wykopu](../modules/16-roboty-ziemne/ziemia-z-wykopu.md), [materiał na podsypkę i zasypkę](../modules/16-roboty-ziemne/material-na-podsypke-i-zasypke.md), [poziom podłogi parteru](../modules/16-roboty-ziemne/poziom-podlogi-parteru.md)
+
+---
+
+[← Przygotowanie placu i tyczenie](06-przygotowanie-placu-i-tyczenie.md) · [cały proces](README.md) · [Fundamenty →](08-fundamenty.md)

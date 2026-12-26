@@ -1,0 +1,50 @@
+# 22 — Okna, drzwi i brama
+
+> **Część VI** — Stan surowy · **Kiedy to potrzebne:** zamówienie zaraz po wymurowaniu otworów
+
+Okno to nie tylko szyba, ale też montaż. Źle osadzone traci to, za co się dopłaciło.
+
+**Warto przeczytać wcześniej:** [Fizyka domu po ludzku](../02-fizyka-domu/README.md), [Technologia ścian](../19-technologia-scian/README.md)
+
+## Wybory
+
+| Wybór | Opcje | Co zwykle warto | Najpóźniej |
+|-------|-------|-----------------|------------|
+| [Materiał okien](material-okien.md) | PVC / Drewno / Drewno i aluminium / Aluminium | PVC daje najlepszy stosunek ceny do parametrów. Aluminium wybierz do dużych przesuwnych przeszkleń. | przed zamówieniem okien |
+| [Dwie czy trzy szyby](dwie-czy-trzy-szyby.md) | Dwie szyby / Trzy szyby / Trzy szyby z powłoką przeciwsłoneczną | W nowym domu standardem są trzy szyby. Od południa sprawdź też, ile słońca wpuszczają. | przed zamówieniem okien |
+| [Sposób montażu okien](sposob-montazu-okien.md) | W murze na pianę / W murze z taśmami / W warstwie ocieplenia | Montaż z taśmami to dobry standard. Wysunięcie w warstwę ocieplenia wybierz w domu energooszczędnym. | przed zamówieniem okien |
+| [Osłony przeciwsłoneczne](oslony-przeciwsloneczne.md) | Żaluzje fasadowe / Rolety zewnętrzne / Screeny / Okap lub pergola / Rolety wewnętrzne | Osłona musi być na zewnątrz szyby. Żaluzje fasadowe najlepiej łączą cień ze światłem. | przed wykonaniem nadproży |
+| [Wyjście na taras](wyjscie-na-taras.md) | Drzwi balkonowe / Uchylno-przesuwne PSK / Podnoszono-przesuwne HS / Harmonijkowe | Do szerokiego wyjścia używanego codziennie najlepszy jest system podnoszono-przesuwny. | przed zamówieniem okien |
+| [Drzwi wejściowe](drzwi-wejsciowe.md) | Stalowe / Drewniane / Aluminiowe | Sprawdź współczynnik U całych drzwi i próg. Od strony deszczu dodaj zadaszenie. | przed zamówieniem stolarki |
+| [Brama garażowa](brama-garazowa.md) | Segmentowa / Uchylna / Rolowana / Rozwierna | Segmentowa z napędem to najczęściej najlepszy wybór. Zostaw odpowiednie nadproże. | przed wykonaniem nadproża garażu |
+
+## Co jeszcze warto wiedzieć
+
+### Parametry okna
+
+*Co znaczą Uw, Ug, g i ciepła ramka?*
+
+Uw opisuje całe okno, a Ug samą szybę, więc porównuj Uw dla swoich wymiarów. g mówi, ile energii słońca wpada do środka, Rw o tłumieniu hałasu, a klasa RC o odporności na włamanie. Ciepła ramka ogranicza skraplanie przy krawędzi szyby.
+
+### Duże przeszklenia i przegrzewanie
+
+*Ile okna to za dużo okna?*
+
+Od południa wystarczy często okap lub żaluzja, bo słońce latem stoi wysoko. Od zachodu świeci nisko i wchodzi pod okap, dlatego potrzebna jest pionowa osłona. Zaplanuj też mycie, możliwość otwarcia i prywatność po zmroku.
+
+### Drzwi wejściowe i brama garażowa
+
+*Na co patrzeć poza wyglądem?*
+
+Sprawdź Ud całych drzwi, próg, uszczelnienie i zamki. Przy bramie zapytaj o U dla Twojego wymiaru, wysokość nadproża i miejsce na prowadnice. Próg bramy powinien zatrzymać wodę z podjazdu, a podłoga garażu mieć spadek.
+
+### Odbiór stolarki
+
+*Jak sprawdzić okna w dniu montażu?*
+
+Porównaj kierunki, kolory, szyby i liczbę okuć z zamówieniem. Sprawdź pion, poziom, płynność, uszczelki i rysy. Obejrzyj podpory oraz taśmy przed zakryciem. Zapisz termin regulacji po pierwszym sezonie grzewczym.
+
+
+---
+
+[← Dach](../21-dach/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Kominy i kominek →](../23-kominy-i-kominek/README.md)

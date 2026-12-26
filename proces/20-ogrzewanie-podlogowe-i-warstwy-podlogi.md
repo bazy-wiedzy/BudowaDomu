@@ -1,0 +1,42 @@
+# 20. Ogrzewanie podłogowe i warstwy podłogi
+
+> **Czas:** 1–2 tygodnie · **Kto:** hydraulik, posadzkarz
+
+Pod wylewką znika system, którego naprawa oznacza kucie.
+
+## Co się dzieje po kolei
+
+1. Oczyść podłoże i ułóż izolację przeciwwilgociową na gruncie
+2. Ułóż ocieplenie bez szczelin, z przykryciem rur
+3. Zamontuj taśmę brzegową
+4. Rozłóż rury według projektu pętli
+5. Podłącz rozdzielacze i oznacz pętle
+6. Napełnij i wykonaj próbę
+7. Utrzymuj ciśnienie podczas wylewania
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Rozstaw rur zgadza się z projektem | zmierz w kilku pokojach | gęściej przy oknach i w łazience, jeśli tak zaprojektowano |
+| Taśma brzegowa jest wszędzie | obejrzyj ściany, słupy i drzwi | brak przerw |
+| Pętle są szczelne | manometr i protokół | ciśnienie utrzymane według instrukcji systemu |
+| Poziomy pasują do podłóg | sprawdź grubości z listą posadzek | gotowa podłoga wyjdzie równo |
+
+## Typowe błędy
+
+- ⚠️ Wylewanie bez ciśnienia w rurach
+- ⚠️ Rury pod stałą zabudową bez decyzji projektanta
+- ⚠️ Styropian ułożony na gruzie
+
+## Sfotografuj, zanim zniknie
+
+Każde pomieszczenie z góry i z miarką.
+
+## Wybory związane z tym etapem
+
+- **[Rozprowadzenie ciepła i chłodzenie](../modules/28-ogrzewanie-i-chlodzenie/README.md):** [jak rozprowadzić ciepło](../modules/28-ogrzewanie-i-chlodzenie/jak-rozprowadzic-cieplo.md), [sterowanie temperaturą](../modules/28-ogrzewanie-i-chlodzenie/sterowanie-temperatura.md), [chłodzenie domu](../modules/28-ogrzewanie-i-chlodzenie/chlodzenie-domu.md)
+
+---
+
+[← Tynki wewnętrzne](19-tynki-wewnetrzne.md) · [cały proces](README.md) · [Wylewki i schnięcie →](21-wylewki-i-schniecie.md)

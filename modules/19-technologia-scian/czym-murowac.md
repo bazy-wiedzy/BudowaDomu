@@ -1,0 +1,45 @@
+# Czym murować
+
+**Zaprawa, klej czy piana?**
+
+> **Dział:** [Technologia ścian](README.md) · **Zdecyduj najpóźniej:** przed murowaniem
+
+## Co zwykle warto
+
+Rób to, co przewiduje producent bloczka. Pierwsza warstwa zawsze na zaprawie i idealnie w poziomie.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Zaprawa zwykła** | niski | materiał ma większe odchyłki |
+| **B. Zaprawa klejowa** | średni | używasz betonu komórkowego lub silikatu |
+| **C. Piana murarska** | średni | producent i projekt to dopuszczają |
+
+## A. Zaprawa zwykła
+
+Spoina ok. 1 cm.
+
+- **Plusy:** wyrównuje niedokładności
+- **Minusy:** mostki w spoinach, więcej wilgoci
+- **Wybierz, gdy:** materiał ma większe odchyłki
+
+## B. Zaprawa klejowa
+
+Cienka spoina.
+
+- **Plusy:** równo, ciepło, szybko
+- **Minusy:** wymaga dokładnych bloczków
+- **Wybierz, gdy:** używasz betonu komórkowego lub silikatu
+
+## C. Piana murarska
+
+Klej poliuretanowy z pistoletu.
+
+- **Plusy:** sucho i szybko, także w chłodzie
+- **Minusy:** tylko w dopuszczonych systemach, zero tolerancji
+- **Wybierz, gdy:** producent i projekt to dopuszczają
+
+---
+
+[← Grubość muru nośnego](grubosc-muru-nosnego.md) · [wszystkie wybory w dziale](README.md) · [Nadproża →](nadproza.md)

@@ -1,0 +1,42 @@
+# 15. Okna, drzwi i brama
+
+> **Czas:** montaż 2–5 dni, zamówienie kilka–kilkanaście tygodni wcześniej · **Kto:** monterzy
+
+Dom zostaje zamknięty i można zacząć prace w środku.
+
+## Co się dzieje po kolei
+
+1. Dostawca mierzy gotowe otwory
+2. Potwierdzasz kierunki otwierania, szyby i kolory
+3. Monterzy przygotowują równe ościeża
+4. Ustawiają okna na podporach, mocują i uszczelniają warstwowo
+5. Regulują okucia
+6. Zabezpieczają ramy na czas tynków
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Okno stoi w pionie i poziomie | poziomica na ramie z dwóch stron | odchyłka do ok. 1,5 mm na metr przy elementach do 3 m |
+| Mocowania są gęsto rozstawione | policz kotwy lub dyble przed zakryciem | zwykle co ok. 70 cm i blisko naroży |
+| Piana jest osłonięta | obejrzyj styk od środka i zewnątrz | taśmy lub masy, bez dziur |
+| Skrzydło działa | otwórz do połowy i puść | nie zamyka się ani nie otwiera samo |
+| Szyby są bez wad | oglądaj w dziennym świetle | rysy zgłoszone przed podpisaniem protokołu |
+
+## Typowe błędy
+
+- ⚠️ Ciężkie okno wisi tylko na kotwach
+- ⚠️ Sama piana bez uszczelnienia
+- ⚠️ Tynkowanie bez ochrony ram
+
+## Sfotografuj, zanim zniknie
+
+Podpory pod ramą, kotwy, taśmy.
+
+## Wybory związane z tym etapem
+
+- **[Okna, drzwi i brama](../modules/22-okna-drzwi-brama/README.md):** [materiał okien](../modules/22-okna-drzwi-brama/material-okien.md), [dwie czy trzy szyby](../modules/22-okna-drzwi-brama/dwie-czy-trzy-szyby.md), [sposób montażu okien](../modules/22-okna-drzwi-brama/sposob-montazu-okien.md), [osłony przeciwsłoneczne](../modules/22-okna-drzwi-brama/oslony-przeciwsloneczne.md), [wyjście na taras](../modules/22-okna-drzwi-brama/wyjscie-na-taras.md), [drzwi wejściowe](../modules/22-okna-drzwi-brama/drzwi-wejsciowe.md)
+
+---
+
+[← Ściany działowe i kominy](14-sciany-dzialowe-i-kominy.md) · [cały proces](README.md) · [Instalacja elektryczna i niskoprądowa →](16-instalacja-elektryczna-i-niskopradowa.md)

@@ -1,0 +1,24 @@
+# Kontrola inwestora
+
+Jak sprawdzać postępy i jakość, gdy nie jest się budowlańcem. Nie musisz umieć murować. Musisz wiedzieć, **kiedy przyjechać, na co spojrzeć i o jaki dokument poprosić**.
+
+[← README](../README.md)
+
+| Strona | Do czego |
+|--------|----------|
+| [Plan wizyt](plan-wizyt.md) | których momentów nie wolno przegapić |
+| [Narzędzia i pomiary](narzedzia.md) | co kupić i jak mierzyć |
+| [Tolerancje](tolerancje.md) | ile milimetrów to jeszcze norma |
+| [Gdy coś jest źle](gdy-cos-jest-zle.md) | jak reagować i nie zapłacić za poprawki |
+| [Dziennik inwestora](dziennik.md) | gotowy szablon notatek |
+| [Sygnały dobrej i złej ekipy](sygnaly.md) | ocena bez wiedzy technicznej |
+
+## Pięć zasad
+
+1. **Odbieraj przed zakryciem.** Zbrojenie przed betonem, izolację przed ziemią, rury przed wylewką, folię przed płytą.
+2. **Pytaj o projekt.** Najlepsze pytanie na budowie brzmi: „Gdzie to jest na rysunku?”.
+3. **Mierz, a nie oceniaj na oko.** Łata i laser kończą większość dyskusji.
+4. **Zapisuj.** Ustalenie bez wiadomości lub notatki po miesiącu nie istnieje.
+5. **Płać za odebrany etap.** To Twój najskuteczniejszy argument.
+
+Polecenia dotyczące konstrukcji i bezpieczeństwa wydaje kierownik. Twoją rolą jest zauważyć, zapytać i nie zapłacić za etap bez odbioru.

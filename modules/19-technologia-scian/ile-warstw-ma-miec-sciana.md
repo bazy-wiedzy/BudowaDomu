@@ -1,0 +1,45 @@
+# Ile warstw ma mieć ściana
+
+**Jedna, dwie czy trzy?**
+
+> **Dział:** [Technologia ścian](README.md) · **Zdecyduj najpóźniej:** przed projektem technicznym
+
+## Co zwykle warto
+
+Dwuwarstwowa to najlepszy wybór dla większości: mur niesie, ocieplenie grzeje.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Jednowarstwowa** | średni | masz specjalistów od systemu |
+| **B. Dwuwarstwowa** | średni | budujesz typowy dom |
+| **C. Trójwarstwowa** | wysoki | chcesz klinkieru na całości |
+
+## A. Jednowarstwowa
+
+Gruby mur bez ocieplenia.
+
+- **Plusy:** mniej etapów
+- **Minusy:** wymaga perfekcyjnej ekipy, trudniej o niskie U
+- **Wybierz, gdy:** masz specjalistów od systemu
+
+## B. Dwuwarstwowa
+
+Mur i ocieplenie z tynkiem.
+
+- **Plusy:** ciepła, wybacza błędy muru
+- **Minusy:** tynk na ociepleniu jest mniej odporny na uderzenia
+- **Wybierz, gdy:** budujesz typowy dom
+
+## C. Trójwarstwowa
+
+Mur, ocieplenie i osłona z cegły.
+
+- **Plusy:** bardzo trwała elewacja
+- **Minusy:** koszt, grubość, trudny montaż
+- **Wybierz, gdy:** chcesz klinkieru na całości
+
+---
+
+[← Materiał na ściany nośne](material-na-sciany-nosne.md) · [wszystkie wybory w dziale](README.md) · [Grubość muru nośnego →](grubosc-muru-nosnego.md)

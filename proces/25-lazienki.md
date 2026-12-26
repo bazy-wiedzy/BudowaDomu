@@ -1,0 +1,43 @@
+# 25. Łazienki
+
+> **Czas:** 2–4 tygodnie na łazienkę · **Kto:** glazurnik, hydraulik, elektryk
+
+Najbardziej pracochłonne metry w domu.
+
+## Co się dzieje po kolei
+
+1. Sprawdź równość i suchość podłoża
+2. Ustal układ płytek i początek
+3. Wykonaj hydroizolację z taśmami w narożach
+4. Ułóż płytki i spadki
+5. Zafuguj, a naroża wypełnij silikonem
+6. Zamontuj ceramikę, baterie i kabinę
+7. Sprawdź szczelność i odpływ
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Hydroizolacja jest pełna | obejrzyj przed płytkami | dwie warstwy, taśmy w narożach i mankiety przy rurach |
+| Płytki są równe | łata 2 m | orientacyjnie do 2 mm na 2 m |
+| Nie są puste pod spodem | opukaj kostką palca | jednolity dźwięk, szczególnie na podłodze i w narożach |
+| Woda spływa | wylej wiadro w prysznicu | brak kałuż |
+| Syfon jest dostępny | poproś o zdjęcie rewizji | da się go wyczyścić bez kucia |
+
+## Typowe błędy
+
+- ⚠️ Fuga w narożach zamiast silikonu
+- ⚠️ Płytki na niewyschniętej hydroizolacji
+- ⚠️ Brak rewizji przy wannie
+
+## Sfotografuj, zanim zniknie
+
+Hydroizolacja i rury przed płytkami.
+
+## Wybory związane z tym etapem
+
+- **[Łazienki](../modules/34-lazienki/README.md):** [prysznic](../modules/34-lazienki/prysznic.md), [wanna czy prysznic](../modules/34-lazienki/wanna-czy-prysznic.md), [toaleta](../modules/34-lazienki/toaleta.md), [czym wykończyć ściany łazienki](../modules/34-lazienki/czym-wykonczyc-sciany-lazienki.md), [rozmiar i rodzaj płytek](../modules/34-lazienki/rozmiar-i-rodzaj-plytek.md), [baterie](../modules/34-lazienki/baterie.md)
+
+---
+
+[← Źródło ciepła i uruchomienie](24-zrodlo-ciepla-i-uruchomienie.md) · [cały proces](README.md) · [Gładzie, malowanie i podłogi →](26-gladzie-malowanie-i-podlogi.md)

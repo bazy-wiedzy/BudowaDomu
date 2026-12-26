@@ -1,0 +1,36 @@
+# 14. Ściany działowe i kominy
+
+> **Czas:** 1–3 tygodnie · **Kto:** murarze
+
+Układ pokoi staje się prawdziwy. Ostatnia tania chwila na drobne korekty.
+
+## Co się dzieje po kolei
+
+1. Narysuj ściany na podłodze i przejdź się po domu
+2. Popraw szerokość drzwi i wnęk
+3. Wymuruj ściany z odstępem od stropu, wypełnianym elastycznie
+4. Połącz je ze ścianami nośnymi
+5. Zakończ komin według systemu
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Pokoje mają wymiary z projektu | taśma lub dalmierz | różnice omówione przed murowaniem |
+| Otwory drzwiowe pasują do wybranych drzwi | porównaj z kartą producenta | znana jest docelowa wysokość podłogi |
+| Ściana nie jest zaklinowana pod stropem | obejrzyj szczelinę | wypełnienie elastyczne |
+
+## Typowe błędy
+
+- ⚠️ Drzwi zaplanowane bez warstw podłogi
+- ⚠️ Ściana ciężka postawiona w innym miejscu niż w projekcie
+
+## Wybory związane z tym etapem
+
+- **[Technologia ścian](../modules/19-technologia-scian/README.md):** [technologia budowy domu](../modules/19-technologia-scian/technologia-budowy-domu.md), [materiał na ściany nośne](../modules/19-technologia-scian/material-na-sciany-nosne.md), [ile warstw ma mieć ściana](../modules/19-technologia-scian/ile-warstw-ma-miec-sciana.md), [grubość muru nośnego](../modules/19-technologia-scian/grubosc-muru-nosnego.md), [czym murować](../modules/19-technologia-scian/czym-murowac.md), [nadproża](../modules/19-technologia-scian/nadproza.md)
+- **[Kominy i kominek](../modules/23-kominy-i-kominek/README.md):** [czy budować komin](../modules/23-kominy-i-kominek/czy-budowac-komin.md), [kominek](../modules/23-kominy-i-kominek/kominek.md)
+- **[Podłogi, drzwi wewnętrzne i malowanie](../modules/35-podlogi-drzwi-malowanie/README.md):** [podłoga w pokojach](../modules/35-podlogi-drzwi-malowanie/podloga-w-pokojach.md), [układ jednej podłogi czy podział](../modules/35-podlogi-drzwi-malowanie/uklad-jednej-podlogi-czy-podzial.md), [drzwi wewnętrzne](../modules/35-podlogi-drzwi-malowanie/drzwi-wewnetrzne.md), [farba](../modules/35-podlogi-drzwi-malowanie/farba.md), [gładź](../modules/35-podlogi-drzwi-malowanie/gladz.md), [listwy przypodłogowe](../modules/35-podlogi-drzwi-malowanie/listwy-przypodlogowe.md)
+
+---
+
+[← Dach: pokrycie i obróbki](13-dach-pokrycie-i-obrobki.md) · [cały proces](README.md) · [Okna, drzwi i brama →](15-okna-drzwi-i-brama.md)

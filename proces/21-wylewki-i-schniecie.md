@@ -1,0 +1,38 @@
+# 21. Wylewki i schnięcie
+
+> **Czas:** 1–3 dni prac, potem tygodnie lub miesiące · **Kto:** posadzkarze
+
+Podłoga dostaje równą warstwę. Potem najtrudniejszym zadaniem jest cierpliwość.
+
+## Co się dzieje po kolei
+
+1. Ustal poziomy w każdym pokoju
+2. Oddziel pola dylatacjami
+3. Wylej mieszankę o grubości z projektu
+4. Chroń przed przeciągiem na początku
+5. Wietrz zgodnie z zaleceniami
+6. Wygrzej podłogówkę według protokołu
+7. Zmierz wilgotność metodą CM
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Powierzchnia jest równa | łata 2 m w kilku kierunkach | pod posadzki często przyjmuje się do 3 mm na 2 m |
+| Poziom jest jednakowy | laser | do 2 mm na metr i 5 mm w całym pomieszczeniu według wytycznych ITB |
+| Nie ma pustek | opukaj | jednolity dźwięk |
+| Jest sucha | wynik CM na piśmie | cementowa ogrzewana ok. 1,8%, anhydrytowa ok. 0,3% lub wartość producenta podłogi |
+
+## Typowe błędy
+
+- ⚠️ Układanie drewna „bo minął miesiąc”
+- ⚠️ Brak dylatacji w drzwiach i dużych polach
+- ⚠️ Wygrzewanie zbyt wcześnie
+
+## Wybory związane z tym etapem
+
+- **[Tynki i wylewki](../modules/33-tynki-i-wylewki/README.md):** [tynki wewnętrzne](../modules/33-tynki-i-wylewki/tynki-wewnetrzne.md), [wylewka](../modules/33-tynki-i-wylewki/wylewka.md), [izolacja podłogi i akustyka stropu](../modules/33-tynki-i-wylewki/izolacja-podlogi-i-akustyka-stropu.md), [przyspieszanie schnięcia](../modules/33-tynki-i-wylewki/przyspieszanie-schniecia.md)
+
+---
+
+[← Ogrzewanie podłogowe i warstwy podłogi](20-ogrzewanie-podlogowe-i-warstwy-podlogi.md) · [cały proces](README.md) · [Ocieplenie i elewacja →](22-ocieplenie-i-elewacja.md)

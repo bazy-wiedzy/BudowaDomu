@@ -1,0 +1,50 @@
+# 00 — Budowa domu od A do Z
+
+> **Część I** — Obraz całości · **Kiedy to potrzebne:** zanim zaczniesz cokolwiek
+
+Cała budowa na jednej osi: co po czym następuje, kto za co odpowiada i co znaczą słowa, którymi od pierwszego dnia będą mówić wszyscy dookoła.
+
+## Wybory
+
+| Wybór | Opcje | Co zwykle warto | Najpóźniej |
+|-------|-------|-----------------|------------|
+| [Budować, kupić gotowy dom czy kupić od dewelopera](budowac-kupic-gotowy-dom-czy-kupic-od-dewelopera.md) | Budowa własna / Dom z rynku wtórnego / Dom od dewelopera | Buduj, jeśli zależy Ci na konkretnym układzie i miejscu i masz czas na setki decyzji. Jeśli liczy się szybka przeprowadzka, przejrzyj najpierw rynek wtórny i oferty deweloperów. | przed szukaniem działki |
+| [Dom całoroczny, etapowany czy mały na start](dom-caloroczny-etapowany-czy-maly-na-start.md) | Całość od razu / Cała bryła, wykończenie etapami / Mały dom z możliwością rozbudowy | Najlepiej od razu zamknąć całą bryłę, a odłożyć wykończenie części pomieszczeń. Dobudowywanie skrzydeł po latach wychodzi drogo. | przed wyborem projektu |
+| [Kiedy zacząć budowę](kiedy-zaczac-budowe.md) | Start wiosną / Start latem lub jesienią / Budowa przez zimę | Najbezpieczniej ruszyć wczesną wiosną i zamknąć dach przed zimą. Ważniejsza od miesiąca jest jednak dostępność dobrej ekipy. | przed umową z wykonawcą |
+
+## Co jeszcze warto wiedzieć
+
+### Etapy budowy na jednej osi czasu
+
+*Co po czym następuje i dlaczego w tej kolejności?*
+
+Działka, projekt i formalności zajmują zwykle od kilku miesięcy do ponad roku. Potem idą: stan zero, ściany i strop, dach, okna, instalacje, tynki, wylewki, ocieplenie, wykończenie i otoczenie. Kolejność wynika z dwóch zasad: najpierw to, co niesie i chroni przed deszczem, a potem to, co można zniszczyć. Cały przebieg opisuje dział [Proces budowy](../../proces/README.md).
+
+### Stan zero, surowy, deweloperski, pod klucz
+
+*Co dokładnie dostaję za cenę podaną w ofercie?*
+
+Stan zero to dom do poziomu podłogi parteru. Surowy otwarty ma ściany, stropy i dach. Surowy zamknięty ma też okna, drzwi i bramę. Deweloperski obejmuje instalacje, tynki, wylewki i zwykle elewację. Pod klucz oznacza gotowe podłogi, łazienki i malowanie. Żadna z tych nazw nie ma jednej umownej definicji, dlatego do umowy wpisuje się listę robót.
+
+### Kto jest kim: architekt, konstruktor, kierownik, inspektor, geodeta
+
+*Kto za co odpowiada i kto pracuje dla mnie?*
+
+Architekt projektuje układ i bryłę oraz koordynuje dokumentację. Konstruktor liczy fundamenty, stropy i dach. Kierownik prowadzi budowę i odpowiada za nią. Inspektor nadzoru kontroluje ją w imieniu inwestora. Geodeta wyznacza dom w terenie i mierzy go na końcu. Wykonawca buduje. Inwestor decyduje, płaci i odbiera.
+
+### Z czego składa się dom
+
+*Jak nazywają się części domu, od ławy po kalenicę?*
+
+Od dołu: fundament, izolacja, ściany nośne, nadproża nad otworami, wieniec spinający mury, strop, kolejna kondygnacja, murłata, krokwie, membrana, łaty i pokrycie. Kalenica to najwyższa krawędź dachu, okap najniższa. Ściana nośna dźwiga strop lub dach, a działowa tylko dzieli pokoje.
+
+### Decyzje nieodwracalne i takie, które mogą poczekać
+
+*Nad czym siedzieć długo, a co odpuścić na początku?*
+
+Praktycznie nieodwracalne są: działka, położenie domu, fundament, układ ścian nośnych, wysokość pięter, trasy kanalizacji i ocieplenie pod podłogą. Trudno zmienić dach, okna i instalacje pod tynkiem. Spokojnie mogą poczekać: farby, lampy, drzwi typowe, panele fotowoltaiczne, ogród i większość automatyki, o ile są na nie kable.
+
+
+---
+
+[wszystkie działy](../../README.md#mapa-modułów) · [Budżet i finansowanie →](../01-budzet-i-finansowanie/README.md)

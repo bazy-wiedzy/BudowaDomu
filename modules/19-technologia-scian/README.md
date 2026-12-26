@@ -1,0 +1,38 @@
+# 19 — Technologia ścian
+
+> **Część VI** — Stan surowy · **Kiedy to potrzebne:** przed wyborem projektu
+
+Murowany, szkieletowy czy prefabrykowany, a jeśli murowany, to z czego. Reklamy obiecują wszystko, liczą się liczby i ekipa.
+
+**Warto przeczytać wcześniej:** [Fizyka domu po ludzku](../02-fizyka-domu/README.md), [Projekt domu](../10-projekt-domu/README.md)
+
+## Wybory
+
+| Wybór | Opcje | Co zwykle warto | Najpóźniej |
+|-------|-------|-----------------|------------|
+| [Technologia budowy domu](technologia-budowy-domu.md) | Murowany / Szkielet drewniany / Prefabrykat drewniany / Prefabrykat betonowy lub keramzytowy / Bale | Murowany jest najbezpieczniejszy pod względem dostępności ekip. Szkielet i prefabrykat wygrywają czasem, pod warunkiem naprawdę dobrej firmy. | przed wyborem projektu |
+| [Materiał na ściany nośne](material-na-sciany-nosne.md) | Ceramika poryzowana / Beton komórkowy / Silikat / Keramzytobeton | Pod ocieplenie każdy z nich będzie dobry. Wybierz według akustyki, wprawy ekipy i ceny całej ściany. | przed projektem technicznym |
+| [Ile warstw ma mieć ściana](ile-warstw-ma-miec-sciana.md) | Jednowarstwowa / Dwuwarstwowa / Trójwarstwowa | Dwuwarstwowa to najlepszy wybór dla większości: mur niesie, ocieplenie grzeje. | przed projektem technicznym |
+| [Grubość muru nośnego](grubosc-muru-nosnego.md) | Ok. 18 cm / 24–25 cm | O grubości decyduje konstruktor. Cieńszy mocny mur daje więcej miejsca na ocieplenie. | przed projektem technicznym |
+| [Czym murować](czym-murowac.md) | Zaprawa zwykła / Zaprawa klejowa / Piana murarska | Rób to, co przewiduje producent bloczka. Pierwsza warstwa zawsze na zaprawie i idealnie w poziomie. | przed murowaniem |
+| [Nadproża](nadproza.md) | Belki prefabrykowane / Kształtki U zalane betonem / Żelbet lany / Belka stalowa | Do typowych okien gotowe belki. Do szerokich przeszkleń rozwiązanie konstruktora. | w projekcie konstrukcji |
+| [Ściany działowe](sciany-dzialowe.md) | Beton komórkowy / Silikat lub ceramika / Płyta g-k na profilach | Między sypialniami i przy łazience wybierz ścianę ciężką albo porządną zabudowę z podwójnym poszyciem. Najtańsze cienkie ściany słychać codziennie. | przed stanem surowym zamkniętym |
+
+## Co jeszcze warto wiedzieć
+
+### Murowanie: pierwsza warstwa, wiązanie, zbrojenie
+
+*Po czym poznać dobrze postawiony mur?*
+
+Pierwszą warstwę układa się na izolacji i wyrównuje zaprawą. Kolejne przesuwa tak, by pionowe spoiny się mijały. Pod oknami i w miejscach wskazanych w projekcie daje się zbrojenie, które ogranicza rysy. Dobry mur poznasz po rytmie i czystych, pełnych spoinach.
+
+### Nadproża, wieńce i trzpienie
+
+*Co trzyma mur nad oknem i spina cały dom?*
+
+Nadproże przenosi ciężar nad otworem na boki. Wieniec to żelbetowa obręcz w poziomie stropu, a trzpień żelbetowy słupek usztywniający mur. Nie wolno przecinać ich na rury i kable. Od zewnątrz potrzebują ocieplenia, bo beton dobrze przewodzi ciepło.
+
+
+---
+
+[← Hydroizolacja, ocieplenie fundamentów i drenaż](../18-izolacje-przeciwwodne-i-drenaz/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Stropy i schody →](../20-stropy-i-schody/README.md)

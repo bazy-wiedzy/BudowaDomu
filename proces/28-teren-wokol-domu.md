@@ -1,0 +1,43 @@
+# 28. Teren wokół domu
+
+> **Czas:** 2–8 tygodni · **Kto:** brukarze, ogrodnik, elektryk
+
+Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
+
+## Co się dzieje po kolei
+
+1. Ukształtuj spadki od domu
+2. Ułóż rury i kable
+3. Podłącz deszczówkę
+4. Wykonaj podbudowę podjazdu warstwami
+5. Ułóż nawierzchnie i taras
+6. Postaw ogrodzenie i bramę
+7. Rozłóż humus, posadź rośliny, załóż trawnik
+
+## Co sprawdzić jako inwestor
+
+| Co | Jak | Dobrze, gdy |
+|----|-----|-------------|
+| Woda nie płynie do domu | polewaj wężem lub obejrzyj po deszczu | spadek na zewnątrz |
+| Podbudowa jest gruba i ubita | przyjedź przed kostką | warstwy zgodne z ofertą |
+| Taras jest niżej od izolacji ściany | zmierz przy progu | woda nie podchodzi pod drzwi |
+
+## Typowe błędy
+
+- ⚠️ Kostka na piasku bez podbudowy
+- ⚠️ Zasypany cokół
+- ⚠️ Brak rur pod podjazdem
+
+## Sfotografuj, zanim zniknie
+
+Trasy kabli i rur przed zasypaniem.
+
+## Wybory związane z tym etapem
+
+- **[Podjazd, taras i ogrodzenie](../modules/38-podjazd-taras-ogrodzenie/README.md):** [nawierzchnia podjazdu](../modules/38-podjazd-taras-ogrodzenie/nawierzchnia-podjazdu.md), [taras](../modules/38-podjazd-taras-ogrodzenie/taras.md), [zadaszenie tarasu](../modules/38-podjazd-taras-ogrodzenie/zadaszenie-tarasu.md), [ogrodzenie](../modules/38-podjazd-taras-ogrodzenie/ogrodzenie.md), [brama wjazdowa](../modules/38-podjazd-taras-ogrodzenie/brama-wjazdowa.md)
+- **[Deszczówka i ogród](../modules/40-woda-opadowa-i-ogrod/README.md):** [woda z dachu](../modules/40-woda-opadowa-i-ogrod/woda-z-dachu.md), [trawnik](../modules/40-woda-opadowa-i-ogrod/trawnik.md), [podlewanie ogrodu](../modules/40-woda-opadowa-i-ogrod/podlewanie-ogrodu.md), [osłona od sąsiadów](../modules/40-woda-opadowa-i-ogrod/oslona-od-sasiadow.md)
+- **[Garaż, budynki gospodarcze i basen](../modules/39-garaz-i-budynki/README.md):** [budynek gospodarczy](../modules/39-garaz-i-budynki/budynek-gospodarczy.md), [posadzka garażu](../modules/39-garaz-i-budynki/posadzka-garazu.md), [ogrzewać garaż](../modules/39-garaz-i-budynki/ogrzewac-garaz.md), [basen](../modules/39-garaz-i-budynki/basen.md)
+
+---
+
+[← Drzwi, kuchnia i zabudowa](27-drzwi-kuchnia-i-zabudowa.md) · [cały proces](README.md) · [Odbiór końcowy i zakończenie budowy →](29-odbior-koncowy-i-zakonczenie-budowy.md)
