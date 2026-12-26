@@ -4,6 +4,10 @@
 
 ![Kilka przyłączy w jednym wykopie: prąd, gaz, rura na internet, woda i kanalizacja z foliami ostrzegawczymi](../assets/schematy/dz-wykop.svg)
 
+Tak wygląda to naprawdę: wiele rur i kabli wchodzi do domu w jednym miejscu, a wykop jest otwarty do odbioru.
+
+![Otwarty wykop przy ścianie domu z rurami wody, ciepła, prądu i światłowodu](../assets/foto/przylacza-wykop-przy-domu.jpg)
+
 ## Jeden wykop czy kilka
 
 | Opcja | Plusy | Minusy |
@@ -52,6 +56,10 @@ Czytaj napis, a nie sam kolor, bo niebieska bywa i nad kablem, i nad wodą.
 ## Przejście przez fundament
 
 Rury i kable wchodzą do domu przez tuleje, czyli krótkie odcinki większej rury zabetonowane w fundamencie. Muszą być na miejscu **przed** betonowaniem. Szczelina jest uszczelniona elastycznie, żeby osiadający dom nie urwał rury.
+
+Gotowy przepust na kilka mediów, widok od środka domu. Każda rura ma własny otwór z uszczelką:
+
+![Okrągły przepust w ścianie z rurą wody, kablem prądu i kablem telekomunikacyjnym](../assets/foto/przylacze-przepust.jpg)
 
 - [ ] woda, kanalizacja, prąd, internet
 - [ ] pompa ciepła, ładowarka, brama, ogród

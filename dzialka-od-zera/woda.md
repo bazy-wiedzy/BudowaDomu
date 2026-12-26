@@ -67,6 +67,10 @@ Starsze poradniki podają 30 m od drenażu. To wartość sprzed 1 grudnia 2026 r
 
 ### Studnia krok po kroku
 
+![Wiertnica do studni na podwoziu ciężarówki, maszt złożony do jazdy](../assets/foto/studnia-wiertnica.jpg)
+
+Wiertnica to zwykle ciężarówka z masztem. Potrzebuje twardego dojazdu i wolnej przestrzeni nad głową, z dala od przewodów.
+
 1. Zapytaj sąsiadów, na jakiej głębokości mają wodę, ile jej jest i jaka.
 2. Zaznacz na mapie miejsca, gdzie studnia może stać po odjęciu wszystkich odległości, także od urządzeń sąsiada.
 3. Zbierz oferty: cena za metr, rura, filtr, pompa, obudowa, próbne pompowanie, dojazd.

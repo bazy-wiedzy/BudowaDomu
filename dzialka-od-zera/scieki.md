@@ -34,6 +34,10 @@ Ustal to **przed** projektem domu. Zapytaj też, czy kanał przyjmuje deszczówk
 - **Dojazd:** wóz asenizacyjny musi stanąć blisko. Zapytaj firmę o długość węża.
 - **Papiery:** umowa na wywóz i rachunki. Gmina prowadzi ewidencję i kontroluje je co najmniej raz na 2 lata.
 
+![Dźwig samochodowy podnosi betonowy zbiornik](../assets/foto/oczyszczalnia-dzwig.jpg)
+
+Betonowy zbiornik waży kilka ton. Przygotuj miejsce dla dźwigu tuż przy wykopie.
+
 | Materiał | Plusy | Minusy |
 |----------|-------|--------|
 | **Betonowe** | ciężkie, nie wypłynie łatwo | potrzebny dźwig, sprawdź szczelność |
@@ -55,6 +59,10 @@ Ile starczy: cztery osoby zużywają około 0,4–0,6 m³ na dobę, więc 10 m³
 | **Studnia chłonna** | przepuszczalna warstwa leży głębiej |
 | **Kopiec z piaskiem** | woda gruntowa jest wysoko |
 | **Rów lub rzeka** | trudny grunt, ale potrzebne osobne zgody |
+
+![Tunele rozsączające w wykopie i skrzynka rozdzielająca ścieki na dwie nitki](../assets/foto/tunele-rozsaczajace.jpg)
+
+Na zdjęciu tunele przed zasypaniem. Biała skrzynka rozdziela wodę po równo na obie nitki.
 
 ### Test wchłaniania
 

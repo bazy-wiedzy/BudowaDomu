@@ -37,6 +37,10 @@ Uważaj, gdy:
 
 Zostawiane drzewa **ogrodź na czas budowy**, najlepiej na szerokość korony. Nie zasypuj pnia ziemią i nie przejeżdżaj ciężkim sprzętem po korzeniach. Drzewo usycha dopiero po 2–3 latach i nikt już nie pamięta dlaczego.
 
+![Pień drzewa osłonięty pionowymi deskami na czas budowy](../assets/foto/ochrona-drzewa.jpg)
+
+Deski chronią sam pień. Korzenie ochroni dopiero ogrodzenie wokół drzewa.
+
 Pnie i korzenie pod domem trzeba wykarczować w całości, a dół wypełnić zagęszczonym piaskiem. Drewno gnije, a podłoga potem siada.
 
 ## 2. Stary budynek

@@ -40,6 +40,8 @@ O przyłącze pytasz operatora.
 | **A. Kabel w ziemi** | niewidoczny, odporny na wiatr | wyższa opłata za kilowat |
 | **B. Przewód ze słupa** | niższa opłata, czasem szybciej | widać go, przeszkadza dźwigowi, wymaga uchwytu na domu lub słupku |
 
+![Słup z przewodami doprowadzonymi do domu](../assets/foto/slup-przylacze.jpg)
+
 **Co zwykle warto:** kabel. O wyborze często decyduje jednak operator, bo zależy to od sieci w ulicy.
 
 ## Gdzie postawić skrzynkę
