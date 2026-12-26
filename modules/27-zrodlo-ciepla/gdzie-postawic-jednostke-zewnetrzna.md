@@ -46,7 +46,7 @@ Na tłumiącej podstawie.
 
 ## Uwaga
 
-⚠️ Według warunków technicznych z 1 grudnia 2026 r. jednostka stoi co najmniej 3 m od granicy działki ([Murator](https://muratordom.pl/prawo/finanse/nowe-warunki-techniczne-2026-juz-obowiazuja-to-nowa-rzeczywistosc-prawna-dla-budownictwa-co-kiedy-i-jak-musisz-zmienic-aa-Lwbu-XU62-fHQh.html)). Przy projekcie według dotychczasowych przepisów zapytaj projektanta. W obu przypadkach sprawdź hałas przy granicy, zwłaszcza w nocy.
+⚠️ Według warunków technicznych z 1 grudnia 2026 r. zewnętrzna część pompy stoi co najmniej 3 m od granicy działki ([tekst rozporządzenia, Dz.U. 2026 poz. 1579](https://www.ppoz.opole.pl/inne/war_tech.html), § 138). Jednostka odstaje od ściany, więc ściana 3 m od granicy to za mało. Przy projekcie według dotychczasowych przepisów zapytaj projektanta. W obu przypadkach sprawdź hałas nocą przy granicy.
 
 ---
 

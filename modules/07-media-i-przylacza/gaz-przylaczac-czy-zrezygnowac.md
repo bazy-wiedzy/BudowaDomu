@@ -8,6 +8,8 @@
 
 W dobrze ocieplonym nowym domu zwykle można go pominąć. Rozważ go tylko, gdy sieć jest tuż obok i świadomie wybierasz kocioł.
 
+⚠️ Od 1 stycznia 2030 r. nowe domy nie będą mogły mieć kotła na gaz, olej ani węgiel. Istniejących kotłów ten przepis nie każe wymieniać ([Gramwzielone.pl](https://www.gramwzielone.pl/dom-energooszczedny/20387421/koniec-kotlow-na-gaz-i-wegiel-w-nowych-domach-od-2030-r-podpisano-nowe-warunki-techniczne)). Szczegóły: [nowe warunki techniczne](../11-koncepcja-energetyczna/nowe-czy-dotychczasowe-warunki-techniczne.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

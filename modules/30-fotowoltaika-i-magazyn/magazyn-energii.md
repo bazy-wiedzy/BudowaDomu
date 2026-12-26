@@ -42,7 +42,7 @@ Grzanie wody w południe.
 
 ## Uwaga
 
-⚠️ Według warunków technicznych z 1 grudnia 2026 r. magazyn powyżej 2 kWh wymaga wydzielonego pomieszczenia oraz czujek dymu i tlenku węgla. Nie wolno go montować na nieużytkowym strychu ([Murator](https://muratordom.pl/prawo/finanse/nowe-warunki-techniczne-2026-juz-obowiazuja-to-nowa-rzeczywistosc-prawna-dla-budownictwa-co-kiedy-i-jak-musisz-zmienic-aa-Lwbu-XU62-fHQh.html)).
+⚠️ Według warunków technicznych z 1 grudnia 2026 r. magazyn powyżej 2 kWh nie może stać na strychu ani nieużytkowym poddaszu. Przy pojemności do 30 kWh w budynku potrzebne są czujki dymu i tlenku węgla, pomieszczenie techniczne lub garaż oraz ściany, strop i drzwi zatrzymujące ogień. Wymagany jest też wyłącznik awaryjny ([tekst rozporządzenia, Dz.U. 2026 poz. 1579](https://www.ppoz.opole.pl/inne/war_tech.html), § 311–317). Miejsce ustal z projektantem, zanim powstaną ściany.
 
 ---
 

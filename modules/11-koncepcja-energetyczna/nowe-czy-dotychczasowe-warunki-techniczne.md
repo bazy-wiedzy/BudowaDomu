@@ -31,18 +31,32 @@ Wybór w okresie przejściowym.
 - **Minusy:** starsze wymagania
 - **Wybierz, gdy:** masz gotowy projekt sprzed zmiany
 
-## Co się zmieniło dla domu jednorodzinnego
+## Co mówią nowe przepisy o domu jednorodzinnym
 
-| Temat | Według nowych przepisów |
-|-------|-------------------------|
-| Okno przy granicy | 4 m mierzy się od krawędzi okna lub drzwi, a pełna ściana może stać 3 m od granicy |
-| Wąska działka | liczy się to, czy zmieści się na niej kwadrat 16 × 16 m; jeśli nie, ściana bez okien może stanąć bliżej |
-| Pompa ciepła | jednostka zewnętrzna co najmniej 3 m od granicy |
-| Garaż lub budynek gospodarczy przy granicy | do 7 m długości i 3,5 m wysokości, bez okien w stronę sąsiada |
-| Magazyn energii powyżej 2 kWh | wydzielone pomieszczenie, czujki dymu i tlenku węgla, zakaz na nieużytkowym strychu |
-| Panele na gruncie | co najmniej 1,5 m od granicy |
+| Temat | Wymaganie | Paragraf |
+|-------|-----------|----------|
+| Ściana z oknem lub drzwiami | co najmniej 4 m od granicy | § 11 |
+| Ściana bez okien i drzwi | co najmniej 3 m od granicy | § 11 |
+| Wąska działka | gdy nie mieści się na niej kwadrat 16 × 16 m, ściana bez okien może stać 1,5 m od granicy lub przy niej | § 11 |
+| Garaż lub budynek gospodarczy przy granicy | do 7 m długości i 3,5 m wysokości, ścianą bez okien | § 11 |
+| Okap, taras, schody zewnętrzne | co najmniej 1,5 m od granicy | § 11 |
+| Schody w domu | co najmniej 0,8 m szerokości, stopień do 19 cm | § 63 |
+| Drzwi do łazienki | co najmniej 0,8 × 2 m, z otworami na powietrze | § 74 |
+| Pompa ciepła | część zewnętrzna co najmniej 3 m od granicy | § 138 |
+| Panele na gruncie | co najmniej 1,5 m od granicy | § 283 |
+| Magazyn energii powyżej 2 kWh | nie na strychu; czujki dymu i tlenku węgla, wydzielone miejsce, wyłącznik awaryjny | § 311–317 |
 
-Skrót na podstawie omówień: [Murator](https://muratordom.pl/prawo/finanse/nowe-warunki-techniczne-2026-juz-obowiazuja-to-nowa-rzeczywistosc-prawna-dla-budownictwa-co-kiedy-i-jak-musisz-zmienic-aa-Lwbu-XU62-fHQh.html), [Akademia LTCA](https://akademialtca.pl/blog/budowa-przy-plocie-latwiej-ale-nie-wszedzie). Stan na 26 grudnia 2026 r. Wyjątki i szczegóły sprawdza projektant w rozporządzeniu.
+## Co zmieni się od 2030 roku
+
+| Temat | Wymaganie | Paragraf |
+|-------|-----------|----------|
+| Kotły na gaz, olej i węgiel | nowy dom nie może spalać na miejscu paliw kopalnych | § 356 |
+| Zużycie energii pierwotnej | limit spada z 70 do 63 kWh na m² rocznie | § 357 |
+| Energia słoneczna | nowy budynek mieszkalny ma mieć panele lub kolektory | § 358 |
+
+Zakaz nie zmusza do wymiany kotła w istniejącym domu. Jeśli projektujesz dom, którego budowa zacznie się później, zapytaj, według jakich dat zostanie oceniony.
+
+Źródła: [tekst rozporządzenia, Dz.U. 2026 poz. 1579](https://www.ppoz.opole.pl/inne/war_tech.html) w opracowaniu do czytania, [Enedom](https://enedom.pl/dom-energooszczedny/wt2026-co-sie-zmieni), [Gramwzielone.pl](https://www.gramwzielone.pl/dom-energooszczedny/20387421/koniec-kotlow-na-gaz-i-wegiel-w-nowych-domach-od-2030-r-podpisano-nowe-warunki-techniczne). Stan na 26 grudnia 2026 r. Rozporządzenie ma wyjątki, więc konkretny przypadek sprawdza projektant w Dzienniku Ustaw.
 
 ## Uwaga
 
