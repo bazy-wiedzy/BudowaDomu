@@ -15,6 +15,11 @@
 | Wilgotnościomierz CM | wylewka przed podłogą | badanie zleca się fachowcowi |
 | Kamera termowizyjna | mostki, przecieki powietrza | wynająć lub zlecić zimą |
 
+## Na zdjęciach
+
+![Obraz z kamery termowizyjnej: niebieskie miejsca przy oknie to zimny przeciąg.](../assets/foto/nieszczelne-okno-termowizja.jpg)
+*Obraz z kamery termowizyjnej: niebieskie miejsca przy oknie to zimny przeciąg.*
+
 ## Jak mierzyć
 
 **Przekątne.** Zmierz odległość między przeciwległymi narożami prostokąta. Równe przekątne oznaczają kąty proste.

@@ -16,6 +16,14 @@ Najważniejsza warstwa jest cienka i zaraz zniknie: paroizolacja.
 6. Popraw nieszczelności
 7. Przykręć płyty, zazbrój i zaszpachluj łączenia
 
+## Na zdjęciach
+
+![Poddasze z paroizolacją i drewnianym rusztem pod płyty. Teraz jest czas na odbiór folii.](../assets/foto/paroizolacja-poddasze.jpg)
+*Poddasze z paroizolacją i drewnianym rusztem pod płyty. Teraz jest czas na odbiór folii.*
+
+![Skutek nieszczelnej folii: wilgotne powietrze dostało się do ocieplenia i na drewnie wyrosła pleśń.](../assets/foto/paroizolacja-dziury-plesn.jpg)
+*Skutek nieszczelnej folii: wilgotne powietrze dostało się do ocieplenia i na drewnie wyrosła pleśń.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

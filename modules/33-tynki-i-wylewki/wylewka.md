@@ -16,6 +16,14 @@ Anhydryt świetnie przewodzi ciepło z podłogówki, a cement jest bezpieczniejs
 | **B. Anhydrytowa** | średni | masz podłogówkę w suchych pokojach |
 | **C. Suchy jastrych** | wysoki | strop jest drewniany |
 
+## Na zdjęciach
+
+![Płynna wylewka sama się rozlewa, więc szybko powstaje równa powierzchnia.](../../assets/foto/wylewka-plynna.jpg)
+*Płynna wylewka sama się rozlewa, więc szybko powstaje równa powierzchnia.*
+
+![Model warstw podłogi: hydroizolacja, podsypka wyrównująca, ocieplenie, rury i wylewka.](../../assets/foto/wylewka-warstwy.jpg)
+*Model warstw podłogi: hydroizolacja, podsypka wyrównująca, ocieplenie, rury i wylewka.*
+
 ## A. Cementowa
 
 Mieszanka piasku i cementu.

@@ -16,6 +16,14 @@ Fundament dostaje ochronę przed wodą i chłodem, a podłoga parteru swoje pod�
 6. Wykonaj podkład betonowy
 7. Połącz izolację podłogi z izolacją ścian
 
+## Na zdjęciach
+
+![Ocieplenie cokołu styropianem. Czarna masa to bitumiczny klej i izolacja, które łączą się w narożniku.](../assets/foto/ocieplenie-dom-5.jpg)
+*Ocieplenie cokołu styropianem. Czarna masa to bitumiczny klej i izolacja, które łączą się w narożniku.*
+
+![Ten sam dom z daleka. W jednej płycie widać ubytek: przed zasypaniem takie miejsca się naprawia.](../assets/foto/ocieplenie-dom-1.jpg)
+*Ten sam dom z daleka. W jednej płycie widać ubytek: przed zasypaniem takie miejsca się naprawia.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

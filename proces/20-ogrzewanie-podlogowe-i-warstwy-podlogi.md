@@ -16,6 +16,14 @@ Pod wylewką znika system, którego naprawa oznacza kucie.
 6. Napełnij i wykonaj próbę
 7. Utrzymuj ciśnienie podczas wylewania
 
+## Na zdjęciach
+
+![Rozdzielacz i pętle rur. Każda pętla ma osobny zawór.](../assets/foto/rozdzielacz-podlogowki.jpg)
+*Rozdzielacz i pętle rur. Każda pętla ma osobny zawór.*
+
+![Układanie rur na płytach systemowych, prosto z dużej szpuli.](../assets/foto/podlogowka-dom.jpg)
+*Układanie rur na płytach systemowych, prosto z dużej szpuli.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

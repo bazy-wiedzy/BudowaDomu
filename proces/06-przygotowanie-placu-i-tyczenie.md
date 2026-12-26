@@ -15,6 +15,11 @@ Dom zostaje przeniesiony z papieru na grunt.
 5. Geodeta tyczy budynek i ustala poziom zera
 6. Ekipa zakłada ławy drutowe poza wykopem
 
+## Na zdjęciach
+
+![Tachimetr: tym przyrządem geodeta przenosi osie domu z mapy na grunt.](../assets/foto/geodeta-tachimetr.jpg)
+*Tachimetr: tym przyrządem geodeta przenosi osie domu z mapy na grunt.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

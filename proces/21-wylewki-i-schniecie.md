@@ -16,6 +16,14 @@ Podłoga dostaje równą warstwę. Potem najtrudniejszym zadaniem jest cierpliwo
 6. Wygrzej podłogówkę według protokołu
 7. Zmierz wilgotność metodą CM
 
+## Na zdjęciach
+
+![Wylewka anhydrytowa wlewana na rury ogrzewania. Rury są w tym czasie pod ciśnieniem.](../assets/foto/wylewka-anhydrytowa.jpg)
+*Wylewka anhydrytowa wlewana na rury ogrzewania. Rury są w tym czasie pod ciśnieniem.*
+
+![Wylewka cementowa podawana pompą. Niebieski pasek przy ścianie to taśma brzegowa.](../assets/foto/wylewka-rozkladanie.jpg)
+*Wylewka cementowa podawana pompą. Niebieski pasek przy ścianie to taśma brzegowa.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

@@ -16,6 +16,14 @@ Dom zaczyna być widoczny. Najważniejsza jest pierwsza warstwa.
 6. Osadź nadproża
 7. Zabezpieczaj wierzch muru przed deszczem
 
+## Na zdjęciach
+
+![Murowanie z pustaków ceramicznych. Każda warstwa jest przesunięta względem poprzedniej.](../assets/foto/ceramika-murowanie.jpg)
+*Murowanie z pustaków ceramicznych. Każda warstwa jest przesunięta względem poprzedniej.*
+
+![Ściany z betonu komórkowego z otworami na drzwi i okna.](../assets/foto/beton-komorkowy-bloczki.jpg)
+*Ściany z betonu komórkowego z otworami na drzwi i okna.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

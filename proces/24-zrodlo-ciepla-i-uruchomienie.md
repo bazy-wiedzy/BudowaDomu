@@ -15,6 +15,14 @@ Dom zaczyna mieć własne ciepło, potrzebne także do suszenia.
 5. Uruchom z serwisem
 6. Przeszkol domowników i odbierz dokumenty
 
+## Na zdjęciach
+
+![Jednostka zewnętrzna pompy ciepła przy domu.](../assets/foto/pompa-ciepla-taras.jpg)
+*Jednostka zewnętrzna pompy ciepła przy domu.*
+
+![Lód na jednostce zimą. Woda z odszraniania musi mieć dokąd odpłynąć.](../assets/foto/pompa-ciepla-lod.jpg)
+*Lód na jednostce zimą. Woda z odszraniania musi mieć dokąd odpłynąć.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

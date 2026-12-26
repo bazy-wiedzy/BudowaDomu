@@ -17,6 +17,14 @@ Powietrzna wystarcza w większości nowych domów. Gruntowa kosztuje więcej, al
 | **C. Gruntowa z kolektorem poziomym** | wysoki | działka jest duża |
 | **D. Powietrze–powietrze** | niski | dom jest mały lub to źródło pomocnicze |
 
+## Na zdjęciach
+
+![Pompa ciepła powietrze–woda na zewnątrz domu.](../../assets/foto/pompa-ciepla-taras.jpg)
+*Pompa ciepła powietrze–woda na zewnątrz domu.*
+
+![Jednostka po śnieżycy. Przed wentylatorem i za nim musi zostać wolne miejsce.](../../assets/foto/pompa-ciepla-snieg.jpg)
+*Jednostka po śnieżycy. Przed wentylatorem i za nim musi zostać wolne miejsce.*
+
 ## A. Powietrze–woda
 
 Jednostka zewnętrzna i instalacja wodna.

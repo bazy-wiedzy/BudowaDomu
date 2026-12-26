@@ -17,6 +17,14 @@ Z pompą ciepła wybierz podłogówkę w całym domu, a w łazience dodaj grzejn
 | **C. Podłogówka na dole, grzejniki na górze** | średni | dom ma kocioł |
 | **D. Ogrzewanie ścienne lub sufitowe** | wysoki | podłoga ma być z grubego drewna |
 
+## Na zdjęciach
+
+![Rury ogrzewania podłogowego przed wylewką.](../../assets/foto/rury-podlogowki.jpg)
+*Rury ogrzewania podłogowego przed wylewką.*
+
+![Szafka z rozdzielaczem.](../../assets/foto/rozdzielacz-podlogowki.jpg)
+*Szafka z rozdzielaczem.*
+
 ## A. Ogrzewanie podłogowe
 
 Rury w wylewce.

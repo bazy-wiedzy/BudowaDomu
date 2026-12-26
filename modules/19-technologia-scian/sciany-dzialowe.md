@@ -22,6 +22,14 @@ Między sypialniami i przy łazience wybierz ścianę ciężką albo porządną 
 | **B. Silikat lub ceramika** | średni | oddzielasz sypialnie i łazienkę |
 | **C. Płyta g-k na profilach** | średni | ściana stoi na poddaszu |
 
+## Na zdjęciach
+
+![Stalowe profile ścian działowych przed ułożeniem wełny i płyt.](../../assets/foto/sciana-gk-stelaz.jpg)
+*Stalowe profile ścian działowych przed ułożeniem wełny i płyt.*
+
+![Płyty gipsowe na paletach. Muszą leżeć płasko i sucho.](../../assets/foto/plyty-gk-stos.jpg)
+*Płyty gipsowe na paletach. Muszą leżeć płasko i sucho.*
+
 ## A. Beton komórkowy
 
 Lekkie bloczki 8–12 cm.

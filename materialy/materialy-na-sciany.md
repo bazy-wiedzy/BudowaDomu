@@ -2,6 +2,17 @@
 
 [← Materiały](README.md)
 
+## Na zdjęciach
+
+![Beton komórkowy.](../assets/foto/beton-komorkowy-paleta.jpg)
+*Beton komórkowy.*
+
+![Pory w betonie komórkowym.](../assets/foto/beton-komorkowy-zblizenie.jpg)
+*Pory w betonie komórkowym.*
+
+![Ceramika poryzowana.](../assets/foto/ceramika-murowanie.jpg)
+*Ceramika poryzowana.*
+
 ## Beton komórkowy
 
 Lekkie bloczki pełne porów z powietrzem. Łatwo je ciąć i są stosunkowo ciepłe.

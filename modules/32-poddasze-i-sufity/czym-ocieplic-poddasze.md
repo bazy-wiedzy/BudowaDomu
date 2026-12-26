@@ -17,6 +17,14 @@ Wełna w dwóch warstwach jest sprawdzona i naprawialna. Piana przyspiesza prac�
 | **C. Celuloza** | średni | strop lub ściana są szkieletowe |
 | **D. Płyty drzewne** | wysoki | zależy Ci na naturalnych materiałach |
 
+## Na zdjęciach
+
+![Wełna mineralna w płytach i matach, szklana i skalna.](../../assets/foto/welna-rodzaje.jpg)
+*Wełna mineralna w płytach i matach, szklana i skalna.*
+
+![Wdmuchiwanie celulozy wężem w zamknięte pola konstrukcji.](../../assets/foto/celuloza-wdmuchiwana.jpg)
+*Wdmuchiwanie celulozy wężem w zamknięte pola konstrukcji.*
+
 ## A. Wełna mineralna
 
 Maty między i pod krokwiami.

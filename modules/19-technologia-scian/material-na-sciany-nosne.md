@@ -17,6 +17,17 @@ Pod ocieplenie każdy z nich będzie dobry. Wybierz według akustyki, wprawy eki
 | **C. Silikat** | średni | przy domu jest hałas |
 | **D. Keramzytobeton** | średni | zależy Ci na równowadze cech |
 
+## Na zdjęciach
+
+![Bloczki betonu komórkowego.](../../assets/foto/beton-komorkowy-paleta.jpg)
+*Bloczki betonu komórkowego.*
+
+![Beton komórkowy z bliska. Pory z powietrzem dają ciepło, ale też kruchość.](../../assets/foto/beton-komorkowy-zblizenie.jpg)
+*Beton komórkowy z bliska. Pory z powietrzem dają ciepło, ale też kruchość.*
+
+![Pustaki z ceramiki poryzowanej.](../../assets/foto/ceramika-murowanie.jpg)
+*Pustaki z ceramiki poryzowanej.*
+
 ## A. Ceramika poryzowana
 
 Pustaki z otworami.

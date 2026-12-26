@@ -16,6 +16,11 @@ Podwieszaj tylko tam, gdzie coś ukrywasz: kanały, oświetlenie, klimatyzację.
 | **B. Sufit z płyt** | średni | masz rekuperację lub oświetlenie wpuszczane |
 | **C. Sufit napinany** | wysoki | wykańczasz łazienkę lub nierówny strop |
 
+## Na zdjęciach
+
+![Sufit z płyt po pierwszym szpachlowaniu łączeń i wkrętów.](../../assets/foto/sufit-gk.jpg)
+*Sufit z płyt po pierwszym szpachlowaniu łączeń i wkrętów.*
+
 ## A. Tynk na stropie
 
 Gładki strop malowany.

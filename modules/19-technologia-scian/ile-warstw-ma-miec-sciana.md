@@ -24,6 +24,11 @@ Dwuwarstwowa to najlepszy wybór dla większości: mur niesie, ocieplenie grzeje
 | **B. Dwuwarstwowa** | średni | budujesz typowy dom |
 | **C. Trójwarstwowa** | wysoki | chcesz klinkieru na całości |
 
+## Na zdjęciach
+
+![Przekrój prawdziwej ściany trójwarstwowej: cegła, ocieplenie z wełny i twardych płyt, mur.](../../assets/foto/mur-dwuwarstwowy.jpg)
+*Przekrój prawdziwej ściany trójwarstwowej: cegła, ocieplenie z wełny i twardych płyt, mur.*
+
 ## A. Jednowarstwowa
 
 Gruby mur bez ocieplenia.

@@ -18,6 +18,11 @@ Najpierw zatrzymaj słońce na zewnątrz. Do sypialni przygotuj trasy pod klimat
 | **D. Chłodzenie podłogowe** | niski | masz pompę ciepła z tą funkcją |
 | **E. Klimakonwektory** | wysoki | planujesz wszystko od początku |
 
+## Na zdjęciach
+
+![Jednostka wewnętrzna klimatyzacji split.](../../assets/foto/klimatyzator-jednostka.jpg)
+*Jednostka wewnętrzna klimatyzacji split.*
+
 ## A. Zacienienie i nocne wietrzenie
 
 Osłony i chłodne powietrze.

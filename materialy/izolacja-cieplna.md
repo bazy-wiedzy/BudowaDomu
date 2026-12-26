@@ -2,6 +2,14 @@
 
 [← Materiały](README.md)
 
+## Na zdjęciach
+
+![Rodzaje wełny mineralnej.](../assets/foto/welna-rodzaje.jpg)
+*Rodzaje wełny mineralnej.*
+
+![Płyty styropianu na cokole.](../assets/foto/ocieplenie-dom-5.jpg)
+*Płyty styropianu na cokole.*
+
 ## Styropian EPS
 
 Spienione kulki polistyrenu wypełnione powietrzem.

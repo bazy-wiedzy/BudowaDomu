@@ -2,6 +2,11 @@
 
 [← Materiały](README.md)
 
+## Na zdjęciach
+
+![Paroizolacja sklejona taśmą systemową.](../assets/foto/paroizolacja-tasmy.jpg)
+*Paroizolacja sklejona taśmą systemową.*
+
 ## Papa
 
 Bitum na osnowie z włókniny lub szkła.

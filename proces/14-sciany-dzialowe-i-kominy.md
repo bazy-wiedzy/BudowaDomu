@@ -14,6 +14,11 @@ Układ pokoi staje się prawdziwy. Ostatnia tania chwila na drobne korekty.
 4. Połącz je ze ścianami nośnymi
 5. Zakończ komin według systemu
 
+## Na zdjęciach
+
+![Domy na etapie ścian parteru. Wystające pręty to zbrojenie słupków, które zostaną zalane betonem.](../assets/foto/budowa-zabrze-4.jpg)
+*Domy na etapie ścian parteru. Wystające pręty to zbrojenie słupków, które zostaną zalane betonem.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

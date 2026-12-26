@@ -24,6 +24,14 @@ Murowany jest najbezpieczniejszy pod względem dostępności ekip. Szkielet i pr
 | **D. Prefabrykat betonowy lub keramzytowy** | wysoki | projekt jest ostateczny |
 | **E. Bale** | wysoki | kochasz ten styl |
 
+## Na zdjęciach
+
+![Dom szkieletowy: ściany i dach powstają z drewnianych elementów.](../../assets/foto/szkielet-dom.jpg)
+*Dom szkieletowy: ściany i dach powstają z drewnianych elementów.*
+
+![Dom murowany z betonu komórkowego.](../../assets/foto/beton-komorkowy-bloczki.jpg)
+*Dom murowany z betonu komórkowego.*
+
 ## A. Murowany
 
 Ściany z pustaków lub bloczków.

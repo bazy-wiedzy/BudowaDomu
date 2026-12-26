@@ -15,6 +15,11 @@ Znika humus, powstaje wykop, a grunt po raz pierwszy naprawdę widać.
 5. Chroń dno przed wodą, mrozem i rozjeżdżeniem
 6. Ułóż podsypkę i zagęść ją warstwami, jeśli przewiduje ją projekt
 
+## Na zdjęciach
+
+![Zagęszczarka płytowa. Ubija tylko cienką warstwę, dlatego podsypkę układa się po trochu.](../assets/foto/zageszczarka.jpg)
+*Zagęszczarka płytowa. Ubija tylko cienką warstwę, dlatego podsypkę układa się po trochu.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

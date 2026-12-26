@@ -17,6 +17,11 @@ Powstaje podstawa domu: ławy ze ścianami albo płyta. Prawie wszystko zostanie
 7. Zagęść beton i pielęgnuj go
 8. Wymuruj ściany fundamentowe albo zatrzyj płytę
 
+## Na zdjęciach
+
+![Zbrojenie ławy w szalunku tuż przed betonowaniem. To ostatni moment na odbiór przez kierownika.](../assets/foto/zbrojenie-lawy.jpg)
+*Zbrojenie ławy w szalunku tuż przed betonowaniem. To ostatni moment na odbiór przez kierownika.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

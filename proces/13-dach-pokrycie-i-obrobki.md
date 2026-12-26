@@ -16,6 +16,11 @@ Dom przestaje moknąć. Przecieki powstają zwykle na stykach, a nie na środku 
 6. Wykonaj obróbki kominów, koszy i ścian
 7. Zamontuj wentylację kalenicy, ławy kominiarskie i zabezpieczenia przeciwśniegowe
 
+## Na zdjęciach
+
+![Dom w trakcie budowy: jedna połać ma już pokrycie i okno dachowe, a obok widać gołą konstrukcję.](../assets/foto/budowa-zabrze-3.jpg)
+*Dom w trakcie budowy: jedna połać ma już pokrycie i okno dachowe, a obok widać gołą konstrukcję.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

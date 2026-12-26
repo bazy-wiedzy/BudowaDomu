@@ -6,6 +6,11 @@ Szczelny dom sam nie oddycha. Wentylację wybiera się przed projektem, bo kana�
 
 **Warto przeczytać wcześniej:** [Fizyka domu po ludzku](../02-fizyka-domu/README.md), [Koncepcja energetyczna](../11-koncepcja-energetyczna/README.md)
 
+## Na zdjęciach
+
+![Próba szczelności: wentylator w drzwiach wytwarza różnicę ciśnień.](../../assets/foto/blower-door-1.jpg)
+*Próba szczelności: wentylator w drzwiach wytwarza różnicę ciśnień.*
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

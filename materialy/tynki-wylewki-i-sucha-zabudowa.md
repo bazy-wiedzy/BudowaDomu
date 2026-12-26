@@ -2,6 +2,14 @@
 
 [← Materiały](README.md)
 
+## Na zdjęciach
+
+![Płyty gipsowe na paletach.](../assets/foto/plyty-gk-stos.jpg)
+*Płyty gipsowe na paletach.*
+
+![Stelaż ze stalowych profili.](../assets/foto/sciana-gk-stelaz.jpg)
+*Stelaż ze stalowych profili.*
+
 ## Tynk gipsowy
 
 Gładki, lekki, szybki.

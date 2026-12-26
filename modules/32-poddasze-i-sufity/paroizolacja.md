@@ -16,6 +16,17 @@ Najważniejsze są ciągłość i taśmy na połączeniach. Rodzaj folii dobiera
 | **B. Folia aktywna** | średni | od zewnątrz jest papa |
 | **C. Płyty OSB z klejonymi stykami** | średni | ściana jest szkieletowa |
 
+## Na zdjęciach
+
+![Sklejone pasy paroizolacji. Zwykła taśma pakowa się do tego nie nadaje.](../../assets/foto/paroizolacja-tasmy.jpg)
+*Sklejone pasy paroizolacji. Zwykła taśma pakowa się do tego nie nadaje.*
+
+![Folia połączona z ramą okna dachowego.](../../assets/foto/paroizolacja-okno-dachowe.jpg)
+*Folia połączona z ramą okna dachowego.*
+
+![Pleśń po nieszczelnym przejściu przewodów przez folię.](../../assets/foto/paroizolacja-dziury-plesn.jpg)
+*Pleśń po nieszczelnym przejściu przewodów przez folię.*
+
 ## A. Folia PE
 
 Prawie nieprzepuszczalna.

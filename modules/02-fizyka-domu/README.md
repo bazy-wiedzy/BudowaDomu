@@ -10,6 +10,17 @@ Ciepło, wilgoć i powietrze decydują o tym, czy w domu jest ciepło, sucho i t
 
 ![Dwie linie, które nie mogą mieć przerw: okna i drzwi: styk ramy z ocieploną ścianą, cokół: styk ściany, podłogi i fundamentu, okap: styk ściany z dachem](../../assets/schematy/dom-dwie-linie.svg)
 
+## Na zdjęciach
+
+![Dwa budynki w kamerze termowizyjnej. Ocieplony po prawej jest chłodny z zewnątrz, a nieocieplony za drzewami świeci uciekającym ciepłem.](../../assets/foto/termowizja-domy.png)
+*Dwa budynki w kamerze termowizyjnej. Ocieplony po prawej jest chłodny z zewnątrz, a nieocieplony za drzewami świeci uciekającym ciepłem.*
+
+![Okno dachowe w zwykłym świetle: wszystko wygląda dobrze.](../../assets/foto/nieszczelne-okno.jpg)
+*Okno dachowe w zwykłym świetle: wszystko wygląda dobrze.*
+
+![To samo okno w kamerze podczas próby szczelności. Niebieskie smugi to zimne powietrze wpadające szczelinami.](../../assets/foto/nieszczelne-okno-termowizja.jpg)
+*To samo okno w kamerze podczas próby szczelności. Niebieskie smugi to zimne powietrze wpadające szczelinami.*
+
 ## Podstawy
 
 ### Którędy ucieka ciepło
