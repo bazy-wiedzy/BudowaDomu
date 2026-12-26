@@ -8,6 +8,10 @@
 
 Dla domu parterowego z ogrodem wygodne jest zwykle 1000 m² i więcej. Dla piętrowego wystarczy mniej.
 
+## Opcje na rysunku
+
+![Ten sam dom na trzech działkach: A Do ok. 600 m², B Ok. 800–1200 m², C Ponad 1500 m²](../../assets/schematy/abc-wielkosc-dzialki.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

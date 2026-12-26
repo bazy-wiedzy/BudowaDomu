@@ -8,6 +8,10 @@
 
 Izolacja pozioma: papa. Pionowa: grubowarstwowa masa bitumiczna. Sama folia kubełkowa nie jest hydroizolacją.
 
+## Opcje na rysunku
+
+![Czym odciąć wodę: A Papa termozgrzewalna, B Masa bitumiczna grubowarstwowa, C Szlam mineralny, D Folia kubełkowa](../../assets/schematy/abc-material-hydroizolacji.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

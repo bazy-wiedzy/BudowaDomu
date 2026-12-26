@@ -8,6 +8,10 @@
 
 Cokół dostaje wodę, śnieg i sól. Wybierz materiał, który da się umyć i naprawić.
 
+## Opcje na rysunku
+
+![Cokół, czyli dół ściany: A Tynk mozaikowy, B Płytki klinkierowe lub kamień, C Cofnięty cokół z tynkiem](../../assets/schematy/abc-cokol.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

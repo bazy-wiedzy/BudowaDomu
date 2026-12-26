@@ -8,6 +8,10 @@
 
 Siew jest tani, a dobrze przygotowana gleba ważniejsza od metody. Na mało używanych częściach załóż łąkę.
 
+## Opcje na rysunku
+
+![Zieleń zamiast błota: A Z siewu, B Z rolki, C Łąka kwietna, D Rośliny okrywowe](../../assets/schematy/abc-trawnik.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Dopłata do kilku centymetrów jest mała, bo robocizna pozostaje prawie taka sama. Powyżej ok. 20–25 cm zysk szybko maleje.
 
+## Opcje na rysunku
+
+![Grubość ocieplenia: A Ok. 15 cm, B Ok. 20 cm, C 25 cm i więcej](../../assets/schematy/abc-grubosc-ocieplenia.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Zacznij od taniego basenu sezonowego i sprawdź, jak często ktoś z niego korzysta.
 
+## Opcje na rysunku
+
+![Basen: A Rozporowy lub stelażowy, B Wkopany z tworzywa lub kompozytu, C Betonowy, D Staw kąpielowy](../../assets/schematy/abc-basen.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

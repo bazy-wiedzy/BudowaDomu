@@ -8,6 +8,10 @@
 
 Kompromisem jest kuchnia półotwarta albo przesuwne przeszklenie. Przy częstym smażeniu wybierz możliwość zamknięcia.
 
+## Opcje na rysunku
+
+![Kuchnia i salon z góry: A Otwarta, B Półotwarta, C Zamknięta, D Z przesuwną ścianą](../../assets/schematy/abc-kuchnia-otwarta-czy-zamknieta.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Na podłogówce sprawdź opór cieplny. Płytki przewodzą najlepiej, a deska warstwowa jest dobrym kompromisem.
 
+## Opcje na rysunku
+
+![Podłogi: wygląd i przekrój: A Deska lita, B Deska warstwowa, C Panele laminowane, D Winyl, E Gres](../../assets/schematy/abc-podloga-w-pokojach.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

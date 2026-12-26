@@ -8,6 +8,10 @@
 
 Przy pompie ciepła, rekuperacji i braku kominka komin jest zbędny. Oszczędzasz pieniądze i przebicie dachu.
 
+## Opcje na rysunku
+
+![Komin: A Bez komina, B Jeden komin systemowy, C Komin zewnętrzny stalowy](../../assets/schematy/abc-czy-budowac-komin.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

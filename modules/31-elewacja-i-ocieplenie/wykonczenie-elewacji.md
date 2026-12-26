@@ -16,6 +16,10 @@ Tynk na większości i trwalszy materiał przy wejściu oraz cokole dają dobry 
 
 ![Elewacja z desek na murze: deski elewacyjne, szczelina wentylacyjna z rusztem, wiatroizolacja, wełna mineralna, mur nośny, tynk wewnętrzny](../../assets/schematy/w-elewacja-wentylowana.svg)
 
+## Opcje na rysunku
+
+![Elewacja: A Tynk cienkowarstwowy, B Klinkier lub płytki, C Drewno, D Włóknocement lub blacha, E Imitacje drewna](../../assets/schematy/abc-wykonczenie-elewacji.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

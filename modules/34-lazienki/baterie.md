@@ -8,6 +8,10 @@
 
 Podtynkowe wyglądają lepiej, ale element w ścianie zostaje na lata. Kupuj markę z dostępnymi częściami.
 
+## Opcje na rysunku
+
+![Bateria przy prysznicu: A Natynkowe, B Podtynkowe, C Termostatyczne](../../assets/schematy/abc-baterie.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

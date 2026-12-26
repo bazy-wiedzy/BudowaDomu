@@ -149,3 +149,14 @@ Rysunki pokazują zasadę. Wymiary i materiały podaje projekt, a o konstrukcji 
 ![Teren przy domu. Dobrze: Grunt opada od ściany. Deszcz odpływa. Źle: Grunt opada do ściany. Woda stoi przy fundamencie.](../assets/schematy/p-spadek-terenu.svg)
 
 ![Co jest pod kostką. Dobrze: Gruba warstwa ubitego kruszywa, podsypka i krawężnik w betonie. Źle: Kostka na piasku i ziemi. Po zimie robią się koleiny.](../assets/schematy/p-kostka.svg)
+
+## Skąd te liczby
+
+| Liczba z rysunku | Źródło |
+|------------------|--------|
+| co najmniej 5 cm betonu wokół prętów w fundamencie | [Murator](https://muratordom.pl/budowa/fundamenty/zbrojenie-fundamentow-jak-je-wykonac-prawidlowo-tych-bledow-nie-mozesz-popelnic-aa-NZZC-8s5F-1q5D.html), [Politechnika Lubelska](https://wbia.pollub.pl/fcp/iPREgARcJNScXKxEMUA9DBXljWXdFEjNQZ18Qc21XcwNuc2oRPBIWBHJ-QQQUSg8/_global/public/wbia/files/77/attachment/2241zbrojeniezasady.pdf) |
+| klej na co najmniej 40% płyty, zakład siatki 10 cm, styki płyt co najmniej 10 cm od rogów okien | [Murator](https://muratordom.pl/remont-domu/termomodernizacja/od-gruntowania-do-malowania-7-etapow-poprawnego-ocieplania-metoda-etics-aa-xiGr-p5Z6-B8XB.html) |
+| 220 cm² otworów w drzwiach łazienki | [§ 79 dotychczasowych warunków technicznych](https://lexlege.pl/tech-war-budynkow/paragraf-79/); przy projekcie według nowych przepisów zapytaj projektanta |
+| wilgotność wylewki, równość tynków i podłóg | [Tolerancje](tolerancje.md) |
+
+Pozostałe wartości z dopiskiem „zwykle” lub „ok.” to praktyka budowlana. Pierwszeństwo ma projekt i instrukcja producenta.

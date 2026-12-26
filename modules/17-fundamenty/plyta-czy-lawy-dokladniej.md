@@ -28,7 +28,7 @@ Drugi problem to **mróz**. Woda w gruncie po zamarznięciu zwiększa objętoś�
 
 ## Jak to wygląda
 
-![Dwa przekroje obok siebie. Po lewej ława: wąski pas betonu poniżej granicy przemarzania, na nim ściana fundamentowa, a między ścianami zasypka, beton podkładowy, ocieplenie i wylewka. Po prawej płyta: na podbudowie warstwa ocieplenia, na niej jednolita płyta żelbetowa, z boku opaska z izolacji chroniąca przed mrozem](../../assets/schematy/16-lawy-a-plyta.svg)
+![Ławy i płyta w przekroju: ława poniżej granicy przemarzania, ściana fundamentowa, ubity piasek i podłoga; obok płyta ze zbrojeniem na ociepleniu i kruszywie, z opaską przeciw mrozowi](../../assets/schematy/lawy-a-plyta.svg)
 *Na co patrzeć: przy ławach podłoga parteru jest osobną konstrukcją na zasypce. Przy płycie to płyta jest nośną podłogą.*
 
 ## Pojęcia

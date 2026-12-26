@@ -8,6 +8,10 @@
 
 Zwykła listwa MDF zakrywa dylatację i wybacza błędy. Ukryty cokół wymaga decyzji przed tynkami.
 
+## Opcje na rysunku
+
+![Listwa przy podłodze: A Listwa MDF lub drewno, B Listwa wodoodporna, C Cokół zlicowany](../../assets/schematy/abc-listwy-przypodlogowe.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

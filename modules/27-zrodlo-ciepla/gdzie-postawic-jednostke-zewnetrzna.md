@@ -8,6 +8,10 @@
 
 Z dala od sypialni swoich i sąsiada, na osobnym fundamencie, z odpływem skroplin.
 
+## Opcje na rysunku
+
+![Miejsce jednostki zewnętrznej: A Przy ścianie technicznej, B W ogrodzie, C Na dachu płaskim](../../assets/schematy/abc-gdzie-postawic-jednostke-zewnetrzna.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

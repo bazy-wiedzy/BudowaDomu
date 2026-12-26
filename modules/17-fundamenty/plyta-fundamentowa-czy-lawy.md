@@ -10,7 +10,7 @@ Dobry grunt: porównaj koszt całego stanu zero. Słaby lub mokry: zwykle płyta
 
 ## Jak to wygląda
 
-![Przekrój przez ławę fundamentową i przez płytę fundamentową](../../assets/schematy/16-lawy-a-plyta.svg)
+![Ławy i płyta w przekroju: ława poniżej granicy przemarzania, ściana fundamentowa, ubity piasek i podłoga; obok płyta ze zbrojeniem na ociepleniu i kruszywie, z opaską przeciw mrozowi](../../assets/schematy/lawy-a-plyta.svg)
 
 ## Opcje na rysunku
 

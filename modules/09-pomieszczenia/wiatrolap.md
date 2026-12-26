@@ -8,6 +8,10 @@
 
 Zamknięty wiatrołap ogranicza chłód i błoto. Zaplanuj w nim szafę dla wszystkich domowników.
 
+## Opcje na rysunku
+
+![Wejście do domu z góry: A Zamknięty wiatrołap, B Otwarty hol, C Wejście przez pomieszczenie gospodarcze](../../assets/schematy/abc-wiatrolap.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

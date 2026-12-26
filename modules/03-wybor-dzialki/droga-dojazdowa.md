@@ -8,6 +8,10 @@
 
 Najlepsza jest droga publiczna. Przy prywatnej domagaj się zapisu w księdze wieczystej, a nie zgody na słowo.
 
+## Opcje na rysunku
+
+![Dojazd do działki: A Droga publiczna, B Udział w drodze prywatnej, C Służebność przejazdu](../../assets/schematy/abc-droga-dojazdowa.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

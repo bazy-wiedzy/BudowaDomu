@@ -8,6 +8,10 @@
 
 PVC daje najlepszy stosunek ceny do parametrów. Aluminium wybierz do dużych przesuwnych przeszkleń.
 
+## Opcje na rysunku
+
+![Rama okna w przekroju: A PVC, B Drewno, C Drewno i aluminium, D Aluminium](../../assets/schematy/abc-material-okien.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -8,6 +8,10 @@
 
 Do podłogi gres o dobrej antypoślizgowości. Format 60×60 jest najłatwiejszym kompromisem.
 
+## Opcje na rysunku
+
+![Rozmiar płytek: A Glazura ścienna, B Gres średniego formatu, C Wielki format, D Mozaika](../../assets/schematy/abc-rozmiar-i-rodzaj-plytek.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

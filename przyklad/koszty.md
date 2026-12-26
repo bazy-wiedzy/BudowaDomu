@@ -8,11 +8,11 @@
 
 | Pozycja | Obliczenie | Kwota |
 |---------|------------|-------|
-| Dom do stanu deweloperskiego | 122 m² × 6 014 zł × 1,08 VAT | 792 tys. zł |
-| Wykończenie wnętrz | 122 m² × 2 000 zł | 244 tys. zł |
+| Dom do stanu deweloperskiego | 122 m² × 6 014 zł × 1,08 VAT | 792 tys. zł |
+| Wykończenie wnętrz | 122 m² × 2 000 zł | 244 tys. zł |
 | Projekt, przyłącza, kierownik, podjazd, ogrodzenie | założenie | 130 tys. zł |
 | Rezerwa | 15% powyższych | 175 tys. zł |
-| **Razem bez działki** | | **1 341 tys. zł** |
+| **Razem bez działki** | | **1 341 tys. zł** |
 
 ## Dwie oferty na fundament
 
