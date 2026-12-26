@@ -49,6 +49,29 @@ Dom finansowany z obecnego lokum.
 - **Minusy:** trzeba gdzieś mieszkać w trakcie
 - **Wybierz, gdy:** możesz przeczekać u rodziny lub w wynajmie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Masz działkę, stałe dochody i płacisz za wynajem | kredyt w transzach |
+| Mieszkasz u siebie i nikt Cię nie goni | oszczędności etapami |
+| Masz ok. jednej trzeciej kwoty | gotówka do stanu surowego, potem kredyt |
+| Masz mieszkanie bez kredytu i gdzie przeczekać | sprzedaż mieszkania |
+
+## Przykład
+
+Bank płaci dopiero po zakończeniu etapu, a ekipa chce zapłaty w piątek. Potrzebujesz własnej poduszki na te kilka tygodni. Najlepiej wielkości jednej typowej raty dla wykonawcy.
+
+## O co zapytać
+
+1. Po jakim etapie bank wypłaci kolejną część i ile dni to trwa?
+2. Co się stanie, gdy budowa potrwa rok dłużej?
+3. Czy bank zaliczy działkę jako wkład własny?
+
+## Najczęstsza pomyłka
+
+⚠️ Start z pieniędzmi tylko do stanu surowego i nadzieją, że reszta się znajdzie. Zimny, niezamknięty dom niszczeje, a bank niechętnie finansuje przerwaną budowę.
+
 ## Uwaga
 
 ⚠️ Bank ocenia wartość działki i budowy po swojemu. Zapytaj o zasady, zanim kupisz działkę. To informacja ogólna, a nie doradztwo finansowe.

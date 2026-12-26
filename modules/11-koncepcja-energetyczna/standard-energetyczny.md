@@ -40,6 +40,28 @@ Bardzo niskie zapotrzebowanie na ciepło.
 - **Minusy:** rygor projektu, okien i wykonania
 - **Wybierz, gdy:** działka jest słoneczna, a bryła prosta
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budżet ledwo się zamyka | minimum z przepisów, ale bardzo starannie wykonane |
+| Chcesz niskich rachunków bez przesady | energooszczędny |
+| Działka jest słoneczna, bryła prosta, a projektant ma doświadczenie | pasywny |
+
+## Przykład
+
+Podziel dopłatę przez roczną oszczędność. Dopłata 10 tys. zł i 500 zł oszczędności rocznie to 20 lat. Taki rachunek ułatwia rozmowę lepiej niż nazwa standardu.
+
+## O co zapytać
+
+1. Ile kilowatogodzin rocznie zużyje dom na ogrzewanie?
+2. Jaki wynik próby szczelności zapiszemy w umowie?
+3. Ile kosztuje każdy krok powyżej minimum i ile oszczędza rocznie?
+
+## Najczęstsza pomyłka
+
+⚠️ Dokładanie grubości ocieplenia przy nieszczelnym domu. Najpierw szczelność i dokładne wykonanie styków, dopiero potem kolejne centymetry.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Nowe czy dotychczasowe warunki techniczne →](nowe-czy-dotychczasowe-warunki-techniczne.md)

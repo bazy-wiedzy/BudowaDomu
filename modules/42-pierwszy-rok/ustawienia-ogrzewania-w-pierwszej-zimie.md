@@ -8,6 +8,10 @@
 
 Uruchomienie zostaw instalatorowi, a potem przez kilka tygodni koryguj po trochu i zapisuj zmiany.
 
+## Jak to działa
+
+![Krzywa grzewcza: im zimniej na dworze, tym cieplejsza woda w podłodze](../../assets/schematy/jak-krzywa.svg)
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

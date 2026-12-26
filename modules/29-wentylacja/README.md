@@ -8,6 +8,8 @@ Szczelny dom sam nie oddycha. Wentylację wybiera się przed projektem, bo kana�
 
 ## Jak to działa
 
+![Droga powietrza: sypialnia, szczelina pod drzwiami, korytarz, łazienka](../../assets/schematy/jak-przeplyw.svg)
+
 ![Jak działa rekuperator: zużyte powietrze ogrzewa świeże](../../assets/schematy/jak-rekuperator.svg)
 
 ## Na zdjęciach

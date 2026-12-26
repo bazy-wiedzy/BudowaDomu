@@ -40,6 +40,28 @@ Prąd tylko z sieci.
 - **Minusy:** pełne rachunki
 - **Wybierz, gdy:** dach jest zacieniony
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pompa ciepła, praca z domu, słoneczny dach | od razu |
+| Pieniądze się kończą | sama rura i miejsce na urządzenia |
+| Dach zacieniają drzewa lub sąsiedni budynek | na razie bez paneli |
+
+## Przykład
+
+Zostaw na budowie pustą rurę z dachu do rozdzielnicy i sfotografuj jej trasę. Kosztuje niewiele, a później oszczędza kucia i kabli na elewacji.
+
+## O co zapytać
+
+1. Ile prądu zużyję w południe, a ile wieczorem?
+2. Po jakiej cenie sprzedawca odkupi nadwyżkę?
+3. Czy cień z komina lub drzewa pada na choć jeden panel?
+
+## Najczęstsza pomyłka
+
+⚠️ Dobór wielkości do rocznego zużycia bez patrzenia na porę dnia. Latem prądu jest za dużo, a zimą, gdy pracuje pompa, za mało.
+
 ## Uwaga
 
 ⚠️ Nowe przepisy techniczne przewidują obowiązki dotyczące energii słonecznej w kolejnych latach. Zapytaj projektanta, co dotyczy Twojego domu.

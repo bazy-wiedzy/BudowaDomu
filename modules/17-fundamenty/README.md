@@ -6,6 +6,10 @@ Fundament przenosi ciężar domu na grunt i chroni go przed mrozem i wodą. Najw
 
 **Warto przeczytać wcześniej:** [Grunt i woda: badania geotechniczne](../06-grunt-i-woda/README.md), [Roboty ziemne](../16-roboty-ziemne/README.md)
 
+## Jak to działa
+
+![Mróz podnosi płytką ławę, nie sięga pod głęboką, a przy płycie zatrzymuje go opaska z ocieplenia](../../assets/schematy/jak-przemarzanie.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

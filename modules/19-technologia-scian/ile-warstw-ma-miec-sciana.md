@@ -53,6 +53,28 @@ Mur, ocieplenie i osłona z cegły.
 - **Minusy:** koszt, grubość, trudny montaż
 - **Wybierz, gdy:** chcesz klinkieru na całości
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowy dom i zwykła ekipa | dwuwarstwowa |
+| Elewacja z cegły na całym domu | trójwarstwowa |
+| Ekipa przeszkolona w systemie jednowarstwowym | jednowarstwowa |
+
+## Przykład
+
+Narysuj ścianę w skali 1:10. Zobaczysz, że trójwarstwowa ma ponad 45 cm. Przy małej działce to realnie mniejsze pokoje albo większy dom.
+
+## O co zapytać
+
+1. Kto wykonał u was co najmniej kilka takich ścian?
+2. Jak rozwiązane są wieniec, nadproża i okna?
+3. Ile centymetrów zabierze cała ściana z powierzchni domu?
+
+## Najczęstsza pomyłka
+
+⚠️ Wybór ściany jednowarstwowej z myślą o oszczędności na ociepleniu. Nie wybacza ona błędów: każda źle wypełniona spoina staje się zimnym miejscem.
+
 ---
 
 [← Materiał na ściany nośne](material-na-sciany-nosne.md) · [wszystkie wybory w dziale](README.md) · [Grubość muru nośnego →](grubosc-muru-nosnego.md)

@@ -6,6 +6,10 @@ Podłogówka, grzejniki, klimatyzacja: jak oddać ciepło zimą i jak nie dopuś
 
 **Warto przeczytać wcześniej:** [Źródło ciepła](../27-zrodlo-ciepla/README.md)
 
+## Jak to działa
+
+![Krzywa grzewcza: im zimniej na dworze, tym cieplejsza woda w podłodze](../../assets/schematy/jak-krzywa.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

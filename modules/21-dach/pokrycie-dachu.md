@@ -62,6 +62,29 @@ Elastyczne płytki na deskowaniu.
 - **Minusy:** krótsza trwałość, pełne poszycie
 - **Wybierz, gdy:** kryjesz altanę lub mały dach
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Stromy dach i sypialnie na poddaszu | dachówka |
+| Mały spadek i prosta bryła | blacha na rąbek |
+| Ograniczony budżet | blachodachówka z dobrym wyciszeniem |
+| Dach w lesie, pełen igieł i mchu | gładkie pokrycie, łatwe do czyszczenia |
+
+## Przykład
+
+Porównaj oferty na cały dach, a nie cenę metra materiału. Tania dachówka z drogimi gąsiorami i obróbkami potrafi wyjść drożej niż na pierwszy rzut oka.
+
+## O co zapytać
+
+1. Jaki najmniejszy spadek dopuszcza producent?
+2. Ile waży metr pokrycia i czy projekt więźby to uwzględnia?
+3. Co jest w cenie: gąsiory, obróbki, śniegołapy, rynny?
+
+## Najczęstsza pomyłka
+
+⚠️ Zmiana lekkiej blachy na ciężką dachówkę po zrobieniu więźby. Konstrukcja była policzona na inny ciężar. O takiej zmianie decyduje projektant.
+
 ---
 
 [← Konstrukcja dachu](konstrukcja-dachu.md) · [wszystkie wybory w dziale](README.md) · [Warstwa pod pokryciem →](warstwa-pod-pokryciem.md)

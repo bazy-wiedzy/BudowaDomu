@@ -44,6 +44,8 @@ Dla samego fundamentu źródła różnią się nawet dwukrotnie, bo liczą inny 
 - ogrodzenie, podjazd, taras i ogród
 - kuchnia, szafy, lampy, rolety i meble
 
+Kwoty dla większości tych pozycji są na stronie [Koszty poza domem](koszty-poza-domem.md).
+
 Same koszty dodatkowe poza domem i działką jedno ze źródeł szacuje na 85–190 tys. zł. Do całości dodaj 10–20% rezerwy.
 
 ## Cały budżet: przykład

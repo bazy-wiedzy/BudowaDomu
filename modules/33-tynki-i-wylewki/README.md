@@ -12,6 +12,10 @@ Mokre roboty, które wnoszą do domu tony wody. Kolejność i schnięcie decyduj
 
 ![Strop między piętrami: posadzka, wylewka z rurami ogrzewania, folia, materiał tłumiący kroki, np. styropian akustyczny, strop żelbetowy, tynk na suficie](../../assets/schematy/w-strop-miedzy-pietrami.svg)
 
+## Jak to działa
+
+![Podłoga pływająca tłumi kroki, a wylewka połączona ze stropem przenosi hałas](../../assets/schematy/jak-kroki.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

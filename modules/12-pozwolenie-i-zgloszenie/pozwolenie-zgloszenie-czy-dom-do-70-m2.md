@@ -40,6 +40,29 @@ Uproszczone zgłoszenie, do dwóch kondygnacji.
 - **Minusy:** odpowiedzialność za budowę po stronie inwestora
 - **Wybierz, gdy:** budujesz mały dom dla siebie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Bierzesz kredyt | pozwolenie, chyba że bank wyraźnie zaakceptuje inną drogę |
+| Dom mieści się cały na własnej działce i nie wpływa na sąsiadów | zgłoszenie z projektem |
+| Mały dom dla siebie, do 70 m² zabudowy | uproszczona procedura, po rozmowie z projektantem |
+| Dom ma stanąć blisko granicy | pozwolenie |
+
+## Przykład
+
+Zanim złożysz wniosek, umów krótką rozmowę w starostwie. Zabierz plan działki i zapytaj, czego brakowało w ostatnich wnioskach, które wróciły do poprawy.
+
+## O co zapytać
+
+1. Jakie dokumenty przyjmuje mój bank?
+2. Czy oddziaływanie domu wychodzi poza działkę?
+3. Kto odpowiada za bezpieczeństwo, gdy rezygnuję z kierownika budowy?
+
+## Najczęstsza pomyłka
+
+⚠️ Wybór procedury tylko po liczbie formularzy. Mniej papierów oznacza często więcej odpowiedzialności po Twojej stronie.
+
 ## Uwaga
 
 ⚠️ 70 m² oznacza powierzchnię zabudowy, a nie użytkową. Kierownika warto zatrudnić także wtedy, gdy przepisy go nie wymagają.

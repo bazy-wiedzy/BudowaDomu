@@ -40,6 +40,28 @@ Pieniądze trzyma notariusz.
 - **Minusy:** dodatkowy koszt
 - **Wybierz, gdy:** kwota jest duża, a strony się nie znają
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Bank jeszcze nie wydał decyzji | zaliczka albo zadatek z zapisanym warunkiem zwrotu |
+| Masz gotówkę i boisz się, że sprzedający się rozmyśli | zadatek |
+| Kwota jest wysoka, a stron nic nie łączy | depozyt u notariusza |
+
+## Przykład
+
+Wpłacasz 20 tys. zł zadatku i bank odmawia kredytu. Bez dodatkowego zapisu możesz stracić całą kwotę. Jedno zdanie w umowie, że w takim razie zadatek wraca, rozwiązuje problem.
+
+## O co zapytać
+
+1. Czy w umowie jest słowo „zadatek”, czy „zaliczka”?
+2. Co się stanie z pieniędzmi, gdy bank odmówi kredytu?
+3. Do kiedy sprzedający musi podpisać umowę ostateczną?
+
+## Najczęstsza pomyłka
+
+⚠️ Traktowanie obu słów jak synonimów. Zadatek zwykle przepada, gdy wycofa się kupujący. Gdy wycofa się sprzedający, oddaje podwójną kwotę. Zaliczkę po prostu się zwraca.
+
 ---
 
 [← Forma umowy przedwstępnej](forma-umowy-przedwstepnej.md) · [wszystkie wybory w dziale](README.md) · [Kto sprawdza dokumenty →](kto-sprawdza-dokumenty.md)

@@ -10,6 +10,8 @@ Ile to naprawdę kosztuje, czego nie ma w ofertach i jak nie skończyć budowy n
 
 [Ile to kosztuje w 2026 roku](ile-to-kosztuje.md): ceny za metr, podział na etapy, przykład całego budżetu i arkusz do własnych obliczeń.
 
+[Koszty poza domem](koszty-poza-domem.md): projekt, przyłącza, nadzór, ogrodzenie i podjazd z kwotami.
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

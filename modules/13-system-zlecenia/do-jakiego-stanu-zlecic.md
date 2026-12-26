@@ -40,6 +40,28 @@ Dom gotowy do wprowadzenia.
 - **Minusy:** wysoka cena, mniejsza kontrola nad materiałami
 - **Wybierz, gdy:** wartość czasu jest większa niż dopłata
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Masz sprawdzonych instalatorów i czas | stan surowy |
+| Chcesz sam wybrać łazienki i podłogi | stan deweloperski |
+| Pracujesz dużo lub za granicą | pod klucz |
+
+## Przykład
+
+Weź dwie oferty i przepisz je do jednej tabeli: wiersz to rzecz, kolumna to firma. Puste pola pokażą, za co dopłacisz później.
+
+## O co zapytać
+
+1. Co dokładnie jest w cenie: parapety, drzwi wewnętrzne, biały montaż, podjazd?
+2. Kto odpowiada za usterkę, która wyjdzie po wejściu następnej ekipy?
+3. Czy mogę zmienić materiał i jak się wtedy rozliczamy?
+
+## Najczęstsza pomyłka
+
+⚠️ Wiara, że „stan deweloperski” znaczy wszędzie to samo. W jednej ofercie są gładzie i drzwi wejściowe, w innej surowe tynki.
+
 ---
 
 [← Kto prowadzi budowę](kto-prowadzi-budowe.md) · [wszystkie wybory w dziale](README.md) · [Kto kupuje materiały →](kto-kupuje-materialy.md)

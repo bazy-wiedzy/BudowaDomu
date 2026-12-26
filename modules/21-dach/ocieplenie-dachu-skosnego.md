@@ -57,6 +57,28 @@ Gruba warstwa na suficie.
 - **Minusy:** zimny strych
 - **Wybierz, gdy:** poddasza nie będziesz używać
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mieszkasz na poddaszu | dwie warstwy: między krokwiami i pod nimi |
+| Poddasze zostaje puste | ocieplenie na stropie |
+| Belki mają być widoczne w pokoju | ocieplenie nad krokwiami |
+
+## Przykład
+
+Zmierz wysokość krokwi. Jeśli ma 18 cm, a projekt każe dać 30 cm wełny, brakujące 12 cm musi się znaleźć pod krokwiami. Pokój będzie o tyle niższy przy skosie.
+
+## O co zapytać
+
+1. Jaka jest łączna grubość i lambda obu warstw?
+2. Kto skleja folię i kto to odbiera przed płytami?
+3. Czy zostanie szczelina wentylacyjna tam, gdzie wymaga jej membrana?
+
+## Najczęstsza pomyłka
+
+⚠️ Ściskanie grubej wełny w zbyt płytkim polu. Zgnieciona wełna grzeje gorzej, bo to powietrze w niej zatrzymuje ciepło.
+
 ---
 
 [← Hydroizolacja dachu płaskiego](hydroizolacja-dachu-plaskiego.md) · [wszystkie wybory w dziale](README.md) · [Rynny →](rynny.md)

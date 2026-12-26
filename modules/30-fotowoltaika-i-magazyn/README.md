@@ -6,6 +6,10 @@ Panele można dołożyć później, pod warunkiem że dach, kable i rozdzielnica
 
 **Warto przeczytać wcześniej:** [Dach](../21-dach/README.md), [Instalacja elektryczna](../25-instalacja-elektryczna/README.md)
 
+## Jak to działa
+
+![Prąd z paneli w południe i zużycie domu rano oraz wieczorem](../../assets/schematy/jak-panele.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

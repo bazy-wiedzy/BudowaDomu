@@ -6,6 +6,10 @@ Kształt domu kosztuje więcej niż jego metraż. Tu ustalasz, czego naprawdę p
 
 **Warto przeczytać wcześniej:** [Budżet i finansowanie](../01-budzet-i-finansowanie/README.md), [Fizyka domu po ludzku](../02-fizyka-domu/README.md), [Co wolno tu zbudować: plan miejscowy, plan ogólny i WZ](../04-plan-miejscowy-i-wz/README.md)
 
+## Jak to działa
+
+![Słońce latem stoi wysoko i okap zasłania okno, zimą świeci nisko i ogrzewa pokój](../../assets/schematy/jak-slonce.svg)
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

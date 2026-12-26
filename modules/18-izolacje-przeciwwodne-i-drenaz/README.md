@@ -14,6 +14,8 @@ Wody z fundamentu nie da się potem łatwo wygonić. Izolacja musi być ciągła
 
 ## Jak to działa
 
+![Drenaż: żwir, tkanina, rura z otworami i studzienka z odpływem](../../assets/schematy/jak-drenaz.svg)
+
 ![Dlaczego mur ciągnie wodę z ziemi i co robi pozioma izolacja](../../assets/schematy/jak-podciaganie.svg)
 
 ## Wybory
