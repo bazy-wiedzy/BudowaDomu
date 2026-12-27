@@ -37,6 +37,21 @@ Dom zaczyna być widoczny. Najważniejsza jest pierwsza warstwa.
 | Otwory mają właściwy wymiar | zmierz szerokość, wysokość i przekątne | zgodne z zamówieniem okien |
 | Nadproża mają dość podparcia | sprawdź oparcie z obu stron | zgodne z projektem lub instrukcją systemu |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Przesunięcie spoin, bloczek do 25 cm wysokości | **0,4 wysokości, czyli ok. 10 cm** | taśma |
+| Przesunięcie spoin, wyższy bloczek | **co najmniej 10 cm** | taśma |
+| Pion ściany na jednym piętrze | **do 2 cm** | laser lub pion |
+| Górna krawędź podokiennika | **co najmniej 85 cm nad gotową podłogą** | dolicz grubość podłogi |
+
+![Mur: spoiny przesunięte o co najmniej 10 cm, odchylenie ściany do 2 cm na piętrze](../assets/schematy/l-mur.svg)
+
+2 cm to granica z norm. Przy takim odchyleniu dopłacisz za grubszy tynk, więc reaguj wcześniej.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: murowanie bez błędów](https://muratordom.pl/budowa/sciany-murowane/murowanie-scian-bez-bledow-fachowy-poradnik-aa-fHDt-Hni4-pftj.html), [Warunki techniczne od 1 grudnia 2026 r.](https://www.ppoz.opole.pl/inne/war_tech.html)
+
 ## Dobrze czy źle
 
 ![Pierwsza warstwa bloczków. Dobrze: Ułożona na zaprawie wyrównującej i sprawdzona poziomicą. Źle: Krzywa od początku. Każda następna warstwa powiela błąd.](../assets/schematy/p-pierwsza-warstwa.svg)

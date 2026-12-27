@@ -33,6 +33,17 @@ Fundament dostaje ochronę przed wodą i chłodem, a podłoga parteru swoje pod�
 | Kanalizacja ma spadek | przyłóż poziomicę do rur przed zasypaniem | spadek stały w stronę wyjścia |
 | Powierzchnia jest równa | łata lub niwelator | murarz może zacząć bez grubego wyrównywania |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Papa na ławie | **wystaje co najmniej 10 cm poza ścianę** | taśma, przed murowaniem |
+| Łata na dziurze w masie bitumicznej | **co najmniej 10 cm większa z każdej strony** | oględziny przed zasypaniem |
+
+Wystający pas papy jest po to, żeby połączyć go z izolacją podłogi. Nie pozwól go obciąć.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: hydroizolacja fundamentów](https://muratordom.pl/budowa/fundamenty/hydroizolacja-fundamentow-wykonywanie-izolacji-przeciwwilgociowej-aa-r5yZ-RaP7-cqzc.html), [Inżynier Budownictwa: hydroizolacje bezspoinowe](https://inzynierbudownictwa.pl/?p=6736).
+
 ## Dobrze czy źle
 
 ![Izolacja pozioma i pionowa. Dobrze: Izolacja ściany łączy się z izolacją podłogi bez przerwy. Źle: Są dwie przerwy. Przez każdą woda wchodzi w mur.](../assets/schematy/p-hydroizolacja-laczenie.svg)

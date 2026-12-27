@@ -31,6 +31,22 @@ Powstaje więźba lub montowane są wiązary.
 | Połączenia są kompletne | policz gwoździe lub śruby w złączach | złącza są wypełnione według projektu |
 | Drewno nie styka się z kominem | zmierz odstęp | zgodny z instrukcją komina |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Wilgotność drewna | **15–18%** | miernik, także w świeżo przeciętym miejscu |
+| Drewno do odrzucenia | **powyżej 24%** | miernik |
+| Śruby w murłacie | **zwykle co 1–1,5 m, ważny jest projekt** | taśma, policz sztuki |
+| Drewno od komina, bez osłony | **co najmniej 30 cm** | taśma |
+| Drewno od komina, za tynkiem 25 mm na siatce | **co najmniej 15 cm** | taśma |
+
+![Drewno przy kominie: 30 cm odstępu bez osłony, 15 cm przy tynku 25 mm na siatce](../assets/schematy/l-komin.svg)
+
+Pożar sadzy w kominie trwa krótko, ale rozgrzewa obudowę. Dlatego odstęp sprawdza się, zanim zasłoni go wełna.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: kontrola więźby](https://muratordom.pl/budowa/dach/wiezba-dachowa-bez-bledow-jak-sprawdzic-zamowione-drewno-i-skontrolowac-prace-ciesli-przy-montazu-wiezby-aa-Wk37-kbws-5MQc.html), [Cenauslug: błędy przy więźbie](https://cenauslug.pl/poradniki/najczestsze-bledy-przy-montazu-wiezby-dachowej-6-wpadek-ktore-kosztuja-najwiecej), [Warunki techniczne od 1 grudnia 2026 r.](https://www.ppoz.opole.pl/inne/war_tech.html)
+
 ## Dobrze czy źle
 
 ![Belka na ścianie, czyli murłata. Dobrze: Leży na papie i jest przykręcona do betonu śrubami. Źle: Bez papy i bez śrub. Drewno wilgotnieje, a wiatr może ruszyć dach.](../assets/schematy/p-murlata.svg)

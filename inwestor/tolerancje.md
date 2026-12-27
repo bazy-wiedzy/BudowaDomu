@@ -1,6 +1,6 @@
 # Tolerancje: ile milimetrów to jeszcze norma
 
-[← Kontrola inwestora](README.md)
+[← Kontrola inwestora](README.md) · [Liczby na budowie](liczby-na-budowie.md)
 
 Żadna ściana nie jest idealna. Wartości zależą od normy, materiału i systemu, a źródła czasem podają różne liczby. Dlatego **wymagania wpisz do umowy przed rozpoczęciem pracy**. Tabela pomaga ocenić, czy rozmawiacie o drobiazgu, czy o wadzie.
 

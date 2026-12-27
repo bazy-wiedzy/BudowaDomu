@@ -33,6 +33,19 @@ Pod wylewką znika system, którego naprawa oznacza kucie.
 | Pętle są szczelne | manometr i protokół | ciśnienie utrzymane według instrukcji systemu |
 | Poziomy pasują do podłóg | sprawdź grubości z listą posadzek | gotowa podłoga wyjdzie równo |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Ciśnienie próby | **często ok. 6 barów, ważna jest instrukcja systemu** | manometr |
+| Czas próby | **co najmniej 24 godziny** | zdjęcie manometru na początku i końcu |
+| Dopuszczalny spadek | **ok. 0,2 bara, bez żadnych wycieków** | porównaj zdjęcia |
+| Podczas wylewania podłogi | **rury zostają pod ciśnieniem** | spójrz na manometr w dniu wylewki |
+
+Zrób zdjęcie manometru z datą. Lekki spadek na początku jest normalny, bo rury się rozciągają.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [KB.pl: próba szczelności podłogówki](https://kb.pl/aktualnosci/budowa-domu/test-szczelnosci-ogrzewania-podlogowego/).
+
 ## Dobrze czy źle
 
 ![Wylewka przy ścianie. Dobrze: Miękka taśma na całym obwodzie. Podłoga ma gdzie się rozszerzyć. Źle: Wylewka dotyka ściany. Pęka i przenosi hałas kroków.](../assets/schematy/p-tasma-brzegowa.svg)

@@ -33,6 +33,18 @@ Dom przestaje moknąć. Przecieki powstają zwykle na stykach, a nie na środku 
 | Rynny mają spadek | wlej wodę | spływa bez kałuż |
 | Obróbki komina są wpuszczone lub uszczelnione systemowo | obejrzyj zdjęcia od dekarza | nie jest to sam silikon |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Zakład pasów membrany | **10–15 cm** | linia nadrukowana na membranie |
+| Zakład przy dachu poniżej 22° | **co najmniej 20 cm** | instrukcja producenta |
+| Wywinięcie membrany na komin i ścianę | **10–15 cm w górę, przyklejone** | zdjęcie przed obróbką |
+
+Różne membrany mają różne wymagania. Poproś o kartę tej, która leży na Twoim dachu.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: membrana dachowa](https://muratordom.pl/budowa/dach/membrany-dachowe-bez-tajemnic-jaka-powinna-byc-membrana-wstepnego-krycia-aa-7NQP-tA2b-MCqQ.html), [Instrukcja membrany Ventia](https://cdn.shopify.com/s/files/1/0024/1270/7886/files/VENTIA_install_guide.pdf).
+
 ## Dobrze czy źle
 
 ![Łączenie membrany na dachu. Dobrze: Górny pas zachodzi na dolny, jak dachówki. Źle: Dolny pas leży na górnym. Woda spływa pod folię.](../assets/schematy/p-membrana-zaklad.svg)

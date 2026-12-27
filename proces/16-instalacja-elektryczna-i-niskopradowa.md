@@ -30,6 +30,20 @@ Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
 | Duże urządzenia mają osobne obwody | poproś o listę obwodów | płyta, piekarnik, pralka, zmywarka i pompa osobno |
 | Puszki są głębokie i równe | sprawdź przy drzwiach i blatach | właściwa wysokość od gotowej podłogi |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Gniazdko od wanny lub kabiny | **co najmniej 60 cm** | taśma na projekcie łazienki |
+| Wysokość strefy bez gniazd | **do 225 cm nad podłogą** | dotyczy też gniazdka nad lustrem |
+| Wyłącznik różnicowoprądowy | **30 mA** | napis na aparacie, wynik w protokole |
+
+![Łazienka: gniazdko dopiero 60 cm od wanny lub kabiny](../assets/schematy/l-strefy-lazienki.svg)
+
+Ustal położenie wanny i kabiny przed kablami. Przesunięcie prysznica o 30 cm może unieważnić miejsce gniazdka.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Inżynier Budownictwa: pralka i strefy w łazience](https://inzynierbudownictwa.pl/czy-pralka-moze-stac-obok-prysznica/), [Budujemy Dom: osprzęt w łazience](https://m.budujemydom.pl/files/kjx/modernizacja_inst11_04.pdf).
+
 ## Dobrze czy źle
 
 ![Kable w ścianie. Dobrze: Biegną pionowo i poziomo. Łatwo zgadnąć, gdzie są. Źle: Biegną na skos. Wiercenie pod półkę trafia w kabel.](../assets/schematy/p-przewody.svg)

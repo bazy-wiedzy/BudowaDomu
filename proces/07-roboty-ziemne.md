@@ -28,6 +28,16 @@ Znika humus, powstaje wykop, a grunt po raz pierwszy naprawdę widać.
 | Dno jest suche i nienaruszone | obejrzyj po deszczu | brak błota i kałuż |
 | Podsypka jest zagęszczona | poproś o wynik pomiaru płytą lub sondą | wynik zgodny z projektem |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Zagęszczenie podsypki pod domem | **wskaźnik co najmniej 0,97, jeśli projekt nie żąda więcej** | wynik badania od geotechnika |
+
+Wynik ma być na papierze. Odcisk buta albo słowo operatora to nie pomiar.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Błędy posadowienia, wskaźnik 0,97 — Politechnika Warszawska](https://www.kgradkowski.il.pw.edu.pl/pliki/Bledy-w-ocenie.pdf).
+
 ## Dobrze czy źle
 
 ![Zagęszczanie podsypki. Dobrze: Piasek układany warstwami po ok. 20–30 cm, każda ubita osobno. Źle: Cały piasek wsypany naraz. Zagęszczarka ubija tylko wierzch.](../assets/schematy/p-zageszczanie.svg)

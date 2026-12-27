@@ -9,6 +9,7 @@ Jak sprawdzać postępy i jakość, gdy nie jest się budowlańcem. Nie musisz u
 | [Plan wizyt](plan-wizyt.md) | których momentów nie wolno przegapić |
 | [Dobrze czy źle: album rysunków](dobrze-zle.md) | 52 pary obrazków do porównania na budowie |
 | [Narzędzia i pomiary](narzedzia.md) | co kupić i jak mierzyć |
+| [Liczby na budowie](liczby-na-budowie.md) | centymetry, dni i stopnie do sprawdzenia od wykopu po balustradę |
 | [Tolerancje](tolerancje.md) | ile milimetrów to jeszcze norma |
 | [Gdy coś jest źle](gdy-cos-jest-zle.md) | jak reagować i nie zapłacić za poprawki |
 | [Dziennik inwestora](dziennik.md) | gotowy szablon notatek |

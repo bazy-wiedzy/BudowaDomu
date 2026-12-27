@@ -39,6 +39,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 | Przyjechał materiał | [Jak czytać etykiety](materialy/jak-czytac-etykiety.md) |
 | Coś wygląda źle | [Gdy coś jest źle](inwestor/gdy-cos-jest-zle.md) |
 | Ekipa chce pieniędzy za etap | [Odbiory etapów](listy-kontrolne/odbiory-etapow.md) |
+| Jadę na budowę z miarką | [Liczby na budowie](inwestor/liczby-na-budowie.md) |
 | Nie wiem, ile krzywizny to norma | [Tolerancje](inwestor/tolerancje.md) |
 
 Koszt przy opcjach jest podany jako niski, średni lub wysoki **w porównaniu z innymi opcjami tego samego wyboru**.

@@ -34,6 +34,26 @@ Strop spina ściany i na wiele lat ustala, którędy biegną kominy, schody i ka
 | Otwory są zgodne z projektem | porównaj wymiary i położenie | kanały i schody się mieszczą |
 | Beton ma właściwą pogodę | sprawdź prognozę | co najmniej ok. 5°C, bez ulewy |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Wejście na świeży strop | **po 24 godzinach, lepiej po 2–3 dniach** | zakaz wstępu dla ekip |
+| Murowanie na stropie | **po co najmniej tygodniu** | decyduje kierownik |
+| Zdjęcie podpór | **po 28 dniach** | wcześniej tylko z pisemną zgodą konstruktora lub kierownika |
+| Wysokość stopnia | **najwyżej 19 cm, wygodnie 16–18 cm** | licz od gotowych podłóg |
+| Dwie wysokości i szerokość stopnia | **razem 60–65 cm** | taśma |
+| Szerokość biegu | **co najmniej 80 cm** | zmierz po odjęciu tynku i poręczy |
+| Balustrada | **co najmniej 90 cm** | zaplanuj mocowanie |
+
+![Schody i okno: stopień do 19 cm, balustrada od 90 cm, parapet od 85 cm](../assets/schematy/l-schody-okna.svg)
+
+![Ile dni chronić świeży beton. Do połowy wytrzymałości i do 70%: przy 25°C i więcej 2,5 i 5 dni, przy 15–25°C 4 i 9 dni, przy 10–15°C 7 i 13 dni, przy 5–10°C 9 i 18 dni](../assets/schematy/l-beton-dni.svg)
+
+Paleta bloczków na świeżym stropie to częsty i groźny błąd. Zapytaj kierownika, gdzie i kiedy można ją postawić.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Budujemy Dom: strop monolityczny](https://budujemydom.pl/files/qlt/bd4_07_042_047.pdf), [Murator: błędy przy stropach](https://muratordom.pl/budowa/stropy-balkony-schody/bledy-podczas-wykonywania-stropow-gestozebrowych-i-monolitycznych-wyjasnia-ekspert-aa-zDtA-F47L-fSwN.html), [Warunki techniczne od 1 grudnia 2026 r.](https://www.ppoz.opole.pl/inne/war_tech.html), [Heidelberg Materials: pielęgnacja betonu](https://www.heidelbergmaterials.pl/sites/default/files/assets/document/5f/65/c5_-_pielegnacja_betonu.pdf).
+
 ## Dobrze czy źle
 
 ![Stemple pod stropem. Dobrze: Stoją gęsto na deskach do czasu wskazanego w projekcie. Źle: Zdjęte za wcześnie. Strop się ugina i pęka.](../assets/schematy/p-stemple.svg)

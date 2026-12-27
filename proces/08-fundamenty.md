@@ -44,6 +44,20 @@ Powstaje podstawa domu: ławy ze ścianami albo płyta. Prawie wszystko zostanie
 | Odpływy są na miejscu | zmierz od ścian z projektu łazienki | zgodność co do centymetrów |
 | Beton jest pielęgnowany | przyjedź następnego dnia | jest przykryty lub wilgotny |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Ochrona świeżego betonu przy 15–25°C | **4 dni minimum, 9 dni to dobry cel** | folia lub mokra powierzchnia |
+| Ochrona przy 5–10°C | **9–18 dni** | zapisuj temperatury |
+| Poniżej 5°C | **te dni się nie liczą** | zapytaj kierownika, zanim zamówisz beton |
+
+![Ile dni chronić świeży beton. Do połowy wytrzymałości i do 70%: przy 25°C i więcej 2,5 i 5 dni, przy 15–25°C 4 i 9 dni, przy 10–15°C 7 i 13 dni, przy 5–10°C 9 i 18 dni](../assets/schematy/l-beton-dni.svg)
+
+Zraszaj, a nie lej zimną wodą na rozgrzany beton. Nagła zmiana temperatury też robi rysy.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Heidelberg Materials: pielęgnacja betonu](https://www.heidelbergmaterials.pl/sites/default/files/assets/document/5f/65/c5_-_pielegnacja_betonu.pdf).
+
 ## Dobrze czy źle
 
 ![Zbrojenie i otulina. Dobrze: Pręty na podkładkach. Beton otacza je z każdej strony. Źle: Pręty leżą na gruncie. Woda dochodzi do stali i ją niszczy.](../assets/schematy/p-otulina.svg)
