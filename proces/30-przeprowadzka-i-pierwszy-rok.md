@@ -34,6 +34,8 @@ Dom schnie, osiada i jest regulowany.
 
 - **[Przeprowadzka i pierwszy rok](../modules/42-pierwszy-rok/README.md):** [kiedy wykańczać poddasze i zabudowy](../modules/42-pierwszy-rok/kiedy-wykanczac-poddasze-i-zabudowy.md), [ustawienia ogrzewania w pierwszej zimie](../modules/42-pierwszy-rok/ustawienia-ogrzewania-w-pierwszej-zimie.md)
 - **[Utrzymanie domu](../modules/43-utrzymanie-domu/README.md):** [kto dba o przeglądy](../modules/43-utrzymanie-domu/kto-dba-o-przeglady.md), [ubezpieczenie domu](../modules/43-utrzymanie-domu/ubezpieczenie-domu.md)
+- **[Reklamacje i wady](../modules/49-reklamacje-i-wady/README.md):** terminy i [wzór pisma](../modules/49-reklamacje-i-wady/wzor-reklamacji.md)
+- **[Przeglądy rok po roku](../modules/43-utrzymanie-domu/przeglady-rok-po-roku.md):** plan na pierwsze dziesięć lat
 
 ---
 

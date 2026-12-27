@@ -1,0 +1,55 @@
+# Czym wypełnić szkielet
+
+**Wełna mineralna, włókno drzewne czy celuloza?**
+
+> **Dział:** [Dom szkieletowy krok po kroku](README.md) · **Zdecyduj najpóźniej:** w trakcie projektowania
+
+## Co zwykle warto
+
+Wełna mineralna jest najprostsza i nie pali się. Włókno drzewne lub celulozę wybierz dla chłodniejszego poddasza latem, jeśli masz ekipę, która to robi na co dzień.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Wełna mineralna** | niski | chcesz standardu i łatwych napraw |
+| **B. Włókno drzewne** | wysoki | zależy Ci na chłodzie latem |
+| **C. Celuloza wdmuchiwana** | średni | masz firmę z maszyną |
+
+## A. Wełna mineralna
+
+Płyty lub maty wciśnięte między słupki.
+
+- **Plusy:** niepalna, dostępna, każda ekipa ją zna
+- **Minusy:** traci działanie po zamoczeniu, szczeliny przy złym docięciu
+- **Wybierz, gdy:** chcesz standardu i łatwych napraw
+
+## B. Włókno drzewne
+
+Sprężyste płyty z drewna.
+
+- **Plusy:** cięższe, wolniej się nagrzewa, przyjemne w pracy
+- **Minusy:** droższe, palne, wymaga ochrony przed wodą
+- **Wybierz, gdy:** zależy Ci na chłodzie latem
+
+## C. Celuloza wdmuchiwana
+
+Rozdrobniony papier z dodatkami, wdmuchiwany pod ciśnieniem.
+
+- **Plusy:** wypełnia każdy zakamarek
+- **Minusy:** może osiąść, gdy jest za mało gęsta; trudno sprawdzić wzrokiem
+- **Wybierz, gdy:** masz firmę z maszyną
+
+## O co zapytać
+
+1. Ile centymetrów i jaki współczynnik U ma cała ściana ze słupkami, a nie samo ocieplenie?
+2. Czy będzie druga warstwa ocieplenia zakrywająca słupki?
+3. Jak sprawdzicie, że nie ma pustych miejsc?
+
+## Najczęstsza pomyłka
+
+Ugniatanie zbyt grubej wełny. Ściśnięta grzeje słabiej, a wypchnięta płyta gipsowa pęka na łączeniach.
+
+---
+
+[← Jak zbudować szkielet](jak-budowac-szkielet.md) · [wszystkie wybory w dziale](README.md) · [Szczelna warstwa od środka →](szczelna-warstwa-od-srodka.md)

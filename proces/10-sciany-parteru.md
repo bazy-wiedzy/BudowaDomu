@@ -76,6 +76,7 @@ Pierwsza warstwa, zbrojenie, oparcia nadproży.
 ## Wybory związane z tym etapem
 
 - **[Technologia ścian](../modules/19-technologia-scian/README.md):** [technologia budowy domu](../modules/19-technologia-scian/technologia-budowy-domu.md), [materiał na ściany nośne](../modules/19-technologia-scian/material-na-sciany-nosne.md), [ile warstw ma mieć ściana](../modules/19-technologia-scian/ile-warstw-ma-miec-sciana.md), [grubość muru nośnego](../modules/19-technologia-scian/grubosc-muru-nosnego.md), [czym murować](../modules/19-technologia-scian/czym-murowac.md), [nadproża](../modules/19-technologia-scian/nadproza.md)
+- **[Dom szkieletowy krok po kroku](../modules/50-dom-szkieletowy/README.md):** co sprawdzić, zanim zniknie w ścianie
 
 ---
 

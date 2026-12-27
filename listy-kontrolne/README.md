@@ -12,6 +12,8 @@ Do wydrukowania albo otwarcia w telefonie na miejscu.
 | [Przed betonowaniem fundamentów](przed-betonowaniem-fundamentow.md) | dzień przed przyjazdem betonu | [17](../modules/17-fundamenty/README.md) |
 | [Odbiory wszystkich etapów](odbiory-etapow.md) | przed zakryciem i zapłatą za każdy etap | [proces](../proces/README.md) |
 | [Sprawdzenie projektu](../architekt/sprawdzenie-projektu.md) | przed złożeniem wniosku | [architekt](../architekt/README.md) |
+| [Przegląd domu co kwartał](../modules/43-utrzymanie-domu/przeglady-rok-po-roku.md#kwadrans-raz-na-kwartał) | po przeprowadzce | [43](../modules/43-utrzymanie-domu/README.md) |
+| [Dzień montażu domu z fabryki](../modules/51-dom-prefabrykowany/README.md#dzień-montażu) | przed przyjazdem dźwigu | [51](../modules/51-dom-prefabrykowany/README.md) |
 
 ## Do druku
 

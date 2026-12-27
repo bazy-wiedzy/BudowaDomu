@@ -12,7 +12,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 |-------|-----------------------------|
 | [**Proces budowy**](proces/README.md) | Co się dzieje po kolei? 30 etapów z przebiegiem prac, kontrolą i typowymi błędami |
 | [**Działka od zera**](dzialka-od-zera/README.md) | Pusta działka bez planu, drogi i mediów: co, gdzie, kiedy i za ile załatwić? |
-| [**Wybory**](DECYZJE.md) | A, B czy C? 207 wyborów i 695 opisanych opcji: czym są, plusy, minusy, kiedy warto |
+| [**Wybory**](DECYZJE.md) | A, B czy C? 216 wyborów i 722 opisane opcje: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
 | [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty |
@@ -156,6 +156,9 @@ Działy z wyborami, w kolejności budowy. Każdy zawiera też krótkie wyjaśnie
 | 46 | [Zima i przerwa w budowie](modules/46-zima-i-przerwa-w-budowie/README.md) | 3 | na jakim etapie przerwać budowę; budować zimą czy czekać; czym zasłonić okna i drzwi na zimę |
 | 47 | [Dom bez barier, wygodny na lata](modules/47-dom-na-lata/README.md) | 3 | wejście do domu bez schodów; łazienka na parterze na każdą sytuację; jak kiedyś dostać się na piętro |
 | 48 | [Kuny, myszy i owady](modules/48-ochrona-przed-zwierzetami/README.md) | 3 | jak zamknąć dach przed kunami i ptakami; dół elewacji i cokół przed gryzoniami; moskitiery |
+| 49 | [Reklamacje i wady po budowie](modules/49-reklamacje-i-wady/README.md) | 3 | rękojmia, gwarancja czy ubezpieczenie; kto ma ocenić wadę; co zrobić, gdy wykonawca nie naprawia |
+| 50 | [Dom szkieletowy krok po kroku](modules/50-dom-szkieletowy/README.md) | 3 | jak zbudować szkielet; czym wypełnić szkielet; szczelna warstwa od środka |
+| 51 | [Dom prefabrykowany krok po kroku](modules/51-dom-prefabrykowany/README.md) | 3 | jaki prefabrykat wybrać; do jakiego stanu zamówić dom; kto robi fundament |
 
 <!-- mapa:end -->
 

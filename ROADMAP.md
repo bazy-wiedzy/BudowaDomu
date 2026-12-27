@@ -87,6 +87,7 @@ Przeczytaj też [Wybór ekip](ekipy/README.md) i [Kontrolę inwestora](inwestor/
 | Taras bez progu | przed fundamentami | wymaga zaplanowania poziomów i warstw | [Podjazd, taras i ogrodzenie](modules/38-podjazd-taras-ogrodzenie/README.md) |
 | Rolety lub żaluzje fasadowe | przed nadprożami | kaseta musi mieć miejsce nad oknem | [Okna, drzwi i brama](modules/22-okna-drzwi-brama/README.md) |
 | Pomieszczenie techniczne | przed projektem | później nie ma gdzie zmieścić zasobnika i rekuperatora | [Pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/README.md) |
+| Dom z fabryki albo szkielet | przed wyborem projektu | projekt i fundament dopasowuje się do producenta, a gniazdka zatwierdza przed produkcją | [Dom prefabrykowany](modules/51-dom-prefabrykowany/README.md) |
 | Drzwi 90 cm i prysznic bez brodzika na parterze | przed projektem | zmiana w gotowym domu oznacza kucie | [Dom bez barier](modules/47-dom-na-lata/README.md) |
 | Rodzaj pokrycia dachu | przed projektem więźby | dachówka jest wielokrotnie cięższa od blachy | [Dach](modules/21-dach/README.md) |
 | Drzwi ukryte i przesuwne | przed ścianami działowymi | ościeżnicę lub kasetę wbudowuje się w ścianę | [Podłogi, drzwi wewnętrzne i malowanie](modules/35-podlogi-drzwi-malowanie/README.md) |

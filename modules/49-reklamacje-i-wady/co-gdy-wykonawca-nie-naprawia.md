@@ -1,0 +1,55 @@
+# Co zrobić, gdy wykonawca nie naprawia
+
+**Negocjacje, mediacja czy sąd?**
+
+> **Dział:** [Reklamacje i wady po budowie](README.md) · **Zdecyduj najpóźniej:** gdy minie termin z pisma
+
+## Co zwykle warto
+
+Idź po kolei: wezwanie z terminem, bezpłatny rzecznik konsumentów, mediacja, na końcu sąd. Zanim zlecisz naprawę innej firmie na koszt poprzedniej, zapytaj prawnika.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Wezwanie i rzecznik konsumentów** | niski | firma działa i odpowiada, tylko zwleka |
+| **B. Obniżenie ceny lub ugoda** | niski | wada nie przeszkadza albo nie chcesz tej ekipy z powrotem |
+| **C. Mediacja lub sąd** | wysoki | wada jest poważna, a rozmowy nic nie dały |
+
+## A. Wezwanie i rzecznik konsumentów
+
+Drugie pismo z krótkim terminem. Miejski lub powiatowy rzecznik pomaga bezpłatnie.
+
+- **Plusy:** często wystarcza, nic nie zamyka
+- **Minusy:** nie zmusi wykonawcy do naprawy
+- **Wybierz, gdy:** firma działa i odpowiada, tylko zwleka
+
+## B. Obniżenie ceny lub ugoda
+
+Ustalacie kwotę i zapisujecie ją na papierze.
+
+- **Plusy:** szybki koniec sporu
+- **Minusy:** po ugodzie zwykle nie wrócisz do sprawy
+- **Wybierz, gdy:** wada nie przeszkadza albo nie chcesz tej ekipy z powrotem
+
+## C. Mediacja lub sąd
+
+Neutralny mediator albo pozew.
+
+- **Plusy:** wiążące rozstrzygnięcie
+- **Minusy:** czas, koszt i nerwy; firma może już nie istnieć
+- **Wybierz, gdy:** wada jest poważna, a rozmowy nic nie dały
+
+## O co zapytać
+
+1. Czy mam potwierdzenie, że pismo dotarło?
+2. Czy kaucja nie została jeszcze zwrócona?
+3. Czy umowa pozwala zlecić naprawę innej firmie na koszt wykonawcy?
+
+## Najczęstsza pomyłka
+
+Zwrot kaucji w dniu odbioru. To najprostsze zabezpieczenie poprawek, jakie masz.
+
+---
+
+[← Kto ma ocenić wadę](kto-ocenia-wade.md) · [wszystkie wybory w dziale](README.md)

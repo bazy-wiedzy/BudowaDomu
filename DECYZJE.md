@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-207 wyborów i 695 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+216 wyborów i 722 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -483,3 +483,27 @@
 | [Jak zamknąć dach przed kunami i ptakami](modules/48-ochrona-przed-zwierzetami/ochrona-dachu-przed-kunami.md) | Grzebień lub taśma okapowa z tworzywa / Metalowa siatka i blacha perforowana / Pełne deskowanie i szczelne obróbki | przed pokryciem dachu |
 | [Dół elewacji i cokół przed gryzoniami](modules/48-ochrona-przed-zwierzetami/dol-elewacji-przed-gryzoniami.md) | Siatka z klejem zawinięta pod płytę / Metalowa listwa startowa / Cokół z twardego materiału | przed ociepleniem ścian |
 | [Moskitiery](modules/48-ochrona-przed-zwierzetami/ochrona-przed-komarami.md) | Ramkowe / Rolowane w kasecie rolety / Przesuwne lub plisowane | przed ociepleniem i roletami |
+
+### Reklamacje i wady po budowie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Rękojmia, gwarancja czy ubezpieczenie](modules/49-reklamacje-i-wady/rekojmia-czy-gwarancja.md) | Rękojmia / Gwarancja / Ubezpieczenie domu | zaraz po zauważeniu wady |
+| [Kto ma ocenić wadę](modules/49-reklamacje-i-wady/kto-ocenia-wade.md) | Inspektor lub kierownik z budowy / Niezależny rzeczoznawca / Biegły powołany przez sąd | przed naprawą |
+| [Co zrobić, gdy wykonawca nie naprawia](modules/49-reklamacje-i-wady/co-gdy-wykonawca-nie-naprawia.md) | Wezwanie i rzecznik konsumentów / Obniżenie ceny lub ugoda / Mediacja lub sąd | gdy minie termin z pisma |
+
+### Dom szkieletowy krok po kroku
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak zbudować szkielet](modules/50-dom-szkieletowy/jak-budowac-szkielet.md) | Cięcie i montaż na działce / Panele otwarte / Panele zamknięte | przed umową z wykonawcą |
+| [Czym wypełnić szkielet](modules/50-dom-szkieletowy/ocieplenie-szkieletu.md) | Wełna mineralna / Włókno drzewne / Celuloza wdmuchiwana | w trakcie projektowania |
+| [Szczelna warstwa od środka](modules/50-dom-szkieletowy/szczelna-warstwa-od-srodka.md) | Folia paroizolacyjna / Membrana inteligentna / Płyta OSB ze sklejonymi łączeniami | przed instalacjami w ścianach |
+
+### Dom prefabrykowany krok po kroku
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jaki prefabrykat wybrać](modules/51-dom-prefabrykowany/jaki-prefabrykat.md) | Panele drewniane / Płyty betonowe lub keramzytobetonowe / Moduły, czyli gotowe pokoje | przed projektem |
+| [Do jakiego stanu zamówić dom](modules/51-dom-prefabrykowany/do-jakiego-stanu-zamowic-prefabrykat.md) | Stan surowy zamknięty / Stan deweloperski / Pod klucz | przed umową |
+| [Kto robi fundament](modules/51-dom-prefabrykowany/kto-robi-fundament-pod-prefabrykat.md) | Producent domu / Firma wskazana przez producenta / Własna ekipa | przed umową z producentem |

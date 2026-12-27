@@ -6,6 +6,14 @@ R0='/home/claude/budowadomu/'
 f=lambda v:f"{v:,}".replace(","," ")
 M='https://muratordom.pl/'
 S={
+'wy1':('Bud-Dom: wylewki maszynowe 2026','https://www.bud-dom.com.pl/wylewki-maszynowe-cena-za-m%C2%B2-z-materialem-w-2026-roku/'),
+'wy2':('Owens Corning: kosztorys wylewek','https://owenscorning.com.pl/koszt-wylewek-maszynowych-z-materialem/'),
+'og4':('Market Jamar: ogrodzenie działki','https://marketjamar.pl/ogrodzenie-dzialki-materialy-przepisy-i-koszty'),
+'og5':('Agamiro: ile kosztuje ogrodzenie','https://agamiro.pl/ile-kosztuje-ogrodzenie-sprawdz-realne-ceny-za-metr-z-montazem'),
+'gr':('Cenauslug: podłogówka czy grzejniki, dom 120 m²','https://cenauslug.pl/poradniki/ogrzewanie-podlogowe-czy-grzejniki-wielka-bitwa-na-koszty-instalacji-komfort-i-wysokosc-rachunkow'),
+'pf1':('Malsten: cennik domów prefabrykowanych 2026','https://malsten.pl/ile-kosztuje-dom-prefabrykowany-ceny-i-pelny-budzet-budowy'),
+'pf2':('BudujDom24: zakres prac i ceny','https://budujdom24.pl/dom-prefabrykowany-pod-klucz-cennik-i-zakres-prac-w-2026/'),
+'pf3':('Dekostera: realny budżet','https://dekostera.pl/ile-kosztuje-dom-prefabrykowany-realny-budzet-budowy'),
 'mur':('Murator: koszt ścian 2026',M+'cenniki-budowlane/koszt-budowy-scian-domu-2026-aktualne-ceny-za-m2-porownanie-materialow-aa-MhR5-tqwN-ZCa4.html'),
 'str':('KB.pl: cennik stropów drewnianych i betonowych','https://kb.pl/cenniki/uslugi/cennik-stropow-drewnianych'),
 'str2':('KB.pl: koszty stropów','https://kb.pl/aktualnosci/architektura-i-budownictwo/ile-kosztuje-budowa-stropu-aktualne-ceny/'),
@@ -54,15 +62,24 @@ D=[
  'Cena jest praktycznie taka sama. O wyborze decyduje miejsce: gipsowy jest gładki, cementowo-wapienny lepiej znosi wilgoć i uderzenia.',['ty']),
 ('ogrzewanie','27-zrodlo-ciepla/czym-ogrzewac-dom','Źródło ciepła','tys. zł','urządzenie z montażem',
  [('Kocioł gazowy',20,28),('Kocioł na pellet',22,32),('Pompa ciepła powietrzna',38,55),('Pompa ciepła gruntowa',55,85)],None,['og1','og2','og3']),
-('podlogowka','28-ogrzewanie-i-chlodzenie/jak-rozprowadzic-cieplo','Ogrzewanie podłogowe','zł/m²','materiał i montaż, bez wylewki',
- [('Podłogówka wodna',170,260)],
- 'Podłogówka wodna kosztuje ok. 170–260 zł/m² z materiałem i montażem, bez wylewki. Dla 100 m² to 17–26 tys. zł. Zapytaj, czy oferta obejmuje izolację, rozdzielacze, sterowanie i próbę szczelności. Dla grzejników porównaj ofertę od tego samego instalatora.',['pd']),
+('podlogowka','28-ogrzewanie-i-chlodzenie/jak-rozprowadzic-cieplo','Instalacja grzewcza w domu 120 m²','tys. zł','rury, grzejniki lub podłogówka z robocizną, bez źródła ciepła',
+ [('Grzejniki',13,23),('Ogrzewanie podłogowe',24,36)],
+ 'Inne źródło podaje dla samej podłogówki 170–260 zł/m², co dla 120 m² daje 20–31 tys. zł. Grzejniki są tańsze na starcie, ale potrzebują cieplejszej wody, więc przy pompie ciepła muszą być większe. Zapytaj, czy oferta obejmuje izolację, rozdzielacze, sterowanie i próbę szczelności.',['gr','pd']),
 ('chlodzenie','28-ogrzewanie-i-chlodzenie/chlodzenie-domu','Klimatyzacja','tys. zł','urządzenia z montażem',
  [('Jeden split 3,5 kW',4.5,7),('Większy zestaw na kilka pokoi',20,30)],
  'Jeden dobrze ustawiony split na piętrze często wystarcza. Rury i odpływ skroplin przygotuj przed tynkami, nawet jeśli klimatyzator kupisz później.',['kl1','kl2']),
 ('schody','20-stropy-i-schody/rodzaj-schodow','Schody gotowe','tys. zł','komplet, zwykle z montażem',
  [('Proste samonośne, np. na strych',7,12),('Stalowo-drewniane modułowe',8,15),('Dębowe na policzkach',28,38),('Dębowe dywanowe',42,60)],
  'Różnica między najprostszymi a ozdobnymi schodami to kilkadziesiąt tysięcy złotych. Przy żelbetowych pamiętaj o drugim wydatku: okładzinie i balustradzie.',['sc1','sc2']),
+('wylewka','33-tynki-i-wylewki/wylewka','Wylewka','zł/m²','materiał i wykonanie, typowe warunki, bez izolacji',
+ [('Cementowa z miksokreta',45,70),('Anhydrytowa',55,90)],
+ 'Źródła mocno się różnią: jeden z kosztorysów podaje 70–110 zł za cementową i 90–145 zł za anhydrytową. Porównuj oferty przy tej samej grubości i zapytaj o taśmy, dylatacje, zbrojenie i szlifowanie. Suchego jastrychu nie ma w tym zestawieniu.',['wy1','wy2']),
+('ogrodzenie','38-podjazd-taras-ogrodzenie/ogrodzenie','Ogrodzenie','zł/m bieżący','materiał z montażem, bez bramy i furtki',
+ [('Siatka',80,160),('Panele',130,280),('Murowane',400,1200)],
+ 'Przy 100 m granicy siatka to 8–16 tys. zł, a panele 13–28 tys. zł. Tylko front zrób droższy: 20 m muru zamiast 100 m to różnica dziesiątek tysięcy złotych. Bramę, furtkę i napęd licz osobno.',['og4','og5']),
+('prefabrykat','51-dom-prefabrykowany/do-jakiego-stanu-zamowic-prefabrykat','Dom prefabrykowany','zł/m²','zależnie od firmy i technologii, często bez fundamentu i przyłączy',
+ [('Stan surowy zamknięty',2800,5500),('Stan deweloperski',4000,7500),('Pod klucz',5500,10000)],
+ 'Widełki są bardzo szerokie, bo firmy wkładają do ceny różne rzeczy. Do kwoty dolicz fundament, transport, dźwig, przyłącza i ogrodzenie, jeśli nie ma ich w umowie. Dopiero wtedy porównuj z domem murowanym.',['pf1','pf2','pf3']),
 ('podlogi','35-podlogi-drzwi-malowanie/podloga-w-pokojach','Podłoga','zł/m²','materiał i ułożenie, bez podkładu i listew',
  [('Panele laminowane',110,180),('Panele winylowe',165,290),('Płytki gresowe',160,350),('Drewno',200,350)],
  'Kwoty to suma ceny materiału i osobno podanego montażu; dla winylu przyjęto stawkę jak za panele. Przy 80 m² pokoi drewno zamiast laminatu to średnio ok. 10 tys. zł więcej.',['po1','po2','po3','po4']),
@@ -84,17 +101,19 @@ OG='''**Rachunek na 10 lat** dla domu 150 m²: urządzenie plus ogrzewanie, bez 
 | Kocioł na pellet | 22–32 tys. | 6 200–7 100 zł | 84–103 tys. zł |
 
 Do gazu dolicz przyłącze, komin i stałe opłaty. Od 1 stycznia 2030 r. nowe przepisy nie pozwalają na kotły gazowe w nowych domach. Inne modele podają wyższe rachunki, na przykład GLOBEnergia od 4 256 zł rocznie dla domu według norm z 2017 r., razem z ciepłą wodą, więc patrz na różnice między opcjami, a nie na same kwoty.'''
+NOWE={'wylewka','ogrodzenie','podlogowka','prefabrykat'}
+def dz(n): return 27 if n in NOWE else 26
 def num(v): return (f"{v:.1f}".rstrip('0').rstrip('.').replace('.',',') if isinstance(v,float) else f(v))
 def rys(n,_p,t,j,z,w,*r):
-    mx=max(x[2] for x in w); st=next(s for s in (1,2,5,10,20,50,100,200,300) if mx/s<=6); X0,W=24,540; k=W/(mx*1.12)
+    mx=max(x[2] for x in w); st=next(s for s in (1,2,5,10,20,50,100,200,300,500,1000,2000,5000) if mx/s<=6); X0,W=24,540; k=W/(mx*1.12)
     b="";h=66*len(w)+34
     for i in range(0,int(mx*1.12/st)+1): b+=Ln(X0+i*st*k,8,X0+i*st*k,h-22,"#dee2e6",1.5)+T(X0+i*st*k,h-4,f(i*st),"m","middle")
     for i,(a,lo,hi) in enumerate(w):
         y=14+66*i; b+=T(X0,y+14,a,"m b")+R(X0+lo*k,y+23,max((hi-lo)*k,4),22,"#1c7ed6","#1864ab",1,'rx="4"')
         e=X0+hi*k+8; tx=f"{num(lo)}–{num(hi)}"
         b+=T(e,y+40,tx,"m b") if e+len(tx)*11<640 else T(X0+lo*k-8,y+40,tx,"m b","end")
-    jeden("cena-"+n,f"{t}: {j}",b,[z[0].upper()+z[1:]+". Pasek pokazuje typowe widełki ze źródeł.","Stan na 26 grudnia 2026 r."],h)
-def src(l): return "Źródła: "+", ".join(f"[{S[i][0]}]({S[i][1]})" for i in l)+". Ceny z internetu, stan na 26 grudnia 2026 r."
+    jeden("cena-"+n,f"{t}: {j}",b,[z[0].upper()+z[1:]+". Pasek pokazuje typowe widełki ze źródeł.",f"Stan na {dz(n)} grudnia 2026 r."],h)
+def src(l,n): return "Źródła: "+", ".join(f"[{S[i][0]}]({S[i][1]})" for i in l)+f". Ceny z internetu, stan na {dz(n)} grudnia 2026 r."
 def alt(d): return f"{d[2]}, {d[3]}: "+", ".join(f"{a} {num(l)}–{num(h)}" for a,l,h in d[5])
 if __name__=="__main__":
     for d in D:
@@ -104,6 +123,6 @@ if __name__=="__main__":
             p=R0+'modules/'+d[1]+'.md'; s=open(p).read()
             if '## Ile to kosztuje' in s: s=re.sub(r"## Ile to kosztuje\n.*?(?=\n## )","",s,flags=re.S)
             o=f"![{alt(d)}](../../assets/schematy/cena-{d[0]}.svg)\n\n" if len(d[5])>1 else ""
-            sec=f"## Ile to kosztuje\n\n{o}{d[6] or OG}\n\n{src(d[7])}\n"
+            sec=f"## Ile to kosztuje\n\n{o}{d[6] or OG}\n\n{src(d[7],d[0])}\n"
             i=s.index("\n## ",s.index("## Opcje w skrócie")+5)+1; s=s[:i]+sec+"\n"+s[i:]
             open(p,'w').write(re.sub(r"\n{3,}","\n\n",s))

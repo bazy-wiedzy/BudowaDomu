@@ -83,6 +83,7 @@ Całe zbrojenie, naroża, uziom, każda rura z miarką.
 
 - **[Fundamenty](../modules/17-fundamenty/README.md):** [płyta fundamentowa czy ławy](../modules/17-fundamenty/plyta-fundamentowa-czy-lawy.md), [ściany fundamentowe](../modules/17-fundamenty/sciany-fundamentowe.md), [beton z wytwórni czy z betoniarki](../modules/17-fundamenty/beton-z-wytworni-czy-z-betoniarki.md), [beton zwykły czy wodoszczelny](../modules/17-fundamenty/beton-zwykly-czy-wodoszczelny.md), [płyta z ogrzewaniem czy bez](../modules/17-fundamenty/plyta-z-ogrzewaniem-czy-bez.md)
 - **[Instalacja elektryczna](../modules/25-instalacja-elektryczna/README.md):** [podejście do liczby gniazd](../modules/25-instalacja-elektryczna/podejscie-do-liczby-gniazd.md), [gdzie rozdzielnica i jak duża](../modules/25-instalacja-elektryczna/gdzie-rozdzielnica-i-jak-duza.md), [gdzie poprowadzić przewody](../modules/25-instalacja-elektryczna/gdzie-poprowadzic-przewody.md), [uziom](../modules/25-instalacja-elektryczna/uziom.md), [ochrona odgromowa](../modules/25-instalacja-elektryczna/ochrona-odgromowa.md), [zasilanie awaryjne](../modules/25-instalacja-elektryczna/zasilanie-awaryjne.md)
+- **[Dom prefabrykowany](../modules/51-dom-prefabrykowany/README.md):** kto robi fundament i jak równy musi być
 
 ---
 

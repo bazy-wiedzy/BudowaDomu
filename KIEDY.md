@@ -58,6 +58,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Doświetlenie poddasza](modules/21-dach/doswietlenie-poddasza.md) | przed wyborem projektu | Dach |
 | [Gdzie umieścić pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/gdzie-pomieszczenie-techniczne.md) | przed projektem | Pomieszczenie techniczne |
 | [Jak duże pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/wielkosc-pomieszczenia-technicznego.md) | przed projektem | Pomieszczenie techniczne |
+| [Jaki prefabrykat wybrać](modules/51-dom-prefabrykowany/jaki-prefabrykat.md) | przed projektem | Dom prefabrykowany krok po kroku |
 
 ## W trakcie projektowania
 
@@ -119,6 +120,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Wejście do domu bez schodów](modules/47-dom-na-lata/wejscie-bez-progu.md) | przed ustaleniem poziomu parteru | Dom bez barier, wygodny na lata |
 | [Łazienka na parterze na każdą sytuację](modules/47-dom-na-lata/lazienka-na-parterze-bez-barier.md) | przed projektem łazienek | Dom bez barier, wygodny na lata |
 | [Jak kiedyś dostać się na piętro](modules/47-dom-na-lata/jak-dostac-sie-na-pietro-w-przyszlosci.md) | przed projektem schodów i stropu | Dom bez barier, wygodny na lata |
+| [Czym wypełnić szkielet](modules/50-dom-szkieletowy/ocieplenie-szkieletu.md) | w trakcie projektowania | Dom szkieletowy krok po kroku |
 
 ## Przed startem budowy
 
@@ -142,6 +144,9 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Ziemia z wykopu](modules/16-roboty-ziemne/ziemia-z-wykopu.md) | przed rozpoczęciem wykopów | Roboty ziemne |
 | [Materiał na podsypkę i zasypkę](modules/16-roboty-ziemne/material-na-podsypke-i-zasypke.md) | przed robotami ziemnymi | Roboty ziemne |
 | [Na jakim etapie przerwać budowę](modules/46-zima-i-przerwa-w-budowie/na-jakim-etapie-przerwac.md) | przy układaniu harmonogramu | Zima i przerwa w budowie |
+| [Jak zbudować szkielet](modules/50-dom-szkieletowy/jak-budowac-szkielet.md) | przed umową z wykonawcą | Dom szkieletowy krok po kroku |
+| [Do jakiego stanu zamówić dom](modules/51-dom-prefabrykowany/do-jakiego-stanu-zamowic-prefabrykat.md) | przed umową | Dom prefabrykowany krok po kroku |
+| [Kto robi fundament](modules/51-dom-prefabrykowany/kto-robi-fundament-pod-prefabrykat.md) | przed umową z producentem | Dom prefabrykowany krok po kroku |
 
 ## Przy stanie zero
 
@@ -177,6 +182,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Budować zimą czy czekać](modules/46-zima-i-przerwa-w-budowie/budowac-zima-czy-czekac.md) | jesienią | Zima i przerwa w budowie |
 | [Czym zasłonić okna i drzwi na zimę](modules/46-zima-i-przerwa-w-budowie/czym-zaslonic-otwory.md) | przed przerwą | Zima i przerwa w budowie |
 | [Jak zamknąć dach przed kunami i ptakami](modules/48-ochrona-przed-zwierzetami/ochrona-dachu-przed-kunami.md) | przed pokryciem dachu | Kuny, myszy i owady |
+| [Szczelna warstwa od środka](modules/50-dom-szkieletowy/szczelna-warstwa-od-srodka.md) | przed instalacjami w ścianach | Dom szkieletowy krok po kroku |
 
 ## Zanim powstaną tynki i wylewki
 
@@ -261,3 +267,6 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Ustawienia ogrzewania w pierwszej zimie](modules/42-pierwszy-rok/ustawienia-ogrzewania-w-pierwszej-zimie.md) | przed pierwszym sezonem | Przeprowadzka i pierwszy rok |
 | [Kto dba o przeglądy](modules/43-utrzymanie-domu/kto-dba-o-przeglady.md) | po przeprowadzce | Utrzymanie domu |
 | [Ubezpieczenie domu](modules/43-utrzymanie-domu/ubezpieczenie-domu.md) | w dniu przejęcia lub odbioru | Utrzymanie domu |
+| [Rękojmia, gwarancja czy ubezpieczenie](modules/49-reklamacje-i-wady/rekojmia-czy-gwarancja.md) | zaraz po zauważeniu wady | Reklamacje i wady po budowie |
+| [Kto ma ocenić wadę](modules/49-reklamacje-i-wady/kto-ocenia-wade.md) | przed naprawą | Reklamacje i wady po budowie |
+| [Co zrobić, gdy wykonawca nie naprawia](modules/49-reklamacje-i-wady/co-gdy-wykonawca-nie-naprawia.md) | gdy minie termin z pisma | Reklamacje i wady po budowie |

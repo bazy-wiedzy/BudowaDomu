@@ -13,6 +13,12 @@ Przeglądy obowiązkowe i te, które po prostu się opłacają.
 | [Kto dba o przeglądy](kto-dba-o-przeglady.md) | Własny kalendarz / Umowy serwisowe / Firma opiekująca się domem | Kalendarz i kilku stałych fachowców wystarczą. Umowy serwisowe wybieraj tam, gdzie zależy od nich gwarancja. | po przeprowadzce |
 | [Ubezpieczenie domu](ubezpieczenie-domu.md) | Tylko mury / Mury, stałe elementy i wyposażenie / Pełne z OC i assistance | Sprawdź sumę odbudowy, zalanie, przepięcia i OC w życiu prywatnym. Najtańsza polisa często pomija to, co zdarza się najczęściej. | w dniu przejęcia lub odbioru |
 
+## Kalendarz i plan na lata
+
+![Dom przez cały rok: cztery pory roku i przeglądy obowiązkowe](../../assets/schematy/r-kalendarz.svg)
+
+Co sprawdzać co kwartał, co jest obowiązkowe i co zrobić w pierwszym, czwartym i dziesiątym roku: [Przeglądy rok po roku](przeglady-rok-po-roku.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Przeglądy wymagane prawem

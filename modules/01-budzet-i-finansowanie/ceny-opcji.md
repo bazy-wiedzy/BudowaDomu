@@ -2,7 +2,7 @@
 
 [← Budżet i finansowanie](README.md) · [Ile kosztuje cały dom](ile-to-kosztuje.md) · [Koszty poza domem](koszty-poza-domem.md)
 
-> **Stan na 26 grudnia 2026 r.** Widełki z cenników internetowych. Służą do porównania opcji, a nie do podpisania umowy. Źródła są na stronie każdego wyboru.
+> **Stan na 26–27 grudnia 2026 r.** Widełki z cenników internetowych. Służą do porównania opcji, a nie do podpisania umowy. Źródła są na stronie każdego wyboru.
 
 ## Gdzie wybór naprawdę zmienia budżet
 
@@ -16,6 +16,9 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 | Dachówka ceramiczna zamiast blachy na rąbek | 170 m² dachu | ok. 11 tys. zł |
 | Kostka zamiast żwiru na podjeździe | 60 m² | ok. 12 tys. zł |
 | Drewno zamiast laminatu w pokojach | 80 m² | ok. 10 tys. zł |
+| Podłogówka zamiast grzejników | cały dom | ok. 12 tys. zł |
+| Panele zamiast siatki na ogrodzeniu | 80 m | ok. 7 tys. zł |
+| Wylewka anhydrytowa zamiast cementowej | 120 m² | ok. 2 tys. zł |
 | Beton komórkowy, ceramika czy silikat | 180 m² ścian | kilka tys. zł, mniej niż rozrzut ofert |
 | Tynk gipsowy czy cementowo-wapienny | cały dom | praktycznie zero |
 
@@ -39,6 +42,10 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 
 ![Schody gotowe, tys. zł: Proste samonośne, np. na strych 7–12, Stalowo-drewniane modułowe 8–15, Dębowe na policzkach 28–38, Dębowe dywanowe 42–60](../../assets/schematy/cena-schody.svg)
 
+### [Dom prefabrykowany w całości](../51-dom-prefabrykowany/do-jakiego-stanu-zamowic-prefabrykat.md)
+
+![Dom prefabrykowany, zł/m²: Stan surowy zamknięty 2 800–5 500, Stan deweloperski 4 000–7 500, Pod klucz 5 500–10 000](../../assets/schematy/cena-prefabrykat.svg)
+
 ## Ciepły dom
 
 ### [Okna](../22-okna-drzwi-brama/material-okien.md)
@@ -53,6 +60,10 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 
 ![Źródło ciepła, tys. zł: Kocioł gazowy 20–28, Kocioł na pellet 22–32, Pompa ciepła powietrzna 38–55, Pompa ciepła gruntowa 55–85](../../assets/schematy/cena-ogrzewanie.svg)
 
+### [Grzejniki czy podłogówka](../28-ogrzewanie-i-chlodzenie/jak-rozprowadzic-cieplo.md)
+
+![Instalacja grzewcza w domu 120 m², tys. zł: Grzejniki 13–23, Ogrzewanie podłogowe 24–36](../../assets/schematy/cena-podlogowka.svg)
+
 ### [Klimatyzacja](../28-ogrzewanie-i-chlodzenie/chlodzenie-domu.md)
 
 ![Klimatyzacja, tys. zł: Jeden split 3,5 kW 4,5–7, Większy zestaw na kilka pokoi 20–30](../../assets/schematy/cena-chlodzenie.svg)
@@ -63,6 +74,10 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 
 ![Tynk wewnętrzny, zł/m²: Gipsowy 46–70, Cementowo-wapienny 47–70](../../assets/schematy/cena-tynki.svg)
 
+### [Wylewka](../33-tynki-i-wylewki/wylewka.md)
+
+![Wylewka, zł/m²: Cementowa z miksokreta 45–70, Anhydrytowa 55–90](../../assets/schematy/cena-wylewka.svg)
+
 ### [Podłoga](../35-podlogi-drzwi-malowanie/podloga-w-pokojach.md)
 
 ![Podłoga, zł/m²: Panele laminowane 110–180, Panele winylowe 165–290, Płytki gresowe 160–350, Drewno 200–350](../../assets/schematy/cena-podlogi.svg)
@@ -70,6 +85,10 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 ### [Podjazd](../38-podjazd-taras-ogrodzenie/nawierzchnia-podjazdu.md)
 
 ![Podjazd, zł/m²: Żwir, kruszywo 100–200, Płyty ażurowe 220–380, Kostka betonowa 250–450, Płyty premium 500–900](../../assets/schematy/cena-podjazd.svg)
+
+### [Ogrodzenie](../38-podjazd-taras-ogrodzenie/ogrodzenie.md)
+
+![Ogrodzenie, zł/m bieżący: Siatka 80–160, Panele 130–280, Murowane 400–1 200](../../assets/schematy/cena-ogrodzenie.svg)
 
 ## Jak czytać takie ceny
 

@@ -40,11 +40,14 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Paroizolacja** | Folia od strony wnętrza, która nie wpuszcza pary do ocieplenia | [02](modules/02-fizyka-domu/README.md), [32](modules/32-poddasze-i-sufity/README.md) |
 | **Plan ogólny** | Dokument całej gminy, od którego zależy między innymi możliwość wydania WZ | [04](modules/04-plan-miejscowy-i-wz/README.md) |
 | **Podciąg** | Belka, która zastępuje ścianę pod stropem | [20](modules/20-stropy-i-schody/README.md) |
+| **Podwalina** | Dolna belka ściany szkieletowej, przykręcona do fundamentu | [50](modules/50-dom-szkieletowy/README.md) |
 | **Połać** | Jedna płaszczyzna dachu | [21](modules/21-dach/README.md) |
 | **Powierzchnia użytkowa** | Powierzchnia pomieszczeń, z której się korzysta. Nie mylić z powierzchnią zabudowy | [08](modules/08-uklad-i-bryla-domu/README.md) |
 | **Powierzchnia zabudowy** | Obrys domu widziany z góry | [08](modules/08-uklad-i-bryla-domu/README.md), [12](modules/12-pozwolenie-i-zgloszenie/README.md) |
+| **Prefabrykat** | Element zrobiony w fabryce i tylko składany na budowie, np. cała ściana | [51](modules/51-dom-prefabrykowany/README.md) |
 | **Próba szczelności** | Badanie wentylatorem, ile powietrza ucieka przez nieszczelności domu | [29](modules/29-wentylacja/README.md) |
 | **Punkt rosy** | Temperatura, w której para zamienia się w wodę | [02](modules/02-fizyka-domu/README.md) |
+| **Rękojmia** | Odpowiedzialność wykonawcy za wady, wynikająca z ustawy, bez osobnego dokumentu | [49](modules/49-reklamacje-i-wady/README.md) |
 | **Rekuperator** | Urządzenie, które wymienia powietrze i oddaje świeżemu ciepło z zużytego | [29](modules/29-wentylacja/README.md) |
 | **Rzędna** | Wysokość punktu, podana względem poziomu morza lub podłogi parteru | [16](modules/16-roboty-ziemne/README.md) |
 | **Stan deweloperski** | Tynki, wylewki i instalacje bez wykończenia. Zakres zawsze ustala umowa | [00](modules/00-budowa-od-a-do-z/README.md) |

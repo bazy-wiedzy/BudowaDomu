@@ -33,6 +33,7 @@ Dokumenty zamieniają budowę w dom, w którym wolno mieszkać.
 ## Wybory związane z tym etapem
 
 - **[Zakończenie budowy](../modules/41-zakonczenie-budowy/README.md):** [kiedy się wprowadzić](../modules/41-zakonczenie-budowy/kiedy-sie-wprowadzic.md), [kto odbiera prace](../modules/41-zakonczenie-budowy/kto-odbiera-prace.md)
+- **[Reklamacje i wady](../modules/49-reklamacje-i-wady/README.md):** dlaczego kaucji nie zwraca się w dniu odbioru
 
 ---
 

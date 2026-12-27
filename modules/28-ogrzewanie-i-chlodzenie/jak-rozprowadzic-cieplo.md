@@ -23,9 +23,11 @@ Z pompą ciepła wybierz podłogówkę w całym domu, a w łazience dodaj grzejn
 
 ## Ile to kosztuje
 
-Podłogówka wodna kosztuje ok. 170–260 zł/m² z materiałem i montażem, bez wylewki. Dla 100 m² to 17–26 tys. zł. Zapytaj, czy oferta obejmuje izolację, rozdzielacze, sterowanie i próbę szczelności. Dla grzejników porównaj ofertę od tego samego instalatora.
+![Instalacja grzewcza w domu 120 m², tys. zł: Grzejniki 13–23, Ogrzewanie podłogowe 24–36](../../assets/schematy/cena-podlogowka.svg)
 
-Źródła: [Murator: ogrzewanie podłogowe na 100 m²](https://muratordom.pl/cenniki-budowlane/wodne-ogrzewanie-podlogowe-w-2026-roku-ile-kosztuje-wykonanie-instalacji-na-100-m2-aa-zFkV-FECU-T5mj.html). Ceny z internetu, stan na 26 grudnia 2026 r.
+Inne źródło podaje dla samej podłogówki 170–260 zł/m², co dla 120 m² daje 20–31 tys. zł. Grzejniki są tańsze na starcie, ale potrzebują cieplejszej wody, więc przy pompie ciepła muszą być większe. Zapytaj, czy oferta obejmuje izolację, rozdzielacze, sterowanie i próbę szczelności.
+
+Źródła: [Cenauslug: podłogówka czy grzejniki, dom 120 m²](https://cenauslug.pl/poradniki/ogrzewanie-podlogowe-czy-grzejniki-wielka-bitwa-na-koszty-instalacji-komfort-i-wysokosc-rachunkow), [Murator: ogrzewanie podłogowe na 100 m²](https://muratordom.pl/cenniki-budowlane/wodne-ogrzewanie-podlogowe-w-2026-roku-ile-kosztuje-wykonanie-instalacji-na-100-m2-aa-zFkV-FECU-T5mj.html). Ceny z internetu, stan na 27 grudnia 2026 r.
 
 ## Na zdjęciach
 

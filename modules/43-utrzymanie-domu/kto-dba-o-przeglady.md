@@ -8,6 +8,8 @@
 
 Kalendarz i kilku stałych fachowców wystarczą. Umowy serwisowe wybieraj tam, gdzie zależy od nich gwarancja.
 
+Gotowy plan: [Przeglądy rok po roku](przeglady-rok-po-roku.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

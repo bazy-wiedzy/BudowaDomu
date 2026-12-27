@@ -1,0 +1,55 @@
+# Jak zbudować szkielet
+
+**Na działce czy z gotowych paneli?**
+
+> **Dział:** [Dom szkieletowy krok po kroku](README.md) · **Zdecyduj najpóźniej:** przed umową z wykonawcą
+
+## Co zwykle warto
+
+Jeśli w okolicy nie ma sprawdzonej ekipy cieśli, wybierz panele z fabryki. Najważniejsze, żeby drewno i wełna nie stały na deszczu.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Cięcie i montaż na działce** | niski | masz polecaną ekipę i suchą porę roku |
+| **B. Panele otwarte** | średni | chcesz szybciej, ale z kontrolą warstw |
+| **C. Panele zamknięte** | wysoki | liczy się termin i ufasz producentowi |
+
+## A. Cięcie i montaż na działce
+
+Cieśle składają ściany na płycie i podnoszą je ręcznie.
+
+- **Plusy:** łatwe zmiany, bez dźwigu
+- **Minusy:** pogoda, jakość zależy od ludzi na miejscu
+- **Wybierz, gdy:** masz polecaną ekipę i suchą porę roku
+
+## B. Panele otwarte
+
+Z fabryki przyjeżdża szkielet z poszyciem, wełnę i folię układa się w domu.
+
+- **Plusy:** widać i można sprawdzić środek ściany
+- **Minusy:** wciąż sporo pracy na budowie
+- **Wybierz, gdy:** chcesz szybciej, ale z kontrolą warstw
+
+## C. Panele zamknięte
+
+Ściana przyjeżdża z ociepleniem, folią, czasem z oknami.
+
+- **Plusy:** kilka dni montażu, sucha hala
+- **Minusy:** środka nie zobaczysz, decyzje o gniazdach zapadają wcześnie
+- **Wybierz, gdy:** liczy się termin i ufasz producentowi
+
+## O co zapytać
+
+1. Czy mogę zobaczyć dom tej ekipy w trakcie budowy i drugi po pięciu latach?
+2. Jak chronicie drewno i wełnę przed deszczem?
+3. Kto dobiera przekroje i kotwy: konstruktor czy tabela producenta?
+
+## Najczęstsza pomyłka
+
+Zamknięcie ścian, zanim ktokolwiek zmierzył wilgotność drewna.
+
+---
+
+[wszystkie wybory w dziale](README.md) · [Czym wypełnić szkielet →](ocieplenie-szkieletu.md)

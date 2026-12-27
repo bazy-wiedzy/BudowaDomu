@@ -42,4 +42,4 @@ Jesienią obejdź dom z latarką: okap, kratki, dół elewacji, przejścia rur i
 
 ---
 
-[← Dom bez barier, wygodny na lata](../47-dom-na-lata/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Dom bez barier, wygodny na lata](../47-dom-na-lata/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Reklamacje i wady po budowie →](../49-reklamacje-i-wady/README.md)

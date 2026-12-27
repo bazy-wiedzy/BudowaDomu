@@ -76,6 +76,8 @@ Gotowe ciężkie ściany.
 - **Minusy:** osiadanie, konserwacja, trudniej o wymagania cieplne
 - **Wybierz, gdy:** kochasz ten styl
 
+Cały przebieg budowy: [dom szkieletowy krok po kroku](../50-dom-szkieletowy/README.md) i [dom prefabrykowany krok po kroku](../51-dom-prefabrykowany/README.md).
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

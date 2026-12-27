@@ -22,6 +22,14 @@ Front reprezentacyjny, boki i tył z paneli lub siatki z żywopłotem to najleps
 | **D. Murowane lub gabiony** | wysoki | działka jest przy ruchliwej drodze |
 | **E. Drewno** | średni | pasuje do domu i masz czas na olejowanie |
 
+## Ile to kosztuje
+
+![Ogrodzenie, zł/m bieżący: Siatka 80–160, Panele 130–280, Murowane 400–1 200](../../assets/schematy/cena-ogrodzenie.svg)
+
+Przy 100 m granicy siatka to 8–16 tys. zł, a panele 13–28 tys. zł. Tylko front zrób droższy: 20 m muru zamiast 100 m to różnica dziesiątek tysięcy złotych. Bramę, furtkę i napęd licz osobno.
+
+Źródła: [Market Jamar: ogrodzenie działki](https://marketjamar.pl/ogrodzenie-dzialki-materialy-przepisy-i-koszty), [Agamiro: ile kosztuje ogrodzenie](https://agamiro.pl/ile-kosztuje-ogrodzenie-sprawdz-realne-ceny-za-metr-z-montazem). Ceny z internetu, stan na 27 grudnia 2026 r.
+
 ## A. Siatka
 
 Plecionka na słupkach.

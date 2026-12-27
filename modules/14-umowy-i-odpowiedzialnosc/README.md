@@ -38,7 +38,7 @@ Ustal datę, weź projekt, łatę, laser i kierownika lub inspektora. Zapisz ka�
 
 *Kto naprawi pęknięcie po dwóch latach?*
 
-Rękojmia wynika z przepisów, a gwarancja z dobrowolnego dokumentu, więc trzeba przeczytać jej warunki. Wady zgłaszaj na piśmie, ze zdjęciem i terminem. Polisa budowy chroni przed nagłymi zdarzeniami, ale nie naprawia złej roboty.
+Rękojmia wynika z przepisów, a gwarancja z dobrowolnego dokumentu, więc trzeba przeczytać jej warunki. Wady zgłaszaj na piśmie, ze zdjęciem i terminem. Polisa budowy chroni przed nagłymi zdarzeniami, ale nie naprawia złej roboty. Terminy, kolejność kroków i wzór pisma: [Reklamacje i wady po budowie](../49-reklamacje-i-wady/README.md).
 
 
 ---
