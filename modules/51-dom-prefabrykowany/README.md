@@ -6,6 +6,9 @@
 
 ![Dom z fabryki: projekt i produkcja biegną równolegle z formalnościami i fundamentem, potem kilka dni montażu i wykończenie](../../assets/schematy/r-prefabrykat.svg)
 
+![Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.](../../assets/foto/prefabrykat-budowa.jpg)
+*Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.*
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

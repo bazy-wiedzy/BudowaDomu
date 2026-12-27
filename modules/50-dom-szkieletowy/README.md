@@ -6,6 +6,12 @@ Szkielet to drewniana klatka wypełniona ociepleniem. Rośnie szybko i jest such
 
 ![Ściana szkieletowa z przodu: podwalina na papie i betonie, słupki co 40–60 cm, wełna, płyta poszycia i wiatroizolacja](../../assets/schematy/r-szkielet.svg)
 
+![Sam szkielet przed poszyciem. Ukośne deski trzymają go w pionie, dopóki nie ma płyt.](../../assets/foto/szkielet-dom-2.jpg)
+*Sam szkielet przed poszyciem. Ukośne deski trzymają go w pionie, dopóki nie ma płyt.*
+
+![Słupki, poprzeczki i przygotowane miejsca na okna. Na dole podwalina na fundamencie.](../../assets/foto/szkielet-detal.jpg)
+*Słupki, poprzeczki i przygotowane miejsca na okna. Na dole podwalina na fundamencie.*
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

@@ -16,6 +16,11 @@ Wybierz firmę, a dopiero potem materiał. Ciężkie ściany są cichsze i wolni
 | **B. Płyty betonowe lub keramzytobetonowe** | wysoki | zależy Ci na masywnym domu |
 | **C. Moduły, czyli gotowe pokoje** | wysoki | dom jest mały, a dojazd szeroki |
 
+## Na zdjęciach
+
+![Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.](../../assets/foto/prefabrykat-budowa.jpg)
+*Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.*
+
 ## A. Panele drewniane
 
 Gotowe ściany szkieletowe z ociepleniem.

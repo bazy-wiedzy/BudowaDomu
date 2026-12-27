@@ -33,6 +33,9 @@ Murowany jest najbezpieczniejszy pod względem dostępności ekip. Szkielet i pr
 ![Dom szkieletowy: ściany i dach powstają z drewnianych elementów.](../../assets/foto/szkielet-dom.jpg)
 *Dom szkieletowy: ściany i dach powstają z drewnianych elementów.*
 
+![Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.](../../assets/foto/prefabrykat-budowa.jpg)
+*Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.*
+
 ![Dom murowany z betonu komórkowego.](../../assets/foto/beton-komorkowy-bloczki.jpg)
 *Dom murowany z betonu komórkowego.*
 

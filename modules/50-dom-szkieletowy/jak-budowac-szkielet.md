@@ -16,6 +16,14 @@ Jeśli w okolicy nie ma sprawdzonej ekipy cieśli, wybierz panele z fabryki. Naj
 | **B. Panele otwarte** | średni | chcesz szybciej, ale z kontrolą warstw |
 | **C. Panele zamknięte** | wysoki | liczy się termin i ufasz producentowi |
 
+## Na zdjęciach
+
+![Sam szkielet przed poszyciem. Ukośne deski trzymają go w pionie, dopóki nie ma płyt.](../../assets/foto/szkielet-dom-2.jpg)
+*Sam szkielet przed poszyciem. Ukośne deski trzymają go w pionie, dopóki nie ma płyt.*
+
+![Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.](../../assets/foto/prefabrykat-budowa.jpg)
+*Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.*
+
 ## A. Cięcie i montaż na działce
 
 Cieśle składają ściany na płycie i podnoszą je ręcznie.

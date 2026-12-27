@@ -16,6 +16,14 @@ Wełna mineralna jest najprostsza i nie pali się. Włókno drzewne lub celuloz�
 | **B. Włókno drzewne** | wysoki | zależy Ci na chłodzie latem |
 | **C. Celuloza wdmuchiwana** | średni | masz firmę z maszyną |
 
+## Na zdjęciach
+
+![Wełna mineralna w płytach i matach, szklana i skalna.](../../assets/foto/welna-rodzaje.jpg)
+*Wełna mineralna w płytach i matach, szklana i skalna.*
+
+![Wdmuchiwanie celulozy wężem w zamknięte pola konstrukcji.](../../assets/foto/celuloza-wdmuchiwana.jpg)
+*Wdmuchiwanie celulozy wężem w zamknięte pola konstrukcji.*
+
 ## A. Wełna mineralna
 
 Płyty lub maty wciśnięte między słupki.

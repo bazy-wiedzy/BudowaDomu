@@ -16,6 +16,17 @@ Dowolna z trzech zadziała, jeśli jest ciągła i sklejona systemową taśmą. 
 | **B. Membrana inteligentna** | średni | chcesz większego zapasu bezpieczeństwa |
 | **C. Płyta OSB ze sklejonymi łączeniami** | średni | i tak chcesz mocnej ściany do wieszania szafek |
 
+## Na zdjęciach
+
+![Sklejone pasy paroizolacji. Zwykła taśma pakowa się do tego nie nadaje.](../../assets/foto/paroizolacja-tasmy.jpg)
+*Sklejone pasy paroizolacji. Zwykła taśma pakowa się do tego nie nadaje.*
+
+![Pleśń po nieszczelnym przejściu przewodów przez folię.](../../assets/foto/paroizolacja-dziury-plesn.jpg)
+*Pleśń po nieszczelnym przejściu przewodów przez folię.*
+
+![Próba szczelności: wentylator w drzwiach wytwarza różnicę ciśnień.](../../assets/foto/blower-door-1.jpg)
+*Próba szczelności: wentylator w drzwiach wytwarza różnicę ciśnień.*
+
 ## A. Folia paroizolacyjna
 
 Folia na całej ścianie, zakłady sklejone.
