@@ -1,0 +1,55 @@
+# Czym zabezpieczyć bale z zewnątrz
+
+**Olej, lazura czy zostawić do zszarzenia?**
+
+> **Dział:** [Dom z bali krok po kroku](README.md) · **Zdecyduj najpóźniej:** przed montażem
+
+## Co zwykle warto
+
+Najlepszą ochroną jest szeroki okap i wysoki cokół. Do tego lazura w średnim odcieniu, odnawiana, zanim zacznie się łuszczyć.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Olej z pigmentem** | średni | wolisz częste, ale proste odnawianie |
+| **B. Lazura** | średni | chcesz rzadziej wracać na rusztowanie |
+| **C. Naturalne szarzenie** | niski | podoba Ci się srebrne drewno i masz szerokie okapy |
+
+## A. Olej z pigmentem
+
+Wnika w drewno, nie tworzy grubej powłoki.
+
+- **Plusy:** odświeżasz bez szlifowania
+- **Minusy:** trzeba powtarzać często, zwłaszcza od południa
+- **Wybierz, gdy:** wolisz częste, ale proste odnawianie
+
+## B. Lazura
+
+Cienka, półprzejrzysta powłoka z ochroną przed słońcem.
+
+- **Plusy:** trwalsza, duży wybór kolorów
+- **Minusy:** gdy się złuszczy, trzeba szlifować
+- **Wybierz, gdy:** chcesz rzadziej wracać na rusztowanie
+
+## C. Naturalne szarzenie
+
+Bez powłoki dekoracyjnej, po zabezpieczeniu technicznym drewna.
+
+- **Plusy:** brak malowania
+- **Minusy:** nierówny kolor, wymaga twardego i suchego drewna
+- **Wybierz, gdy:** podoba Ci się srebrne drewno i masz szerokie okapy
+
+## O co zapytać
+
+1. Czym zabezpieczono końce bali i narożniki?
+2. Co ile lat trzeba odnowić ścianę południową?
+3. Czy środek do wnętrza jest inny niż na zewnątrz?
+
+## Najczęstsza pomyłka
+
+Bezbarwny środek na słonecznej ścianie. Bez pigmentu słońce szybko niszczy drewno pod spodem.
+
+---
+
+[← Jak ocieplić dom z bali](jak-ocieplic-dom-z-bali.md) · [wszystkie wybory w dziale](README.md)

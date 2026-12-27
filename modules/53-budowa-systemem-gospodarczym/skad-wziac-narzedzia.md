@@ -1,0 +1,55 @@
+# Skąd wziąć narzędzia
+
+**Wypożyczyć, kupić czy zlecić ze sprzętem?**
+
+> **Dział:** [Budowa systemem gospodarczym](README.md) · **Zdecyduj najpóźniej:** przed każdym etapem
+
+## Co zwykle warto
+
+Kup to, czego użyjesz przez cały czas: wkrętarkę, poziomicę, laser, ochronę oczu i słuchu. Resztę wypożycz na kilka dni.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Wypożyczenie** | niski | sprzęt potrzebny jest na kilka dni |
+| **B. Zakup i odsprzedaż** | średni | użyjesz go przez wiele miesięcy |
+| **C. Usługa ze sprzętem** | średni | sprzęt wymaga wprawy lub uprawnień |
+
+## A. Wypożyczenie
+
+Zagęszczarka, rusztowanie, przecinarka, osuszacz.
+
+- **Plusy:** sprawny sprzęt bez magazynu
+- **Minusy:** trzeba dobrze zaplanować dni, kaucja
+- **Wybierz, gdy:** sprzęt potrzebny jest na kilka dni
+
+## B. Zakup i odsprzedaż
+
+Betoniarka, rusztowanie warszawskie, drabiny.
+
+- **Plusy:** zawsze pod ręką, część pieniędzy wraca
+- **Minusy:** kradzież, serwis, zniszczenie
+- **Wybierz, gdy:** użyjesz go przez wiele miesięcy
+
+## C. Usługa ze sprzętem
+
+Koparka z operatorem, pompa do betonu, tynk maszynowy.
+
+- **Plusy:** szybko i równo
+- **Minusy:** wyższa cena za dzień
+- **Wybierz, gdy:** sprzęt wymaga wprawy lub uprawnień
+
+## O co zapytać
+
+1. Co jest w cenie wypożyczenia: transport, paliwo, tarcze?
+2. Czy rusztowanie ma barierki i instrukcję montażu?
+3. Kto odpowiada za kradzież z budowy?
+
+## Najczęstsza pomyłka
+
+Praca na wysokości z drabiny zamiast rusztowania. To najdroższa oszczędność na budowie.
+
+---
+
+[← Kto pilnuje jakości, gdy budujesz sam](kto-pilnuje-jakosci-gdy-budujesz-sam.md) · [wszystkie wybory w dziale](README.md)

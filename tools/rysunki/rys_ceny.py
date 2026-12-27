@@ -6,6 +6,12 @@ R0='/home/claude/budowadomu/'
 f=lambda v:f"{v:,}".replace(","," ")
 M='https://muratordom.pl/'
 S={
+'al':('tryX: cennik okien 2026','https://tryx.pl/wymiana-okien-cennik'),
+'pi1':('Wilda Corner: izolacja termiczna 2026','https://wilda-corner.pl/izolacja-termiczna-cena-za-m2'),
+'pi2':('Doradca Budowlany: ocieplenie domu 2026','https://doradca-budowlany.pl/ile-kosztuje-ocieplenie-domu-w-2026/'),
+'ba1':('Tiny House Polska: koszt domu z bali 2026','https://tinyhousepolska.pl/koszt-budowy-domu-z-bali/'),
+'ba2':('Krismag: dom z bali, przewodnik 2026','https://krismag.pl/marzysz-o-domu-z-bali-przewodnik-2026-koszty-formalnosci-budowa'),
+'ba3':('Zajkowska: dom z bali 2026','https://zajkowska.com.pl/dom-z-bali-2026-oplacalna-inwestycja-czy-kosztowna-nostalgia'),
 'wy1':('Bud-Dom: wylewki maszynowe 2026','https://www.bud-dom.com.pl/wylewki-maszynowe-cena-za-m%C2%B2-z-materialem-w-2026-roku/'),
 'wy2':('Owens Corning: kosztorys wylewek','https://owenscorning.com.pl/koszt-wylewek-maszynowych-z-materialem/'),
 'og4':('Market Jamar: ogrodzenie działki','https://marketjamar.pl/ogrodzenie-dzialki-materialy-przepisy-i-koszty'),
@@ -52,11 +58,11 @@ D=[
  [('Gont bitumiczny',70,140),('Blacha na rąbek',110,210),('Dachówka betonowa',120,240),('Blachodachówka',125,235),('Dachówka ceramiczna',145,310)],
  'Kwoty to suma ceny materiału i osobno podanego montażu. Do gontu dolicz pełne deskowanie, a do dachówki mocniejszą więźbę. Skomplikowany dach podnosi koszt bardziej niż zmiana materiału.',['da1','da2']),
 ('okna','22-okna-drzwi-brama/material-okien','Okna','zł/m²','same okna, bez montażu',
- [('PVC, trzy szyby',650,1350),('Drewno',900,1500)],
- 'Dla aluminium nie ma tu porównywalnej ceny, dlatego poproś o ofertę na te same wymiary. Montaż okien aluminiowych jest droższy o ok. 20%, a montaż warstwowy o 30–40% od zwykłego. Na montażu nie oszczędzaj.',['ok1','ok2']),
+ [('PVC, trzy szyby',650,1350),('Drewno',900,1500),('Aluminium',1200,2000)],
+ 'Różnice między cennikami są duże: dla aluminium trafiają się też kwoty 1100–2600 zł/m². Duże okna przesuwne wycenia się osobno. Montaż okien aluminiowych jest droższy o ok. 20%, a montaż warstwowy o 30–40% od zwykłego. Na montażu nie oszczędzaj.',['ok1','ok2','al']),
 ('ocieplenie','31-elewacja-i-ocieplenie/material-ocieplenia-scian','Ocieplenie ścian','zł/m²','cały system z robocizną',
- [('Styropian grafitowy 20 cm',220,295),('Styropian, różne rodzaje',220,340),('Wełna mineralna',300,450)],
- 'Przy 180 m² ścian wełna jest droższa średnio o ok. 17 tys. zł. Sam materiał to mniejsza część: płacisz głównie za pracę i pozostałe warstwy, więc grubsza płyta podnosi cenę niewiele.',['oc1','oc2']),
+ [('Styropian grafitowy 20 cm',220,295),('Styropian, różne rodzaje',220,340),('Wełna mineralna',300,450),('Płyty PIR, ok. 10–12 cm',180,310)],
+ 'Płyty PIR są cieńsze przy tej samej ochronie, ale ich ceny liczono dla mniejszej grubości (ok. 10–12 cm), więc porównuj oferty przy tym samym współczynniku U. Przy 180 m² ścian wełna jest droższa średnio o ok. 17 tys. zł. Sam materiał to mniejsza część: płacisz głównie za pracę i pozostałe warstwy, więc grubsza płyta podnosi cenę niewiele.',['oc1','oc2','pi1','pi2']),
 ('tynki','33-tynki-i-wylewki/tynki-wewnetrzne','Tynk wewnętrzny','zł/m²','materiał i robocizna, maszynowo',
  [('Gipsowy',46,70),('Cementowo-wapienny',47,70)],
  'Cena jest praktycznie taka sama. O wyborze decyduje miejsce: gipsowy jest gładki, cementowo-wapienny lepiej znosi wilgoć i uderzenia.',['ty']),
@@ -80,6 +86,9 @@ D=[
 ('prefabrykat','51-dom-prefabrykowany/do-jakiego-stanu-zamowic-prefabrykat','Dom prefabrykowany','zł/m²','zależnie od firmy i technologii, często bez fundamentu i przyłączy',
  [('Stan surowy zamknięty',2800,5500),('Stan deweloperski',4000,7500),('Pod klucz',5500,10000)],
  'Widełki są bardzo szerokie, bo firmy wkładają do ceny różne rzeczy. Do kwoty dolicz fundament, transport, dźwig, przyłącza i ogrodzenie, jeśli nie ma ich w umowie. Dopiero wtedy porównuj z domem murowanym.',['pf1','pf2','pf3']),
+('bale','52-dom-z-bali/rodzaj-bali','Dom z bali','zł/m²','zależnie od firmy, grubości bala i standardu',
+ [('Stan surowy otwarty',1900,3200),('Stan surowy zamknięty',2800,5500),('Pod klucz',4500,9000)],
+ 'Producent zwykle podaje cenę stanu surowego otwartego, a to najmniejsza część wydatku. Dolicz fundament, dach, okna, ocieplenie i instalacje. Część cenników jest netto, więc zapytaj o VAT.',['ba1','ba2','ba3']),
 ('podlogi','35-podlogi-drzwi-malowanie/podloga-w-pokojach','Podłoga','zł/m²','materiał i ułożenie, bez podkładu i listew',
  [('Panele laminowane',110,180),('Panele winylowe',165,290),('Płytki gresowe',160,350),('Drewno',200,350)],
  'Kwoty to suma ceny materiału i osobno podanego montażu; dla winylu przyjęto stawkę jak za panele. Przy 80 m² pokoi drewno zamiast laminatu to średnio ok. 10 tys. zł więcej.',['po1','po2','po3','po4']),
@@ -102,7 +111,7 @@ OG='''**Rachunek na 10 lat** dla domu 150 m²: urządzenie plus ogrzewanie, bez 
 
 Do gazu dolicz przyłącze, komin i stałe opłaty. Od 1 stycznia 2030 r. nowe przepisy nie pozwalają na kotły gazowe w nowych domach. Inne modele podają wyższe rachunki, na przykład GLOBEnergia od 4 256 zł rocznie dla domu według norm z 2017 r., razem z ciepłą wodą, więc patrz na różnice między opcjami, a nie na same kwoty.'''
 NOWE={'wylewka','ogrodzenie','podlogowka','prefabrykat'}
-def dz(n): return 27 if n in NOWE else 26
+def dz(n): return 28 if n in ('okna','ocieplenie','bale') else 27 if n in NOWE else 26
 def num(v): return (f"{v:.1f}".rstrip('0').rstrip('.').replace('.',',') if isinstance(v,float) else f(v))
 def rys(n,_p,t,j,z,w,*r):
     mx=max(x[2] for x in w); st=next(s for s in (1,2,5,10,20,50,100,200,300,500,1000,2000,5000) if mx/s<=6); X0,W=24,540; k=W/(mx*1.12)

@@ -2,7 +2,7 @@
 
 [← Budżet i finansowanie](README.md) · [Ile kosztuje cały dom](ile-to-kosztuje.md) · [Koszty poza domem](koszty-poza-domem.md)
 
-> **Stan na 26–27 grudnia 2026 r.** Widełki z cenników internetowych. Służą do porównania opcji, a nie do podpisania umowy. Źródła są na stronie każdego wyboru.
+> **Stan na 26–28 grudnia 2026 r.** Widełki z cenników internetowych. Służą do porównania opcji, a nie do podpisania umowy. Źródła są na stronie każdego wyboru.
 
 ## Gdzie wybór naprawdę zmienia budżet
 
@@ -16,6 +16,7 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 | Dachówka ceramiczna zamiast blachy na rąbek | 170 m² dachu | ok. 11 tys. zł |
 | Kostka zamiast żwiru na podjeździe | 60 m² | ok. 12 tys. zł |
 | Drewno zamiast laminatu w pokojach | 80 m² | ok. 10 tys. zł |
+| Okna aluminiowe zamiast PVC | 25 m² okien | ok. 15 tys. zł |
 | Podłogówka zamiast grzejników | cały dom | ok. 12 tys. zł |
 | Panele zamiast siatki na ogrodzeniu | 80 m | ok. 7 tys. zł |
 | Wylewka anhydrytowa zamiast cementowej | 120 m² | ok. 2 tys. zł |
@@ -46,15 +47,19 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 
 ![Dom prefabrykowany, zł/m²: Stan surowy zamknięty 2 800–5 500, Stan deweloperski 4 000–7 500, Pod klucz 5 500–10 000](../../assets/schematy/cena-prefabrykat.svg)
 
+### [Dom z bali w całości](../52-dom-z-bali/rodzaj-bali.md)
+
+![Dom z bali, zł/m²: Stan surowy otwarty 1 900–3 200, Stan surowy zamknięty 2 800–5 500, Pod klucz 4 500–9 000](../../assets/schematy/cena-bale.svg)
+
 ## Ciepły dom
 
 ### [Okna](../22-okna-drzwi-brama/material-okien.md)
 
-![Okna, zł/m²: PVC, trzy szyby 650–1 350, Drewno 900–1 500](../../assets/schematy/cena-okna.svg)
+![Okna, zł/m²: PVC, trzy szyby 650–1 350, Drewno 900–1 500, Aluminium 1 200–2 000](../../assets/schematy/cena-okna.svg)
 
 ### [Ocieplenie ścian](../31-elewacja-i-ocieplenie/material-ocieplenia-scian.md)
 
-![Ocieplenie ścian, zł/m²: Styropian grafitowy 20 cm 220–295, Styropian, różne rodzaje 220–340, Wełna mineralna 300–450](../../assets/schematy/cena-ocieplenie.svg)
+![Ocieplenie ścian, zł/m²: Styropian grafitowy 20 cm 220–295, Styropian, różne rodzaje 220–340, Wełna mineralna 300–450, Płyty PIR, ok. 10–12 cm 180–310](../../assets/schematy/cena-ocieplenie.svg)
 
 ### [Źródło ciepła](../27-zrodlo-ciepla/czym-ogrzewac-dom.md)
 

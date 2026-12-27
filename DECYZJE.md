@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-216 wyborów i 722 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+225 wyborów i 749 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -507,3 +507,27 @@
 | [Jaki prefabrykat wybrać](modules/51-dom-prefabrykowany/jaki-prefabrykat.md) | Panele drewniane / Płyty betonowe lub keramzytobetonowe / Moduły, czyli gotowe pokoje | przed projektem |
 | [Do jakiego stanu zamówić dom](modules/51-dom-prefabrykowany/do-jakiego-stanu-zamowic-prefabrykat.md) | Stan surowy zamknięty / Stan deweloperski / Pod klucz | przed umową |
 | [Kto robi fundament](modules/51-dom-prefabrykowany/kto-robi-fundament-pod-prefabrykat.md) | Producent domu / Firma wskazana przez producenta / Własna ekipa | przed umową z producentem |
+
+### Dom z bali krok po kroku
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jakie bale wybrać](modules/52-dom-z-bali/rodzaj-bali.md) | Okrągłe / Lite prostokątne / Klejone warstwowo | przed projektem |
+| [Jak ocieplić dom z bali](modules/52-dom-z-bali/jak-ocieplic-dom-z-bali.md) | Od środka / Od zewnątrz / Podwójna ściana z ociepleniem w środku | w trakcie projektowania |
+| [Czym zabezpieczyć bale z zewnątrz](modules/52-dom-z-bali/czym-zabezpieczyc-bale.md) | Olej z pigmentem / Lazura / Naturalne szarzenie | przed montażem |
+
+### Budowa systemem gospodarczym
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Co robić własnymi rękami](modules/53-budowa-systemem-gospodarczym/co-robic-samemu.md) | Wykończenie i otoczenie / Wykończenie i pomoc ekipom / Prawie wszystko | przy układaniu budżetu |
+| [Kto pilnuje jakości, gdy budujesz sam](modules/53-budowa-systemem-gospodarczym/kto-pilnuje-jakosci-gdy-budujesz-sam.md) | Kierownik w podstawowym zakresie / Kierownik z listą odbiorów / Kierownik i inspektor nadzoru | przed startem budowy |
+| [Skąd wziąć narzędzia](modules/53-budowa-systemem-gospodarczym/skad-wziac-narzedzia.md) | Wypożyczenie / Zakup i odsprzedaż / Usługa ze sprzętem | przed każdym etapem |
+
+### Dom gotowy na rozbudowę
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [W którą stronę dom ma kiedyś urosnąć](modules/54-rozbudowa-w-przyszlosci/kierunek-przyszlej-rozbudowy.md) | Do środka / W bok / W górę | przed projektem |
+| [Co przygotować już dziś](modules/54-rozbudowa-w-przyszlosci/co-przygotowac-pod-rozbudowe.md) | Tylko miejsce na działce / Miejsce i drobiazgi w konstrukcji / Pełna konstrukcja pod piętro lub skrzydło | przed projektem konstrukcji |
+| [Jak połączyć dobudowę z domem](modules/54-rozbudowa-w-przyszlosci/jak-polaczyc-dobudowe-z-domem.md) | Dylatacja / Lekki łącznik / Sztywne połączenie | w projekcie rozbudowy |

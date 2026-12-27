@@ -41,6 +41,8 @@ Dużo pracy własnej i rodziny.
 - **Minusy:** lata pracy, ryzyko błędów
 - **Wybierz, gdy:** masz umiejętności i brak pośpiechu
 
+Szczegóły, podatek VAT i lista bezpieczeństwa: [budowa systemem gospodarczym](../53-budowa-systemem-gospodarczym/README.md).
+
 ## D. Zastępstwo inwestycyjne
 
 Osoba lub firma prowadzi budowę w Twoim imieniu.

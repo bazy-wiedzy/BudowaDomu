@@ -59,6 +59,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Gdzie umieścić pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/gdzie-pomieszczenie-techniczne.md) | przed projektem | Pomieszczenie techniczne |
 | [Jak duże pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/wielkosc-pomieszczenia-technicznego.md) | przed projektem | Pomieszczenie techniczne |
 | [Jaki prefabrykat wybrać](modules/51-dom-prefabrykowany/jaki-prefabrykat.md) | przed projektem | Dom prefabrykowany krok po kroku |
+| [Jakie bale wybrać](modules/52-dom-z-bali/rodzaj-bali.md) | przed projektem | Dom z bali krok po kroku |
+| [W którą stronę dom ma kiedyś urosnąć](modules/54-rozbudowa-w-przyszlosci/kierunek-przyszlej-rozbudowy.md) | przed projektem | Dom gotowy na rozbudowę |
 
 ## W trakcie projektowania
 
@@ -121,6 +123,9 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Łazienka na parterze na każdą sytuację](modules/47-dom-na-lata/lazienka-na-parterze-bez-barier.md) | przed projektem łazienek | Dom bez barier, wygodny na lata |
 | [Jak kiedyś dostać się na piętro](modules/47-dom-na-lata/jak-dostac-sie-na-pietro-w-przyszlosci.md) | przed projektem schodów i stropu | Dom bez barier, wygodny na lata |
 | [Czym wypełnić szkielet](modules/50-dom-szkieletowy/ocieplenie-szkieletu.md) | w trakcie projektowania | Dom szkieletowy krok po kroku |
+| [Jak ocieplić dom z bali](modules/52-dom-z-bali/jak-ocieplic-dom-z-bali.md) | w trakcie projektowania | Dom z bali krok po kroku |
+| [Co przygotować już dziś](modules/54-rozbudowa-w-przyszlosci/co-przygotowac-pod-rozbudowe.md) | przed projektem konstrukcji | Dom gotowy na rozbudowę |
+| [Jak połączyć dobudowę z domem](modules/54-rozbudowa-w-przyszlosci/jak-polaczyc-dobudowe-z-domem.md) | w projekcie rozbudowy | Dom gotowy na rozbudowę |
 
 ## Przed startem budowy
 
@@ -147,6 +152,10 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak zbudować szkielet](modules/50-dom-szkieletowy/jak-budowac-szkielet.md) | przed umową z wykonawcą | Dom szkieletowy krok po kroku |
 | [Do jakiego stanu zamówić dom](modules/51-dom-prefabrykowany/do-jakiego-stanu-zamowic-prefabrykat.md) | przed umową | Dom prefabrykowany krok po kroku |
 | [Kto robi fundament](modules/51-dom-prefabrykowany/kto-robi-fundament-pod-prefabrykat.md) | przed umową z producentem | Dom prefabrykowany krok po kroku |
+| [Czym zabezpieczyć bale z zewnątrz](modules/52-dom-z-bali/czym-zabezpieczyc-bale.md) | przed montażem | Dom z bali krok po kroku |
+| [Co robić własnymi rękami](modules/53-budowa-systemem-gospodarczym/co-robic-samemu.md) | przy układaniu budżetu | Budowa systemem gospodarczym |
+| [Kto pilnuje jakości, gdy budujesz sam](modules/53-budowa-systemem-gospodarczym/kto-pilnuje-jakosci-gdy-budujesz-sam.md) | przed startem budowy | Budowa systemem gospodarczym |
+| [Skąd wziąć narzędzia](modules/53-budowa-systemem-gospodarczym/skad-wziac-narzedzia.md) | przed każdym etapem | Budowa systemem gospodarczym |
 
 ## Przy stanie zero
 

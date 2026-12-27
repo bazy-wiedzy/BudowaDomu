@@ -38,6 +38,7 @@ Dobre ekipy mają długie kolejki, więc szukasz ich równolegle z formalnościa
 - **[Umowy, płatności i odpowiedzialność](../modules/14-umowy-i-odpowiedzialnosc/README.md):** [ryczałt czy kosztorys](../modules/14-umowy-i-odpowiedzialnosc/ryczalt-czy-kosztorys.md), [jak płacić wykonawcy](../modules/14-umowy-i-odpowiedzialnosc/jak-placic-wykonawcy.md), [ubezpieczenie budowy](../modules/14-umowy-i-odpowiedzialnosc/ubezpieczenie-budowy.md)
 - **[Plac budowy, nadzór i bezpieczeństwo](../modules/15-plac-budowy-i-nadzor/README.md):** [kierownik budowy](../modules/15-plac-budowy-i-nadzor/kierownik-budowy.md), [inspektor nadzoru](../modules/15-plac-budowy-i-nadzor/inspektor-nadzoru.md), [ogrodzenie placu](../modules/15-plac-budowy-i-nadzor/ogrodzenie-placu.md), [zaplecze i ochrona budowy](../modules/15-plac-budowy-i-nadzor/zaplecze-i-ochrona-budowy.md)
 - **[Dom prefabrykowany](../modules/51-dom-prefabrykowany/README.md):** umowa, płatności i zakres ceny
+- **[Budowa systemem gospodarczym](../modules/53-budowa-systemem-gospodarczym/README.md):** gdy sam prowadzisz budowę
 
 ---
 

@@ -70,4 +70,4 @@ Firma chce pieniędzy przed produkcją, a wtedy na działce jeszcze nic nie stoi
 
 ---
 
-[← Dom szkieletowy krok po kroku](../50-dom-szkieletowy/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Dom szkieletowy krok po kroku](../50-dom-szkieletowy/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Dom z bali krok po kroku →](../52-dom-z-bali/README.md)

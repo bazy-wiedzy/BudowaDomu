@@ -55,6 +55,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Stan surowy zamknięty** | To samo z oknami i drzwiami | [00](modules/00-budowa-od-a-do-z/README.md) |
 | **Stan zero** | Wszystko do poziomu podłogi parteru | [00](modules/00-budowa-od-a-do-z/README.md), [17](modules/17-fundamenty/README.md) |
 | **Strop** | Konstrukcja między piętrami | [20](modules/20-stropy-i-schody/README.md) |
+| **System gospodarczy** | Budowa, którą prowadzi sam inwestor, z częścią prac własnych | [53](modules/53-budowa-systemem-gospodarczym/README.md) |
 | **Szalunek** | Forma, w którą wlewa się beton | [17](modules/17-fundamenty/README.md), [20](modules/20-stropy-i-schody/README.md) |
 | **Trzpień** | Żelbetowy słupek w murze | [19](modules/19-technologia-scian/README.md) |
 | **U (współczynnik przenikania ciepła)** | Ile ciepła ucieka przez 1 m² przegrody. Im mniej, tym cieplej | [02](modules/02-fizyka-domu/README.md) |

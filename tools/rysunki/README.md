@@ -9,6 +9,7 @@ Rysunki w `assets/schematy/` powstają z tych skryptów w Pythonie (bez dodatkow
 | `rys_pary.py` | pary „dobrze / źle” |
 | `rys_nowe.py` | pomieszczenie techniczne, cisza, zima, dom bez barier, zwierzęta, wysokości rur, przepływy |
 | `rys_nowe2.py` | reklamacja, kalendarz domu, ściana szkieletowa, dom z fabryki |
+| `rys_nowe3.py` | dom z bali, praca własna, rozbudowa, dylatacja |
 | `rys_liczby.py` | wymiary do odbiorów: schody, łazienka, mur, komin, beton |
 | `rys_ceny.py` | wykresy cen opcji i sekcje „Ile to kosztuje” |
 | `rys_dzialka.py` | pusta działka: media, zjazd, wykopy, odległości |

@@ -8,6 +8,8 @@
 
 Najlepiej od razu zamknąć całą bryłę, a odłożyć wykończenie części pomieszczeń. Dobudowywanie skrzydeł po latach wychodzi drogo.
 
+Jak zostawić sobie furtkę na później: [dom gotowy na rozbudowę](../54-rozbudowa-w-przyszlosci/README.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

@@ -23,11 +23,11 @@ PVC daje najlepszy stosunek ceny do parametrów. Aluminium wybierz do dużych pr
 
 ## Ile to kosztuje
 
-![Okna, zł/m²: PVC, trzy szyby 650–1 350, Drewno 900–1 500](../../assets/schematy/cena-okna.svg)
+![Okna, zł/m²: PVC, trzy szyby 650–1 350, Drewno 900–1 500, Aluminium 1 200–2 000](../../assets/schematy/cena-okna.svg)
 
-Dla aluminium nie ma tu porównywalnej ceny, dlatego poproś o ofertę na te same wymiary. Montaż okien aluminiowych jest droższy o ok. 20%, a montaż warstwowy o 30–40% od zwykłego. Na montażu nie oszczędzaj.
+Różnice między cennikami są duże: dla aluminium trafiają się też kwoty 1100–2600 zł/m². Duże okna przesuwne wycenia się osobno. Montaż okien aluminiowych jest droższy o ok. 20%, a montaż warstwowy o 30–40% od zwykłego. Na montażu nie oszczędzaj.
 
-Źródła: [Murator: ceny okien 2026](https://muratordom.pl/cenniki-budowlane/ile-kosztuje-wymiana-okien-w-2026-roku-przewodnik-po-cenach-rodzajach-i-montazu-aa-7cjp-aPgq-svoW.html), [Murator: montaż okien, marzec 2026](https://muratordom.pl/budowa/okna/ile-kosztuje-montaz-okien-w-marcu-2026-przewodnik-po-cenach-w-warszawie-krakowie-i-mniejszych-miejscowosciach-aa-RWFM-wiBb-Abpq.html). Ceny z internetu, stan na 26 grudnia 2026 r.
+Źródła: [Murator: ceny okien 2026](https://muratordom.pl/cenniki-budowlane/ile-kosztuje-wymiana-okien-w-2026-roku-przewodnik-po-cenach-rodzajach-i-montazu-aa-7cjp-aPgq-svoW.html), [Murator: montaż okien, marzec 2026](https://muratordom.pl/budowa/okna/ile-kosztuje-montaz-okien-w-marcu-2026-przewodnik-po-cenach-w-warszawie-krakowie-i-mniejszych-miejscowosciach-aa-RWFM-wiBb-Abpq.html), [tryX: cennik okien 2026](https://tryx.pl/wymiana-okien-cennik). Ceny z internetu, stan na 28 grudnia 2026 r.
 
 ## A. PVC
 
