@@ -1,0 +1,55 @@
+# Jak duże pomieszczenie techniczne
+
+**Szafa, 4–6 m² czy więcej?**
+
+> **Dział:** [Pomieszczenie techniczne](README.md) · **Zdecyduj najpóźniej:** przed projektem
+
+## Co zwykle warto
+
+Narysuj wszystkie urządzenia w skali razem z miejscem na ich otwarcie i wymianę. Dopiero wtedy wpisz metry do projektu.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Szafa techniczna, ok. 1–2 m²** | niski | masz kompaktowe urządzenie z zasobnikiem w środku |
+| **B. Małe pomieszczenie, ok. 4–6 m²** | średni | dom ma pompę ciepła, rekuperator i zasobnik |
+| **C. Duże, ok. 8 m² i więcej** | wysoki | kocioł na pellet albo magazyn energii i warsztat |
+
+## A. Szafa techniczna, ok. 1–2 m²
+
+Wszystko w jednej zabudowie.
+
+- **Plusy:** prawie nie zajmuje miejsca
+- **Minusy:** ciasno, trudno coś dodać
+- **Wybierz, gdy:** masz kompaktowe urządzenie z zasobnikiem w środku
+
+## B. Małe pomieszczenie, ok. 4–6 m²
+
+Urządzenia przy ścianach, przejście w środku.
+
+- **Plusy:** wygodny serwis, miejsce na przyszły falownik
+- **Minusy:** trzeba dobrze zaplanować ściany
+- **Wybierz, gdy:** dom ma pompę ciepła, rekuperator i zasobnik
+
+## C. Duże, ok. 8 m² i więcej
+
+Miejsce na paliwo lub dodatkowe urządzenia.
+
+- **Plusy:** swoboda, miejsce na zapas
+- **Minusy:** droższe metry domu
+- **Wybierz, gdy:** kocioł na pellet albo magazyn energii i warsztat
+
+## O co zapytać
+
+1. Jakie wymiary mają urządzenia i ile miejsca wymaga producent przed nimi?
+2. Gdzie stanie falownik i magazyn energii, jeśli dojdą później?
+3. Czy drzwi mają co najmniej 90 cm?
+
+## Najczęstsza pomyłka
+
+Liczenie samych urządzeń, bez miejsca na człowieka, który je naprawi.
+
+---
+
+[← Gdzie umieścić pomieszczenie techniczne](gdzie-pomieszczenie-techniczne.md) · [wszystkie wybory w dziale](README.md) · [Odpływ i ochrona przed zalaniem →](odplyw-i-zabezpieczenie-przed-zalaniem.md)

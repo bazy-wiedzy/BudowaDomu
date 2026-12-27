@@ -88,28 +88,75 @@ Więcej: [etap 12](../proces/12-dach-konstrukcja.md). Źródła: [Murator: kontr
 
 Więcej: [etap 13](../proces/13-dach-pokrycie-i-obrobki.md). Źródła: [Murator: membrana dachowa](https://muratordom.pl/budowa/dach/membrany-dachowe-bez-tajemnic-jaka-powinna-byc-membrana-wstepnego-krycia-aa-7NQP-tA2b-MCqQ.html), [Instrukcja membrany Ventia](https://cdn.shopify.com/s/files/1/0024/1270/7886/files/VENTIA_install_guide.pdf).
 
-## Elektryka w łazience
+## Instalacja elektryczna
 
 | Co | Ile | Jak sprawdzić |
 |----|-----|---------------|
+| Gniazd w jednym obwodzie | **najwyżej 10** | lista obwodów |
+| Punktów światła w jednym obwodzie | **najwyżej 20** | lista obwodów |
+| Przewód do gniazd | **2,5 mm²** | nadruk na przewodzie |
+| Przewód do oświetlenia | **1,5 mm²** | nadruk na przewodzie |
+| Urządzenie powyżej 2 kW, np. piekarnik | **osobny obwód** | lista obwodów |
 | Gniazdko od wanny lub kabiny | **co najmniej 60 cm** | taśma na projekcie łazienki |
 | Wysokość strefy bez gniazd | **do 225 cm nad podłogą** | dotyczy też gniazdka nad lustrem |
 | Wyłącznik różnicowoprądowy | **30 mA** | napis na aparacie, wynik w protokole |
 
 ![Łazienka: gniazdko dopiero 60 cm od wanny lub kabiny](../assets/schematy/l-strefy-lazienki.svg)
 
-Więcej: [etap 16](../proces/16-instalacja-elektryczna-i-niskopradowa.md). Źródła: [Inżynier Budownictwa: pralka i strefy w łazience](https://inzynierbudownictwa.pl/czy-pralka-moze-stac-obok-prysznica/), [Budujemy Dom: osprzęt w łazience](https://m.budujemydom.pl/files/kjx/modernizacja_inst11_04.pdf).
+Więcej: [etap 16](../proces/16-instalacja-elektryczna-i-niskopradowa.md). Źródła: [Murator: ile obwodów w domu](https://muratordom.pl/instalacje/instalacja-elektryczna/obwody-elektryczne-dom-jednorodzinny-aa-TkqF-2sJ9-YDQ6.html), [KB.pl: błędy w instalacji elektrycznej](https://kb.pl/aktualnosci/budowa-domu/bledy-przy-planowaniu-instalacji-domowej-_z/), [Inżynier Budownictwa: pralka i strefy w łazience](https://inzynierbudownictwa.pl/czy-pralka-moze-stac-obok-prysznica/), [Budujemy Dom: osprzęt w łazience](https://m.budujemydom.pl/files/kjx/modernizacja_inst11_04.pdf).
+
+## Woda i kanalizacja
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Spadek odpływu | **co najmniej 2%, czyli 2 cm na metr** | poziomica |
+| Rura od umywalki | **40 mm** | nadruk na rurze |
+| Rura od zlewu, prysznica, wanny, pralki | **50 mm** | nadruk na rurze |
+| Rura od toalety | **100–110 mm** | nadruk na rurze |
+| Bateria prysznicowa | **ok. 110–130 cm nad gotową podłogą** | taśma, dolicz warstwy podłogi |
+| Odpływ umywalki | **ok. 50–60 cm nad podłogą** | karta umywalki |
+
+![Wysokości rur w ścianie: umywalka 50–60 cm, bateria prysznicowa 110–130 cm, zawory zlewu 50–60 cm](../assets/schematy/n-wysokosci-wody.svg)
+
+Więcej: [etap 17](../proces/17-instalacja-wodna-i-kanalizacyjna.md). Źródła: [Politechnika Wrocławska: kanalizacja, średnice i spadki](https://wis.pwr.edu.pl/download/9PbCx8THkPEm5jKXFuMD5tVQJuaURXZ2V5ZHM4Bz9BeEVkP39LdzFFNF0Gal5lJzNrM0QpfhwqdG9m,M7fyRsVG1sRT9AIGtBZmpkbD1te1FXZXM3JwwsZGl-ZUV6LHJVaiJXPgA6Yg0gLHM2fz8m/kanalizacja_wod-kan_3_9.pdf), [Murator: wysokości baterii i podejść](https://muratordom.pl/instalacje/instalacja-elektryczna/jak-poprawnie-wykonac-instalacje-na-poddaszu-woda-kanalizacja-elektryka-i-wentylacja-aa-RubB-WGBn-GqrN.html), [Miesięcznik Murator: podejścia w łazience](https://miesiecznik.murator.pl/urzadzamy-lazienke/precyzyjna-ukladanka_5391.html), [Oferteo: odpływy w kuchni i łazience](https://www.oferteo.pl/artykuly/przeniesienie-odplywu-podejsc-wod-kan).
+
+## Wentylacja
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Kuchnia, wywiew | **50 m³/h, z kuchenką gazową 70 m³/h** | protokół z pomiaru |
+| Łazienka, wywiew | **50 m³/h** | protokół z pomiaru |
+| Osobna toaleta, wywiew | **30 m³/h** | protokół z pomiaru |
+| Pokój, nawiew | **ok. 30 m³/h na osobę** | protokół z pomiaru |
+| Cały dom, typowo | **200–250 m³/h** | projekt |
+
+![Plan domu z ilością powietrza: pokoje 30 m³ na osobę, kuchnia 70, łazienka 50, toaleta 30 na godzinę](../assets/schematy/n-przeplywy.svg)
+
+Więcej: [etap 18](../proces/18-wentylacja-i-klimatyzacja-trasy.md). Źródła: [GLOBEnergia: dobór rekuperacji](https://globenergia.pl/jak-dobrac-rekuperacje/), [Inżynier Budownictwa: rekuperacja w domach](https://inzynierbudownictwa.pl/?p=48145).
 
 ## Ogrzewanie podłogowe
 
 | Co | Ile | Jak sprawdzić |
 |----|-----|---------------|
+| Długość jednej pętli | **najwyżej ok. 150 m, zwykle dużo mniej** | projekt lub licznik metrów na rurze |
+| Odstęp między rurami | **zwykle 15–25 cm, nie więcej niż 30 cm** | taśma |
 | Ciśnienie próby | **często ok. 6 barów, ważna jest instrukcja systemu** | manometr |
 | Czas próby | **co najmniej 24 godziny** | zdjęcie manometru na początku i końcu |
 | Dopuszczalny spadek | **ok. 0,2 bara, bez żadnych wycieków** | porównaj zdjęcia |
 | Podczas wylewania podłogi | **rury zostają pod ciśnieniem** | spójrz na manometr w dniu wylewki |
 
-Więcej: [etap 20](../proces/20-ogrzewanie-podlogowe-i-warstwy-podlogi.md). Źródła: [KB.pl: próba szczelności podłogówki](https://kb.pl/aktualnosci/budowa-domu/test-szczelnosci-ogrzewania-podlogowego/).
+Więcej: [etap 20](../proces/20-ogrzewanie-podlogowe-i-warstwy-podlogi.md). Źródła: [Murator: podłogówka krok po kroku](https://muratordom.pl/instalacje/ogrzewanie-podlogowe/instalacja-wodnego-ogrzewania-podlogowego-ukladanie-rur-wylewka-i-test-szczelnosci-aa-jxWM-rhjd-nzRE.html), [KB.pl: próba szczelności podłogówki](https://kb.pl/aktualnosci/budowa-domu/test-szczelnosci-ogrzewania-podlogowego/).
+
+## Źródło ciepła
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Hałas na granicy działki w nocy | **najwyżej 40 dB** | obliczenie instalatora dla Twojego miejsca |
+| Hałas na granicy w dzień | **najwyżej 50 dB** | jak wyżej |
+| Orientacyjna moc dla nowego domu | **30–40 W na m²** | tylko kontrola, decyduje obliczenie strat ciepła |
+| Ciepła woda | **ok. 50 litrów na osobę dziennie** | pojemność zasobnika |
+
+Więcej: [etap 24](../proces/24-zrodlo-ciepla-i-uruchomienie.md). Źródła: [Murator: hałas pompy ciepła](https://muratordom.pl/instalacje/pompy-ciepla/czy-pompa-ciepla-halasuje-czy-pompa-ciepla-moze-przeszkadzac-sasiadom-aa-gQtA-ZzVV-dWKr.html), [Cenauslug: dobór mocy pompy](https://cenauslug.pl/poradniki/jak-dobrac-moc-pompy-ciepla-do-powierzchni-domu-kalkulator-i-zasady-doboru), [Budujemy Dom: pytania o pompę ciepła](https://budujemydom.pl/files/exw/9497-bd6_2014_180_181.pdf).
 
 ## Wymiary w gotowym domu
 

@@ -66,6 +66,7 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: hydro
 
 ## Wybory związane z tym etapem
 
+- **[Zima i przerwa w budowie](../modules/46-zima-i-przerwa-w-budowie/README.md):** jak zabezpieczyć stan zero
 - **[Hydroizolacja, ocieplenie fundamentów i drenaż](../modules/18-izolacje-przeciwwodne-i-drenaz/README.md):** [rodzaj hydroizolacji](../modules/18-izolacje-przeciwwodne-i-drenaz/rodzaj-hydroizolacji.md), [materiał hydroizolacji](../modules/18-izolacje-przeciwwodne-i-drenaz/material-hydroizolacji.md), [ocieplenie fundamentu](../modules/18-izolacje-przeciwwodne-i-drenaz/ocieplenie-fundamentu.md), [drenaż opaskowy](../modules/18-izolacje-przeciwwodne-i-drenaz/drenaz-opaskowy.md)
 
 ---

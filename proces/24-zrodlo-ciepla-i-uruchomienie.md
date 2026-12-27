@@ -32,6 +32,19 @@ Dom zaczyna mieć własne ciepło, potrzebne także do suszenia.
 | Skropliny mają odpływ | wlej wodę | odpływają i nie zamarzną |
 | Masz kartę gwarancyjną i protokół | przeczytaj warunki | znasz terminy przeglądów |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Hałas na granicy działki w nocy | **najwyżej 40 dB** | obliczenie instalatora dla Twojego miejsca |
+| Hałas na granicy w dzień | **najwyżej 50 dB** | jak wyżej |
+| Orientacyjna moc dla nowego domu | **30–40 W na m²** | tylko kontrola, decyduje obliczenie strat ciepła |
+| Ciepła woda | **ok. 50 litrów na osobę dziennie** | pojemność zasobnika |
+
+Dla nowego domu 120 m² z tej reguły wychodzi 3,6–4,8 kW. Jeśli oferta mówi o 12 kW, zapytaj, skąd ta liczba.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: hałas pompy ciepła](https://muratordom.pl/instalacje/pompy-ciepla/czy-pompa-ciepla-halasuje-czy-pompa-ciepla-moze-przeszkadzac-sasiadom-aa-gQtA-ZzVV-dWKr.html), [Cenauslug: dobór mocy pompy](https://cenauslug.pl/poradniki/jak-dobrac-moc-pompy-ciepla-do-powierzchni-domu-kalkulator-i-zasady-doboru), [Budujemy Dom: pytania o pompę ciepła](https://budujemydom.pl/files/exw/9497-bd6_2014_180_181.pdf).
+
 ## Dobrze czy źle
 
 ![Miejsce na pompę ciepła. Dobrze: Stoi na nóżkach, ma wolny wylot powietrza i odpływ wody. Źle: Stoi we wnęce. Wciąga własne zimne powietrze, a woda zamarza.](../assets/schematy/p-pompa-miejsce.svg)

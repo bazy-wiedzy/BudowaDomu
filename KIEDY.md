@@ -56,6 +56,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Kształt dachu](modules/21-dach/ksztalt-dachu.md) | przed wyborem projektu | Dach |
 | [Okap czy dach bez okapu](modules/21-dach/okap-czy-dach-bez-okapu.md) | przed wyborem projektu | Dach |
 | [Doświetlenie poddasza](modules/21-dach/doswietlenie-poddasza.md) | przed wyborem projektu | Dach |
+| [Gdzie umieścić pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/gdzie-pomieszczenie-techniczne.md) | przed projektem | Pomieszczenie techniczne |
+| [Jak duże pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/wielkosc-pomieszczenia-technicznego.md) | przed projektem | Pomieszczenie techniczne |
 
 ## W trakcie projektowania
 
@@ -114,6 +116,9 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Budynek gospodarczy](modules/39-garaz-i-budynki/budynek-gospodarczy.md) | w projekcie zagospodarowania działki | Garaż, budynki gospodarcze i basen |
 | [Basen](modules/39-garaz-i-budynki/basen.md) | w projekcie zagospodarowania działki | Garaż, budynki gospodarcze i basen |
 | [Woda z dachu](modules/40-woda-opadowa-i-ogrod/woda-z-dachu.md) | w projekcie zagospodarowania | Deszczówka i ogród |
+| [Wejście do domu bez schodów](modules/47-dom-na-lata/wejscie-bez-progu.md) | przed ustaleniem poziomu parteru | Dom bez barier, wygodny na lata |
+| [Łazienka na parterze na każdą sytuację](modules/47-dom-na-lata/lazienka-na-parterze-bez-barier.md) | przed projektem łazienek | Dom bez barier, wygodny na lata |
+| [Jak kiedyś dostać się na piętro](modules/47-dom-na-lata/jak-dostac-sie-na-pietro-w-przyszlosci.md) | przed projektem schodów i stropu | Dom bez barier, wygodny na lata |
 
 ## Przed startem budowy
 
@@ -136,6 +141,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Zaplecze i ochrona budowy](modules/15-plac-budowy-i-nadzor/zaplecze-i-ochrona-budowy.md) | przed pierwszą dostawą | Plac budowy, nadzór i bezpieczeństwo |
 | [Ziemia z wykopu](modules/16-roboty-ziemne/ziemia-z-wykopu.md) | przed rozpoczęciem wykopów | Roboty ziemne |
 | [Materiał na podsypkę i zasypkę](modules/16-roboty-ziemne/material-na-podsypke-i-zasypke.md) | przed robotami ziemnymi | Roboty ziemne |
+| [Na jakim etapie przerwać budowę](modules/46-zima-i-przerwa-w-budowie/na-jakim-etapie-przerwac.md) | przy układaniu harmonogramu | Zima i przerwa w budowie |
 
 ## Przy stanie zero
 
@@ -147,6 +153,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Drenaż opaskowy](modules/18-izolacje-przeciwwodne-i-drenaz/drenaz-opaskowy.md) | przed zasypaniem fundamentów | Hydroizolacja, ocieplenie fundamentów i drenaż |
 | [Uziom](modules/25-instalacja-elektryczna/uziom.md) | przed betonowaniem fundamentów | Instalacja elektryczna |
 | [Taras](modules/38-podjazd-taras-ogrodzenie/taras.md) | próg i warstwy przed fundamentami | Podjazd, taras i ogrodzenie |
+| [Odpływ i ochrona przed zalaniem](modules/44-pomieszczenie-techniczne/odplyw-i-zabezpieczenie-przed-zalaniem.md) | przed kanalizacją pod podłogą | Pomieszczenie techniczne |
 
 ## Przy stanie surowym
 
@@ -166,6 +173,10 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Brama garażowa](modules/22-okna-drzwi-brama/brama-garazowa.md) | przed wykonaniem nadproża garażu | Okna, drzwi i brama |
 | [Wejście do domu](modules/26-smart-i-bezpieczenstwo/wejscie-do-domu.md) | przed zamówieniem drzwi | Inteligentny dom, sieć i bezpieczeństwo |
 | [Czym ocieplić poddasze](modules/32-poddasze-i-sufity/czym-ocieplic-poddasze.md) | po ułożeniu pokrycia | Poddasze i sufity |
+| [Ściana między sypialnią a łazienką lub salonem](modules/45-cisza-w-domu/sciana-sypialni-i-lazienki.md) | przed murowaniem ścian działowych | Cisza w domu |
+| [Budować zimą czy czekać](modules/46-zima-i-przerwa-w-budowie/budowac-zima-czy-czekac.md) | jesienią | Zima i przerwa w budowie |
+| [Czym zasłonić okna i drzwi na zimę](modules/46-zima-i-przerwa-w-budowie/czym-zaslonic-otwory.md) | przed przerwą | Zima i przerwa w budowie |
+| [Jak zamknąć dach przed kunami i ptakami](modules/48-ochrona-przed-zwierzetami/ochrona-dachu-przed-kunami.md) | przed pokryciem dachu | Kuny, myszy i owady |
 
 ## Zanim powstaną tynki i wylewki
 
@@ -207,6 +218,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Rodzaj opraw](modules/37-oswietlenie/rodzaj-opraw.md) | przed sufitami | Oświetlenie |
 | [Posadzka garażu](modules/39-garaz-i-budynki/posadzka-garazu.md) | przed wylewką w garażu | Garaż, budynki gospodarcze i basen |
 | [Ogrzewać garaż](modules/39-garaz-i-budynki/ogrzewac-garaz.md) | przed ociepleniem i instalacjami | Garaż, budynki gospodarcze i basen |
+| [Jak wyciszyć strop](modules/45-cisza-w-domu/wyciszenie-stropu.md) | przed wylewką na piętrze | Cisza w domu |
+| [Ciche rury i urządzenia](modules/45-cisza-w-domu/ciche-rury-i-urzadzenia.md) | przed instalacjami | Cisza w domu |
 
 ## Przy wykończeniu i elewacji
 
@@ -226,6 +239,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Kiedy się wprowadzić](modules/41-zakonczenie-budowy/kiedy-sie-wprowadzic.md) | przed przeprowadzką | Zakończenie budowy |
 | [Kto odbiera prace](modules/41-zakonczenie-budowy/kto-odbiera-prace.md) | przed końcową zapłatą | Zakończenie budowy |
 | [Kiedy wykańczać poddasze i zabudowy](modules/42-pierwszy-rok/kiedy-wykanczac-poddasze-i-zabudowy.md) | przed przeprowadzką | Przeprowadzka i pierwszy rok |
+| [Dół elewacji i cokół przed gryzoniami](modules/48-ochrona-przed-zwierzetami/dol-elewacji-przed-gryzoniami.md) | przed ociepleniem ścian | Kuny, myszy i owady |
+| [Moskitiery](modules/48-ochrona-przed-zwierzetami/ochrona-przed-komarami.md) | przed ociepleniem i roletami | Kuny, myszy i owady |
 
 ## Na zewnątrz domu
 

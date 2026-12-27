@@ -12,7 +12,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 |-------|-----------------------------|
 | [**Proces budowy**](proces/README.md) | Co się dzieje po kolei? 30 etapów z przebiegiem prac, kontrolą i typowymi błędami |
 | [**Działka od zera**](dzialka-od-zera/README.md) | Pusta działka bez planu, drogi i mediów: co, gdzie, kiedy i za ile załatwić? |
-| [**Wybory**](DECYZJE.md) | A, B czy C? 192 wybory i 650 opisanych opcji: czym są, plusy, minusy, kiedy warto |
+| [**Wybory**](DECYZJE.md) | A, B czy C? 207 wyborów i 695 opisanych opcji: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
 | [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty |
@@ -146,6 +146,16 @@ Działy z wyborami, w kolejności budowy. Każdy zawiera też krótkie wyjaśnie
 | 41 | [Zakończenie budowy](modules/41-zakonczenie-budowy/README.md) | 2 | kiedy się wprowadzić; kto odbiera prace |
 | 42 | [Przeprowadzka i pierwszy rok](modules/42-pierwszy-rok/README.md) | 2 | kiedy wykańczać poddasze i zabudowy; ustawienia ogrzewania w pierwszej zimie |
 | 43 | [Utrzymanie domu](modules/43-utrzymanie-domu/README.md) | 2 | kto dba o przeglądy; ubezpieczenie domu |
+
+### XI. Tematy, które łączą cały dom
+
+| # | Dział | Wyborów | Między innymi |
+|---|-------|---------|---------------|
+| 44 | [Pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/README.md) | 3 | gdzie umieścić pomieszczenie techniczne; jak duże pomieszczenie techniczne; odpływ i ochrona przed zalaniem |
+| 45 | [Cisza w domu](modules/45-cisza-w-domu/README.md) | 3 | ściana między sypialnią a łazienką lub salonem; jak wyciszyć strop; ciche rury i urządzenia |
+| 46 | [Zima i przerwa w budowie](modules/46-zima-i-przerwa-w-budowie/README.md) | 3 | na jakim etapie przerwać budowę; budować zimą czy czekać; czym zasłonić okna i drzwi na zimę |
+| 47 | [Dom bez barier, wygodny na lata](modules/47-dom-na-lata/README.md) | 3 | wejście do domu bez schodów; łazienka na parterze na każdą sytuację; jak kiedyś dostać się na piętro |
+| 48 | [Kuny, myszy i owady](modules/48-ochrona-przed-zwierzetami/README.md) | 3 | jak zamknąć dach przed kunami i ptakami; dół elewacji i cokół przed gryzoniami; moskitiery |
 
 <!-- mapa:end -->
 

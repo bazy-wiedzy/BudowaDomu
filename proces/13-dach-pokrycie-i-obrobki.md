@@ -67,6 +67,7 @@ Każde przejście, kosze i obróbki przed odjazdem rusztowania.
 
 ## Wybory związane z tym etapem
 
+- **[Kuny, myszy i owady](../modules/48-ochrona-przed-zwierzetami/README.md):** siatki w okapie i kalenicy, zanim zakryje je dachówka
 - **[Dach](../modules/21-dach/README.md):** [kształt dachu](../modules/21-dach/ksztalt-dachu.md), [konstrukcja dachu](../modules/21-dach/konstrukcja-dachu.md), [pokrycie dachu](../modules/21-dach/pokrycie-dachu.md), [warstwa pod pokryciem](../modules/21-dach/warstwa-pod-pokryciem.md), [hydroizolacja dachu płaskiego](../modules/21-dach/hydroizolacja-dachu-plaskiego.md), [ocieplenie dachu skośnego](../modules/21-dach/ocieplenie-dachu-skosnego.md)
 
 ---

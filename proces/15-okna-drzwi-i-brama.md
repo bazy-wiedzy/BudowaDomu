@@ -45,6 +45,7 @@ Podpory pod ramą, kotwy, taśmy.
 
 ## Wybory związane z tym etapem
 
+- **[Zima i przerwa w budowie](../modules/46-zima-i-przerwa-w-budowie/README.md):** zamknięty dom trzeba wietrzyć
 - **[Okna, drzwi i brama](../modules/22-okna-drzwi-brama/README.md):** [materiał okien](../modules/22-okna-drzwi-brama/material-okien.md), [dwie czy trzy szyby](../modules/22-okna-drzwi-brama/dwie-czy-trzy-szyby.md), [sposób montażu okien](../modules/22-okna-drzwi-brama/sposob-montazu-okien.md), [osłony przeciwsłoneczne](../modules/22-okna-drzwi-brama/oslony-przeciwsloneczne.md), [wyjście na taras](../modules/22-okna-drzwi-brama/wyjscie-na-taras.md), [drzwi wejściowe](../modules/22-okna-drzwi-brama/drzwi-wejsciowe.md)
 
 ---

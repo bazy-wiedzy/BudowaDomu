@@ -76,6 +76,7 @@ Całe zbrojenie z góry, wieńce, rury i przepusty w stropie.
 
 ## Wybory związane z tym etapem
 
+- **[Cisza w domu](../modules/45-cisza-w-domu/README.md):** zanim powstaną ściany i strop
 - **[Stropy i schody](../modules/20-stropy-i-schody/README.md):** [rodzaj stropu](../modules/20-stropy-i-schody/rodzaj-stropu.md), [rodzaj schodów](../modules/20-stropy-i-schody/rodzaj-schodow.md), [układ schodów](../modules/20-stropy-i-schody/uklad-schodow.md), [balkon i taras na piętrze](../modules/20-stropy-i-schody/balkon-i-taras-na-pietrze.md)
 
 ---

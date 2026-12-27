@@ -18,6 +18,8 @@ Monolit daje swobodę i sztywność. Płyty wygrywają czasem. Gęstożebrowy je
 
 ![Strop w przekroju: A Monolityczny żelbetowy, B Gęstożebrowy, C Płyty prefabrykowane, D Płyty typu filigran, E Drewniany](../../assets/schematy/abc-rodzaj-stropu.svg)
 
+Kroki nad głową: [jak wyciszyć strop](../45-cisza-w-domu/wyciszenie-stropu.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

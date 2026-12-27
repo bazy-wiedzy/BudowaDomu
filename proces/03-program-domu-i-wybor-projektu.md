@@ -33,6 +33,8 @@ Tutaj zapada większość decyzji, które później kosztują najwięcej: bryła
 
 ## Wybory związane z tym etapem
 
+- **[Dom na lata](../modules/47-dom-na-lata/README.md):** wejście, łazienka i drzwi wygodne dla każdego
+- **[Pomieszczenie techniczne](../modules/44-pomieszczenie-techniczne/README.md):** gdzie i jak duże
 - **[Projekt domu](../modules/10-projekt-domu/README.md):** [projekt gotowy czy indywidualny](../modules/10-projekt-domu/projekt-gotowy-czy-indywidualny.md), [jak szczegółowy projekt](../modules/10-projekt-domu/jak-szczegolowy-projekt.md), [kto prowadzi projekt](../modules/10-projekt-domu/kto-prowadzi-projekt.md), [bIM i model 3D czy rysunki 2D](../modules/10-projekt-domu/bim-i-model-3d-czy-rysunki-2d.md)
 - **[Pomieszczenia i codzienne życie](../modules/09-pomieszczenia/README.md):** [kuchnia otwarta czy zamknięta](../modules/09-pomieszczenia/kuchnia-otwarta-czy-zamknieta.md), [spiżarnia](../modules/09-pomieszczenia/spizarnia.md), [pralnia](../modules/09-pomieszczenia/pralnia.md), [ile łazienek](../modules/09-pomieszczenia/ile-lazienek.md), [garderoba czy szafy](../modules/09-pomieszczenia/garderoba-czy-szafy.md), [pokój na parterze](../modules/09-pomieszczenia/pokoj-na-parterze.md)
 - **[Koncepcja energetyczna](../modules/11-koncepcja-energetyczna/README.md):** [standard energetyczny](../modules/11-koncepcja-energetyczna/standard-energetyczny.md), [nowe czy dotychczasowe warunki techniczne](../modules/11-koncepcja-energetyczna/nowe-czy-dotychczasowe-warunki-techniczne.md), [na co dopłacić najpierw](../modules/11-koncepcja-energetyczna/na-co-doplacic-najpierw.md), [skąd wziąć moc grzewczą](../modules/11-koncepcja-energetyczna/skad-wziac-moc-grzewcza.md)

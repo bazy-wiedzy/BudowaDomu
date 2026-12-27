@@ -25,6 +25,23 @@ Powstają podejścia do łazienek, kuchni i ogrodu.
 | Odpływ ma spadek | poziomica | brak odcinków pod górę |
 | Rury są zaizolowane | obejrzyj ciepłą i zimną wodę | brak kontaktu z gołym murem |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Spadek odpływu | **co najmniej 2%, czyli 2 cm na metr** | poziomica |
+| Rura od umywalki | **40 mm** | nadruk na rurze |
+| Rura od zlewu, prysznica, wanny, pralki | **50 mm** | nadruk na rurze |
+| Rura od toalety | **100–110 mm** | nadruk na rurze |
+| Bateria prysznicowa | **ok. 110–130 cm nad gotową podłogą** | taśma, dolicz warstwy podłogi |
+| Odpływ umywalki | **ok. 50–60 cm nad podłogą** | karta umywalki |
+
+![Wysokości rur w ścianie: umywalka 50–60 cm, bateria prysznicowa 110–130 cm, zawory zlewu 50–60 cm](../assets/schematy/n-wysokosci-wody.svg)
+
+Przed zamurowaniem przyłóż do ściany kartę techniczną umywalki, stelaża i baterii. Pięć centymetrów pomyłki to kucie nowych płytek.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Politechnika Wrocławska: kanalizacja, średnice i spadki](https://wis.pwr.edu.pl/download/9PbCx8THkPEm5jKXFuMD5tVQJuaURXZ2V5ZHM4Bz9BeEVkP39LdzFFNF0Gal5lJzNrM0QpfhwqdG9m,M7fyRsVG1sRT9AIGtBZmpkbD1te1FXZXM3JwwsZGl-ZUV6LHJVaiJXPgA6Yg0gLHM2fz8m/kanalizacja_wod-kan_3_9.pdf), [Murator: wysokości baterii i podejść](https://muratordom.pl/instalacje/instalacja-elektryczna/jak-poprawnie-wykonac-instalacje-na-poddaszu-woda-kanalizacja-elektryka-i-wentylacja-aa-RubB-WGBn-GqrN.html), [Miesięcznik Murator: podejścia w łazience](https://miesiecznik.murator.pl/urzadzamy-lazienke/precyzyjna-ukladanka_5391.html), [Oferteo: odpływy w kuchni i łazience](https://www.oferteo.pl/artykuly/przeniesienie-odplywu-podejsc-wod-kan).
+
 ## Dobrze czy źle
 
 ![Spadek kanalizacji. Dobrze: Równy spadek w stronę wyjścia z domu. Źle: Rura ma dołek. Zbierają się w nim osady i powstaje zator.](../assets/schematy/p-spadek-rury.svg)
@@ -45,6 +62,7 @@ Wszystkie rury z miarką od naroży.
 
 ## Wybory związane z tym etapem
 
+- **[Cisza w domu](../modules/45-cisza-w-domu/README.md):** pion z dala od sypialni
 - **[Woda i kanalizacja w domu](../modules/24-woda-i-kanalizacja/README.md):** [rury do wody](../modules/24-woda-i-kanalizacja/rury-do-wody.md), [układ instalacji wodnej](../modules/24-woda-i-kanalizacja/uklad-instalacji-wodnej.md), [ciepła woda](../modules/24-woda-i-kanalizacja/ciepla-woda.md), [uzdatnianie wody](../modules/24-woda-i-kanalizacja/uzdatnianie-wody.md), [kanalizacja niskoszumowa czy zwykła](../modules/24-woda-i-kanalizacja/kanalizacja-niskoszumowa-czy-zwykla.md), [szara woda i deszczówka w domu](../modules/24-woda-i-kanalizacja/szara-woda-i-deszczowka-w-domu.md)
 - **[Łazienki](../modules/34-lazienki/README.md):** [prysznic](../modules/34-lazienki/prysznic.md), [wanna czy prysznic](../modules/34-lazienki/wanna-czy-prysznic.md), [toaleta](../modules/34-lazienki/toaleta.md), [czym wykończyć ściany łazienki](../modules/34-lazienki/czym-wykonczyc-sciany-lazienki.md), [rozmiar i rodzaj płytek](../modules/34-lazienki/rozmiar-i-rodzaj-plytek.md), [baterie](../modules/34-lazienki/baterie.md)
 - **[Kuchnia i zabudowa stała](../modules/36-kuchnia-i-zabudowa/README.md):** [układ kuchni](../modules/36-kuchnia-i-zabudowa/uklad-kuchni.md), [kto wykona kuchnię](../modules/36-kuchnia-i-zabudowa/kto-wykona-kuchnie.md), [blat](../modules/36-kuchnia-i-zabudowa/blat.md), [fronty](../modules/36-kuchnia-i-zabudowa/fronty.md), [okap](../modules/36-kuchnia-i-zabudowa/okap.md), [płyta grzewcza](../modules/36-kuchnia-i-zabudowa/plyta-grzewcza.md)

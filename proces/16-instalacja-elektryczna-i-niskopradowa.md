@@ -34,6 +34,11 @@ Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
 
 | Co | Ile | Jak sprawdzić |
 |----|-----|---------------|
+| Gniazd w jednym obwodzie | **najwyżej 10** | lista obwodów |
+| Punktów światła w jednym obwodzie | **najwyżej 20** | lista obwodów |
+| Przewód do gniazd | **2,5 mm²** | nadruk na przewodzie |
+| Przewód do oświetlenia | **1,5 mm²** | nadruk na przewodzie |
+| Urządzenie powyżej 2 kW, np. piekarnik | **osobny obwód** | lista obwodów |
 | Gniazdko od wanny lub kabiny | **co najmniej 60 cm** | taśma na projekcie łazienki |
 | Wysokość strefy bez gniazd | **do 225 cm nad podłogą** | dotyczy też gniazdka nad lustrem |
 | Wyłącznik różnicowoprądowy | **30 mA** | napis na aparacie, wynik w protokole |
@@ -42,7 +47,7 @@ Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
 
 Ustal położenie wanny i kabiny przed kablami. Przesunięcie prysznica o 30 cm może unieważnić miejsce gniazdka.
 
-Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Inżynier Budownictwa: pralka i strefy w łazience](https://inzynierbudownictwa.pl/czy-pralka-moze-stac-obok-prysznica/), [Budujemy Dom: osprzęt w łazience](https://m.budujemydom.pl/files/kjx/modernizacja_inst11_04.pdf).
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: ile obwodów w domu](https://muratordom.pl/instalacje/instalacja-elektryczna/obwody-elektryczne-dom-jednorodzinny-aa-TkqF-2sJ9-YDQ6.html), [KB.pl: błędy w instalacji elektrycznej](https://kb.pl/aktualnosci/budowa-domu/bledy-przy-planowaniu-instalacji-domowej-_z/), [Inżynier Budownictwa: pralka i strefy w łazience](https://inzynierbudownictwa.pl/czy-pralka-moze-stac-obok-prysznica/), [Budujemy Dom: osprzęt w łazience](https://m.budujemydom.pl/files/kjx/modernizacja_inst11_04.pdf).
 
 ## Dobrze czy źle
 

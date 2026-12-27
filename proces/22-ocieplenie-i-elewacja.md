@@ -61,6 +61,7 @@ Płyty przed siatką, naroża okien, kołki.
 
 ## Wybory związane z tym etapem
 
+- **[Kuny, myszy i owady](../modules/48-ochrona-przed-zwierzetami/README.md):** dół ocieplenia, kratki, moskitiery
 - **[Ocieplenie i elewacja](../modules/31-elewacja-i-ocieplenie/README.md):** [materiał ocieplenia ścian](../modules/31-elewacja-i-ocieplenie/material-ocieplenia-scian.md), [grubość ocieplenia](../modules/31-elewacja-i-ocieplenie/grubosc-ocieplenia.md), [wykończenie elewacji](../modules/31-elewacja-i-ocieplenie/wykonczenie-elewacji.md), [rodzaj tynku elewacyjnego](../modules/31-elewacja-i-ocieplenie/rodzaj-tynku-elewacyjnego.md), [cokół](../modules/31-elewacja-i-ocieplenie/cokol.md)
 
 ---

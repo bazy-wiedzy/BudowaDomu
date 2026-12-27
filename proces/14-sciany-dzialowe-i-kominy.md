@@ -40,6 +40,7 @@ Układ pokoi staje się prawdziwy. Ostatnia tania chwila na drobne korekty.
 
 ## Wybory związane z tym etapem
 
+- **[Cisza w domu](../modules/45-cisza-w-domu/README.md):** ściana sypialni, rury i drzwi
 - **[Technologia ścian](../modules/19-technologia-scian/README.md):** [technologia budowy domu](../modules/19-technologia-scian/technologia-budowy-domu.md), [materiał na ściany nośne](../modules/19-technologia-scian/material-na-sciany-nosne.md), [ile warstw ma mieć ściana](../modules/19-technologia-scian/ile-warstw-ma-miec-sciana.md), [grubość muru nośnego](../modules/19-technologia-scian/grubosc-muru-nosnego.md), [czym murować](../modules/19-technologia-scian/czym-murowac.md), [nadproża](../modules/19-technologia-scian/nadproza.md)
 - **[Kominy i kominek](../modules/23-kominy-i-kominek/README.md):** [czy budować komin](../modules/23-kominy-i-kominek/czy-budowac-komin.md), [kominek](../modules/23-kominy-i-kominek/kominek.md)
 - **[Podłogi, drzwi wewnętrzne i malowanie](../modules/35-podlogi-drzwi-malowanie/README.md):** [podłoga w pokojach](../modules/35-podlogi-drzwi-malowanie/podloga-w-pokojach.md), [układ jednej podłogi czy podział](../modules/35-podlogi-drzwi-malowanie/uklad-jednej-podlogi-czy-podzial.md), [drzwi wewnętrzne](../modules/35-podlogi-drzwi-malowanie/drzwi-wewnetrzne.md), [farba](../modules/35-podlogi-drzwi-malowanie/farba.md), [gładź](../modules/35-podlogi-drzwi-malowanie/gladz.md), [listwy przypodłogowe](../modules/35-podlogi-drzwi-malowanie/listwy-przypodlogowe.md)

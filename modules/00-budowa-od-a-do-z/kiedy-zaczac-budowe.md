@@ -8,6 +8,8 @@
 
 Najbezpieczniej ruszyć wczesną wiosną i zamknąć dach przed zimą. Ważniejsza od miesiąca jest jednak dostępność dobrej ekipy.
 
+Jeśli budowa ma przeczekać mrozy: [Zima i przerwa w budowie](../46-zima-i-przerwa-w-budowie/README.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

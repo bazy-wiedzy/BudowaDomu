@@ -33,6 +33,7 @@ Dobre ekipy mają długie kolejki, więc szukasz ich równolegle z formalnościa
 
 ## Wybory związane z tym etapem
 
+- **[Zima i przerwa w budowie](../modules/46-zima-i-przerwa-w-budowie/README.md):** na jakim etapie się zatrzymać
 - **[Jak zlecić budowę](../modules/13-system-zlecenia/README.md):** [kto prowadzi budowę](../modules/13-system-zlecenia/kto-prowadzi-budowe.md), [do jakiego stanu zlecić](../modules/13-system-zlecenia/do-jakiego-stanu-zlecic.md), [kto kupuje materiały](../modules/13-system-zlecenia/kto-kupuje-materialy.md), [skąd wziąć wykonawcę](../modules/13-system-zlecenia/skad-wziac-wykonawce.md)
 - **[Umowy, płatności i odpowiedzialność](../modules/14-umowy-i-odpowiedzialnosc/README.md):** [ryczałt czy kosztorys](../modules/14-umowy-i-odpowiedzialnosc/ryczalt-czy-kosztorys.md), [jak płacić wykonawcy](../modules/14-umowy-i-odpowiedzialnosc/jak-placic-wykonawcy.md), [ubezpieczenie budowy](../modules/14-umowy-i-odpowiedzialnosc/ubezpieczenie-budowy.md)
 - **[Plac budowy, nadzór i bezpieczeństwo](../modules/15-plac-budowy-i-nadzor/README.md):** [kierownik budowy](../modules/15-plac-budowy-i-nadzor/kierownik-budowy.md), [inspektor nadzoru](../modules/15-plac-budowy-i-nadzor/inspektor-nadzoru.md), [ogrodzenie placu](../modules/15-plac-budowy-i-nadzor/ogrodzenie-placu.md), [zaplecze i ochrona budowy](../modules/15-plac-budowy-i-nadzor/zaplecze-i-ochrona-budowy.md)

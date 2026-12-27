@@ -37,6 +37,8 @@ Pod wylewką znika system, którego naprawa oznacza kucie.
 
 | Co | Ile | Jak sprawdzić |
 |----|-----|---------------|
+| Długość jednej pętli | **najwyżej ok. 150 m, zwykle dużo mniej** | projekt lub licznik metrów na rurze |
+| Odstęp między rurami | **zwykle 15–25 cm, nie więcej niż 30 cm** | taśma |
 | Ciśnienie próby | **często ok. 6 barów, ważna jest instrukcja systemu** | manometr |
 | Czas próby | **co najmniej 24 godziny** | zdjęcie manometru na początku i końcu |
 | Dopuszczalny spadek | **ok. 0,2 bara, bez żadnych wycieków** | porównaj zdjęcia |
@@ -44,7 +46,7 @@ Pod wylewką znika system, którego naprawa oznacza kucie.
 
 Zrób zdjęcie manometru z datą. Lekki spadek na początku jest normalny, bo rury się rozciągają.
 
-Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [KB.pl: próba szczelności podłogówki](https://kb.pl/aktualnosci/budowa-domu/test-szczelnosci-ogrzewania-podlogowego/).
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: podłogówka krok po kroku](https://muratordom.pl/instalacje/ogrzewanie-podlogowe/instalacja-wodnego-ogrzewania-podlogowego-ukladanie-rur-wylewka-i-test-szczelnosci-aa-jxWM-rhjd-nzRE.html), [KB.pl: próba szczelności podłogówki](https://kb.pl/aktualnosci/budowa-domu/test-szczelnosci-ogrzewania-podlogowego/).
 
 ## Dobrze czy źle
 

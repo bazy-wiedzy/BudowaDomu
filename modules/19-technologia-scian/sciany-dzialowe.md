@@ -14,6 +14,8 @@ Między sypialniami i przy łazience wybierz ścianę ciężką albo porządną 
 
 ![Ściana działowa z płyt gipsowych: dwie płyty gipsowe z przesuniętymi łączeniami, stalowe profile, a między nimi wełna, dwie płyty gipsowe](../../assets/schematy/w-dzialowa-gk.svg)
 
+Między sypialnią a łazienką: [cicha ściana](../45-cisza-w-domu/sciana-sypialni-i-lazienki.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

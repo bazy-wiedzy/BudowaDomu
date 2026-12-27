@@ -29,6 +29,22 @@ Kanały są największe, więc zwykle układa się je przed drobniejszymi instal
 | Nawiew jest w pokojach, a wywiew w łazienkach i kuchni | porównaj z projektem | także garderoba i pralnia są ujęte |
 | Centrala ma odpływ i miejsce na serwis | otwórz ją na próbę | filtr da się wyjąć |
 
+## Liczby, które warto znać
+
+| Co | Ile | Jak sprawdzić |
+|----|-----|---------------|
+| Kuchnia, wywiew | **50 m³/h, z kuchenką gazową 70 m³/h** | protokół z pomiaru |
+| Łazienka, wywiew | **50 m³/h** | protokół z pomiaru |
+| Osobna toaleta, wywiew | **30 m³/h** | protokół z pomiaru |
+| Pokój, nawiew | **ok. 30 m³/h na osobę** | protokół z pomiaru |
+| Cały dom, typowo | **200–250 m³/h** | projekt |
+
+![Plan domu z ilością powietrza: pokoje 30 m³ na osobę, kuchnia 70, łazienka 50, toaleta 30 na godzinę](../assets/schematy/n-przeplywy.svg)
+
+Poproś o tabelę: pomieszczenie, wartość z projektu, wartość zmierzona. Samo „działa, bo dmucha” to nie odbiór.
+
+Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [GLOBEnergia: dobór rekuperacji](https://globenergia.pl/jak-dobrac-rekuperacje/), [Inżynier Budownictwa: rekuperacja w domach](https://inzynierbudownictwa.pl/?p=48145).
+
 ## Dobrze czy źle
 
 ![Miękki kanał wentylacyjny. Dobrze: Napięty, krótki i dobrze podwieszony. Źle: Zgnieciony i powyginany. Szumi i słabo wieje.](../assets/schematy/p-kanal-wentylacja.svg)

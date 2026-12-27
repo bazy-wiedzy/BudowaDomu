@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-192 wyborów i 650 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+207 wyborów i 695 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -440,3 +440,46 @@
 |-------|-------|------------|
 | [Kto dba o przeglądy](modules/43-utrzymanie-domu/kto-dba-o-przeglady.md) | Własny kalendarz / Umowy serwisowe / Firma opiekująca się domem | po przeprowadzce |
 | [Ubezpieczenie domu](modules/43-utrzymanie-domu/ubezpieczenie-domu.md) | Tylko mury / Mury, stałe elementy i wyposażenie / Pełne z OC i assistance | w dniu przejęcia lub odbioru |
+
+
+## XI. Tematy, które łączą cały dom
+
+### Pomieszczenie techniczne
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Gdzie umieścić pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/gdzie-pomieszczenie-techniczne.md) | Parter, przy garażu lub wiatrołapie / Razem z pralnią / Poddasze | przed projektem |
+| [Jak duże pomieszczenie techniczne](modules/44-pomieszczenie-techniczne/wielkosc-pomieszczenia-technicznego.md) | Szafa techniczna, ok. 1–2 m² / Małe pomieszczenie, ok. 4–6 m² / Duże, ok. 8 m² i więcej | przed projektem |
+| [Odpływ i ochrona przed zalaniem](modules/44-pomieszczenie-techniczne/odplyw-i-zabezpieczenie-przed-zalaniem.md) | Kratka w podłodze / Czujnik i zawór odcinający / Taca lub brodzik pod urządzeniem | przed kanalizacją pod podłogą |
+
+### Cisza w domu
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Ściana między sypialnią a łazienką lub salonem](modules/45-cisza-w-domu/sciana-sypialni-i-lazienki.md) | Ciężki mur, np. silikat / Lekka ściana z podwójnymi płytami i wełną / Zwykła lekka ściana i szafa | przed murowaniem ścian działowych |
+| [Jak wyciszyć strop](modules/45-cisza-w-domu/wyciszenie-stropu.md) | Podłoga pływająca / Sufit podwieszany z wełną / Miękka podłoga i podkłady | przed wylewką na piętrze |
+| [Ciche rury i urządzenia](modules/45-cisza-w-domu/ciche-rury-i-urzadzenia.md) | Dobre rozmieszczenie / Kanalizacja niskoszumowa i obejmy z gumą / Obudowa rur z wełną | przed instalacjami |
+
+### Zima i przerwa w budowie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Na jakim etapie przerwać budowę](modules/46-zima-i-przerwa-w-budowie/na-jakim-etapie-przerwac.md) | Stan zero / Stan surowy otwarty z dachem / Stan surowy zamknięty | przy układaniu harmonogramu |
+| [Budować zimą czy czekać](modules/46-zima-i-przerwa-w-budowie/budowac-zima-czy-czekac.md) | Przerwa do wiosny / Tylko prace suche / Pełna praca z ogrzewaniem | jesienią |
+| [Czym zasłonić okna i drzwi na zimę](modules/46-zima-i-przerwa-w-budowie/czym-zaslonic-otwory.md) | Folia na drewnianych ramach / Płyty lub deski / Montaż docelowych okien | przed przerwą |
+
+### Dom bez barier, wygodny na lata
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Wejście do domu bez schodów](modules/47-dom-na-lata/wejscie-bez-progu.md) | Teren podniesiony do wejścia / Pochylnia / Schody i miejsce na przyszłą pochylnię | przed ustaleniem poziomu parteru |
+| [Łazienka na parterze na każdą sytuację](modules/47-dom-na-lata/lazienka-na-parterze-bez-barier.md) | Mała toaleta / Łazienka z prysznicem bez brodzika / Łazienka dostępna dla wózka | przed projektem łazienek |
+| [Jak kiedyś dostać się na piętro](modules/47-dom-na-lata/jak-dostac-sie-na-pietro-w-przyszlosci.md) | Pełne życie na parterze / Proste schody z miejscem na krzesełko / Przygotowane miejsce na windę | przed projektem schodów i stropu |
+
+### Kuny, myszy i owady
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak zamknąć dach przed kunami i ptakami](modules/48-ochrona-przed-zwierzetami/ochrona-dachu-przed-kunami.md) | Grzebień lub taśma okapowa z tworzywa / Metalowa siatka i blacha perforowana / Pełne deskowanie i szczelne obróbki | przed pokryciem dachu |
+| [Dół elewacji i cokół przed gryzoniami](modules/48-ochrona-przed-zwierzetami/dol-elewacji-przed-gryzoniami.md) | Siatka z klejem zawinięta pod płytę / Metalowa listwa startowa / Cokół z twardego materiału | przed ociepleniem ścian |
+| [Moskitiery](modules/48-ochrona-przed-zwierzetami/ochrona-przed-komarami.md) | Ramkowe / Rolowane w kasecie rolety / Przesuwne lub plisowane | przed ociepleniem i roletami |

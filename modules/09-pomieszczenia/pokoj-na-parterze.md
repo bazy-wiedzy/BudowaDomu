@@ -8,6 +8,8 @@
 
 Warto mieć na parterze jeden zamykany pokój blisko łazienki z prysznicem. Zmienia funkcję przez całe życie domu.
 
+Szerzej o domu na każdą sytuację: [Dom bez barier](../47-dom-na-lata/README.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

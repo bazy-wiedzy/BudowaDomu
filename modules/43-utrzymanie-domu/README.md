@@ -42,4 +42,4 @@ Zbierz projekt ze zmianami, pozwolenie, dziennik lub jego dane, protokoły, zdj�
 
 ---
 
-[← Przeprowadzka i pierwszy rok](../42-pierwszy-rok/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Przeprowadzka i pierwszy rok](../42-pierwszy-rok/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Pomieszczenie techniczne →](../44-pomieszczenie-techniczne/README.md)

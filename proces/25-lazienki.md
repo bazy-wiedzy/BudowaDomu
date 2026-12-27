@@ -48,6 +48,7 @@ Hydroizolacja i rury przed płytkami.
 
 ## Wybory związane z tym etapem
 
+- **[Dom na lata](../modules/47-dom-na-lata/README.md):** wzmocnienie ściany pod przyszłe uchwyty
 - **[Łazienki](../modules/34-lazienki/README.md):** [prysznic](../modules/34-lazienki/prysznic.md), [wanna czy prysznic](../modules/34-lazienki/wanna-czy-prysznic.md), [toaleta](../modules/34-lazienki/toaleta.md), [czym wykończyć ściany łazienki](../modules/34-lazienki/czym-wykonczyc-sciany-lazienki.md), [rozmiar i rodzaj płytek](../modules/34-lazienki/rozmiar-i-rodzaj-plytek.md), [baterie](../modules/34-lazienki/baterie.md)
 
 ---
