@@ -73,3 +73,8 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `ochrona-drzewa.jpg` | Apostoloff | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baumschutz_an_einer_Baustelle_Tree_protection_IMG_8042.JPG) |
 | `tunele-rozsaczajace.jpg` | Raquel Baranow | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Infiltrator_Quick4_leach_field_septic_system.jpg) |
 | `oczyszczalnia-dzwig.jpg` | TM | CC BY-SA 2.0 de | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palfinger_Fahrzeugkran_mit_Kleinkl%C3%A4ranlage.jpg) |
+| `prefabrykat-budowa.jpg` | H. Raab (User:Vesta) | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prefabricated_house_construction.jpg) |
+| `szkielet-sciany-1.jpg` | Joe Mabel | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Habitat_for_Humanity_at_Fremont_Fair_2007_-_06.jpg) |
+| `szkielet-dom-2.jpg` | Jaksmata | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wood-framed_house.jpg) |
+| `szkielet-detal.jpg` | Riisipuuro | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timber_frame_0857.jpg) |
+| `szkielet-willa.jpg` | Yann Forget | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timber-framed_villa,_Haute-Savoie,_France.jpg) |
