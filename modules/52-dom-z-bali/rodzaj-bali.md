@@ -24,6 +24,11 @@ Producent zwykle podaje cenę stanu surowego otwartego, a to najmniejsza częś�
 
 Źródła: [Tiny House Polska: koszt domu z bali 2026](https://tinyhousepolska.pl/koszt-budowy-domu-z-bali/), [Krismag: dom z bali, przewodnik 2026](https://krismag.pl/marzysz-o-domu-z-bali-przewodnik-2026-koszty-formalnosci-budowa), [Zajkowska: dom z bali 2026](https://zajkowska.com.pl/dom-z-bali-2026-oplacalna-inwestycja-czy-kosztowna-nostalgia). Ceny z internetu, stan na 28 grudnia 2026 r.
 
+## Na zdjęciach
+
+![Zrąb z okrągłych bali przed ułożeniem dachu. Na trawie czekają kolejne pnie.](../../assets/foto/dom-z-bali-2.jpg)
+*Zrąb z okrągłych bali przed ułożeniem dachu. Na trawie czekają kolejne pnie.*
+
 ## A. Okrągłe
 
 Okorowane pnie, układane ręcznie albo frezowane na jeden wymiar.

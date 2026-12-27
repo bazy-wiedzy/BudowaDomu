@@ -76,7 +76,4 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `prefabrykat-budowa.jpg` | H. Raab (User:Vesta) | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prefabricated_house_construction.jpg) |
 | `szkielet-dom-2.jpg` | Jaksmata | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wood-framed_house.jpg) |
 | `szkielet-detal.jpg` | Riisipuuro | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timber_frame_0857.jpg) |
-| `dom-z-bali-budowa.jpg` | State Library and Archives of Florida | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Construction_of_a_log_building_on_Baxter_place_(3594697453).jpg) |
 | `dom-z-bali-2.jpg` | Photo: NVO | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roshcha_construction_03b.jpg) |
-| `plyta-wylewanie.jpg` | MAISON CMI | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coulage_de_la_dalle_b%C3%A9ton_d%27une_maison_individuelle_(MAISON_CMI).jpg) |
-| `dom-z-bali-3.jpg` | Lutz Maertens Trendy64 | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taubenheim2.jpg) |

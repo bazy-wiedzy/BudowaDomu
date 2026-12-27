@@ -6,6 +6,9 @@
 
 ![Ściana z bali osiada: luz nad oknem, prowadnica okna i śruba regulacyjna pod słupem](../../assets/schematy/d-bale.svg)
 
+![Zrąb z okrągłych bali przed ułożeniem dachu. Na trawie czekają kolejne pnie.](../../assets/foto/dom-z-bali-2.jpg)
+*Zrąb z okrągłych bali przed ułożeniem dachu. Na trawie czekają kolejne pnie.*
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |
