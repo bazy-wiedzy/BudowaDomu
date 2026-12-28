@@ -59,9 +59,29 @@ Zmień hasła fabryczne w kamerze, routerze i sterownikach. Włącz automatyczne
 4. otwarcie drzwi i okien na parterze
 5. zawór odcinający wodę
 
+### Czujki, które musisz mieć
+
+*Czy to tylko dobra rada, czy przepis?*
+
+W nowym domu to obowiązek. Czujka dymu jest potrzebna zawsze, a czujka tlenku węgla tam, gdzie spala się gaz, drewno, pellet lub olej. Starsze domy mają czas do 1 stycznia 2030 r., ale nie warto czekać.
+
+- dym: na suficie, na drodze do sypialni i na każdej kondygnacji
+- tlenek węgla: w pomieszczeniu z urządzeniem, na wysokości z instrukcji
+- nie nad płytą kuchenną, nie w kącie i nie przy kratce wentylacyjnej
+- czujka czadu nie wykrywa gazu ziemnego, to osobne urządzenie
+
 ## Więcej w bazie Elektryka
 
 - [Inteligentny dom](https://bazy-wiedzy.github.io/elektryka/modules/27-inteligentny-dom/)
+
+## Źródła
+
+Od 23 grudnia 2024 r. czujki dymu są obowiązkowe w nowych domach, a czujki tlenku węgla tam, gdzie coś się spala. Istniejące domy mają czas do 1 stycznia 2030 r. Szczegóły dla swojego projektu potwierdź z projektantem.
+
+- [Straż pożarna w Wolsztynie: przypomnienie o obowiązku](https://www.gov.pl/web/kppsp-wolsztyn/nowe-przepisy-wprowadzajace-obowiazek-stosowania-czujek-pozarowych-w-lokalach-mieszkalnych)
+- [Gov.pl: zasady stosowania czujek (dokument)](https://www.gov.pl/attachment/7f4e123c-c910-46ff-af6c-9f6e266fb914)
+- [Prawo.pl: czujki w mieszkaniach i domach](https://www.prawo.pl/biznes/czujki-dymu-i-czadu-w-mieszkaniach-i-domach-od-kiedy-obowiazkowe,530606.html)
+- [Gramwzielone: gdzie montować](https://www.gramwzielone.pl/?p=20363097)
 
 ---
 

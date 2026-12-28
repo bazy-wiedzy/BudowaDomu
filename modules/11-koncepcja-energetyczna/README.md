@@ -45,6 +45,13 @@ Zyskujesz mniej przebić dachu, przeglądów i opłat. Musisz za to zapewnić od
 
 Programy zmieniają się co kilka miesięcy, a część wymaga wniosku przed zakupem lub przed zakończeniem budowy. Zanim podpiszesz umowę na pompę lub panele, sprawdź stronę operatora programu, wymagania techniczne i dokumenty. Nie wpisuj niepewnej dotacji do budżetu.
 
+## Źródła
+
+Nowe warunki techniczne obowiązują od 1 grudnia 2026 r. Dla domów jednorodzinnych nie zmieniły na starcie wymagań: EP 70, U ściany 0,20, dachu 0,15, okna 0,90. Od 2030 r. EP ma spaść do 63. W internecie krążą też błędne, ostrzejsze liczby sprzed publikacji przepisów.
+
+- [Extradom: warunki techniczne 2026](https://www.extradom.pl/porady/artykul-warunki-techniczne-2026-poradnik-dla-inwestora-i-aktualnosci)
+- [Kaisai: co i kiedy zmieniają WT 2026](https://kaisai.com/pl/nowe-warunki-techniczne-wt-2026)
+- [CoreLTB: porównanie dawnych i nowych](https://coreltb.pl/baza-wiedzy/warunki-techniczne-2026/)
 
 ---
 

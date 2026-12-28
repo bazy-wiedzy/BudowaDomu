@@ -47,6 +47,13 @@ Kwalifikuje je projektant przed wykonaniem. Istotna jest między innymi zmiana p
 
 Powinna wymieniać zakres, liczbę koncepcji i poprawek, branże, uzgodnienia, wersję elektroniczną, prawa do projektu, terminy, płatności i cenę wizyt na budowie. Zapytaj, kto odpowiada za usunięcie uwag urzędu. Więcej w dziale [Rozmowy z architektem](../../architekt/README.md).
 
+## Źródła
+
+Projekt gotowy kosztuje w 2026 r. zwykle kilka tysięcy złotych, a z adaptacją często 10–12 tys. zł. Przy wielu zmianach lub trudnej działce projekt indywidualny może wyjść korzystniej.
+
+- [Rankomat: ile kosztuje projekt domu](https://rankomat.pl/nieruchomosci/ile-kosztuje-projekt-domu)
+- [KB.pl: gotowy czy indywidualny](https://kb.pl/budownictwo/projekty-domow/kupic-gotowy-projekt-domu-czy-indywidualny-co-sie-oplaca-_wp26/)
+- [KB.pl: które zmiany są najdroższe](https://kb.pl/aktualnosci/architektura-i-budownictwo/adaptacji-projektu-domu/)
 
 ---
 

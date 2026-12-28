@@ -6,6 +6,12 @@ Dom schnie, osiada i jest regulowany.
 
 ![Etap 30. Przeprowadzka i pierwszy rok: dom żyje, schnie i lekko osiada; regulacja ogrzewania, notowanie rys](../assets/schematy/etap-30.svg)
 
+## Zanim zaczniesz
+
+- [ ] formalności zakończone
+- [ ] dom posprzątany, filtry wymienione
+- [ ] działają woda, prąd, ciepło i internet
+
 ## Co się dzieje po kolei
 
 1. Sprawdź czujniki dymu i czadu
@@ -24,11 +30,34 @@ Dom schnie, osiada i jest regulowany.
 | Rysy nie rosną | zaznacz końce ołówkiem i datą | stoją w miejscu |
 | Ogrzewanie nie włącza się co chwilę | obserwuj cykle | długa, spokojna praca |
 
+## Kiedy warto tam być
+
+Teraz jesteś tu codziennie, więc obserwuj. Co miesiąc obejdź dom z telefonem: strych, kotłownia, łazienki, cokół, rynny. Dwadzieścia minut wystarczy, by zauważyć mały problem przed dużym.
+
+## O co zapytać
+
+1. Które rysy rosną, a które stoją?
+2. Jaka jest wilgotność rano w sypialni?
+3. Ile prądu i wody zużyliśmy w tym miesiącu?
+4. Co zgłaszamy wykonawcy na piśmie?
+
 ## Typowe błędy
 
 - ⚠️ Szafy dosunięte do świeżych ścian zewnętrznych
 - ⚠️ Wyłączanie wentylacji „żeby było cieplej”
 - ⚠️ Czekanie z reklamacją
+
+## Zamów już teraz
+
+- wizytę regulacyjną ogrzewania
+- kominiarza, jeśli masz przewody
+- przegląd gwarancyjny pompy i rekuperatora
+
+## Możesz iść dalej, gdy
+
+- [ ] usterki zgłoszone przed końcem roku
+- [ ] ustawienia ogrzewania zapisane
+- [ ] plan przeglądów wpisany do kalendarza
 
 ## Wybory związane z tym etapem
 

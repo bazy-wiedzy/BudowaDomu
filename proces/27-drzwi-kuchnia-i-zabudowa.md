@@ -6,6 +6,12 @@ Pomiar robi się na gotowych ścianach, a projekt powstaje dużo wcześniej.
 
 ![Etap 27. Drzwi, kuchnia i zabudowa: szafki, blat i sprzęty; pomiar był robiony na gotowych ścianach](../assets/schematy/etap-27.svg)
 
+## Zanim zaczniesz
+
+- [ ] podłogi i płytki skończone
+- [ ] pomiar zrobiony na gotowych ścianach
+- [ ] sprzęt dostarczony lub znane wymiary
+
 ## Co się dzieje po kolei
 
 1. Zamów pomiar po tynkach i ustaleniu podłóg
@@ -29,11 +35,34 @@ Pomiar robi się na gotowych ścianach, a projekt powstaje dużo wcześniej.
 
 ![Drzwi i wentylacja. Dobrze: Szczelina pod drzwiami przepuszcza powietrze do łazienki. Źle: Drzwi bez szczeliny. Wentylacja nie działa, lustro paruje.](../assets/schematy/p-drzwi-podciecie.svg)
 
+## Kiedy warto tam być
+
+Przyjedź, gdy szafki stoją, a blatu jeszcze nie ma. Sprawdź wysokość, gniazda i to, czy zmywarka się otwiera. Blat z kamienia zamyka temat na zawsze.
+
+## O co zapytać
+
+1. Kto podłącza wodę i prąd do sprzętu?
+2. Kiedy regulacja frontów?
+3. Jak dostanę się do zaworu pod zlewem?
+4. Kto odpowiada za przeciek?
+
 ## Typowe błędy
 
 - ⚠️ Zamówienie z wymiarów projektu bez pomiaru
 - ⚠️ Gniazdo za szufladą
 - ⚠️ Brak dostępu do zaworów
+
+## Zamów już teraz
+
+- przeprowadzkę, wstępnie
+- lampy i rolety wewnętrzne
+- ostatnie malowanie
+
+## Możesz iść dalej, gdy
+
+- [ ] wszystkie drzwi i szuflady działają
+- [ ] zmywarka i pralka przeszły pierwszy cykl bez kropli
+- [ ] gwarancje w teczce
 
 ## Wybory związane z tym etapem
 

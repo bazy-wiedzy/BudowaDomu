@@ -8,6 +8,12 @@ Powstaje komplet dokumentów, a urząd sprawdza zgodność z przepisami i planem
 
 **Pusta działka bez mediów?** Każdą sprawę opisuje dział [Działka od zera](../dzialka-od-zera/README.md).
 
+## Zanim zaczniesz
+
+- [ ] wybrany projekt lub gotowa koncepcja
+- [ ] mapa do celów projektowych i opinia geotechniczna
+- [ ] warunki przyłączenia albo złożone wnioski
+
 ## Co się dzieje po kolei
 
 1. Geodeta wykonuje mapę do celów projektowych
@@ -25,10 +31,33 @@ Powstaje komplet dokumentów, a urząd sprawdza zgodność z przepisami i planem
 | Konstrukcja uwzględnia badania gruntu | zapytaj konstruktora | w opisie jest nawiązanie do opinii geotechnicznej |
 | Projekt techniczny jest kompletny | sprawdź zbrojenie, nadproża, instalacje | ekipa nie musi niczego zgadywać |
 
+## Kiedy warto tam być
+
+Umów z projektantem spotkanie przed złożeniem wniosku. Przejdźcie razem po rysunkach detali, a nie po wizualizacji. To ostatni moment, w którym zmiana kosztuje jedną kreskę.
+
+## O co zapytać
+
+1. Które detale są narysowane w skali?
+2. Co powie urząd i ile to potrwa?
+3. Kto odpowiada na wezwania?
+4. Jakie zmiany w trakcie budowy będą istotne?
+
 ## Typowe błędy
 
 - ⚠️ Rozpoczęcie robót przed zakończeniem formalności
 - ⚠️ Budowa z samego projektu do urzędu, bez projektu technicznego
+
+## Zamów już teraz
+
+- kierownika budowy
+- pierwsze rozmowy z ekipami od stanu surowego
+- okna do wstępnej wyceny
+
+## Możesz iść dalej, gdy
+
+- [ ] decyzja jest ostateczna albo minął termin na sprzeciw
+- [ ] masz komplet rysunków dla ekip
+- [ ] wiadomo, gdzie jest każde gniazdo, odpływ i kanał
 
 ## Wybory związane z tym etapem
 

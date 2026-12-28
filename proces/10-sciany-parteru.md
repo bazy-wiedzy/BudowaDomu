@@ -6,6 +6,12 @@ Dom zaczyna być widoczny. Najważniejsza jest pierwsza warstwa.
 
 ![Etap 10. Ściany parteru: ściany nośne: dwie zewnętrzne i środkowa; otwór na okno z nadprożem](../assets/schematy/etap-10.svg)
 
+## Zanim zaczniesz
+
+- [ ] podkład sprawdzony niwelatorem
+- [ ] bloczki, zaprawa i nadproża na placu
+- [ ] wymiary okien i drzwi potwierdzone
+
 ## Co się dzieje po kolei
 
 1. Ułóż izolację pod ścianą
@@ -62,6 +68,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: murow
 
 ![Mur pod oknem. Dobrze: W spoinie pod oknem leżą pręty wystające poza otwór. Źle: Brak prętów. Od narożników okna idą ukośne rysy.](../assets/schematy/p-pod-oknem.svg)
 
+## Kiedy warto tam być
+
+Najcenniejsza jest wizyta przy pierwszej warstwie. Połóż na niej poziomicę i zmierz przekątne pokoi. Drugi raz przyjedź, gdy otwory okienne mają już pełną wysokość.
+
+## O co zapytać
+
+1. Od jakiego poziomu liczysz wysokość okien?
+2. Gdzie dajesz zbrojenie pod oknami?
+3. Czym przykryjesz mur na noc?
+4. Jak łączysz ściany działowe z nośnymi?
+
 ## Typowe błędy
 
 - ⚠️ Spoiny jedna nad drugą
@@ -72,6 +89,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: murow
 ## Sfotografuj, zanim zniknie
 
 Pierwsza warstwa, zbrojenie, oparcia nadproży.
+
+## Zamów już teraz
+
+- strop i stal
+- okna do wyceny na podstawie projektu
+- cieślę i dekarza
+
+## Możesz iść dalej, gdy
+
+- [ ] ściany w pionie, otwory we właściwym miejscu
+- [ ] nadproża oparte zgodnie z projektem
+- [ ] elektryk i hydraulik wiedzą, gdzie są przejścia
 
 ## Wybory związane z tym etapem
 

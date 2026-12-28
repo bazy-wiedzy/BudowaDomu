@@ -6,6 +6,12 @@ Zewnętrzna kurtka domu. Prawie każdy błąd przykryje tynk, więc liczą się 
 
 ![Etap 22. Ocieplenie i elewacja: ocieplenie otacza ściany bez przerw; zachodzi na ramy okien i cokół](../assets/schematy/etap-22.svg)
 
+## Zanim zaczniesz
+
+- [ ] wewnątrz jest już sucho
+- [ ] okna, parapety i kable zewnętrzne gotowe
+- [ ] kolor wybrany z dużej próbki na ścianie
+
 ## Co się dzieje po kolei
 
 1. Sprawdź, czy mury są suche
@@ -48,6 +54,17 @@ Zewnętrzna kurtka domu. Prawie każdy błąd przykryje tynk, więc liczą się 
 
 ![Ocieplenie przy ziemi. Dobrze: Ocieplenie schodzi ze ściany pod ziemię bez przerwy. Źle: Ocieplenie kończy się nad ziemią. Dolny pas ściany jest zimny.](../assets/schematy/p-cokol-ocieplenie.svg)
 
+## Kiedy warto tam być
+
+Najważniejsza wizyta wypada po przyklejeniu płyt, a przed siatką. Stań przy ścianie i spójrz wzdłuż niej. Widać wtedy szczeliny, schodki i brak ocieplenia przy oknach.
+
+## O co zapytać
+
+1. Czy to jeden system z jedną gwarancją?
+2. Ile ocieplenia jest w ościeżach?
+3. Co robisz, gdy zapowiadają deszcz?
+4. Gdzie są wzmocnienia pod lampy i markizę?
+
 ## Typowe błędy
 
 - ⚠️ Siatka położona na gołym styropianie
@@ -58,6 +75,18 @@ Zewnętrzna kurtka domu. Prawie każdy błąd przykryje tynk, więc liczą się 
 ## Sfotografuj, zanim zniknie
 
 Płyty przed siatką, naroża okien, kołki.
+
+## Zamów już teraz
+
+- kostkę, taras i bramę
+- rolety lub żaluzje
+- lampy zewnętrzne
+
+## Możesz iść dalej, gdy
+
+- [ ] ściana obejrzana rano i wieczorem
+- [ ] parapety i obróbki szczelne
+- [ ] kod koloru i nazwa systemu zapisane
 
 ## Wybory związane z tym etapem
 

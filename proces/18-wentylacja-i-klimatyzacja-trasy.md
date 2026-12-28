@@ -6,6 +6,12 @@ Kanały są największe, więc zwykle układa się je przed drobniejszymi instal
 
 ![Etap 18. Wentylacja: trasy: kanały do pokoi i łazienki; centrala z odzyskiem ciepła](../assets/schematy/etap-18.svg)
 
+## Zanim zaczniesz
+
+- [ ] projekt z ilością powietrza dla każdego pokoju
+- [ ] miejsce na centralę z odpływem i prądem
+- [ ] przebicia przygotowane
+
 ## Co się dzieje po kolei
 
 1. Sprawdź projekt z przepływami dla pokoi
@@ -51,6 +57,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [GLOBEnergia: d
 
 ![Kanał w nieogrzewanym miejscu. Dobrze: Kanał owinięty grubą warstwą ocieplenia. Źle: Goły kanał. Para skrapla się w środku i cieknie z sufitu.](../assets/schematy/p-kanal-zimno.svg)
 
+## Kiedy warto tam być
+
+Przyjedź, zanim kanały znikną w podłodze lub suficie. Idź ręką wzdłuż każdego i szukaj zgnieceń. Policz końcówki i porównaj z rzutem.
+
+## O co zapytać
+
+1. Gdzie są tłumiki?
+2. Jak wymienię filtr bez drabiny?
+3. Kiedy zrobisz pomiar przepływu?
+4. Którędy pójdą rury klimatyzacji?
+
 ## Typowe błędy
 
 - ⚠️ Prowadzenie „na oko” bez projektu
@@ -60,6 +77,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [GLOBEnergia: d
 ## Sfotografuj, zanim zniknie
 
 Trasy w podłodze i suficie.
+
+## Zamów już teraz
+
+- tynki i sufity podwieszane
+- klimatyzator lub samo przygotowanie tras
+- kratki w wybranym kolorze
+
+## Możesz iść dalej, gdy
+
+- [ ] każda końcówka zaślepiona
+- [ ] kanały w zimnych miejscach ocieplone
+- [ ] skropliny mają dokąd spływać
 
 ## Wybory związane z tym etapem
 

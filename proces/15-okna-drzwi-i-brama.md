@@ -6,6 +6,12 @@ Dom zostaje zamknięty i można zacząć prace w środku.
 
 ![Etap 15. Okna i drzwi: okno w ścianie i okno dachowe; drzwi: dom jest zamknięty](../assets/schematy/etap-15.svg)
 
+## Zanim zaczniesz
+
+- [ ] otwory zmierzone po murowaniu
+- [ ] ustalony poziom podłogi i tarasu
+- [ ] wybrany sposób montażu, z taśmami
+
 ## Co się dzieje po kolei
 
 1. Dostawca mierzy gotowe otwory
@@ -33,6 +39,17 @@ Dom zostaje zamknięty i można zacząć prace w środku.
 
 ![Próg wyjścia na taras. Dobrze: Taras jest niżej albo przed progiem leży odwodnienie. Źle: Taras równo z ramą. Ulewa i topniejący śnieg wchodzą do domu.](../assets/schematy/p-prog-tarasu.svg)
 
+## Kiedy warto tam być
+
+Bądź w połowie pierwszego dnia, gdy zamontowane są dwa okna. Obejrzyj je z obu stron, zanim ekipa zrobi kolejne dziesięć w ten sam sposób.
+
+## O co zapytać
+
+1. Na czym stoi próg drzwi tarasowych?
+2. Która taśma jest wewnątrz, a która na zewnątrz?
+3. Kiedy wrócisz na regulację?
+4. Kiedy zdjąć folię z ram?
+
 ## Typowe błędy
 
 - ⚠️ Ciężkie okno wisi tylko na kotwach
@@ -42,6 +59,18 @@ Dom zostaje zamknięty i można zacząć prace w środku.
 ## Sfotografuj, zanim zniknie
 
 Podpory pod ramą, kotwy, taśmy.
+
+## Zamów już teraz
+
+- tynkarza
+- bramę po ustaleniu posadzki
+- parapety
+
+## Możesz iść dalej, gdy
+
+- [ ] każde skrzydło otwiera się lekko i nie ucieka
+- [ ] taśmy ciągłe, piana osłonięta
+- [ ] szyby obejrzane w dzień
 
 ## Wybory związane z tym etapem
 

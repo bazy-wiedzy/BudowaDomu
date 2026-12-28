@@ -6,6 +6,12 @@ Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
 
 ![Etap 28. Teren wokół domu: taras, trawnik i ogrodzenie; teren opada od domu](../assets/schematy/etap-28.svg)
 
+## Zanim zaczniesz
+
+- [ ] rusztowanie zdjęte
+- [ ] rury i kable ogrodowe narysowane
+- [ ] poziomy tarasu, podjazdu i bramy ustalone
+
 ## Co się dzieje po kolei
 
 1. Ukształtuj spadki od domu
@@ -37,6 +43,17 @@ Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
 
 ![Próg wyjścia na taras. Dobrze: Taras jest niżej albo przed progiem leży odwodnienie. Źle: Taras równo z ramą. Ulewa i topniejący śnieg wchodzą do domu.](../assets/schematy/p-prog-tarasu.svg)
 
+## Kiedy warto tam być
+
+Najważniejsza jest wizyta przed kostką, gdy widać podbudowę. Poproś o wykopanie małego dołka i zmierz grubość kruszywa. Potem polej wodą i zobacz, dokąd płynie.
+
+## O co zapytać
+
+1. Jaka jest grubość każdej warstwy?
+2. Dokąd spływa woda?
+3. Gdzie przechodzą puste rury?
+4. Co zrobisz przy ścianie domu?
+
 ## Typowe błędy
 
 - ⚠️ Kostka na piasku bez podbudowy
@@ -46,6 +63,18 @@ Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
 ## Sfotografuj, zanim zniknie
 
 Trasy kabli i rur przed zasypaniem.
+
+## Zamów już teraz
+
+- rośliny na właściwą porę roku
+- bramę i napęd
+- geodetę do pomiaru powykonawczego
+
+## Możesz iść dalej, gdy
+
+- [ ] woda odpływa od domu
+- [ ] nawierzchnia niżej niż izolacja cokołu
+- [ ] zostało kilka sztuk kostki na naprawy
 
 ## Wybory związane z tym etapem
 

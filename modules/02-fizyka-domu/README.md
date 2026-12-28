@@ -79,6 +79,13 @@ EU to ciepło potrzebne samemu domowi, więc najlepiej pokazuje jakość budynku
 
 Hałas z powietrza zatrzymuje masa i szczelność, a kroki tłumi sprężysta warstwa pod wylewką. Jedna szczelina pod drzwiami psuje dobrą ścianę. Najwięcej daje układ: sypialnie z dala od salonu, pralni i pionów kanalizacji. Zadbaj o oddzielenie schodów i wylewek od ścian.
 
+## Źródła
+
+Przy 20°C i wilgotności 50% woda skrapla się na powierzchniach o temperaturze ok. 9,3°C, a pleśń zagraża już wyższym temperaturom. Kamera pokazuje zimne miejsce, a próba szczelności mówi, czy winny jest przewiew. Najlepiej połączyć oba badania.
+
+- [Murator: zimne narożniki a mostek termiczny](https://muratordom.pl/budowa/dom-energooszczedny/zimne-narozniki-w-domu-czy-zawsze-oznaczaja-mostek-termiczny-aa-Aiiu-qY3X-4fY2.html)
+- [Murator: mostki termiczne](https://muratordom.pl/budowa/dom-energooszczedny/mostki-termiczne-co-to-jest-gdzie-wystepuja-jak-ich-uniknac-aa-sgGt-emn1-89LA.html)
+- [Murator: czego nie pokaże termowizja](https://muratordom.pl/instalacje/ogrzewanie-domu/termowizja-domu-zima-kiedy-warto-zamowic-badanie-i-jakich-usterek-nie-pokaze-kamera-aa-oWPc-9Jye-q9vA.html)
 
 ---
 

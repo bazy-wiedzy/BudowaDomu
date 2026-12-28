@@ -6,6 +6,12 @@ Tutaj zapada większość decyzji, które później kosztują najwięcej: bryła
 
 ![Etap 3. Program domu i wybór projektu: rzut z meblami w skali od razu pokazuje złe przejścia; niebieskie odcinki to okna, łuk to otwierane drzwi](../assets/schematy/etap-03.svg)
 
+## Zanim zaczniesz
+
+- [ ] działka jest Twoja albo zarezerwowana na dobrych warunkach
+- [ ] masz wypis z planu lub decyzję WZ
+- [ ] spisałeś, kto mieszka w domu i jak żyje
+
 ## Co się dzieje po kolei
 
 1. Przygotuj brief dla architekta
@@ -25,11 +31,34 @@ Tutaj zapada większość decyzji, które później kosztują najwięcej: bryła
 | Kanały i rury mają swoje miejsce | poproś o wskazanie pionów i tras | są narysowane, a nie „jakoś się zmieści” |
 | Projekt mieści się w budżecie | wstępny kosztorys | zostaje rezerwa |
 
+## Kiedy warto tam być
+
+Zarezerwuj dwa wieczory na chodzenie po rzucie. Rozrysuj parter kredą na parkingu w skali 1:1 i przejdź trasę z zakupami, praniem i śmieciami. Zobaczysz rzeczy, których nie widać na ekranie.
+
+## O co zapytać
+
+1. Czy ten dom mieści się w planie bez zmian?
+2. Ile kosztowała budowa u kogoś, kto wybrał ten projekt?
+3. Które ściany mogę przesunąć tanio?
+4. Gdzie idą kanały wentylacji i rury?
+
 ## Typowe błędy
 
 - ⚠️ Zmiany po złożeniu wniosku
 - ⚠️ Wybór wentylacji i ogrzewania „w trakcie budowy”
 - ⚠️ Pokój techniczny za mały na urządzenia
+
+## Zamów już teraz
+
+- mapę do celów projektowych
+- geotechnika, jeśli jeszcze go nie było
+- rozmowę z dwoma architektami
+
+## Możesz iść dalej, gdy
+
+- [ ] rzut przeszedł próbę zwykłego dnia
+- [ ] meble mieszczą się z zachowaniem przejść
+- [ ] koszt domu policzony i zgodny z budżetem
 
 ## Wybory związane z tym etapem
 

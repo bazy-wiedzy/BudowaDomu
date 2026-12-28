@@ -6,6 +6,12 @@ Kolejność chroni przed robieniem wszystkiego dwa razy.
 
 ![Etap 26. Gładzie, malowanie i podłogi: malowanie ścian; podłogi po pomiarze wilgotności](../assets/schematy/etap-26.svg)
 
+## Zanim zaczniesz
+
+- [ ] dom suchy i odkurzony
+- [ ] wilgotność wylewki zmierzona
+- [ ] ogrzewanie lub wentylacja działa równo
+
 ## Co się dzieje po kolei
 
 1. Wykonaj gładzie i szlifowanie
@@ -31,11 +37,34 @@ Kolejność chroni przed robieniem wszystkiego dwa razy.
 
 ![Podłoga drewniana przy ścianie. Dobrze: Zostaje szczelina, którą zakrywa listwa. Źle: Brak szczeliny. Drewno pęcznieje i się wybrzusza.](../assets/schematy/p-podloga-szczelina.svg)
 
+## Kiedy warto tam być
+
+Obejrzyj ściany po pierwszej warstwie farby, w południe. Wtedy widać rysy i pasy, a malarz ma jeszcze szpachlę w ręku. Przed podłogą bądź przy pomiarze wilgotności.
+
+## O co zapytać
+
+1. Jaki wynik pokazał pomiar i ile może być?
+2. Ile warstw farby jest w cenie?
+3. Jak łączymy podłogę z płytkami?
+4. Czym zabezpieczysz podłogę po ułożeniu?
+
 ## Typowe błędy
 
 - ⚠️ Podłoga przed zakończeniem mokrych prac
 - ⚠️ Malowanie bez gruntu
 - ⚠️ Brak wyniku pomiaru wilgotności
+
+## Zamów już teraz
+
+- listwy i progi
+- montaż drzwi
+- sprzątanie po budowie
+
+## Możesz iść dalej, gdy
+
+- [ ] ściany odebrane w dziennym świetle
+- [ ] podłoga nie stuka, ma odstęp przy ścianach
+- [ ] resztki farby i desek opisane
 
 ## Wybory związane z tym etapem
 

@@ -6,6 +6,12 @@ Pierwsza duża mokra robota. Do domu trafia bardzo dużo wody.
 
 ![Etap 19. Tynki wewnętrzne: ściany i sufit dostają równą warstwę; kable i rury znikają: zdjęcia muszą być wcześniej](../assets/schematy/etap-19.svg)
 
+## Zanim zaczniesz
+
+- [ ] instalacje sfotografowane i po próbach
+- [ ] okna osłonięte folią
+- [ ] w domu dodatnia temperatura
+
 ## Co się dzieje po kolei
 
 1. Zabezpiecz okna, puszki i rury
@@ -30,11 +36,34 @@ Pierwsza duża mokra robota. Do domu trafia bardzo dużo wody.
 | Tynk nie jest głuchy | opukaj ściany | brak pustych miejsc |
 | Puszki są widoczne | przejdź z planem | żadna nie zniknęła |
 
+## Kiedy warto tam być
+
+Wybierz się wieczorem z mocną latarką. Światło przyłożone bokiem do ściany pokaże każdą falę. Zaznacz ją ołówkiem, dopóki tynkarz jest na miejscu.
+
+## O co zapytać
+
+1. Jaka równość ścian jest w cenie?
+2. Które ściany są pod płytki, a które pod malowanie?
+3. Jak wietrzyć w pierwszym tygodniu?
+4. Czym zabezpieczysz narożniki?
+
 ## Typowe błędy
 
 - ⚠️ Mocne grzanie i przeciąg pierwszego dnia
 - ⚠️ Gips w stale mokrym miejscu
 - ⚠️ Brak siatki na styku różnych materiałów
+
+## Zamów już teraz
+
+- styropian, folię i rury do podłogówki
+- wylewkę
+- pomiar drzwi wewnętrznych na później
+
+## Możesz iść dalej, gdy
+
+- [ ] łata i kątownik nie pokazują dużych odchyleń
+- [ ] puszki odsłonięte
+- [ ] tynk schnie równo, bez ciemnych plam
 
 ## Wybory związane z tym etapem
 

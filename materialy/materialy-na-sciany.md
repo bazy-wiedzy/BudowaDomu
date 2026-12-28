@@ -24,6 +24,9 @@ Lekkie bloczki pełne porów z powietrzem. Łatwo je ciąć i są stosunkowo cie
     - dokładność TLMB
 - **Sprawdź przy dostawie lub montażu:** naroża całe, sucha paleta, właściwa odmiana
 - **Uwaga:** chroń przed wodą, a szafki wieszaj na odpowiednich kołkach
+- **W praktyce:** tnie się go piłą, a do wieszania ciężkich rzeczy potrzebne są specjalne kołki. Bruzdy robi się łatwo, czasem aż za łatwo.
+- **Przechowywanie:** na paletach pod folią. Nasączony wodą waży dużo więcej i słabo trzyma klej.
+- **Ile zamówić:** według projektu plus około 3–5%. Potłuczone bloczki przydadzą się na docinki.
 
 ## Ceramika poryzowana
 
@@ -36,6 +39,9 @@ Wypalona glina z drobnymi porami i pionowymi kanałami.
     - szlifowana lub nie
 - **Sprawdź przy dostawie lub montażu:** pustaki bez pęknięć, właściwa grubość
 - **Uwaga:** nie tnij młotkiem; do wiercenia nie używaj udaru
+- **W praktyce:** pustaki układa się na sucho bokami, a zaprawę daje tylko w poziomie, jeśli tak każe system. Do cięcia potrzebna jest piła, bo młotek je rozbija.
+- **Przechowywanie:** pod folią od góry, żeby deszcz nie wszedł w otwory.
+- **Ile zamówić:** plus około 5%, a do tego połówki i pustaki narożne.
 
 ## Silikat
 
@@ -48,6 +54,9 @@ Ciężkie bloczki z piasku, wapna i wody. Bardzo ciche i mocne.
     - izolacyjność akustyczna gotowej ściany
 - **Sprawdź przy dostawie lub montażu:** proste krawędzie, sucha paleta
 - **Uwaga:** konieczne ocieplenie ścian zewnętrznych
+- **W praktyce:** ciężki, więc murarz pracuje wolniej, a strop pod ściankami musi być policzony. Za to kołek trzyma w nim pewnie.
+- **Przechowywanie:** na twardym placu, bo paleta waży ponad tonę.
+- **Ile zamówić:** plus około 3–5%. Zamów od razu kształtki z otworami na kable, jeśli system je ma.
 
 ## Keramzytobeton
 
@@ -58,6 +67,9 @@ Beton z lekkim wypalanym kruszywem.
     - gęstość i klasa wytrzymałości
 - **Sprawdź przy dostawie lub montażu:** jednolita struktura, wymiary
 - **Uwaga:** osłaniaj wierzch muru przed deszczem
+- **W praktyce:** grube ziarno dobrze trzyma tynk, a ściana szybko schnie. Bloczki bywają mniej równe, więc sprawdź pierwszą warstwę szczególnie dokładnie.
+- **Przechowywanie:** na paletach, przykryte od góry.
+- **Ile zamówić:** plus około 5%. Zapytaj o czas dostawy, bo hurtownie nie zawsze mają go od ręki.
 
 ## Drewno konstrukcyjne
 
@@ -70,6 +82,9 @@ Drewno suszone i sortowane pod kątem wytrzymałości.
     - KVH lub BSH to elementy klejone
 - **Sprawdź przy dostawie lub montażu:** oznaczenie na belkach, brak sinizny i dużych pęknięć
 - **Uwaga:** trzymaj nad ziemią i pod przewiewnym przykryciem
+- **W praktyce:** suszone komorowo i strugane mniej się skręca i trudniej się pali. Pęknięcia wzdłuż włókien są zwykle normalne, a wygięta belka nie.
+- **Przechowywanie:** na przekładkach, pod dachem, z przewiewem. Folia położona wprost na drewnie zatrzymuje wilgoć.
+- **Ile zamówić:** według listy z projektu, z podaną długością każdego elementu.
 
 ## Płyty OSB i MFP
 
@@ -81,6 +96,9 @@ Sprasowane wióry drewna. Usztywniają szkielet i dach.
     - grubość
 - **Sprawdź przy dostawie lub montażu:** proste krawędzie, odstępy między płytami
 - **Uwaga:** nie są ostateczną ochroną przed deszczem
+- **W praktyce:** między płytami zostawia się kilka milimetrów luzu, bo pęcznieją. Krawędzie są najbardziej wrażliwe na wodę.
+- **Przechowywanie:** na płasko, na kilku legarach, pod przykryciem.
+- **Ile zamówić:** rozrysuj układ płyt, a zaoszczędzisz jedną na dziesięć.
 
 ## Zaprawy i kleje do muru
 
@@ -92,6 +110,9 @@ Sprasowane wióry drewna. Usztywniają szkielet i dach.
     - cienkowarstwowa albo zwykła
 - **Sprawdź przy dostawie lub montażu:** data ważności, zgodność z bloczkiem
 - **Uwaga:** nie dodawaj wody do zaprawy, która już wiąże
+- **W praktyce:** wody dodaje się tyle, ile podano na worku. Gdy masa zaczyna wiązać w wiadrze, trzeba ją wyrzucić.
+- **Przechowywanie:** worki na palecie, pod dachem. Zbrylony cement jest już zepsuty.
+- **Ile zamówić:** zużycie podaje producent bloczka na metr sześcienny muru.
 
 ## Nadproża i belki
 
@@ -102,3 +123,6 @@ Gotowe elementy nad otworami.
     - dopuszczalne obciążenie i długość oparcia
 - **Sprawdź przy dostawie lub montażu:** strzałka „góra”, brak pęknięć
 - **Uwaga:** odwrócona belka może nie przenieść obciążenia
+- **W praktyce:** na belce bywa strzałka lub napis pokazujący górę. Odwrócona ma stal po złej stronie i może pęknąć.
+- **Przechowywanie:** podparte w dwóch miejscach blisko końców, nigdy na środku.
+- **Ile zamówić:** długość otworu plus oparcie po obu stronach, według projektu.

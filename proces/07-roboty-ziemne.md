@@ -6,6 +6,12 @@ Znika humus, powstaje wykop, a grunt po raz pierwszy naprawdę widać.
 
 ![Etap 7. Roboty ziemne: wykop do głębokości z projektu; humus i ziemia na osobnych hałdach](../assets/schematy/etap-07.svg)
 
+## Zanim zaczniesz
+
+- [ ] narożniki domu wytyczone
+- [ ] trasy rur i kabli w ziemi znane
+- [ ] miejsce na humus i resztę ziemi wyznaczone
+
 ## Co się dzieje po kolei
 
 1. Zdejmij humus i odłóż go osobno
@@ -44,6 +50,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Błędy posado
 
 ![Dno wykopu pod fundament. Dobrze: Kopanie do poziomu z projektu. Na dno od razu trafia chudy beton. Źle: Wykop za głęboki i zasypany luźną ziemią. Dom stoi na gąbce.](../assets/schematy/p-dno-wykopu.svg)
 
+## Kiedy warto tam być
+
+Najważniejsza jest godzina po wykopaniu. Zejdź z kierownikiem na brzeg wykopu i obejrzyjcie dno: kolor, wilgoć, miękkie miejsca. Dopiero potem koparka może odjechać.
+
+## O co zapytać
+
+1. Czy grunt jest taki jak w opinii?
+2. Kto zdecyduje, jeśli trafimy na coś innego?
+3. Ile ziemi zostaje, a ile wywozimy?
+4. Co zrobimy, jeśli w nocy spadnie deszcz?
+
 ## Typowe błędy
 
 - ⚠️ Zasypanie zbyt głębokiego wykopu luźną ziemią
@@ -53,6 +70,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Błędy posado
 ## Sfotografuj, zanim zniknie
 
 Dno wykopu, warstwy gruntu na skarpie, każda warstwa podsypki z miarką.
+
+## Zamów już teraz
+
+- beton na konkretny dzień i godzinę
+- pompę do wody na wszelki wypadek
+- piasek na podsypkę
+
+## Możesz iść dalej, gdy
+
+- [ ] dno odebrane i suche
+- [ ] głębokość zmierzona, a nie oszacowana
+- [ ] humus leży osobno
 
 ## Wybory związane z tym etapem
 

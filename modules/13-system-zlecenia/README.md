@@ -52,6 +52,15 @@ Zapytaj, co budował ostatnio, kto będzie na budowie codziennie i ile robót pr
 5. Nie wpuszczaj następnej ekipy, dopóki stan nie jest opisany.
 6. Przy większej kwocie poradź się prawnika, zanim zerwiesz umowę.
 
+## Źródła
+
+Najlepszym sprawdzianem ekipy jest wizyta na budowie, którą prowadziła. Jedna firma ułatwia zgranie prac, a system gospodarczy zwykle wydłuża budowę, ale pozwala rozłożyć wydatki.
+
+- [Murator: jak sprawdzić firmę](https://muratordom.pl/prawo/porady-prawne/wykonawca-robot-budowlanych-jak-sprawdzic-firme-czy-wynajac-jedna-ekipe-do-wszystkiego-czy-kilka-z-podwykonawcami-czy-bez-aa-1c6s-ams1-uhyG.html)
+- [Murator: o co pytać wykonawcę](https://muratordom.pl/przed-budowa/organizacja-budowy/wykonawca-robot-budowlanych-aa-pRTR-2LQ2-g86r.html)
+- [PewnyLokal: generalny wykonawca czy ekipy](https://pewnylokal.pl/generalny-wykonawca-czy-samodzielne-ekipy)
+- [Rzeczpospolita: z kim wybudujesz dom](https://www.rp.pl/nieruchomosci/art5910741-z-kim-wybudujesz-dom)
+
 ---
 
 [← Pozwolenie na budowę i zgłoszenie](../12-pozwolenie-i-zgloszenie/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Umowy, płatności i odpowiedzialność →](../14-umowy-i-odpowiedzialnosc/README.md)

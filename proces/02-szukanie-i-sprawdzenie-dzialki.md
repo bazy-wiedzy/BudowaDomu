@@ -8,6 +8,12 @@ Działka jest kupowana dopiero wtedy, gdy wiadomo, że wolno na niej zbudować T
 
 **Pusta działka bez mediów?** Każdą sprawę opisuje dział [Działka od zera](../dzialka-od-zera/README.md).
 
+## Zanim zaczniesz
+
+- [ ] znasz budżet na działkę razem z notariuszem i podatkiem
+- [ ] wiesz, jak szeroki dom Ci się marzy
+- [ ] masz listę pytań do gminy i do dostawców
+
 ## Co się dzieje po kolei
 
 1. Obejrzyj działkę dwa razy, także po deszczu
@@ -27,11 +33,34 @@ Działka jest kupowana dopiero wtedy, gdy wiadomo, że wolno na niej zbudować T
 | Grunt jest zbadany | opinia geotechniczna | znasz warstwy i poziom wody |
 | Dojazd jest prawnie zapewniony | księga wieczysta i mapa | droga publiczna, udział albo wpisana służebność |
 
+## Kiedy warto tam być
+
+Obejrzyj działkę co najmniej trzy razy: po deszczu, w dzień roboczy rano i wieczorem. Raz wejdź na nią z architektem lub geotechnikiem. Porozmawiaj z dwoma sąsiadami, bo znają wodę, wiatr i historię tego miejsca.
+
+## O co zapytać
+
+1. Gdzie stoi woda na wiosnę?
+2. Kto jest właścicielem drogi?
+3. Czy ktoś próbował tu budować i dlaczego przestał?
+4. Co ma powstać na polach obok?
+
 ## Typowe błędy
 
 - ⚠️ Zakup „bo sąsiad ma dom, to i ja dostanę zgodę”
 - ⚠️ Pominięcie kosztu przyłączy
 - ⚠️ Zadatek bez warunku zwrotu przy odmowie kredytu
+
+## Zamów już teraz
+
+- wypis i wyrys z planu albo informację o warunkach zabudowy
+- badanie gruntu, za zgodą właściciela
+- wnioski o prąd i wodę zaraz po zakupie
+
+## Możesz iść dalej, gdy
+
+- [ ] księga wieczysta i granice są jasne
+- [ ] wiadomo, jaki dom wolno tu postawić
+- [ ] znasz grunt, wodę i koszt doprowadzenia mediów
 
 ## Wybory związane z tym etapem
 

@@ -6,6 +6,12 @@ Układ pokoi staje się prawdziwy. Ostatnia tania chwila na drobne korekty.
 
 ![Etap 14. Ściany działowe i komin: ściany dzielące pokoje; komin od podłogi ponad dach, jeśli jest potrzebny](../assets/schematy/etap-14.svg)
 
+## Zanim zaczniesz
+
+- [ ] strop wolny od podpór
+- [ ] układ ścianek potwierdzony z kuchnią i łazienkami
+- [ ] miejsce pionów wyznaczone
+
 ## Co się dzieje po kolei
 
 1. Narysuj ściany na podłodze i przejdź się po domu
@@ -33,10 +39,33 @@ Układ pokoi staje się prawdziwy. Ostatnia tania chwila na drobne korekty.
 
 ![Drewno przy kominie. Dobrze: Odstęp wypełniony niepalną wełną. Źle: Belka dotyka komina. Grozi pożarem.](../assets/schematy/p-drewno-komin.svg)
 
+## Kiedy warto tam być
+
+Przyjedź, gdy ekipa ustawi tylko pierwszą warstwę. Przejdź po pokojach, otwórz wyobrażone drzwi i postaw karton w miejscu szafy. Przesunięcie jednej warstwy zajmuje kwadrans.
+
+## O co zapytać
+
+1. Co jest między ścianką a stropem?
+2. Która ściana ma wyciszać sypialnię?
+3. Gdzie będą wzmocnienia pod szafki?
+4. Czy drzwi mają wysokość po podłodze?
+
 ## Typowe błędy
 
 - ⚠️ Drzwi zaplanowane bez warstw podłogi
 - ⚠️ Ściana ciężka postawiona w innym miejscu niż w projekcie
+
+## Zamów już teraz
+
+- elektryka, hydraulika i wentylację
+- stelaże do toalet i elementy podtynkowe
+- projekt kuchni
+
+## Możesz iść dalej, gdy
+
+- [ ] pokoje mają właściwe wymiary
+- [ ] otwory drzwi odmierzone od gotowej podłogi
+- [ ] piony i kanały mają swoje miejsce
 
 ## Wybory związane z tym etapem
 

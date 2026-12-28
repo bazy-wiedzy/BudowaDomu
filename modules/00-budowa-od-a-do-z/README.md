@@ -57,6 +57,13 @@ Od dołu: fundament, izolacja, ściany nośne, nadproża nad otworami, wieniec s
 
 Praktycznie nieodwracalne są: działka, położenie domu, fundament, układ ścian nośnych, wysokość pięter, trasy kanalizacji i ocieplenie pod podłogą. Trudno zmienić dach, okna i instalacje pod tynkiem. Spokojnie mogą poczekać: farby, lampy, drzwi typowe, panele fotowoltaiczne, ogród i większość automatyki, o ile są na nie kable.
 
+## Źródła
+
+Mały dom można doprowadzić do stanu surowego zamkniętego w trzy–pięć miesięcy, ale od rozpoczęcia do zakończenia budowy w Polsce mija przeciętnie kilka lat (w 2024 r. średnio 51,8 miesiąca). Najwięcej czasu zabierają przerwy między ekipami i wykończenie.
+
+- [Murator: ile naprawdę trwa budowa, dane GUS](https://muratordom.pl/przed-budowa/organizacja-budowy/koparka-przyjechala-sciany-rosna-wszystko-idzie-zgodnie-z-planem-a-potem-zaczynaja-sie-schody-ile-naprawde-trwa-budowa-domu-aa-neeU-yESq-bKt5.html)
+- [Murator: harmonogram krok po kroku](https://muratordom.pl/przed-budowa/organizacja-budowy/ile-trwa-budowa-domu-jednorodzinnego-harmonogram-etapy-budowy-krok-po-kroku-aa-28uT-ga7n-K1JZ.html)
+- [Murator: przerwy technologiczne](https://muratordom.pl/przed-budowa/organizacja-budowy/przerwy-technologiczne-na-budowie-czyli-ile-trzeba-czekac-z-poszczegolnymi-pracami-aa-CujB-zdxo-jDn7.html)
 
 ---
 

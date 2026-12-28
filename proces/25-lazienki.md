@@ -6,6 +6,12 @@ Najbardziej pracochłonne metry w domu.
 
 ![Etap 25. Łazienka: hydroizolacja, potem płytki; wanna, prysznic i podłączenia](../assets/schematy/etap-25.svg)
 
+## Zanim zaczniesz
+
+- [ ] podłoże suche i równe
+- [ ] wszystkie płytki na miejscu, jedna partia
+- [ ] rysunek układu powieszony na ścianie
+
 ## Co się dzieje po kolei
 
 1. Sprawdź równość i suchość podłoża
@@ -36,6 +42,17 @@ Najbardziej pracochłonne metry w domu.
 
 ![Styk ściany z podłogą. Dobrze: Elastyczny silikon. Przyjmuje ruch ściany i podłogi. Źle: Twarda fuga. Pęka po pierwszej zimie.](../assets/schematy/p-silikon.svg)
 
+## Kiedy warto tam być
+
+Przyjedź po hydroizolacji, zanim przyklejona zostanie pierwsza płytka. Obejrzyj narożniki, odpływ i rury. Zatkaj odpływ, nalej 2–3 cm wody i sprawdź następnego dnia.
+
+## O co zapytać
+
+1. Ile warstw izolacji i jakiego systemu?
+2. Od której ściany zaczynasz?
+3. Gdzie będzie rewizja?
+4. Jaka fuga i silikon, jaki kolor?
+
 ## Typowe błędy
 
 - ⚠️ Fuga w narożach zamiast silikonu
@@ -45,6 +62,18 @@ Najbardziej pracochłonne metry w domu.
 ## Sfotografuj, zanim zniknie
 
 Hydroizolacja i rury przed płytkami.
+
+## Zamów już teraz
+
+- kabinę po ułożeniu płytek
+- lustro i szafki
+- baterie, jeśli jeszcze ich nie ma
+
+## Możesz iść dalej, gdy
+
+- [ ] woda spływa bez kałuż
+- [ ] brak głuchych płytek
+- [ ] dostęp do syfonu i zaworów
 
 ## Wybory związane z tym etapem
 

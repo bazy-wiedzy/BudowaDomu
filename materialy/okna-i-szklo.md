@@ -14,6 +14,9 @@ Dwie lub trzy tafle z gazem między nimi.
     - Rw to hałas
 - **Sprawdź przy dostawie lub montażu:** oznaczenia na ramce, zgodność ze specyfikacją
 - **Uwaga:** różnice temperatur i cień na dużej szybie mogą wymagać hartowania
+- **W praktyce:** data i parametry są nadrukowane w ramce między taflami. Para między szybami oznacza utratę szczelności i podstawę do reklamacji.
+- **Przechowywanie:** pionowo, na miękkich podkładkach, nigdy płasko.
+- **Ile zamówić:** wymiar podaje producent okna, a Ty wybierasz przepuszczalność słońca i tłumienie hałasu osobno dla każdej strony domu.
 
 ## Szkło bezpieczne
 
@@ -26,6 +29,9 @@ Hartowane rozpada się na drobne kawałki, a laminowane trzyma się folii.
     - klasa antywłamaniowa P
 - **Sprawdź przy dostawie lub montażu:** oznaczenie w narożu
 - **Uwaga:** hartowanego nie da się dociąć
+- **W praktyce:** przy balustradzie i w dachu potrzebne jest laminowane, bo po pęknięciu zostaje na miejscu. W kabinie wystarcza zwykle hartowane.
+- **Przechowywanie:** krawędzie chroń najbardziej, bo tam zaczyna się pęknięcie.
+- **Ile zamówić:** otwory i wycięcia muszą być w zamówieniu, później nic już nie zmienisz.
 
 ## Profil okienny
 
@@ -38,6 +44,9 @@ Rama i skrzydło z komorami lub przekładką cieplną.
     - wzmocnienia
 - **Sprawdź przy dostawie lub montażu:** karta parametrów dla Twojego wymiaru
 - **Uwaga:** liczba komór sama niczego nie dowodzi
+- **W praktyce:** otwórz okno w salonie i dociśnij skrzydło na dole. Sztywny, wzmocniony profil nie ugnie się wyraźnie.
+- **Przechowywanie:** folię ochronną zdejmij w terminie z instrukcji, bo po miesiącach na słońcu przykleja się na stałe.
+- **Ile zamówić:** zostaw kod koloru i okleiny na przyszłe naprawy.
 
 ## Okucia
 
@@ -50,3 +59,6 @@ Mechanizm otwierania i ryglowania.
     - mikrowentylacja
 - **Sprawdź przy dostawie lub montażu:** płynna praca, liczba punktów ryglowania
 - **Uwaga:** wymagają smarowania i regulacji
+- **W praktyce:** raz w roku wystarczy kropla oleju i przekręcenie śruby regulacyjnej. Wtedy uszczelka dociska równo, a okno nie wieje.
+- **Przechowywanie:** chroń przed zaprawą i pyłem, bo zatarte okucie trzeba wymienić.
+- **Ile zamówić:** dla parteru wybierz wyższą klasę odporności niż dla piętra.

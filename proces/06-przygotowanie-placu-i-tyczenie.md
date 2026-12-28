@@ -8,6 +8,12 @@ Dom zostaje przeniesiony z papieru na grunt.
 
 **Pusta działka bez mediów?** Każdą sprawę opisuje dział [Działka od zera](../dzialka-od-zera/README.md).
 
+## Zanim zaczniesz
+
+- [ ] pozwolenie jest ostateczne albo zgłoszenie bez sprzeciwu
+- [ ] kierownik wybrany, dziennik gotowy
+- [ ] umowa z ekipą podpisana
+
 ## Co się dzieje po kolei
 
 1. Zawiadom nadzór o rozpoczęciu robót, jeśli dotyczy
@@ -33,6 +39,17 @@ Dom zostaje przeniesiony z papieru na grunt.
 | Budynek jest prostokątny | zmierz przekątne | są równe |
 | Poziom zera jest oznaczony trwale | poproś geodetę o wskazanie | punkt odniesienia nie zniknie w wykopie |
 
+## Kiedy warto tam być
+
+Bądź na działce w dniu tyczenia. Stań w środku przyszłego salonu i spójrz na słońce, drogę oraz dom sąsiada. Jeśli coś jest nie tak, dziś przesuwa się sznurek, a nie ściana.
+
+## O co zapytać
+
+1. Gdzie jest trwały znak poziomu zero?
+2. Ile metrów jest do każdej granicy?
+3. Gdzie staną betoniarka, dźwig i kontener?
+4. Którędy wyjedzie ciężarówka po deszczu?
+
 ## Typowe błędy
 
 - ⚠️ Tyczenie „od płotu” bez geodety
@@ -41,6 +58,18 @@ Dom zostaje przeniesiony z papieru na grunt.
 ## Sfotografuj, zanim zniknie
 
 Punkty geodety, ławy drutowe, stan drogi i ogrodzeń sąsiadów.
+
+## Zamów już teraz
+
+- koparkę i wywóz ziemi
+- stal i bloczki fundamentowe
+- beton, z terminem do potwierdzenia
+
+## Możesz iść dalej, gdy
+
+- [ ] geodeta wpisał się do dziennika
+- [ ] odległości zgadzają się z projektem
+- [ ] prąd, woda i toaleta działają
 
 ## Wybory związane z tym etapem
 

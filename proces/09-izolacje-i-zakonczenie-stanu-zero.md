@@ -6,6 +6,12 @@ Fundament dostaje ochronę przed wodą i chłodem, a podłoga parteru swoje pod�
 
 ![Etap 9. Izolacje i koniec stanu zero: zasypka i podkład betonowy; czarna linia: hydroizolacja pod całym domem; ocieplenie ścian fundamentowych](../assets/schematy/etap-09.svg)
 
+## Zanim zaczniesz
+
+- [ ] ściany fundamentowe równe i suche
+- [ ] wybrany system izolacji, a nie „coś czarnego”
+- [ ] kanalizacja narysowana z wymiarami
+
 ## Co się dzieje po kolei
 
 1. Wyrównaj i zagruntuj ściany fundamentowe
@@ -54,6 +60,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: hydro
 
 ![Zagęszczanie podsypki. Dobrze: Piasek układany warstwami po ok. 20–30 cm, każda ubita osobno. Źle: Cały piasek wsypany naraz. Zagęszczarka ubija tylko wierzch.](../assets/schematy/p-zageszczanie.svg)
 
+## Kiedy warto tam być
+
+Bądź przed zasypaniem. Obejdź cały dom z kierownikiem i zaznacz kredą każdy pęcherz, dziurę i przejście rury. Zasypka zaczyna się dopiero, gdy kreda zniknie.
+
+## O co zapytać
+
+1. Ile warstw i jaka grubość?
+2. Jak ta izolacja połączy się z podłogą?
+3. Czy rury przeszły próbę szczelności?
+4. Czym osłonisz izolację przed kamieniami?
+
 ## Typowe błędy
 
 - ⚠️ Zasypanie wszystkiego na raz
@@ -63,6 +80,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: hydro
 ## Sfotografuj, zanim zniknie
 
 Ściany z izolacją, narożniki, trasy kanalizacji.
+
+## Zamów już teraz
+
+- bloczki lub pustaki na ściany
+- nadproża
+- drugi termin betonu na podkład
+
+## Możesz iść dalej, gdy
+
+- [ ] izolacja ciągła i sfotografowana
+- [ ] rury ze spadkiem, bez przecieku
+- [ ] podkład równy, gotowy dla murarza
 
 ## Wybory związane z tym etapem
 

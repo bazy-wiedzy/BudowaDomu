@@ -6,6 +6,12 @@ Powstaje więźba lub montowane są wiązary.
 
 ![Etap 12. Dach: konstrukcja: krokwie oparte na murłatach; jętka spina krokwie w połowie wysokości](../assets/schematy/etap-12.svg)
 
+## Zanim zaczniesz
+
+- [ ] wieniec i kotwy sprawdzone
+- [ ] drewno na placu, suche i oznaczone
+- [ ] rusztowanie stoi
+
 ## Co się dzieje po kolei
 
 1. Zakotw murłatę w wieńcu i odizoluj ją od betonu
@@ -53,6 +59,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: kontr
 
 ![Drewno przy kominie. Dobrze: Odstęp wypełniony niepalną wełną. Źle: Belka dotyka komina. Grozi pożarem.](../assets/schematy/p-drewno-komin.svg)
 
+## Kiedy warto tam być
+
+Przyjedź, gdy stoi już cała konstrukcja, a nie ma jeszcze pokrycia. Z drabiny widać wtedy wszystkie złącza. Naciągnij sznurek wzdłuż krokwi i zobacz, czy połać jest równa.
+
+## O co zapytać
+
+1. Jaka jest wilgotność drewna?
+2. Gdzie są stężenia od wiatru?
+3. Jak rozwiązano okna dachowe i komin?
+4. Czy wszystkie złącza mają komplet wkrętów?
+
 ## Typowe błędy
 
 - ⚠️ Mokre drewno prosto z tartaku
@@ -62,6 +79,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: kontr
 ## Sfotografuj, zanim zniknie
 
 Kotwy murłaty, złącza, wymiany.
+
+## Zamów już teraz
+
+- pokrycie i okna dachowe
+- rynny
+- okna, jeśli ich produkcja trwa długo
+
+## Możesz iść dalej, gdy
+
+- [ ] konstrukcja odebrana przez kierownika
+- [ ] wymiary i kąty zgodne z projektem
+- [ ] drewno zabezpieczone przed deszczem
 
 ## Wybory związane z tym etapem
 

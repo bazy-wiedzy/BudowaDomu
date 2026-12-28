@@ -6,6 +6,12 @@ Zanim padnie słowo „projekt”, trzeba wiedzieć, ile można wydać i czego n
 
 ![Etap 1. Pomysł, budżet i potrzeby: budżet obejmuje całość: od działki po rezerwę; podział jest przykładowy, u Ciebie będzie inny](../assets/schematy/etap-01.svg)
 
+## Zanim zaczniesz
+
+- [ ] wszyscy domownicy mają czas na dwie spokojne rozmowy
+- [ ] wiesz, ile masz oszczędności i jaką ratę zniesiesz
+- [ ] masz zeszyt lub folder tylko na budowę
+
 ## Co się dzieje po kolei
 
 1. Spisz domowników, ich nawyki i plany na 10–20 lat
@@ -23,11 +29,34 @@ Zanim padnie słowo „projekt”, trzeba wiedzieć, ile można wydać i czego n
 | Metraż wynika z potrzeb | przypisz każdemu pokojowi, kto i jak często go używa | brak pokoi „na wszelki wypadek” |
 | Finansowanie jest realne | wstępna rozmowa z bankiem lub wyciąg z oszczędności | znasz maksymalną kwotę |
 
+## Kiedy warto tam być
+
+Najwięcej dadzą wizyty w cudzych domach. Umów się z trzema rodzinami, które mieszkają u siebie od dwóch–pięciu lat. Przejdź z nimi od wejścia do pralni i zapytaj, co dziś zrobiliby inaczej.
+
+## O co zapytać
+
+1. Co w tym domu denerwuje Was codziennie?
+2. Ile kosztował dom razem z ogrodem i kuchnią?
+3. Których pokoi prawie nie używacie?
+4. Na czym żałujecie, że oszczędziliście?
+
 ## Typowe błędy
 
 - ⚠️ Liczenie budżetu tylko do stanu deweloperskiego
 - ⚠️ Zakochanie się w wizualizacji przed sprawdzeniem działki
 - ⚠️ Brak rezerwy
+
+## Zamów już teraz
+
+- wstępną rozmowę w banku albo z doradcą
+- wyciąg z historii kredytowej
+- listę okolic do sprawdzenia
+
+## Możesz iść dalej, gdy
+
+- [ ] masz jedną kwotę maksymalną, razem z rezerwą
+- [ ] lista „musi być” mieści się na jednej kartce
+- [ ] wszyscy zgadzają się na okolicę i wielkość domu
 
 ## Wybory związane z tym etapem
 

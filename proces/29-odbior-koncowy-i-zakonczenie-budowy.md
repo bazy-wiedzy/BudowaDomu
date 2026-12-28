@@ -6,6 +6,12 @@ Dokumenty zamieniają budowę w dom, w którym wolno mieszkać.
 
 ![Etap 29. Odbiór końcowy i zakończenie budowy: protokoły, pomiar geodety i oświadczenie kierownika; dopiero po formalnościach wolno zamieszkać](../assets/schematy/etap-29.svg)
 
+## Zanim zaczniesz
+
+- [ ] wszystkie instalacje po próbach
+- [ ] balustrady i schody bezpieczne
+- [ ] teren uporządkowany
+
 ## Co się dzieje po kolei
 
 1. Geodeta robi inwentaryzację powykonawczą
@@ -24,11 +30,34 @@ Dokumenty zamieniają budowę w dom, w którym wolno mieszkać.
 | Usterki mają terminy | sprawdź protokół | każda z datą i osobą odpowiedzialną |
 | Masz instrukcje i gwarancje | teczka domu | także hasła do sterowników |
 
+## Kiedy warto tam być
+
+Zarezerwuj pół dnia na odbiór w dziennym świetle, bez pośpiechu. Weź łatę, latarkę, ładowarkę do sprawdzania gniazd i listę. Uwagi wpisuj od razu do protokołu.
+
+## O co zapytać
+
+1. Kiedy usuniesz każdą z tych usterek?
+2. Od którego dnia biegnie odpowiedzialność za wady?
+3. Czy mam wszystkie protokoły w oryginale?
+4. Kto odpowiada na pytania urzędu?
+
 ## Typowe błędy
 
 - ⚠️ Zapłata całości przed usunięciem usterek
 - ⚠️ Zgubione zdjęcia instalacji
 - ⚠️ Zamieszkanie przed formalnościami
+
+## Zamów już teraz
+
+- świadectwo energetyczne
+- zmianę polisy na dom mieszkalny
+- numer domu i adres
+
+## Możesz iść dalej, gdy
+
+- [ ] minął termin na sprzeciw albo masz pozwolenie na użytkowanie
+- [ ] usterki spisane z datami
+- [ ] teczka domu kompletna
 
 ## Wybory związane z tym etapem
 

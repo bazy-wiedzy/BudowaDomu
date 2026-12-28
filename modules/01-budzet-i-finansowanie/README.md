@@ -61,6 +61,14 @@ Prowadź jedną tabelę: plan, umowa, zapłacono, pozostało. Aktualizuj ją co 
 
 Oszczędzaj na metrażu, skomplikowaniu, modnych materiałach i rzeczach łatwych do wymiany. Nie oszczędzaj na badaniach gruntu, konstrukcji, hydroizolacji, szczelności, montażu okien, zabezpieczeniach elektrycznych i nadzorze. Prosta zasada: im trudniej coś odkopać lub odkuć, tym lepiej powinno być zrobione.
 
+## Źródła
+
+Pod koniec 2026 r. poradniki podają najczęściej 5000–6500 zł za m² w stanie deweloperskim i 6000–9000 zł pod klucz. Są też niższe widełki, dlatego zawsze sprawdź zakres, podatek i sposób liczenia metrów.
+
+- [OnGeo: ceny za m² w 2026](https://blog.ongeo.pl/ile-kosztuje-budowa-domu-2026-ceny-za-m2-przyklady)
+- [Extradom: koszt budowy domu 2026](https://www.extradom.pl/porady/artykul-koszt-budowy-domu-ile-kosztuje-budowa-domu-jednorodzinnego)
+- [ProZlecenie: niższe widełki, etapy narastająco](https://prozlecenie.pl/poradniki/ile-kosztuje-budowa-domu/)
+- [Kalkulato: udział etapów w koszcie](https://kalkulato.pl/blog/budowa/koszt-budowy-domu-ile-kosztuje/)
 
 ---
 

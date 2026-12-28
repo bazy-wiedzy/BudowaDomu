@@ -6,6 +6,12 @@ Pod wylewką znika system, którego naprawa oznacza kucie.
 
 ![Etap 20. Ogrzewanie podłogowe: ocieplenie podłogi; rury grzewcze pod ciśnieniem](../assets/schematy/etap-20.svg)
 
+## Zanim zaczniesz
+
+- [ ] tynki wyschły na tyle, że można pracować
+- [ ] tabela grubości podłóg wisi na ścianie
+- [ ] rury wody i kanalizacji po próbach
+
 ## Co się dzieje po kolei
 
 1. Oczyść podłoże i ułóż izolację przeciwwilgociową na gruncie
@@ -54,6 +60,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: podł
 
 ![Ocieplenie podłogi i rury. Dobrze: Rura w dolnej warstwie, puste miejsca wypełnione, druga warstwa równa. Źle: Płyta leży na rurze i się kołysze. Wylewka nad nią pęka.](../assets/schematy/p-styropian-podloga.svg)
 
+## Kiedy warto tam być
+
+Przyjedź, gdy rury są rozłożone, ale jeszcze odkryte. Zrób zdjęcie każdego pokoju z góry, z miarką przy ścianie. Sprawdź, czy na rozdzielaczu jest manometr.
+
+## O co zapytać
+
+1. Ile metrów ma najdłuższa pętla?
+2. Gdzie rury leżą gęściej?
+3. Czego nie układasz pod kuchnią i szafą?
+4. Jaki jest poziom podłogi przy tarasie?
+
 ## Typowe błędy
 
 - ⚠️ Wylewanie bez ciśnienia w rurach
@@ -63,6 +80,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: podł
 ## Sfotografuj, zanim zniknie
 
 Każde pomieszczenie z góry i z miarką.
+
+## Zamów już teraz
+
+- wylewkę na konkretny dzień
+- źródło ciepła
+- podłogi, żeby znać ich grubość
+
+## Możesz iść dalej, gdy
+
+- [ ] próba ciśnienia bez spadku
+- [ ] taśma przy każdej ścianie
+- [ ] tabela pętli z długościami u Ciebie
 
 ## Wybory związane z tym etapem
 

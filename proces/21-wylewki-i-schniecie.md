@@ -6,6 +6,12 @@ Podłoga dostaje równą warstwę. Potem najtrudniejszym zadaniem jest cierpliwo
 
 ![Etap 21. Wylewki: równa warstwa nad rurami; tygodnie schnięcia, zanim wejdą podłogi](../assets/schematy/etap-21.svg)
 
+## Zanim zaczniesz
+
+- [ ] rury pod ciśnieniem
+- [ ] poziom sprawdzony laserem w każdym pokoju
+- [ ] okna i drzwi zamknięte
+
 ## Co się dzieje po kolei
 
 1. Ustal poziomy w każdym pokoju
@@ -41,11 +47,34 @@ Podłoga dostaje równą warstwę. Potem najtrudniejszym zadaniem jest cierpliwo
 
 ![Podłoga na wylewce. Dobrze: Najpierw pomiar wilgotności, potem podłoga. Źle: Podłoga na mokrej wylewce. Wybrzusza się i odkleja.](../assets/schematy/p-wilgoc-wylewki.svg)
 
+## Kiedy warto tam być
+
+Bądź przy ustawianiu poziomu, nie przy samym laniu. Zapytaj o każdy próg: taras, garaż, łazienka, schody. Po miesiącu przyjedź na pomiar wilgotności.
+
+## O co zapytać
+
+1. Jaka jest grubość w najcieńszym miejscu?
+2. Gdzie będą szczeliny dylatacyjne?
+3. Kiedy mogę wejść i kiedy obciążyć?
+4. Kto prowadzi protokół wygrzewania?
+
 ## Typowe błędy
 
 - ⚠️ Układanie drewna „bo minął miesiąc”
 - ⚠️ Brak dylatacji w drzwiach i dużych polach
 - ⚠️ Wygrzewanie zbyt wcześnie
+
+## Zamów już teraz
+
+- ekipę od elewacji
+- zabudowę poddasza
+- płytki i glazurnika
+
+## Możesz iść dalej, gdy
+
+- [ ] poziom zgodny z planem
+- [ ] brak pustych, głuchych miejsc
+- [ ] plan schnięcia i wietrzenia zapisany
 
 ## Wybory związane z tym etapem
 

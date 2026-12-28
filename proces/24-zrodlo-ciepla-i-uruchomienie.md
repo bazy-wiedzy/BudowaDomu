@@ -6,6 +6,12 @@ Dom zaczyna mieć własne ciepło, potrzebne także do suszenia.
 
 ![Etap 24. Źródło ciepła: jednostka zewnętrzna pompy ciepła; zasobnik ciepłej wody w środku](../assets/schematy/etap-24.svg)
 
+## Zanim zaczniesz
+
+- [ ] pomieszczenie techniczne suche i pomalowane
+- [ ] woda, prąd i odpływ gotowe
+- [ ] obliczenie mocy na papierze
+
 ## Co się dzieje po kolei
 
 1. Zamontuj źródło ciepła i zasobnik
@@ -49,11 +55,34 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: hała
 
 ![Miejsce na pompę ciepła. Dobrze: Stoi na nóżkach, ma wolny wylot powietrza i odpływ wody. Źle: Stoi we wnęce. Wciąga własne zimne powietrze, a woda zamarza.](../assets/schematy/p-pompa-miejsce.svg)
 
+## Kiedy warto tam być
+
+Bądź podczas uruchomienia i nagraj telefonem szkolenie. Poproś, żeby instalator pokazał trzy rzeczy: jak wyłączyć, jak zmienić temperaturę i co zrobić przy błędzie.
+
+## O co zapytać
+
+1. Jakie ustawienia wpisałeś i dlaczego?
+2. Kiedy przyjedziesz na regulację?
+3. Co muszę zrobić, żeby nie stracić gwarancji?
+4. Jak odpowietrzyć instalację?
+
 ## Typowe błędy
 
 - ⚠️ Uruchomienie z domyślnymi ustawieniami i brak drugiej wizyty
 - ⚠️ Brak filtra
 - ⚠️ Jednostka pod oknem sypialni
+
+## Zamów już teraz
+
+- umowę na przeglądy
+- zapasowe filtry
+- wygrzewanie wylewki według protokołu
+
+## Możesz iść dalej, gdy
+
+- [ ] protokół uruchomienia u Ciebie
+- [ ] hałas sprawdzony przy granicy i w sypialni
+- [ ] wszystkie pokoje się nagrzewają
 
 ## Wybory związane z tym etapem
 

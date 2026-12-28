@@ -6,6 +6,12 @@ Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
 
 ![Etap 16. Instalacja elektryczna: rozdzielnica i przewody do gniazd i lamp; trasy pionowe i poziome, bez skosów](../assets/schematy/etap-16.svg)
 
+## Zanim zaczniesz
+
+- [ ] ściany działowe stoją
+- [ ] plan mebli, kuchni i lamp gotowy
+- [ ] lista urządzeń dużej mocy u elektryka
+
 ## Co się dzieje po kolei
 
 1. Oznacz sprayem każde gniazdo, łącznik i lampę
@@ -55,6 +61,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: ile o
 
 ![Wycinanie rowków w ścianie nośnej. Dobrze: Wąski rowek pionowy, płytki i zgodny z projektem. Źle: Długi i głęboki rowek poziomy. Osłabia całą ścianę.](../assets/schematy/p-bruzdy.svg)
 
+## Kiedy warto tam być
+
+Zarezerwuj pół dnia przed bruzdami. Idź z elektrykiem i narysujcie na ścianach każde gniazdo oraz łącznik. Drugi raz przyjedź tuż przed tynkami, zrób zdjęcie każdej ściany.
+
+## O co zapytać
+
+1. Ile wolnych miejsc zostaje w rozdzielnicy?
+2. Gdzie są puste rury na przyszłość?
+3. Czy każdy pokój ma internet z kabla?
+4. Kto podpisze pomiary?
+
 ## Typowe błędy
 
 - ⚠️ Łączenia przewodów poza puszkami
@@ -64,6 +81,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: ile o
 ## Sfotografuj, zanim zniknie
 
 Każda ściana z miarką, sufit i podłoga.
+
+## Zamów już teraz
+
+- osprzęt i rozdzielnicę
+- alarm, rolety i automatykę, choćby same kable
+- tynkarza po potwierdzeniu zdjęć
+
+## Możesz iść dalej, gdy
+
+- [ ] wszystkie punkty sprawdzone z planem
+- [ ] zdjęcia z miarką zapisane w dwóch miejscach
+- [ ] puszki wystają na grubość tynku
 
 ## Wybory związane z tym etapem
 

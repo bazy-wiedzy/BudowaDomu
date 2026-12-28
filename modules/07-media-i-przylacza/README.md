@@ -59,6 +59,15 @@ Dostawca musi czasem przebudować linię, uzyskać zgodę właściciela drogi lu
 
 - [Od słupa do gniazdka](https://bazy-wiedzy.github.io/elektryka/modules/14-od-slupa-do-gniazdka/)
 
+## Źródła
+
+Warunki przyłączenia dostaniesz zwykle w 21–30 dni, ale na samo przyłącze prądu czeka się czasem wiele miesięcy, a nawet ok. dwóch lat. Nowe warunki dla prądu są ważne rok, a dla wody dwa lata. Stan na grudzień 2026 r.
+
+- [Murator: ile kosztują przyłącza i ile się czeka](https://muratordom.pl/instalacje/przylacza/przylacza-do-dzialki-ile-kosztuja-prad-woda-kanalizacja-i-gaz-oraz-jak-dlugo-sie-czeka-aa-TrFg-VVus-bRUL.html)
+- [Murator: formalności i terminy w 2026](https://muratordom.pl/instalacje/przylacza/jak-przylaczyc-budowany-dom-do-sieci-ile-sie-czeka-na-wydanie-warunkow-przylaczenia-ile-kosztuje-aa-yxKn-wWXT-gnYC.html)
+- [Rankomat: nowe zasady dla prądu](https://rankomat.pl/nieruchomosci/nowe-przylacze-elektryczne)
+- [LexLege: warunki dla wody i kanalizacji](https://lexlege.pl/ustawa-o-zbiorowym-zaopatrzeniu-w-wode-i-zbiorowym-odprowadzaniu-sciekow/art-19a/)
+
 ---
 
 [← Grunt i woda: badania geotechniczne](../06-grunt-i-woda/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Układ i bryła domu →](../08-uklad-i-bryla-domu/README.md)

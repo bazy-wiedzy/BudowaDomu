@@ -6,6 +6,12 @@ Najważniejsza warstwa jest cienka i zaraz zniknie: paroizolacja.
 
 ![Etap 23. Poddasze i sufity: wełna między krokwiami i pod nimi; pod nią szczelna paroizolacja i płyty](../assets/schematy/etap-23.svg)
 
+## Zanim zaczniesz
+
+- [ ] dach szczelny, drewno zmierzone
+- [ ] kable i kanały na swoim miejscu
+- [ ] wybrany system folii i taśm
+
 ## Co się dzieje po kolei
 
 1. Ułóż pierwszą warstwę ocieplenia między krokwiami
@@ -41,6 +47,17 @@ Najważniejsza warstwa jest cienka i zaraz zniknie: paroizolacja.
 
 ![Układ płyt gipsowych. Dobrze: Styki poprzeczne się mijają. Źle: Cztery rogi w jednym punkcie. Tu pojawi się rysa.](../assets/schematy/p-plyty-gk.svg)
 
+## Kiedy warto tam być
+
+Przyjedź w dniu, gdy folia jest gotowa, a płyty jeszcze leżą. To najlepszy moment na próbę szczelności. Dziurę zaklejasz wtedy taśmą, a nie remontem.
+
+## O co zapytać
+
+1. Jaka jest łączna grubość wełny?
+2. Jak łączysz folię ze ścianą i oknem?
+3. Gdzie dajesz wzmocnienia?
+4. Jak unikasz pęknięć na łączeniach?
+
 ## Typowe błędy
 
 - ⚠️ Dziury pod oprawy w paroizolacji
@@ -50,6 +67,18 @@ Najważniejsza warstwa jest cienka i zaraz zniknie: paroizolacja.
 ## Sfotografuj, zanim zniknie
 
 Cała paroizolacja, stelaż i kable.
+
+## Zamów już teraz
+
+- malarza
+- drzwi wewnętrzne po pomiarze
+- oświetlenie
+
+## Możesz iść dalej, gdy
+
+- [ ] folia ciągła, na zdjęciach
+- [ ] brak zimnych przewiewów
+- [ ] płyty równe w bocznym świetle
 
 ## Wybory związane z tym etapem
 

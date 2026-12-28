@@ -63,6 +63,14 @@ Zbieraj usterki w jednym pliku: data, miejsce, zdjęcie, kto odpowiada. Wysyłaj
 
 Zapisuj uwagi w jednym miejscu. Po roku będzie to gotowa lista dla wykonawców i do planu przeglądów.
 
+## Źródła
+
+Wilgoć technologiczna i drobne rysy w pierwszym roku są zwykle naturalne. Równomierne osiadanie nie powinno samo powodować pęknięć murów, za to nierówne już tak. Rachunek za pierwszą zimę bywa wyższy, bo dom jeszcze schnie.
+
+- [Murator: pierwszy rok w domu](https://muratordom.pl/przed-budowa/z-doswiadczen-budujacych/zakonczenie-budowy-domu-jednorodzinnego-czego-spodziewac-sie-w-pierwszym-roku-uzytkowania-aa-5787-vFFd-kLpE.html)
+- [Murator: pęknięcia ścian, które są groźne](https://muratordom.pl/budowa/sciany-murowane/pekniecia-scian-w-nowym-domu-ktore-sa-niegrozne-a-ktore-powinny-niepokoic-aa-R69v-Tu1g-2SLz.html)
+- [Murator: pierwsza zima w nowym domu](https://muratordom.pl/remont-domu/problemy-z-wilgocia-i-zagrzybieniem/pierwsza-zima-w-nowym-domu-moze-zaskoczyc-nie-wszystkie-problemy-oznaczaja-fuszerke-aa-AMB6-Au28-JDZL.html)
+
 ---
 
 [← Zakończenie budowy](../41-zakonczenie-budowy/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Utrzymanie domu →](../43-utrzymanie-domu/README.md)

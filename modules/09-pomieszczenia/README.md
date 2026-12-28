@@ -54,6 +54,15 @@ Narysuj na rzucie trzy linie: z auta do lodówki, z kuchni do kosza na zewnątrz
 - papier, leki, żarówki: płytka szafka w korytarzu
 - karma, miska i legowisko, jeśli masz zwierzę
 
+## Źródła
+
+Budujący radzą, żeby wiatrołap miał co najmniej 4 m², z drzwiami, szafą i siedziskiem. Spiżarnia działa najlepiej przy kuchni lub na drodze z garażu, a pralnia i schowki potrzebują wentylacji.
+
+- [Murator: metraż i wiatrołap w opinii budujących](https://muratordom.pl/przed-budowa/z-doswiadczen-budujacych/jaka-wielkosc-domu-bedzie-najlepsza-idealny-metraz-domu-aa-rxjd-DhLu-CxbJ.html)
+- [Murator: garderoba, spiżarnia, schowki](https://muratordom.pl/przed-budowa/wybor-projektu/jak-zaplanowac-w-domu-zaplecze-gospodarcze-garderoba-spizarnia-schowki-aa-NT2x-eAUs-rJ6s.html)
+- [Murator: wymiary garderoby](https://muratordom.pl/wnetrza/sypialnia/minimalne-wymiary-garderoby-wymiary-malej-garderoby-aa-Ddpi-JLQZ-hKSc.html)
+- [Murator: pomieszczenia gospodarcze](https://muratordom.pl/przed-budowa/wybor-projektu/rozplanowanie-pomieszczen-gospodarczych-w-domu-kotlownia-pralnia-spizarnia-aa-k6AG-xDS5-vcW9.html)
+
 ---
 
 [← Układ i bryła domu](../08-uklad-i-bryla-domu/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Projekt domu →](../10-projekt-domu/README.md)

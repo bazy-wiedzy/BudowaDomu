@@ -6,6 +6,12 @@ Powstaje podstawa domu: ławy ze ścianami albo płyta. Prawie wszystko zostanie
 
 ![Etap 8. Fundamenty: ławy ze zbrojeniem, poniżej granicy mrozu; ściany fundamentowe z bloczków](../assets/schematy/etap-08.svg)
 
+## Zanim zaczniesz
+
+- [ ] dno wykopu odebrane
+- [ ] zbrojenie, przepusty i uziom gotowe do sprawdzenia
+- [ ] beton zamówiony, dojazd utwardzony
+
 ## Co się dzieje po kolei
 
 1. Wykonaj podkład z chudego betonu lub warstwy pod płytą
@@ -68,6 +74,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Heidelberg Mat
 
 ![Beton w pierwszych dniach. Dobrze: Beton przykryty i zwilżany zwykle przez co najmniej 7 dni. Źle: Beton schnie na słońcu i wietrze. Pęka i jest słabszy.](../assets/schematy/p-pielegnacja.svg)
 
+## Kiedy warto tam być
+
+Przyjedź dwa razy: dzień przed betonowaniem na odbiór zbrojenia z kierownikiem i w dniu betonowania. Zrób zdjęcie każdego narożnika z miarką, bo za kilka godzin zniknie pod betonem.
+
+## O co zapytać
+
+1. Czy średnice i odstępy prętów zgadzają się z rysunkiem?
+2. Gdzie wychodzą rury i uziom?
+3. Kto zagęszcza beton i czym?
+4. Jak będziemy go chronić przez pierwszy tydzień?
+
 ## Typowe błędy
 
 - ⚠️ Dolewanie wody do betonu
@@ -78,6 +95,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Heidelberg Mat
 ## Sfotografuj, zanim zniknie
 
 Całe zbrojenie, naroża, uziom, każda rura z miarką.
+
+## Zamów już teraz
+
+- bloczki, papę i masę na izolacje
+- hydraulika do kanalizacji pod podłogą
+- murarza, z potwierdzonym terminem
+
+## Możesz iść dalej, gdy
+
+- [ ] beton odebrany, dokumenty w teczce
+- [ ] wymiary i przekątne zmierzone
+- [ ] kierownik podał, kiedy można murować
 
 ## Wybory związane z tym etapem
 

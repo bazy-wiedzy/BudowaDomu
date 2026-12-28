@@ -54,6 +54,13 @@ Na zasobnik, pompę, rozdzielacze i rekuperator przyjmij zwykle co najmniej ok. 
 
 Rzut to dom przecięty poziomo mniej więcej metr nad podłogą. Grube ściany są zwykle nośne, łuk pokazuje otwieranie drzwi, a liczby przy oknach szerokość i wysokość. Przekrój pokazuje wysokości i warstwy. Rzędna +0,00 to podłoga parteru.
 
+## Źródła
+
+Najtańsza jest zwarta bryła na planie zbliżonym do kwadratu. Dom parterowy ma większy fundament i dach, a z poddaszem potrzebuje schodów, stropu i ocieplenia skosów. Prosty parterowy może więc być tańszy od skomplikowanego domu z poddaszem.
+
+- [Murator: jaki kształt jest najtańszy](https://muratordom.pl/przed-budowa/wybor-projektu/taki-ksztalt-domu-jest-najtanszy-w-budowie-roznica-moze-siegnac-dziesiatek-tysiecy-zlotych-aa-BkYe-Dfzp-rUsd.html)
+- [Murator: parterowy czy z poddaszem](https://muratordom.pl/przed-budowa/wybor-projektu/dom-parterowy-czy-z-poddaszem-ktory-jest-tanszy-w-budowie-i-pozniejszym-utrzymaniu-aa-o8fC-P8as-GtVD.html)
+- [KB.pl: porównanie kosztów](https://kb.pl/aktualnosci/budowa-domu/parterowka-czy-dom-z-poddaszem-koszta/)
 
 ---
 

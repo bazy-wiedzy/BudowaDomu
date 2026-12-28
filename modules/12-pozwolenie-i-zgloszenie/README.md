@@ -53,6 +53,14 @@ Budowa bez wymaganej zgody lub z istotną zmianą bez decyzji może zostać wstr
 | wniosek lub zgłoszenie | Ty albo pełnomocnik | pilnuj wezwań do uzupełnień |
 | zawiadomienie o rozpoczęciu | Ty | przed pierwszym wykopem |
 
+## Źródła
+
+Na pozwolenie urząd ma do 65 dni od kompletnego wniosku. Na sprzeciw do zgłoszenia ma 21 dni, a skrócenie tego terminu do 14 było na razie projektem. Przed złożeniem sprawdź aktualny tekst ustawy.
+
+- [Rankomat: pozwolenie na budowę, koszt i czas](https://rankomat.pl/nieruchomosci/ile-kosztuje-pozwolenie-na-budowe)
+- [Gazeta Prawna: zmiany w 2026](https://www.gazetaprawna.pl/prawnik/orzecznictwo/artykuly/10967468,zmiany-w-prawie-budowlanym-od-2026-co-sie-zmienia-dla-inwestorow-i-s.html)
+- [Prawo budowlane, tekst jednolity Dz.U. 2026 poz. 524 (PDF)](https://eli.gov.pl/api/acts/DU/2026/524/text/T/D20260524L.pdf)
+
 ---
 
 [← Koncepcja energetyczna](../11-koncepcja-energetyczna/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Jak zlecić budowę →](../13-system-zlecenia/README.md)

@@ -6,6 +6,12 @@ Dom przestaje moknąć. Przecieki powstają zwykle na stykach, a nie na środku 
 
 ![Etap 13. Dach: pokrycie i obróbki: pokrycie z łatami i membraną pod spodem; rynny na okapach](../assets/schematy/etap-13.svg)
 
+## Zanim zaczniesz
+
+- [ ] więźba odebrana
+- [ ] membrana, łaty, pokrycie i okna dachowe na miejscu
+- [ ] ustalone przejścia rur i anteny
+
 ## Co się dzieje po kolei
 
 1. Ułóż membranę lub deskowanie
@@ -55,6 +61,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: membr
 
 ![Uszczelnienie komina na dachu. Dobrze: Blacha wywinięta na komin i wpuszczona w nacięcie. Źle: Sam silikon na styku. Pęka po kilku latach i przecieka.](../assets/schematy/p-komin-obrobka.svg)
 
+## Kiedy warto tam być
+
+Najważniejsze są dwa momenty: membrana przed łatami i komin z obróbkami. Zrób zdjęcia z bliska. Po zakończeniu poproś o polanie wężem okolic komina oraz okna.
+
+## O co zapytać
+
+1. Którędy wchodzi i wychodzi powietrze pod pokryciem?
+2. Jak uszczelniony jest komin?
+3. Gdzie są ławy i drabinki?
+4. Ile dachówek zostaje na zapas?
+
 ## Typowe błędy
 
 - ⚠️ Silikon zamiast obróbki
@@ -64,6 +81,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: membr
 ## Sfotografuj, zanim zniknie
 
 Każde przejście, kosze i obróbki przed odjazdem rusztowania.
+
+## Zamów już teraz
+
+- okna i drzwi po pomiarze otworów
+- elektryka i hydraulika
+- folie do zasłonięcia otworów na zimę
+
+## Możesz iść dalej, gdy
+
+- [ ] próba wodna bez przecieków
+- [ ] rynny odprowadzają wodę z dala od domu
+- [ ] zdjęcia i karty gwarancyjne w teczce
 
 ## Wybory związane z tym etapem
 

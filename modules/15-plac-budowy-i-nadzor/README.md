@@ -49,6 +49,13 @@ Najgroźniejsze są upadki z wysokości, zasypanie w wykopie, prąd i spadające
 
 Fotografuj wszystko, co zniknie. Rób jedno zdjęcie całej ściany i drugie z miarką. Zapisuj w folderach: data, pomieszczenie, etap. Trzymaj kopię w chmurze. Po latach te zdjęcia powiedzą, gdzie można wiercić.
 
+## Źródła
+
+Inwestor zawiadamia nadzór o rozpoczęciu robót i dołącza dane kierownika budowy. Kierownik przejmuje obowiązki podpisem jeszcze przed startem prac. Dziennik można prowadzić elektronicznie.
+
+- [GUNB: kiedy kierownik obejmuje obowiązki](https://www.gov.pl/gunb/ciekawe-interpretacje-gunb--termin-objecia-obowiazkow-przez-kierownika-budowy-i-kierownika-robot)
+- [LexLege: obowiązki kierownika przed budową](https://lexlege.pl/prawo-budowlane/art-45a/)
+- [Inżynier Budownictwa: elektroniczny dziennik budowy](https://inzynierbudownictwa.pl/cyfrowe-narzedzia-gunb-w-praktyce-inzyniera-budownictwa/)
 
 ---
 

@@ -6,6 +6,12 @@ Dobre ekipy mają długie kolejki, więc szukasz ich równolegle z formalnościa
 
 ![Etap 5. Wybór wykonawców i umowy: oferty porównuje się wiersz po wierszu; najtańsza bywa ta, w której czegoś brakuje](../assets/schematy/etap-05.svg)
 
+## Zanim zaczniesz
+
+- [ ] projekt z detalami w wersji cyfrowej
+- [ ] jeden opis zakresu, taki sam dla każdego
+- [ ] pusta tabela do porównania ofert
+
 ## Co się dzieje po kolei
 
 1. Zdecyduj: jedna firma czy osobne ekipy
@@ -25,11 +31,34 @@ Dobre ekipy mają długie kolejki, więc szukasz ich równolegle z formalnościa
 | Płatności są po odbiorach | przeczytaj harmonogram | pieniądze nie wyprzedzają robót |
 | Kierownik zna projekt | poproś o jego uwagi | ma pytania i zastrzeżenia, a nie samo „będzie dobrze” |
 
+## Kiedy warto tam być
+
+Pojedź na budowę, którą kandydat prowadzi teraz, bez wielkiej zapowiedzi. Popatrz na porządek, przykryte materiały i to, jak rozmawia ze swoimi ludźmi. Potem zadzwoń do kogoś, u kogo skończył dwa lata temu.
+
+## O co zapytać
+
+1. Kto będzie na budowie codziennie?
+2. Czego nie ma w tej cenie?
+3. Kiedy możesz zacząć i od czego to zależy?
+4. Jak rozwiązujemy zmiany w trakcie?
+
 ## Typowe błędy
 
 - ⚠️ Najniższa cena bez pytania, czego w niej brakuje
 - ⚠️ Umowa na słowo
 - ⚠️ Duża zaliczka
+
+## Zamów już teraz
+
+- ekipę od stanu surowego
+- dekarza i okna
+- polisę na budowę
+
+## Możesz iść dalej, gdy
+
+- [ ] umowa ma zakres, terminy, etapy płatności i odbiory
+- [ ] kierownik podpisał przyjęcie obowiązków
+- [ ] polisa działa od pierwszego dnia
 
 ## Wybory związane z tym etapem
 

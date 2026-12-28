@@ -6,6 +6,12 @@ Strop spina ściany i na wiele lat ustala, którędy biegną kominy, schody i ka
 
 ![Etap 11. Strop, wieńce i schody: strop spina wszystkie ściany; stemple zostają, aż pozwoli kierownik; schody i ścianki kolankowe poddasza](../assets/schematy/etap-11.svg)
 
+## Zanim zaczniesz
+
+- [ ] mury odebrane i osłonięte
+- [ ] podpory policzone i ustawione
+- [ ] otwory na schody, kominy i rury zaznaczone na szalunku
+
 ## Co się dzieje po kolei
 
 1. Ustaw podpory na stabilnym podłożu
@@ -64,6 +70,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Budujemy Dom: 
 
 ![Zbrojenie w narożniku (widok z góry). Dobrze: Pręty skręcają za róg i zachodzą na pręty drugiej ściany. Źle: Pręty kończą się przy rogu. Narożnik nie jest niczym połączony.](../assets/schematy/p-naroze-zbrojenia.svg)
 
+## Kiedy warto tam być
+
+Koniecznie bądź dzień przed betonowaniem. Weź rysunek instalacji i sprawdź, czy każda rura ma swój otwór. Nawiercanie gotowego stropu przecina pręty.
+
+## O co zapytać
+
+1. Kiedy zdejmiemy podpory i kto o tym zdecyduje?
+2. Gdzie leżą dodatkowe pręty przy otworach?
+3. Jaka będzie wysokość pierwszego i ostatniego stopnia?
+4. Gdzie są śruby do dachu?
+
 ## Typowe błędy
 
 - ⚠️ Zdjęcie stempli po kilku dniach
@@ -73,6 +90,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Budujemy Dom: 
 ## Sfotografuj, zanim zniknie
 
 Całe zbrojenie z góry, wieńce, rury i przepusty w stropie.
+
+## Zamów już teraz
+
+- więźbę lub wiązary
+- dekarza z pokryciem
+- dźwig, jeśli jest potrzebny
+
+## Możesz iść dalej, gdy
+
+- [ ] beton osiągnął wymaganą wytrzymałość
+- [ ] wieniec zamknięty, śruby na miejscu
+- [ ] schody zmierzone z grubością podłogi
 
 ## Wybory związane z tym etapem
 

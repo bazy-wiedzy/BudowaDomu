@@ -6,6 +6,12 @@ Powstają podejścia do łazienek, kuchni i ogrodu.
 
 ![Etap 17. Woda i kanalizacja: pion z łazienki pod podłogę; odpływ na zewnątrz ze spadkiem](../assets/schematy/etap-17.svg)
 
+## Zanim zaczniesz
+
+- [ ] projekt łazienek z wymiarami
+- [ ] wybrane stelaże, baterie i odpływy
+- [ ] trasy uzgodnione z elektrykiem
+
 ## Co się dzieje po kolei
 
 1. Pracuj według projektu łazienek i kuchni
@@ -50,6 +56,17 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Politechnika W
 
 ![Wycinanie rowków w ścianie nośnej. Dobrze: Wąski rowek pionowy, płytki i zgodny z projektem. Źle: Długi i głęboki rowek poziomy. Osłabia całą ścianę.](../assets/schematy/p-bruzdy.svg)
 
+## Kiedy warto tam być
+
+Przyjedź na próbę ciśnienia. Zrób zdjęcie manometru na początku i po ustalonym czasie. Do rur kanalizacji wlej wiadro wody i posłuchaj, czy spływa równo.
+
+## O co zapytać
+
+1. Ile złączek zostanie pod podłogą?
+2. Na jakiej wysokości są podejścia?
+3. Jak wygłuszony jest pion przy salonie?
+4. Gdzie zakręcę każdą łazienkę?
+
 ## Typowe błędy
 
 - ⚠️ Zakrycie rur przed próbą
@@ -59,6 +76,18 @@ Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Politechnika W
 ## Sfotografuj, zanim zniknie
 
 Wszystkie rury z miarką od naroży.
+
+## Zamów już teraz
+
+- płytki, żeby znać ich grubość
+- ogrzewanie podłogowe
+- urządzenie do ciepłej wody
+
+## Możesz iść dalej, gdy
+
+- [ ] protokół próby podpisany
+- [ ] punkty zgodne z rysunkiem łazienki i kuchni
+- [ ] rury ocieplone, sfotografowane
 
 ## Wybory związane z tym etapem
 
