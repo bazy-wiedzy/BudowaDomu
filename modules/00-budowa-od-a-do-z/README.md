@@ -25,6 +25,8 @@ Cała budowa na jednej osi: co po czym następuje, kto za co odpowiada i co znac
 | [Dom całoroczny, etapowany czy mały na start](dom-caloroczny-etapowany-czy-maly-na-start.md) | Całość od razu / Cała bryła, wykończenie etapami / Mały dom z możliwością rozbudowy | Najlepiej od razu zamknąć całą bryłę, a odłożyć wykończenie części pomieszczeń. Dobudowywanie skrzydeł po latach wychodzi drogo. | przed wyborem projektu |
 | [Kiedy zacząć budowę](kiedy-zaczac-budowe.md) | Start wiosną / Start latem lub jesienią / Budowa przez zimę | Najbezpieczniej ruszyć wczesną wiosną i zamknąć dach przed zimą. Ważniejsza od miesiąca jest jednak dostępność dobrej ekipy. | przed umową z wykonawcą |
 
+**Zacznij też od tych dwóch stron:** [24 błędy, które kosztują najwięcej](../../najdrozsze-bledy.md) i [quiz „Sprawdź się”](../../sprawdz-sie.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Etapy budowy na jednej osi czasu
