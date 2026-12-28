@@ -77,3 +77,42 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `szkielet-dom-2.jpg` | Jaksmata | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wood-framed_house.jpg) |
 | `szkielet-detal.jpg` | Riisipuuro | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timber_frame_0857.jpg) |
 | `dom-z-bali-2.jpg` | Photo: NVO | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roshcha_construction_03b.jpg) |
+| `ciesla-na-wiezbie.jpg` | Bärbel Miemietz | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024-04-30_Carpenter_at_work_DSC_0205.JPG) |
+| `laty-i-kontrlaty.jpg` | Archivux | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konterlattung_Dachlatten.jpg) |
+| `uszczelnienie-rury-w-membranie.jpg` | Leo Miregalitheo | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dichtklebestreifen_Ampack_und_Unterbahn_Unterdeckbahn.jpg) |
+| `brama-rolowana.jpg` | Emilius123 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Horchheim_Mecky_K%C3%BCchen_Garagentor.jpg) |
+| `narzedzia-pex.jpg` | Tomwsulcer | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PEX_installation_tools_and_fittings.jpg) |
+| `rury-pex-zawory.jpg` | Tomwsulcer | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PEX_piping_in_basement_ceiling.jpg) |
+| `prety-zbrojeniowe.jpg` | W.carter | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_bunch_of_rebar_up_close.jpg) |
+| `siatka-zbrojenia.jpg` | Useradd | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rebarbeams.JPG) |
+| `mur-silikatowy.jpg` | In eegent | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ceg%C5%82a_silikatowa_(murowana_%C5%9Bciana).jpg) |
+| `cegla-silikatowa.jpg` | Holger Ellgaard | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mexitegel.jpg) |
+| `pustak-stropowy.jpg` | Kozuch | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wienerberger_POROTHERM_brick_ceiling_-_MIAKO_front.jpg) |
+| `pustaki-poryzowane.jpg` | Kozuch | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porotherm_style_clay_block_bricks_angle.jpg) |
+| `peszel-w-sciance.jpg` | User:Sambach | CC BY-SA 2.5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gypsum_wall.jpg) |
+| `plyty-gk-i-welna.jpg` | Jorchr | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gipsskivor.jpg) |
+| `fugowanie.jpg` | Frank Winkelmann | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Einschl%C3%A4mmen_eines_Fugenm%C3%B6rtels.jpg) |
+| `plytki-poziomowanie.jpg` | Frank Winkelmann | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Verlegen_von_Fliesen_mit_einem_Nivelliersystem.jpg) |
+| `podloga-na-klik.jpg` | marsupium photography | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quite_clever_stuff,_it_just_clicks_together_(6167400512).jpg) |
+| `deski-tarasowe.jpg` | Flickr.com user "nywriter21" | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wooden_boards.jpg) |
+| `beczka-na-deszczowke.jpg` | Cornellrockey | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Red_rain_barrel.jpg) |
+| `gabion-skarpa.jpg` | No machine-readable author provided. Zimbres assumed (based on copyright claims). | CC BY-SA 2.5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gabion1.jpg) |
+| `gabion-mur.jpg` | Grzegorz W. Tężycki | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dziwn%C3%B3wek_~11062913.jpg) |
+| `betonowanie-kosz.jpg` | Lievers holland | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P14Eactie1.JPG) |
+| `betonowanie-pompa.jpg` | BPU/Christian Klafsky | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Betoneinbau_mit_Pumpe.jpg) |
+| `falowniki.jpg` | Asurnipal | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dornbirn-DC-AC_inverter-Mastervolt-Platinum-Kostal-SunTechnics-01ASD.jpg) |
+| `koza-na-drewno.jpg` | Losch | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaminofen_in_Betrieb_IMG_6067.jpg) |
+| `czujka-dymu.jpg` | No machine-readable author provided. Nordelch assumed (based on copyright claims). | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heimrauchmelder.jpg) |
+| `sciana-piwnicy-izolacja.jpg` | Patrick Oberdörfer | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Feuchtigkeitsschutz.jpg) |
+| `poziomice.jpg` | Dmitry Makeev | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Waterpass.jpg) |
+| `paleta-silikatow.jpg` | StromBer | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KalksandsteinPalettenstapel.jpg) |
+| `domek-ogrodowy.jpg` | Bob Harvey | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Garden_Shed_-_geograph.org.uk_-_4635540.jpg) |
+| `okna-dostawa.jpg` | Shixart1985 | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Construction_site_shows_stacked_glass_windows_wrapped_in_plastic_waiting_for_installation.jpg) |
+| `narzedzia-gk.jpg` | Timothyjosephwood | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drywall_and_tools.jpg) |
+| `grys-podjazd.jpg` | dankeck | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gravel_driveway_(28119646116).jpg) |
+| `dach-zielony.jpg` | Lamiot | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EVA-_Lanxmeer_Green_roof2_2009.jpg) |
+| `czujka-czadu.jpg` | Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Origina | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FA370_Carbon_monoxide_detector,_The_Hague_(2023)_02.jpg) |
+| `kociol-pellet.jpg` | ÖkoFEN | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Okofen_wood_pellet_boiler.jpg) |
+| `wiazary-na-domu.jpg` | Ron Clausen | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Home_construction_in_Auburn_WA.jpg) |
+| `okap-warstwy.png` | Steffen Baur | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:D19_traufdetail-dachgeschossausbauhamburg.png) |
+| `szczyt-dachu-warstwy.png` | Steffen Baur | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:D20_ortgangdetail-dachgeschossausbauhamburg.png) |
