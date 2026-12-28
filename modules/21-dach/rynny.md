@@ -49,6 +49,35 @@ Schowane w dachu lub elewacji.
 - **Minusy:** przeciek trafia w ścianę
 - **Wybierz, gdy:** dom jest minimalistyczny, a detal dopracowany
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowy dach | stal powlekana |
+| Najniższy budżet lub budynek gospodarczy | PVC |
+| Klinkier, drewno, dom na dziesięciolecia | tytan-cynk |
+| Dach bez okapu | rynny ukryte z podgrzewaniem i przelewem |
+
+## Przykład
+
+Połać 80 m² podczas ulewy zbiera w kwadrans ponad tysiąc litrów wody. Jedna cienka rura tego nie przyjmie i woda przeleje się po elewacji. Dlatego liczbę rur dobiera się do metrów dachu, a nie do wyglądu.
+
+## Na co patrzeć
+
+- [ ] lekki spadek w stronę rury: wlej wiadro i patrz
+- [ ] haki co 50–60 cm
+- [ ] rury zakończone tak, że woda nie leje się pod dom
+
+## O co zapytać
+
+1. Dla jakiej powierzchni dachu dobrano średnicę?
+2. Czy jest sitko lub czyszczak?
+3. Jak rynna wytrzyma zjeżdżający śnieg?
+
+## Najczęstsza pomyłka
+
+⚠️ Rura spustowa kończąca się przy samej ścianie. Przez lata podlewasz sobie fundament.
+
 ---
 
 [← Ocieplenie dachu skośnego](ocieplenie-dachu-skosnego.md) · [wszystkie wybory w dziale](README.md) · [Okap czy dach bez okapu →](okap-czy-dach-bez-okapu.md)

@@ -46,6 +46,34 @@ OSB lub MFP i folia.
 - **Minusy:** opór dla pary, trzeba dobrze zaprojektować
 - **Wybierz, gdy:** wymaga tego system pokrycia
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowy spadek i dekarz wchodzi od razu | membrana |
+| Dach przeczeka zimę bez dachówki | deskowanie z papą |
+| Zależy Ci na ciszy i cieple | płyty z membraną |
+
+## Przykład
+
+Membrana nie jest dachem. Producent podaje, ile tygodni może leżeć na słońcu, często kilka miesięcy lub mniej. Jeśli dachówka ma przyjść wiosną, wybierz deskowanie albo przykryj dach dodatkowo.
+
+## Na co patrzeć
+
+- [ ] zakłady i kierunek zgodne z nadrukiem
+- [ ] taśma przy kominach i oknach
+- [ ] kontrłaty, czyli szczelina na powietrze pod pokryciem
+
+## O co zapytać
+
+1. Jak długo ta membrana może być odkryta?
+2. Jak odprowadzi wodę do rynny?
+3. Ile wentylacji potrzebuje deskowanie?
+
+## Najczęstsza pomyłka
+
+⚠️ Wełna dociśnięta do deskowania z papą bez szczeliny wentylacyjnej. Para nie ma jak wyjść i drewno pleśnieje.
+
 ---
 
 [← Pokrycie dachu](pokrycie-dachu.md) · [wszystkie wybory w dziale](README.md) · [Hydroizolacja dachu płaskiego →](hydroizolacja-dachu-plaskiego.md)

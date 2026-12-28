@@ -40,6 +40,34 @@ Okładzina na wyrównanym tynku.
 - **Minusy:** trudniejsza zmiana
 - **Wybierz, gdy:** tynk ma drobne rysy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Garaż, kotłownia, dom z tynkiem dekoracyjnym | bez gładzi |
+| Duże okna i boczne światło | gładź szlifowana, z odbiorem przy lampie |
+| Drobne rysy na starych ścianach | flizelina lub tapeta |
+
+## Przykład
+
+Dwie oferty: 25 i 45 zł za metr. Pierwsza to jedna warstwa z grubsza, druga dwie warstwy, szlifowanie z lampą i gruntowanie. Poproś o próbkę na jednej ścianie i zapisz: „tak ma wyglądać reszta”. Kwoty są przykładem.
+
+## Na co patrzeć
+
+- [ ] odbiór przy bocznym świetle przed malowaniem
+- [ ] odkurzone i zagruntowane ściany
+- [ ] zaklejone kanały wentylacyjne podczas szlifowania
+
+## O co zapytać
+
+1. Co jest w cenie: grunt, narożniki, poprawki po malarzu?
+2. Kto sprząta pył?
+3. Według jakiego światła odbieramy?
+
+## Najczęstsza pomyłka
+
+⚠️ Odbiór wieczorem przy żarówce. Rano słońce pokaże wszystko, a ekipa będzie już gdzie indziej.
+
 ---
 
 [← Farba](farba.md) · [wszystkie wybory w dziale](README.md) · [Listwy przypodłogowe →](listwy-przypodlogowe.md)

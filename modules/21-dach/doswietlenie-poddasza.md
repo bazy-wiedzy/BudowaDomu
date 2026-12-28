@@ -44,6 +44,34 @@ Zwykłe okna pionowe.
 - **Minusy:** tylko pokoje przy szczytach
 - **Wybierz, gdy:** układ na to pozwala
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Zwykły pokój pod skosem | okna dachowe |
+| Chcesz stanąć przy oknie i mieć pełną wysokość | lukarna |
+| Pokój przy ścianie szczytowej | duże okno w szczycie, a dachowe tylko jako dodatek |
+
+## Przykład
+
+Pokój ma 14 m². Przyjmuje się, że okna powinny mieć co najmniej jedną ósmą podłogi, czyli około 1,75 m². Jedno okno dachowe 78 na 118 cm ma mniej niż metr szkła, więc potrzebujesz dwóch albo większego.
+
+## Na co patrzeć
+
+- [ ] kołnierz dobrany do pokrycia
+- [ ] ciepły montaż i ciągła paroizolacja wokół ramy
+- [ ] zewnętrzna roleta lub markiza od słońca
+
+## O co zapytać
+
+1. Na jakiej wysokości będzie dół okna i klamka?
+2. Czy to okno można umyć od środka?
+3. Czy krokwie nie wymagają przeróbki?
+
+## Najczęstsza pomyłka
+
+⚠️ Okno wstawione między krokwie bez planu mebli. Potem łóżko stoi dokładnie pod nim, a rano budzi słońce lub deszcz.
+
 ---
 
 [← Okap czy dach bez okapu](okap-czy-dach-bez-okapu.md) · [wszystkie wybory w dziale](README.md)

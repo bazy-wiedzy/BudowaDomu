@@ -44,6 +44,34 @@ Poziom pasywny.
 - **Minusy:** dłuższe kołki, głębokie okna
 - **Wybierz, gdy:** reszta domu ma podobny standard
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Ściana z ciepłego bloczka | ok. 15 cm, jeśli wychodzi z obliczeń |
+| Typowy nowy dom | ok. 20 cm |
+| Dom bardzo oszczędny | 25 cm i więcej, razem z dobrymi oknami |
+
+## Przykład
+
+Pierwsze 10 cm ocieplenia robi ogromną różnicę. Przejście z 20 na 25 cm oszczędza już tylko ułamek tego. Sprawdź najpierw, czy ościeża okien mają chociaż 3 cm ocieplenia, bo tam ucieka więcej.
+
+## Na co patrzeć
+
+- [ ] płyty na mijankę i bez szczelin wypełnionych klejem
+- [ ] ocieplone ościeża i wieniec
+- [ ] dłuższy okap i parapety, dopasowane do grubości
+
+## O co zapytać
+
+1. Jakie U ma mieć ściana i jaka lambda jest w ofercie?
+2. Czy okna będą wysunięte w stronę ocieplenia?
+3. Ile kosztuje każdy kolejny centymetr?
+
+## Najczęstsza pomyłka
+
+⚠️ Zamówienie „dwudziestki” bez podania lambdy. 20 cm gorszego materiału grzeje jak 15 cm lepszego.
+
 ---
 
 [← Materiał ocieplenia ścian](material-ocieplenia-scian.md) · [wszystkie wybory w dziale](README.md) · [Wykończenie elewacji →](wykonczenie-elewacji.md)

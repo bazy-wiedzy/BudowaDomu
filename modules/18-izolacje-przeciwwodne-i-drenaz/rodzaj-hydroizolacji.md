@@ -40,6 +40,34 @@ System na stałe parcie wody.
 - **Minusy:** koszt, specjalistyczna ekipa
 - **Wybierz, gdy:** fundament jest poniżej wody
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Piasek i woda głęboko poniżej ław | przeciwwilgociowa |
+| Glina, woda spływa po ścianie po deszczu | średnia lub przeciwwodna, według projektu |
+| Woda stale napiera | przeciwwodna |
+
+## Przykład
+
+Wykop w glinie zasypany piaskiem zbiera deszcz jak wiadro. Na opinii jest napisane „nie stwierdzono wody gruntowej”, a mimo to ściana po burzy stoi w wodzie. Pokaż projektantowi rodzaj gruntu, a nie tylko poziom wody.
+
+## Na co patrzeć
+
+- [ ] ciągłość: pozioma i pionowa zachodzą na siebie
+- [ ] uszczelnione przejścia rur
+- [ ] odbiór i zdjęcia przed ociepleniem
+
+## O co zapytać
+
+1. Na jaką wodę zaprojektowano tę izolację?
+2. Co ją chroni podczas zasypywania?
+3. Kto daje gwarancję i na ile lat?
+
+## Najczęstsza pomyłka
+
+⚠️ Stosowanie tej samej izolacji co na ostatniej budowie ekipy, bez zajrzenia do badań gruntu.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Materiał hydroizolacji →](material-hydroizolacji.md)

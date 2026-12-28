@@ -31,6 +31,33 @@ Szczelna konstrukcja z uszczelnionymi przerwami.
 - **Minusy:** rygor wykonania, trudna naprawa błędów
 - **Wybierz, gdy:** piwnica stoi w wodzie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Piasek, woda głęboko, brak piwnicy | zwykły z izolacją |
+| Piwnica lub woda blisko fundamentu | wodoszczelny jako część zaprojektowanego systemu |
+
+## Przykład
+
+Ktoś zamawia beton wodoszczelny W8, ale robi przerwę w betonowaniu bez taśmy uszczelniającej. Woda wchodzi dokładnie tam. Beton był dobry, a system dziurawy.
+
+## Na co patrzeć
+
+- [ ] taśmy lub blachy w każdej przerwie roboczej
+- [ ] uszczelnione przejścia rur
+- [ ] pielęgnacja wodą i folią, bo rysy to także przeciek
+
+## O co zapytać
+
+1. Kto zaprojektował przerwy i dylatacje?
+2. Jaką szerokość rys dopuszcza projekt?
+3. Czy przy tej wodzie potrzebna jest jeszcze izolacja?
+
+## Najczęstsza pomyłka
+
+⚠️ Dopłata za beton wodoszczelny i rezygnacja z izolacji bez zgody projektanta.
+
 ---
 
 [← Beton z wytwórni czy z betoniarki](beton-z-wytworni-czy-z-betoniarki.md) · [wszystkie wybory w dziale](README.md) · [Płyta z ogrzewaniem czy bez →](plyta-z-ogrzewaniem-czy-bez.md)

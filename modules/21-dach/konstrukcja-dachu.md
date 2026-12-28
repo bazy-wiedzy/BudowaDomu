@@ -49,6 +49,34 @@ Płyta z izolacją.
 - **Minusy:** ciężar i koszt
 - **Wybierz, gdy:** dach jest płaski
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Parter bez użytkowego poddasza | wiązary |
+| Poddasze do mieszkania | więźba tradycyjna |
+| Dach płaski nad całym domem | strop żelbetowy lub drewniany według projektu |
+
+## Przykład
+
+Wiązary przyjeżdżają gotowe i ekipa stawia je w jeden–dwa dni. Wypełniają jednak strych kratą z desek, więc nie zrobisz tam nigdy pokoju. Zdecyduj o poddaszu teraz, bo później oznacza to wymianę dachu.
+
+## Na co patrzeć
+
+- [ ] drewno suszone komorowo z oznaczeniem klasy
+- [ ] stężenia ustawione przed zejściem ekipy z dachu
+- [ ] murłata na izolacji i dobrze zakotwiona w wieńcu
+
+## O co zapytać
+
+1. Kto liczy śnieg i wiatr dla mojej strefy?
+2. Ile waży pokrycie przyjęte w obliczeniach?
+3. Kiedy przyjedzie dźwig i czy dojedzie?
+
+## Najczęstsza pomyłka
+
+⚠️ Podcinanie krokwi lub wiązara pod okno dachowe albo rurę bez zgody konstruktora.
+
 ---
 
 [← Kształt dachu](ksztalt-dachu.md) · [wszystkie wybory w dziale](README.md) · [Pokrycie dachu →](pokrycie-dachu.md)

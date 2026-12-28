@@ -44,6 +44,34 @@ Drugie wejście od garażu lub ogrodu.
 - **Minusy:** dodatkowe metry
 - **Wybierz, gdy:** masz ogród i zwierzęta
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Małe dzieci, pies, błoto | zamknięty wiatrołap |
+| Mały dom, ciepłe i szczelne drzwi | otwarty hol z dużą szafą |
+| Najczęściej wchodzisz z garażu | drugie wejście przez pomieszczenie gospodarcze |
+
+## Przykład
+
+Wróć myślą do deszczowego wtorku: czworo ludzi, mokre kurtki, plecaki i pies. Potrzebują miejsca do stania, siedziska i około 1,5–2 m szafy. Wiatrołap 1,5 na 1,5 m tego nie pomieści, zwłaszcza gdy drzwi otwierają się do środka.
+
+## Na co patrzeć
+
+- [ ] podłoga odporna na wodę i piasek, z wycieraczką w zagłębieniu
+- [ ] siedzisko i zamknięta szafa
+- [ ] drzwi wewnętrzne nie uderzają w zewnętrzne
+
+## O co zapytać
+
+1. Gdzie stanie wózek lub rower?
+2. Czy dwie osoby ubiorą się tu naraz?
+3. Czy jest miejsce na buty w sezonie, a nie wszystkie?
+
+## Najczęstsza pomyłka
+
+⚠️ Projektowanie wejścia dla gości, gdy domownicy codziennie wchodzą przez garaż i zostawiają buty w kuchni.
+
 ---
 
 [← Pokój na parterze](pokoj-na-parterze.md) · [wszystkie wybory w dziale](README.md)

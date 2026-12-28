@@ -53,6 +53,35 @@ Panele zamiast zadaszenia.
 - **Minusy:** konstrukcja i cena
 - **Wybierz, gdy:** i tak budujesz wiatę
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Połać od południa bez cienia | dach skośny |
+| Dach wschód–zachód | panele po obu stronach |
+| Dach zacieniony lub z lukarnami, duży ogród | grunt |
+| I tak budujesz wiatę | panele na niej |
+
+## Przykład
+
+Komin rzuca cień na jeden panel między 10 a 13. W prostym układzie może osłabić cały rząd. Przesuń komin na etapie projektu albo zostaw to pole puste. To łatwiejsze niż dokładanie elektroniki.
+
+## Na co patrzeć
+
+- [ ] nośność dachu sprawdzona przez konstruktora
+- [ ] uszczelnione mocowania, a pod nimi cała dachówka
+- [ ] trasa kabla do rozdzielnicy przygotowana przed tynkami
+
+## O co zapytać
+
+1. Ile energii rocznie da ta połać według obliczeń?
+2. Kto odpowiada za przeciek po montażu?
+3. Jak odłączę instalację w razie pożaru?
+
+## Najczęstsza pomyłka
+
+⚠️ Montaż na starym lub źle wykonanym pokryciu. Za kilka lat zdejmiesz wszystko do naprawy dachu.
+
 ---
 
 [← Fotowoltaika](fotowoltaika.md) · [wszystkie wybory w dziale](README.md) · [Magazyn energii →](magazyn-energii.md)

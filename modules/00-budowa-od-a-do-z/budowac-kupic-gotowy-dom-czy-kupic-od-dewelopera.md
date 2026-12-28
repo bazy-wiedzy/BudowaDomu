@@ -42,6 +42,34 @@ Nowy dom, zwykle w stanie deweloperskim.
 - **Minusy:** mała działka, narzucony układ, wykończenie po Twojej stronie
 - **Wybierz, gdy:** chcesz nowy dom bez prowadzenia budowy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Masz działkę, czas i konkretne potrzeby | budowa własna |
+| Musisz zamieszkać w ciągu kilku miesięcy | dom z rynku wtórnego |
+| Nie chcesz prowadzić budowy, a układ typowy Ci pasuje | dom od dewelopera |
+
+## Przykład
+
+Porównaj trzy sumy do tego samego punktu, czyli do dnia przeprowadzki. Do budowy dolicz działkę, przyłącza, ogrodzenie i czynsz przez czas budowy. Do starego domu dolicz remont. Do domu od dewelopera dolicz wykończenie i ogród.
+
+## Na co patrzeć
+
+- [ ] czy w cenie domu od dewelopera jest działka, droga i ogrodzenie
+- [ ] w starym domu: dach, instalacja elektryczna, wilgoć przy podłodze i rachunki za ogrzewanie z trzech lat
+- [ ] przy budowie: czy działka naprawdę pozwala postawić Twój dom
+
+## O co zapytać
+
+1. Ile zapłacę łącznie do dnia, w którym tu śpię?
+2. Ile godzin w tygodniu mogę oddać budowie przez dwa lata?
+3. Co się stanie, jeśli termin przesunie się o pół roku?
+
+## Najczęstsza pomyłka
+
+⚠️ Porównywanie ceny stanu deweloperskiego z ceną gotowego, umeblowanego domu. To dwa różne punkty na tej samej drodze.
+
 ## Uwaga
 
 ⚠️ Porównuj koszt do momentu przeprowadzki: z wykończeniem, ogrodzeniem, przyłączami i podatkami.

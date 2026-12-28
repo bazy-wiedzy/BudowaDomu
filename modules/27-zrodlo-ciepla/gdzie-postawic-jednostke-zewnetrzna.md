@@ -44,6 +44,34 @@ Na tłumiącej podstawie.
 - **Minusy:** drgania, trudniejszy serwis
 - **Wybierz, gdy:** działka jest bardzo mała
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Kotłownia przy ścianie zewnętrznej | na fundamencie obok niej |
+| Mała działka i sąsiad blisko | od strony ulicy lub garażu, po obliczeniu hałasu |
+| Dach płaski i brak miejsca | na dachu, z tłumieniem drgań |
+
+## Przykład
+
+Urządzenie ma 50 dB. Wciśnięte w narożnik między dwie ściany będzie słyszane wyraźnie głośniej, bo dźwięk odbija się od obu. To samo urządzenie przy prostej ścianie i skierowane na ulicę nie obudzi nikogo.
+
+## Na co patrzeć
+
+- [ ] wolna przestrzeń przed wentylatorem według instrukcji
+- [ ] odpływ skroplin poniżej strefy mrozu lub do żwiru
+- [ ] podstawa nad poziomem śniegu, oddzielona od domu
+
+## O co zapytać
+
+1. Jaki hałas będzie na granicy działki w nocy?
+2. Czy zimne powietrze nie wieje na ścieżkę lub taras?
+3. Czy serwisant podejdzie z każdej strony?
+
+## Najczęstsza pomyłka
+
+⚠️ Ustawienie pod oknem sypialni, bo stamtąd rura jest najkrótsza.
+
 ## Uwaga
 
 ⚠️ Według warunków technicznych z 1 grudnia 2026 r. zewnętrzna część pompy stoi co najmniej 3 m od granicy działki ([tekst rozporządzenia, Dz.U. 2026 poz. 1579](https://www.ppoz.opole.pl/inne/war_tech.html), § 138). Jednostka odstaje od ściany, więc ściana 3 m od granicy to za mało. Przy projekcie według dotychczasowych przepisów zapytaj projektanta. W obu przypadkach sprawdź hałas nocą przy granicy.

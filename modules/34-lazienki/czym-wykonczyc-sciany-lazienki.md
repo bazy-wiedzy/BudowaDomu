@@ -49,6 +49,35 @@ Wodoodporne płyty.
 - **Minusy:** widoczne łączenia
 - **Wybierz, gdy:** liczy się czas
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mała łazienka bez okna | płytki w strefie mokrej i dobra farba |
+| Rodzina z dziećmi | płytki do około 120 cm i wyżej przy prysznicu |
+| Bez fug i nowocześnie | mikrocement od sprawdzonej ekipy |
+| Szybki remont | panele ścienne |
+
+## Przykład
+
+Płytki nie są wodoszczelne, bo woda przechodzi przez fugi. To hydroizolacja pod nimi chroni ścianę. Dlatego przy odbiorze ważniejsze jest zdjęcie folii w płynie i taśm w narożnikach niż samych płytek.
+
+## Na co patrzeć
+
+- [ ] hydroizolacja w całej strefie prysznica i wokół wanny
+- [ ] taśmy w narożnikach i mankiety przy rurach
+- [ ] elastyczny silikon w narożnikach zamiast fugi
+
+## O co zapytać
+
+1. Jaki system hydroizolacji i ile warstw?
+2. Jak rozplanowane są docinki?
+3. Kto poprawi silikon po roku?
+
+## Najczęstsza pomyłka
+
+⚠️ Płytki na całej wysokości w każdej łazience z przyzwyczajenia. Połowa kosztu wisi tam, gdzie nigdy nie ma wody.
+
 ---
 
 [← Toaleta](toaleta.md) · [wszystkie wybory w dziale](README.md) · [Rozmiar i rodzaj płytek →](rozmiar-i-rodzaj-plytek.md)

@@ -60,6 +60,35 @@ Podpory sięgające nośnej warstwy.
 
 [Płyta czy ławy: schemat, koszty i pytania do wykonawcy](plyta-czy-lawy-dokladniej.md)
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Piasek, płasko, dom bez piwnicy | poproś o wycenę obu wersji do poziomu gotowej podłogi |
+| Glina, torf lub woda płytko | płyta, po opinii geotechnika |
+| Działka mocno opada | ławy schodkowe |
+| Nośny grunt leży kilka metrów niżej | pale, według projektu |
+
+## Przykład
+
+Oferta na ławy to 70 tys. zł, a na płytę 95 tys. zł. Ale w pierwszej nie ma podsypki, podkładu z betonu, ocieplenia i izolacji podłogi. Dopiero po dopisaniu tych pozycji porównujesz to samo. Kwoty są przykładem, a zasada stała.
+
+## Na co patrzeć
+
+- [ ] obie wyceny kończą się w tym samym miejscu
+- [ ] rury kanalizacji i przepusty sprawdzone przed betonem
+- [ ] odbiór zbrojenia przez kierownika, ze zdjęciami
+
+## O co zapytać
+
+1. Co mówi opinia geotechniczna o sposobie posadowienia?
+2. Ile płyt lub ław zrobiła ta ekipa w ostatnim roku?
+3. Kto przeliczy fundament, gdy zmienię go w projekcie gotowym?
+
+## Najczęstsza pomyłka
+
+⚠️ Wybór według tego, co chwali sąsiad. On ma inny grunt, nawet po drugiej stronie płotu.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Ściany fundamentowe →](sciany-fundamentowe.md)

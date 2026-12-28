@@ -40,6 +40,34 @@ Także materiały, sprzęt i szkody u innych.
 - **Minusy:** wymagania co do zabezpieczenia placu
 - **Wybierz, gdy:** przechowujesz okna, kocioł lub narzędzia
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Bierzesz kredyt | polisa na mury i żywioły, z cesją dla banku |
+| Na budowie leżą okna, kable lub pompa | dodaj kradzież |
+| Dużo ludzi i sprzętu, blisko sąsiad | dodaj OC inwestora |
+
+## Przykład
+
+Wichura zrywa membranę i część więźby. Polisa na „dom w budowie” zwykle działa, ale ubezpieczyciel zapyta o zabezpieczenie dachu i dziennik budowy. Zdjęcia z telefonu z datą skracają tę rozmowę.
+
+## Na co patrzeć
+
+- [ ] suma rośnie razem z postępem budowy
+- [ ] warunki dotyczące kradzieży: ogrodzenie, zamknięty dom, materiały zamontowane czy luzem
+- [ ] wyłączenia: mróz, zalanie, błędy wykonania
+
+## O co zapytać
+
+1. Od jakiego etapu działa ochrona?
+2. Czy materiały leżące na placu są objęte?
+3. Czy polisa przejdzie w ubezpieczenie domu po odbiorze?
+
+## Najczęstsza pomyłka
+
+⚠️ Poleganie na polisie wykonawcy. Chroni jego odpowiedzialność, a nie Twój dom przed burzą.
+
 ## Uwaga
 
 ⚠️ Sprawdź osobno, czy wykonawca ma własne OC i na jaką kwotę.

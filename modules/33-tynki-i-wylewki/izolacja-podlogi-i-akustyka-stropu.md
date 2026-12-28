@@ -46,6 +46,34 @@ Bardzo ciepła cienka izolacja.
 - **Minusy:** cena, słaba akustyka
 - **Wybierz, gdy:** brakuje centymetrów na gruncie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Podłoga na gruncie | twardy styropian podłogowy |
+| Strop nad salonem | styropian akustyczny lub wełna podłogowa |
+| Mało miejsca na wysokość | płyty PIR, sprawdzając hałas |
+
+## Przykład
+
+Na piętrze ktoś upuszcza klocek. Jeśli wylewka dotyka ściany choć w jednym miejscu, dźwięk przechodzi na cały dom. Pasek pianki wokół pokoju kosztuje grosze i robi więcej niż grubszy materiał pod spodem.
+
+## Na co patrzeć
+
+- [ ] taśma brzegowa na każdej ścianie i słupie
+- [ ] płyty na mijankę, bez pustek przy rurach
+- [ ] folia, która nie wpuści wylewki w szczeliny
+
+## O co zapytać
+
+1. Jaka twardość jest potrzebna pod tę wylewkę?
+2. Ile centymetrów mają wszystkie warstwy razem?
+3. Jak ułożymy płyty wokół rur?
+
+## Najczęstsza pomyłka
+
+⚠️ Ten sam styropian w całym domu, bo tak wygodniej zamówić.
+
 ---
 
 [← Wylewka](wylewka.md) · [wszystkie wybory w dziale](README.md) · [Przyspieszanie schnięcia →](przyspieszanie-schniecia.md)

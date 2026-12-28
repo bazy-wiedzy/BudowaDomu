@@ -51,6 +51,34 @@ Sztywna warstwa szczelna.
 - **Minusy:** taśmy i dokładność
 - **Wybierz, gdy:** ściana jest szkieletowa
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Nad drewnem jest membrana, dach oddycha | folia PE lub aktywna |
+| Dach pełny z papą | folia aktywna i obliczenia projektanta |
+| Dom szkieletowy | płyty OSB z klejonymi stykami albo folia aktywna |
+
+## Przykład
+
+Weź latarkę i przejdź wzdłuż folii w dniu przed płytami. Szukaj: rozdarć, zszywek bez taśmy, dziur po kablach, styku z tynkiem. Jeden wieczór i jedna rolka taśmy oszczędzają mokrą wełnę.
+
+## Na co patrzeć
+
+- [ ] zakłady sklejone taśmą systemową
+- [ ] uszczelnienie do ściany masą, a nie pianką
+- [ ] mankiety na kablach i rurach
+
+## O co zapytać
+
+1. Kto zrobi próbę szczelności przed płytami?
+2. Gdzie idą kable: przed folią czy przez nią?
+3. Jak uszczelnione są okna dachowe?
+
+## Najczęstsza pomyłka
+
+⚠️ Zostawienie folii „na zakład” bez taśmy. Para przechodzi szparą, a nie przez środek arkusza.
+
 ---
 
 [← Czym ocieplić poddasze](czym-ocieplic-poddasze.md) · [wszystkie wybory w dziale](README.md) · [Wykończenie sufitu →](wykonczenie-sufitu.md)

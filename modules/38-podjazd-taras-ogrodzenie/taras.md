@@ -66,6 +66,36 @@ Jak ścieżka.
 - **Minusy:** prostszy wygląd
 - **Wybierz, gdy:** budżet jest napięty
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Taras na gruncie bez kłopotów | gres 2 cm na podsypce lub wspornikach |
+| Ciepło pod stopą i lubisz dbać | deska drewniana |
+| Nie chcesz olejować | kompozyt |
+| Niski budżet | kostka lub płyty betonowe |
+| Nad pomieszczeniem lub na płycie | tylko sprawdzony system z hydroizolacją |
+
+## Przykład
+
+Ciemny kompozyt w pełnym słońcu potrafi parzyć bose stopy. Poproś o deskę do domu i połóż ją w południe na słońcu. Przy okazji polej wodą i sprawdź, czy nie jest śliska.
+
+## Na co patrzeć
+
+- [ ] spadek 1,5–2% od domu
+- [ ] szczelina i odwodnienie przy progu
+- [ ] podbudowa zagęszczona warstwami
+
+## O co zapytać
+
+1. Jak odpłynie woda spod płyt?
+2. Jak wymienię jeden uszkodzony element?
+3. Jak wysoko jest taras względem podłogi salonu?
+
+## Najczęstsza pomyłka
+
+⚠️ Przyklejenie płytek do betonu bez spadku i dylatacji. Woda zamarza pod nimi i odspaja je po kilku zimach.
+
 ---
 
 [← Nawierzchnia podjazdu](nawierzchnia-podjazdu.md) · [wszystkie wybory w dziale](README.md) · [Zadaszenie tarasu →](zadaszenie-tarasu.md)

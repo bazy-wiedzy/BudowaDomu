@@ -35,6 +35,33 @@ Część chłodnicza podzielona.
 - **Minusy:** montaż z uprawnieniami, czynnik w domu
 - **Wybierz, gdy:** przerwy w prądzie są częste
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Krótkie przerwy w prądzie, typowy dom | monoblok |
+| Długie awarie zimą lub daleko od domu | split albo monoblok z zabezpieczeniem przed mrozem |
+
+## Przykład
+
+W monobloku woda grzewcza wychodzi na zewnątrz. Przy mrozie i braku prądu przez wiele godzin może zamarznąć i rozsadzić wymiennik. Pomagają zawory, które same wypuszczą wodę, albo glikol. W splicie na zewnątrz płynie czynnik i tego problemu nie ma.
+
+## Na co patrzeć
+
+- [ ] zabezpieczenie przed zamarznięciem wpisane w ofertę
+- [ ] rury zewnętrzne grubo ocieplone
+- [ ] uprawnienia do czynnika chłodniczego przy splicie
+
+## O co zapytać
+
+1. Jaki czynnik jest w środku i jakie odległości od okien trzeba zachować?
+2. Co się stanie po dobie bez prądu przy −15°C?
+3. Kto robi coroczny przegląd?
+
+## Najczęstsza pomyłka
+
+⚠️ Wybór po marce, bez pytania, jak ten model pracuje przy najmniejszej mocy wiosną i jesienią.
+
 ---
 
 [← Rodzaj pompy ciepła](rodzaj-pompy-ciepla.md) · [wszystkie wybory w dziale](README.md) · [Gdzie postawić jednostkę zewnętrzną →](gdzie-postawic-jednostke-zewnetrzna.md)

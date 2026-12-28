@@ -31,6 +31,33 @@ Cement, kruszywo i woda w betoniarce.
 - **Minusy:** nierówna wytrzymałość
 - **Wybierz, gdy:** chodzi o osadzenie słupka lub drobną naprawę
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Ławy, płyta, strop, wieniec | zawsze z wytwórni |
+| Kilka wiader do osadzenia słupka | betoniarka na placu |
+
+## Przykład
+
+Na ławy potrzeba 12 m³. Betoniarka na placu daje około 0,1 m³ na raz, więc to ponad sto zasypów, każdy trochę inny. Dwie gruszki przywożą równy beton w godzinę, razem z dokumentem klasy.
+
+## Na co patrzeć
+
+- [ ] klasa i ilość na dokumencie dostawy zgadzają się z projektem
+- [ ] nikt nie dolewa wody do gruszki
+- [ ] próbki lub zdjęcie dokumentu dostawy w dzienniku zdjęć
+
+## O co zapytać
+
+1. Ile minut jedzie gruszka z wytwórni?
+2. Czy w cenie jest pompa i minimalna ilość?
+3. Jak pielęgnujemy beton przez pierwszy tydzień?
+
+## Najczęstsza pomyłka
+
+⚠️ Dolewanie wody, żeby beton „lepiej płynął”. Traci wytrzymałość i mocniej pęka. Płynność zamawia się w wytwórni.
+
 ## Uwaga
 
 ⚠️ Dolanie wody „żeby lepiej płynął” osłabia beton. Płynność reguluje się domieszką w wytwórni.

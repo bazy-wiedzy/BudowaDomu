@@ -45,6 +45,34 @@ Folia lub tkanina w ramie.
 - **Minusy:** wrażliwy na przebicie
 - **Wybierz, gdy:** wykańczasz łazienkę lub nierówny strop
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Równy strop, brak kanałów | tynk na stropie |
+| Rekuperacja, oprawy wpuszczane | sufit z płyt |
+| Remont łazienki po zalaniu lub szybkie tempo | sufit napinany |
+
+## Przykład
+
+Obniżenie sufitu tylko w korytarzu i łazience ukrywa większość kanałów. Salon zostaje wysoki, a różnica poziomów wygląda na celową. Potrzebny jest do tego plan kanałów przed stropem.
+
+## Na co patrzeć
+
+- [ ] rewizja tam, gdzie są zawory i skrzynki
+- [ ] odstęp na oprawy i ich chłodzenie
+- [ ] taśma i dylatacja przy ścianach, żeby nie pękło
+
+## O co zapytać
+
+1. O ile centymetrów obniży się pokój?
+2. Gdzie będą pęknięcia i jak je ukryjemy?
+3. Czy sufit utrzyma lampę lub karnisz?
+
+## Najczęstsza pomyłka
+
+⚠️ Otwory na oprawy wycięte bez planu mebli. Światło świeci na przejście, a stół stoi w cieniu.
+
 ---
 
 [← Paroizolacja](paroizolacja.md) · [wszystkie wybory w dziale](README.md)

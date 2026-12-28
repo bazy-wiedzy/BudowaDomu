@@ -51,6 +51,35 @@ Generator spalinowy.
 - **Minusy:** paliwo, hałas, kradzieże
 - **Wybierz, gdy:** na pierwsze tygodnie nie ma innej możliwości
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Złącze jest już na granicy | przyłącze docelowe z rozdzielnicą budowlaną |
+| Sieć obok, ale docelowe przyłącze za rok | tymczasowe |
+| Potrzebujesz prądu na tydzień | sąsiad, z podlicznikiem i umową |
+| Nie ma nic w pobliżu | agregat |
+
+## Przykład
+
+Ekipa przyjeżdża w poniedziałek, a prądu nie ma. Agregat z paliwem przez miesiąc potrafi kosztować tyle co spora część przyłącza. Wniosek o prąd składa się więc jako jeden z pierwszych, nawet przed projektem.
+
+## Na co patrzeć
+
+- [ ] rozdzielnica budowlana z wyłącznikami różnicowoprądowymi
+- [ ] protokół pomiarów przed pierwszym użyciem
+- [ ] kable nad ziemią lub osłonięte, bez skrętek i taśmy
+
+## O co zapytać
+
+1. Jaka moc wystarczy dla betoniarki, piły i podgrzewania?
+2. Kto odpowiada za rozdzielnicę i jej przegląd?
+3. Jaka jest taryfa na czas budowy?
+
+## Najczęstsza pomyłka
+
+⚠️ Zwykły przedłużacz od sąsiada przez trawnik. W deszczu to realne ryzyko porażenia, a przy większych maszynach spada napięcie i palą się silniki.
+
 ---
 
 [← Moc przyłączeniowa](moc-przylaczeniowa.md) · [wszystkie wybory w dziale](README.md) · [Internet →](internet.md)

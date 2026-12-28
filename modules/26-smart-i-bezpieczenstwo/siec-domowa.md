@@ -40,6 +40,34 @@ Gniazda sieciowe i nadajniki zasilane kablem.
 - **Minusy:** plan przed tynkami
 - **Wybierz, gdy:** dom jest w budowie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mieszkasz na 60 m² | jeden dobry router na środku |
+| Dom gotowy, nie chcesz kuć | system mesh |
+| Budujesz | skrętka i punkty dostępowe |
+
+## Przykład
+
+Strop żelbetowy i ściana z silikatu potrafią zabrać większość sygnału. Router w szafce w kotłowni oznacza brak internetu w sypialni na piętrze. Jeden kabel do punktu na suficie korytarza kosztuje tyle co obiad, zanim będą tynki.
+
+## Na co patrzeć
+
+- [ ] wszystkie kable zbiegają się w jednym miejscu z prądem i wentylacją
+- [ ] po dwa kable do biurka i telewizora
+- [ ] rura do ogrodu i na elewację pod kamery
+
+## O co zapytać
+
+1. Gdzie na suficie będą punkty Wi-Fi?
+2. Jaka kategoria kabla i czy będzie zmierzony?
+3. Czy szafka pomieści router, przełącznik i dysk?
+
+## Najczęstsza pomyłka
+
+⚠️ Szafka sieciowa jako mała metalowa skrzynka obok rozdzielnicy. Router w środku przegrzewa się i nie ma zasięgu.
+
 ---
 
 [← Dom tradycyjny czy inteligentny](dom-tradycyjny-czy-inteligentny.md) · [wszystkie wybory w dziale](README.md) · [Alarm →](alarm.md)

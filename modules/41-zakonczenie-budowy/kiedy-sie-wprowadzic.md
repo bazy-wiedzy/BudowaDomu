@@ -40,6 +40,34 @@ Mieszkanie bez zakończenia budowy.
 - **Minusy:** ryzyko kary i odmowy wypłaty z polisy
 - **Kiedy wybrać:** nigdy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Kończysz wszystko naraz | po odbiorze całości |
+| Poddasze zostaje na później | po odbiorze częściowym |
+| Kończy się najem, a papierów brak | przedłuż najem, nie wprowadzaj się bez formalności |
+
+## Przykład
+
+Policz wstecz od dnia przeprowadzki: 14 dni na sprzeciw nadzoru, wcześniej geodeta, protokoły i świadectwo energetyczne. W praktyce potrzebujesz co najmniej miesiąca lub dwóch zapasu. Nie wypowiadaj mieszkania, zanim nie masz kompletu.
+
+## Na co patrzeć
+
+- [ ] komplet protokołów w jednej teczce
+- [ ] działające ogrzewanie, woda, ścieki i wentylacja
+- [ ] polisa zmieniona z „domu w budowie” na „dom mieszkalny”
+
+## O co zapytać
+
+1. Którego dokumentu jeszcze brakuje i kto go wystawia?
+2. Ile czeka się na geodetę?
+3. Co musi być skończone, żeby odebrać część domu?
+
+## Najczęstsza pomyłka
+
+⚠️ Wprowadzenie się „na próbę”. Dla urzędu to już użytkowanie.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Kto odbiera prace →](kto-odbiera-prace.md)

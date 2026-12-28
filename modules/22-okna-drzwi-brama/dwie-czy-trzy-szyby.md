@@ -44,6 +44,34 @@ Ograniczony dopływ ciepła słonecznego.
 - **Minusy:** ciemniej, mniej darmowego ciepła zimą
 - **Wybierz, gdy:** zachodnich przeszkleń nie da się osłonić
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom ogrzewany cały rok | trzy szyby |
+| Wielkie okna od południa i zachodu bez osłon | trzy szyby z powłoką przeciwsłoneczną |
+| Garaż, warsztat, altana | dwie szyby |
+
+## Przykład
+
+Szyba z niskim współczynnikiem g wpuszcza mniej słońca. Latem to ulga, zimą strata darmowego ciepła i trochę ciemniejszy pokój. Dlatego od północy bierze się zwykłe trzy szyby, a od południa najpierw roletę, dopiero potem powłokę.
+
+## Na co patrzeć
+
+- [ ] U całego okna, a nie samej szyby
+- [ ] ciepła ramka między szybami
+- [ ] waga skrzydła, bo trzy szyby są ciężkie
+
+## O co zapytać
+
+1. Jakie są U i g dla każdego okna na liście?
+2. Czy okucia udźwigną to skrzydło?
+3. Czy od ulicy warto dać szybę wygłuszającą?
+
+## Najczęstsza pomyłka
+
+⚠️ Porównywanie ofert po cenie, gdy jedna podaje U szyby, a druga U okna.
+
 ---
 
 [← Materiał okien](material-okien.md) · [wszystkie wybory w dziale](README.md) · [Sposób montażu okien →](sposob-montazu-okien.md)

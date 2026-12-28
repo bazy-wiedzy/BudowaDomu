@@ -49,6 +49,35 @@ Stałe zasilanie.
 - **Minusy:** kable w ziemi
 - **Wybierz, gdy:** teren jest jeszcze rozkopany
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Wejście, bramka, garaż | czujnik ruchu |
+| Numer domu i ścieżka | wyłącznik zmierzchowy, słabe światło |
+| Daleki kąt ogrodu bez kabla | lampy solarne |
+| Taras i drzewa | oprawy na kablu niskiego napięcia |
+
+## Przykład
+
+Stań wieczorem przy drzwiach i spróbuj trafić kluczem do zamka. Potrzebujesz światła z boku lub z góry, a nie za plecami. Potem przejdź do kosza na śmieci i zobacz, gdzie jest ciemno.
+
+## Na co patrzeć
+
+- [ ] kabel w rurze osłonowej na głębokości z projektu
+- [ ] oprawy o szczelności dla miejsca montażu
+- [ ] osobne obwody: wejście, ogród, taras
+
+## O co zapytać
+
+1. Czy lampa nie świeci sąsiadowi w okno?
+2. Jak ustawię czas i czułość czujnika?
+3. Gdzie zostawić pusty kabel na później?
+
+## Najczęstsza pomyłka
+
+⚠️ Reflektor przy bramie, który oślepia i tworzy głęboki cień obok.
+
 ---
 
 [← Barwa światła](barwa-swiatla.md) · [wszystkie wybory w dziale](README.md)

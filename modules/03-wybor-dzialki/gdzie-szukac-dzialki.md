@@ -40,6 +40,34 @@ Większa działka dalej od miasta.
 - **Minusy:** dwa samochody, brak sieci, zapachy z pól
 - **Wybierz, gdy:** nie musisz dojeżdżać codziennie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Oboje pracujecie w centrum | miasto lub przedmieścia przy kolei |
+| Dzieci w wieku szkolnym | przedmieścia ze szkołą w zasięgu roweru |
+| Praca zdalna i potrzeba ciszy | wieś, po sprawdzeniu internetu i lekarza |
+
+## Przykład
+
+Zrób próbę: przez tydzień dojeżdżaj z wybranej okolicy do pracy o swojej godzinie. 35 minut więcej w jedną stronę to ponad godzina dziennie, czyli około 250 godzin rocznie. Tyle kosztuje tańsza działka.
+
+## Na co patrzeć
+
+- [ ] dojazd w poniedziałek rano, a nie w niedzielę
+- [ ] plan ogólny i miejscowy dla pól za płotem
+- [ ] hałas, zapachy i ruch o różnych porach dnia
+
+## O co zapytać
+
+1. Gdzie będzie szkoła, lekarz i sklep, gdy nie będę mógł prowadzić?
+2. Co może powstać obok za dziesięć lat?
+3. Ile aut będzie nam tu potrzebnych?
+
+## Najczęstsza pomyłka
+
+⚠️ Oglądanie okolicy tylko raz, w słoneczną niedzielę. Przyjedź też wieczorem, w deszczu i w dzień roboczy.
+
 ## Uwaga
 
 ⚠️ Przejedź trasę o 7:30 w dzień roboczy.

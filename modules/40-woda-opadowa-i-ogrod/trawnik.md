@@ -53,6 +53,35 @@ Niskie byliny lub krzewinki.
 - **Minusy:** koszt sadzonek, pielenie na początku
 - **Wybierz, gdy:** teren jest zacieniony lub stromy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Cierpliwość i mały budżet | z siewu |
+| Szybki efekt przy tarasie | z rolki |
+| Rzadko używana część działki | łąka kwietna |
+| Cień lub skarpa | rośliny okrywowe |
+
+## Przykład
+
+Ziemia po budowie jest ubita jak droga. Wbij łopatę: jeśli wchodzi tylko na 5 cm, trawa też głębiej nie sięgnie. Najpierw spulchnij, zbierz gruz i rozłóż humus, a dopiero potem kup nasiona.
+
+## Na co patrzeć
+
+- [ ] ok. 15–20 cm dobrej ziemi
+- [ ] wyrównanie i wałowanie przed siewem
+- [ ] siew wiosną lub na przełomie sierpnia i września
+
+## O co zapytać
+
+1. Ile tygodni nie wolno po nim chodzić?
+2. Ile wody potrzebuje w pierwszym miesiącu?
+3. Gdzie naprawdę potrzebuję trawy?
+
+## Najczęstsza pomyłka
+
+⚠️ Trawnik posiany na glinie i gruzie. Po deszczu stoi woda, a po tygodniu słońca jest skorupa.
+
 ---
 
 [← Woda z dachu](woda-z-dachu.md) · [wszystkie wybory w dziale](README.md) · [Podlewanie ogrodu →](podlewanie-ogrodu.md)

@@ -44,6 +44,34 @@ Stała temperatura wody.
 - **Minusy:** cena, kamień
 - **Wybierz, gdy:** kąpią się dzieci lub seniorzy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pierwsza łazienka i kontrola budżetu | natynkowe |
+| Mała kabina, łatwe mycie | podtynkowe |
+| Dzieci w domu | termostatyczna z blokadą temperatury |
+
+## Przykład
+
+Za osiem lat cieknie bateria. Natynkową zmieniasz sam w pół godziny. W podtynkowej wymieniasz wkład, o ile producent nadal go sprzedaje. Zapisz model elementu ukrytego w ścianie i schowaj zdjęcie.
+
+## Na co patrzeć
+
+- [ ] rozstaw i wysokość podejść sprawdzone przed płytkami
+- [ ] element podtynkowy na głębokości z instrukcji
+- [ ] zawory odcinające do każdej łazienki
+
+## O co zapytać
+
+1. Jak długo dostępne są części?
+2. Ile litrów na minutę potrzebuje deszczownica?
+3. Czy zasobnik na to wystarczy?
+
+## Najczęstsza pomyłka
+
+⚠️ Bateria umywalkowa za krótka do misy. Woda leci na brzeg zamiast do środka.
+
 ---
 
 [← Rozmiar i rodzaj płytek](rozmiar-i-rodzaj-plytek.md) · [wszystkie wybory w dziale](README.md)

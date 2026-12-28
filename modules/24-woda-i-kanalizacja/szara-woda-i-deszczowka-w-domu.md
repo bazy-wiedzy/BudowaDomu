@@ -40,6 +40,34 @@ Druga instalacja i filtr.
 - **Minusy:** koszt, pełne oddzielenie obiegów
 - **Wybierz, gdy:** woda jest droga lub brakuje jej w okolicy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Masz ogród | deszczówka do ogrodu |
+| Zależy Ci na ekologii i budujesz od zera | deszczówka także do toalet i pralki |
+| Mała działka bez ogrodu | bez odzysku, tylko odprowadzenie |
+
+## Przykład
+
+Dach 150 m² i 600 mm deszczu rocznie to na papierze 90 m³ wody, w praktyce mniej po odjęciu strat. Ogród zużyje ją latem za darmo. Toalety też mogą, ale potrzebują drugiego zestawu rur, pompy, filtra i zasilania awaryjnego z wodociągu.
+
+## Na co patrzeć
+
+- [ ] całkowite rozdzielenie od wody pitnej
+- [ ] podpisane rury i krany „woda niezdatna do picia”
+- [ ] filtr przed zbiornikiem i przelew
+
+## O co zapytać
+
+1. Ile litrów rocznie naprawdę zużyję?
+2. Co się stanie, gdy zbiornik będzie pusty?
+3. Czy gmina ma dotację?
+
+## Najczęstsza pomyłka
+
+⚠️ Zakup dużego zbiornika bez policzenia dachu i ogrodu. Połowa pojemności stoi pusta.
+
 ---
 
 [← Kanalizacja niskoszumowa czy zwykła](kanalizacja-niskoszumowa-czy-zwykla.md) · [wszystkie wybory w dziale](README.md)

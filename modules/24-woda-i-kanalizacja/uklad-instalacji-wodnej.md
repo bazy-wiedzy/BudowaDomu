@@ -44,6 +44,34 @@ Rura przechodzi przez kolejne punkty.
 - **Minusy:** staranny projekt
 - **Wybierz, gdy:** ważna jest higiena rzadko używanych punktów
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Podłogi na gruncie i chcesz łatwych napraw | rozdzielaczowy |
+| Punkty wody blisko siebie na jednej ścianie | trójnikowy |
+| Rzadko używane krany | pętlowy, bo woda w nim nie stoi |
+
+## Przykład
+
+Ktoś odkręca wodę w kuchni, a w prysznicu robi się zimno. W układzie rozdzielaczowym każdy punkt ma własną rurę, więc ten efekt jest mniejszy. Do tego naprawa jednego kranu nie wymaga zakręcania całego domu.
+
+## Na co patrzeć
+
+- [ ] rozdzielacz w szafce, do której da się dojść
+- [ ] każdy zawór opisany
+- [ ] zdjęcia przebiegu rur przed wylewką
+
+## O co zapytać
+
+1. Ile złączek będzie pod podłogą?
+2. Jaka średnica idzie do prysznica z deszczownicą?
+3. Gdzie jest główny zawór?
+
+## Najczęstsza pomyłka
+
+⚠️ Szafka rozdzielacza zabudowana meblem na stałe.
+
 ---
 
 [← Rury do wody](rury-do-wody.md) · [wszystkie wybory w dziale](README.md) · [Ciepła woda →](ciepla-woda.md)

@@ -42,6 +42,34 @@ Antena na dachu lub gruncie.
 - **Minusy:** koszt sprzętu i abonamentu
 - **Wybierz, gdy:** nie ma sieci ani zasięgu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Światłowód jest w ulicy | zamów projekt przyłącza razem z innymi rurami |
+| Brak kabla, ale jest dobry zasięg | internet komórkowy z anteną na zewnątrz |
+| Dolina bez zasięgu | satelitarny |
+
+## Przykład
+
+Stań na działce z telefonem i sprawdź prędkość rano i wieczorem u dwóch operatorów. W domu sygnał będzie słabszy, zwłaszcza za betonem i szybami z powłoką. Dlatego zostaw na dachu miejsce na antenę i rurę do rozdzielnicy.
+
+## Na co patrzeć
+
+- [ ] pusta rura od granicy działki do miejsca na router
+- [ ] sznurek w rurze do wciągnięcia kabla
+- [ ] rura na dach lub maszt antenowy
+
+## O co zapytać
+
+1. Czy mój adres jest w zasięgu, a nie tylko ulica?
+2. Kto wykopie rów na działce?
+3. Czy mogę podłączyć się później w tej samej cenie?
+
+## Najczęstsza pomyłka
+
+⚠️ Zalanie podjazdu przed położeniem pustej rury. Kosztowała kilkadziesiąt złotych, a kostkę trzeba rozebrać.
+
 ---
 
 [← Prąd na czas budowy](prad-na-czas-budowy.md) · [wszystkie wybory w dziale](README.md)

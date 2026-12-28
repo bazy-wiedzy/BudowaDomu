@@ -53,6 +53,34 @@ Ciężar przenoszony na głębszą nośną warstwę.
 - **Minusy:** najdroższe
 - **Wybierz, gdy:** działki nie można zmienić
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Słaba jest tylko część działki | przesuń dom |
+| Słaba warstwa ma do ok. metra | wymiana gruntu |
+| Nośny grunt leży kilka metrów niżej | wzmocnienie lub pale |
+
+## Przykład
+
+Badanie pokazuje 80 cm torfu w jednym rogu domu. Najtańszą odpowiedzią jest przesunięcie budynku o pięć metrów na planie. Dopiero gdy się nie da, geotechnik i konstruktor porównują wymianę i płytę.
+
+## Na co patrzeć
+
+- [ ] opinia geotechniczna z zaleceniem, a nie sam opis warstw
+- [ ] odbiór dna wykopu przez geotechnika
+- [ ] badanie zagęszczenia po wymianie gruntu, na piśmie
+
+## O co zapytać
+
+1. Czy da się uniknąć problemu innym ustawieniem domu?
+2. Jaka jest cena każdego wariantu razem z fundamentem?
+3. Jak sprawdzimy, że wzmocnienie się udało?
+
+## Najczęstsza pomyłka
+
+⚠️ Zasypanie miękkiego miejsca gruzem przez koparkę bez projektu. Dom osiądzie nierówno, a pęknięcia pokażą się po roku.
+
 ---
 
 [← Zakres badań](zakres-badan.md) · [wszystkie wybory w dziale](README.md)

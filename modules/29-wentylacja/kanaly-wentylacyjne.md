@@ -44,6 +44,34 @@ Niskie przekroje.
 - **Minusy:** większe opory
 - **Wybierz, gdy:** brakuje wysokości
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom piętrowy ze stropem i wylewką | rozdzielacz i małe rury tworzywowe |
+| Strych lub sufit podwieszany | stalowe spiro |
+| Brakuje wysokości w podłodze | kanały płaskie |
+
+## Przykład
+
+Zegnij słomkę i spróbuj przez nią dmuchnąć. Tak działa kanał ściśnięty między legarem a rurą. Powietrza jest mało, a w kratce szumi. Przed zakryciem przejdź całą trasę i obejrzyj każdy zakręt.
+
+## Na co patrzeć
+
+- [ ] ocieplenie kanałów w zimnych miejscach
+- [ ] końcówki zaślepione aż do sprzątania
+- [ ] tłumiki między sypialniami
+
+## O co zapytać
+
+1. Ile metrów sześciennych na godzinę dostanie każdy pokój?
+2. Czy dostanę protokół z pomiaru?
+3. Jak wyczyszczę te rury za dziesięć lat?
+
+## Najczęstsza pomyłka
+
+⚠️ Długi odcinek miękkiej rury aluminiowej zwinięty na strychu. Zbiera kurz i dławi przepływ.
+
 ---
 
 [← Rodzaj wentylacji](rodzaj-wentylacji.md) · [wszystkie wybory w dziale](README.md) · [Rodzaj wymiennika →](rodzaj-wymiennika.md)

@@ -40,6 +40,34 @@ Analizuje ryzyka po Twojej stronie.
 - **Minusy:** dodatkowy koszt
 - **Wybierz, gdy:** w dokumentach jest cokolwiek niejasnego
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Prosta działka, jeden właściciel, czysta księga | samodzielnie z listą, potem notariusz |
+| Służebności, hipoteka lub spadek | prawnik |
+| Kupujesz z daleka | prawnik z pełnomocnictwem do wglądu w dokumenty |
+
+## Przykład
+
+Notariusz sprawdza, czy umowa jest ważna. Nie jedzie na działkę i nie powie, że obok planowana jest droga ekspresowa. To musisz sprawdzić sam albo z prawnikiem i architektem.
+
+## Na co patrzeć
+
+- [ ] aktualny odpis księgi wieczystej z dnia podpisania
+- [ ] wypis z rejestru gruntów i mapa z granicami
+- [ ] zaświadczenie o przeznaczeniu działki i o braku zaległości podatkowych
+
+## O co zapytać
+
+1. Co dokładnie Pan sprawdzi, a czego nie?
+2. Czy dostanę wnioski na piśmie?
+3. Co powinno być usunięte z księgi przed zapłatą?
+
+## Najczęstsza pomyłka
+
+⚠️ Przekonanie, że „notariusz wszystko sprawdził”. Sprawdza dokumenty, nie sens zakupu.
+
 ---
 
 [← Zadatek czy zaliczka](zadatek-czy-zaliczka.md) · [wszystkie wybory w dziale](README.md)

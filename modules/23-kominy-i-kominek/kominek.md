@@ -62,6 +62,35 @@ Płomień na etanolu.
 - **Minusy:** zużywa tlen, ryzyko pożaru, prawie nie grzeje
 - **Wybierz, gdy:** chodzi wyłącznie o dekorację i dbasz o wietrzenie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Lubisz ogień kilka razy w zimie | mała, szczelna koza |
+| Chcesz naprawdę grzać drewnem | piec akumulacyjny |
+| Przepisy zabraniają palenia drewnem | biokominek jako ozdoba albo nic |
+| Ważny jest wygląd salonu | kominek w zabudowie z dopływem powietrza z zewnątrz |
+
+## Przykład
+
+W dobrze ocieplonym salonie wystarcza 1–2 kW ciepła. Typowy wkład daje 8–10 kW, więc po godzinie otwierasz okna. Mniejsze urządzenie albo piec, który magazynuje ciepło, pasuje do nowego domu lepiej.
+
+## Na co patrzeć
+
+- [ ] rura z powietrzem z zewnątrz podłączona szczelnie do wkładu
+- [ ] niepalna podłoga przed drzwiczkami
+- [ ] czujnik tlenku węgla w tym samym pomieszczeniu
+
+## O co zapytać
+
+1. Czy uchwała antysmogowa pozwala na to urządzenie?
+2. Jaka jest najmniejsza moc, a nie tylko największa?
+3. Gdzie będzie leżało suche drewno?
+
+## Najczęstsza pomyłka
+
+⚠️ Kominek z powietrzem pobieranym z pokoju w szczelnym domu z okapem wyciągowym. Okap może wciągnąć spaliny do środka.
+
 ## Uwaga
 
 ⚠️ Przy rekuperacji palenisko musi mieć własny dopływ powietrza i zamkniętą komorę. Zamontuj czujnik czadu.

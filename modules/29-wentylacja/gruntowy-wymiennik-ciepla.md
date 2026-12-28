@@ -45,6 +45,34 @@ Powietrze płynie rurą w ziemi.
 - **Minusy:** ryzyko wilgoci i higieny
 - **Wybierz, gdy:** zapewnisz spadek, odpływ i czyszczenie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowy dom z rekuperacją | bez wymiennika |
+| Bardzo zimna okolica i dużo miejsca | glikolowy, po obliczeniu |
+| Szukasz darmowego chłodu latem | policz, ile stopni da naprawdę, i porównaj z roletą |
+
+## Przykład
+
+Wymiennik kosztuje kilka lub kilkanaście tysięcy złotych. Zastępuje głównie grzałkę, która chroni rekuperator przed szronem przez kilkanaście dni w roku. Podziel jedną liczbę przez drugą, zanim zamówisz koparkę.
+
+## Na co patrzeć
+
+- [ ] spadek i odpływ skroplin w wymienniku rurowym
+- [ ] możliwość czyszczenia i obejście
+- [ ] uwzględnienie prądu na dodatkową pompę
+
+## O co zapytać
+
+1. Ile kilowatogodzin rocznie to oszczędza?
+2. Jak czyści się rury w ziemi?
+3. Czy centrala poradzi sobie bez tego?
+
+## Najczęstsza pomyłka
+
+⚠️ Rury w ziemi bez spadku. Zbiera się w nich woda, a dom oddycha powietrzem z piwnicy.
+
 ---
 
 [← Rodzaj wymiennika](rodzaj-wymiennika.md) · [wszystkie wybory w dziale](README.md)

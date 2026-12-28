@@ -42,6 +42,34 @@ Prace przy niskich temperaturach z dodatkami i osłonami.
 - **Minusy:** ryzyko błędów w betonie i murowaniu
 - **Wybierz, gdy:** technologia jest sucha, np. szkielet lub prefabrykat
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pozwolenie będzie zimą, ekipa jest wolna w marcu | start wiosną |
+| Ekipa ma wolny termin w sierpniu | start latem i dach przed zimą albo sam stan zero |
+| Stawiasz szkielet lub prefabrykat | możliwa budowa także zimą |
+
+## Przykład
+
+Policz od końca. Chcesz mieć dach przed listopadem? Mury i strop to zwykle kilka tygodni, fundament kolejne kilka, do tego przerwy na dojrzewanie betonu. Wychodzi start wczesnym latem. Jeśli formalności skończą się we wrześniu, spokojniej jest zaplanować wiosnę.
+
+## Na co patrzeć
+
+- [ ] termin ekipy zapisany w umowie, a nie tylko w rozmowie
+- [ ] prąd i woda na działce przed pierwszym dniem pracy
+- [ ] plan, co zostanie zabezpieczone, gdy zima przyjdzie wcześniej
+
+## O co zapytać
+
+1. Na jakim etapie zatrzymamy się, jeśli spadnie śnieg?
+2. Ile trwa dostawa okien i więźby od zamówienia?
+3. Kto płaci za przestój z powodu pogody?
+
+## Najczęstsza pomyłka
+
+⚠️ Rezerwowanie ekipy przed uzyskaniem pozwolenia, bez zapisu o przesunięciu terminu. Urząd nie zna Twojego harmonogramu.
+
 ## Uwaga
 
 ⚠️ Niezasypany lub nieocieplony fundament na gruncie wysadzinowym może ucierpieć przez zimę.

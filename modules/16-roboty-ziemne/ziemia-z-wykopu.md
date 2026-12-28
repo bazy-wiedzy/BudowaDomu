@@ -40,6 +40,34 @@ Rozłożenie ziemi wokół domu.
 - **Minusy:** nie wolno kierować wody na sąsiada
 - **Wybierz, gdy:** teren jest niski
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Będziesz zakładać ogród | zostaw humus i część ziemi |
+| Mała działka | wywieź nadmiar od razu |
+| Teren jest za niski | podniesienie, po sprawdzeniu odwodnienia |
+
+## Przykład
+
+Dom 120 m² i zdjęcie 25 cm humusu to 30 m³ urodzajnej ziemi. Po spulchnieniu zajmie jeszcze więcej, czyli kilka ciężarówek. Usyp ją w pryzmę do 2 m wysokości z dala od wykopu, a oszczędzisz na ziemi do trawnika.
+
+## Na co patrzeć
+
+- [ ] humus osobno od gliny i piasku
+- [ ] pryzma nie blokuje dojazdu betoniarki
+- [ ] dokument przekazania ziemi przy wywozie
+
+## O co zapytać
+
+1. Ile metrów sześciennych wyjdzie i ile kosztuje wywóz?
+2. Gdzie trafi ziemia?
+3. Ile zostawić na zasypkę i ogród?
+
+## Najczęstsza pomyłka
+
+⚠️ Rozrzucenie gliny z wykopu na całej działce. Przykryje dobrą glebę i trawa będzie stała w wodzie.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Materiał na podsypkę i zasypkę →](material-na-podsypke-i-zasypke.md)

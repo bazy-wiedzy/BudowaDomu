@@ -53,6 +53,35 @@ Luźna podłoga.
 - **Minusy:** woda pod spodem
 - **Wybierz, gdy:** posadzka już jest zniszczona
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Garaż użytkowy | beton zacierany z impregnatem |
+| Warsztat, chcesz łatwo zmywać olej | żywica epoksydowa |
+| Garaż jest też wejściem do domu | gres techniczny |
+| Stara, brzydka posadzka | płytki na zatrzask |
+
+## Przykład
+
+Z jednego auta spływa zimą nawet kilkanaście litrów wody z solą. Bez spadku stanie pod szafkami. Spadek 1–1,5% w stronę odpływu lub bramy rozwiązuje to bez szczotki.
+
+## Na co patrzeć
+
+- [ ] spadek i korytko lub kratka
+- [ ] dylatacje i dobrze zagęszczona podbudowa
+- [ ] próg lub uszczelka przy drzwiach do domu
+
+## O co zapytać
+
+1. Dokąd odpływa woda i czy potrzebny jest separator?
+2. Kiedy można wjechać autem?
+3. Czy posadzka nie jest śliska, gdy jest mokra?
+
+## Najczęstsza pomyłka
+
+⚠️ Malowanie świeżego betonu. Farba łuszczy się pod gorącymi oponami.
+
 ---
 
 [← Budynek gospodarczy](budynek-gospodarczy.md) · [wszystkie wybory w dziale](README.md) · [Ogrzewać garaż →](ogrzewac-garaz.md)

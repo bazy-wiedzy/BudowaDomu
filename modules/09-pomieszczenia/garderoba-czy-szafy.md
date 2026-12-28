@@ -40,6 +40,34 @@ Gotowe meble.
 - **Minusy:** kurz, straty miejsca
 - **Wybierz, gdy:** budżet na start jest ograniczony
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dużo ubrań i osobna sypialnia główna | garderoba |
+| Mały metraż | szafa na wymiar do sufitu |
+| Urządzasz się na początek | szafy wolnostojące |
+
+## Przykład
+
+Garderoba 2 na 2 m ma 4 m² i około 4 m półek, bo środek zajmuje człowiek. Szafa o głębokości 60 cm na ścianie 3 m zajmuje 1,8 m² i mieści prawie tyle samo. Policz metry wieszaków, a nie metry pokoju.
+
+## Na co patrzeć
+
+- [ ] przejście w garderobie co najmniej ok. 90 cm
+- [ ] wentylacja lub otwarte drzwi, żeby nie pachniało stęchlizną
+- [ ] światło i gniazdko do odkurzacza lub żelazka
+
+## O co zapytać
+
+1. Ile metrów drążka mam dziś w domu?
+2. Czy tędy przechodzi się do łazienki?
+3. Czy drzwi nie zajmują najlepszej ściany?
+
+## Najczęstsza pomyłka
+
+⚠️ Garderoba z oknem od południa. Ubrania płowieją, a ściana z oknem przepada na półki.
+
 ---
 
 [← Ile łazienek](ile-lazienek.md) · [wszystkie wybory w dziale](README.md) · [Pokój na parterze →](pokoj-na-parterze.md)

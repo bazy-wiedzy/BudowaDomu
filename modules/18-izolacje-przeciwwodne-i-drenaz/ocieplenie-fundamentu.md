@@ -44,6 +44,34 @@ Goły cokół.
 - **Minusy:** chłodna podłoga przy ścianach i mostek cieplny
 - **Wybierz, gdy:** dotyczy tylko budynków nieogrzewanych
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Ściana fundamentowa w wilgotnym gruncie | XPS |
+| Suchy piasek i mniejszy budżet | styropian o obniżonej nasiąkliwości |
+| Budynek nieogrzewany | bez ocieplenia, po uzgodnieniu z projektantem |
+
+## Przykład
+
+Ściana ma 20 cm ocieplenia, fundament 10 cm, a między nimi jest 15 cm gołego betonu cokołu. Tędy ucieka ciepło, a w środku przy podłodze jest zimny pas. Na rysunku warstwa ciepła ma dać się obrysować bez odrywania ołówka.
+
+## Na co patrzeć
+
+- [ ] ocieplenie sięga do ławy lub zgodnie z projektem poniżej strefy mrozu
+- [ ] płyty na mijankę, bez szpar
+- [ ] klej bez rozpuszczalników
+
+## O co zapytać
+
+1. Jak połączy się to z ociepleniem ściany i podłogi?
+2. Jaka jest nasiąkliwość i wytrzymałość na ściskanie?
+3. Czym będzie osłonięte przed kamieniami?
+
+## Najczęstsza pomyłka
+
+⚠️ Zwykły biały styropian fasadowy pod ziemią. Chłonie wodę i z czasem przestaje grzać.
+
 ---
 
 [← Materiał hydroizolacji](material-hydroizolacji.md) · [wszystkie wybory w dziale](README.md) · [Drenaż opaskowy →](drenaz-opaskowy.md)

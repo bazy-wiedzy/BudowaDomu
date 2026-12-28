@@ -26,6 +26,36 @@ O trwałości decyduje podbudowa, a nie wierzch. Nawierzchnia przepuszczalna uł
 | **D. Płyty ażurowe z trawą** | średni | potrzebujesz miejsca dodatkowego |
 | **E. Beton lany** | średni | masz dobrą ekipę |
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Codzienny podjazd dla dwóch aut | kostka betonowa |
+| Nowoczesny wygląd, dobry brukarz | płyty wielkoformatowe |
+| Mały budżet i dużo zieleni | żwir w kratce |
+| Plan wymaga powierzchni przepuszczalnej | płyty ażurowe lub kratka |
+| Duża równa powierzchnia | beton lany z dylatacjami |
+
+## Przykład
+
+Dwa podjazdy z tej samej kostki. Pod pierwszym jest 30 cm zagęszczonego kruszywa, pod drugim 10 cm piasku na ziemi. Po zimie drugi ma koleiny. Zrób zdjęcie każdej warstwy z miarką, zanim zniknie.
+
+## Na co patrzeć
+
+- [ ] spadek od domu i do odpływu
+- [ ] krawężniki na betonie
+- [ ] nawierzchnia poniżej izolacji cokołu
+
+## O co zapytać
+
+1. Jaka grubość podbudowy i kostki w ofercie?
+2. Dokąd spłynie woda?
+3. Czy cena obejmuje wywóz ziemi i krawężniki?
+
+## Najczęstsza pomyłka
+
+⚠️ Układanie kostki przed zakopaniem wszystkich rur i kabli do bramy, ogrodu i ładowarki.
+
 ## Ile to kosztuje
 
 ![Podjazd, zł/m²: Żwir, kruszywo 100–200, Płyty ażurowe 220–380, Kostka betonowa 250–450, Płyty premium 500–900](../../assets/schematy/cena-podjazd.svg)

@@ -40,6 +40,34 @@ Podgląd i alarm.
 - **Minusy:** wymaga prądu lub panelu
 - **Wybierz, gdy:** bywasz na budowie rzadko
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budowa z osobnymi ekipami | blaszak lub kontener |
+| Drogie materiały na miejscu | kontener i kamera |
+| Mieszkasz daleko | kamera z kartą SIM i sąsiad z Twoim numerem |
+
+## Przykład
+
+Najczęściej znikają kable, elektronarzędzia, miedź i okna przed montażem. Zamów je na dzień montażu, a nie dwa tygodnie wcześniej. To skuteczniejsze niż każdy zamek.
+
+## Na co patrzeć
+
+- [ ] toaleta i woda dla ekipy
+- [ ] suche miejsce na zaprawy, wełnę i płyty
+- [ ] gaśnica i apteczka
+
+## O co zapytać
+
+1. Co po powrocie do domu zostaje na budowie?
+2. Kto ma klucze?
+3. Czy polisa wymaga konkretnego zabezpieczenia?
+
+## Najczęstsza pomyłka
+
+⚠️ Brak toalety na budowie. Ucierpi ogród, sąsiad i Twoje relacje z ekipą.
+
 ---
 
 [← Ogrodzenie placu](ogrodzenie-placu.md) · [wszystkie wybory w dziale](README.md)

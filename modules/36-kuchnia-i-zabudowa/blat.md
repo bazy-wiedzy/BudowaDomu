@@ -58,6 +58,35 @@ Cienka płyta ceramiczna.
 - **Minusy:** krawędzie, wymagająca obróbka
 - **Wybierz, gdy:** chcesz cienkiego blatu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Rozsądny budżet | laminat z dobrze zabezpieczoną krawędzią |
+| Gorące garnki i lata używania | granit lub spiek |
+| Podwieszany zlew i jednolity wygląd | konglomerat |
+| Lubisz naturalny materiał i olejowanie | drewno |
+
+## Przykład
+
+Poproś o odpad materiału i zostaw na nim na noc kawę, cytrynę i kurkumę. Rano przejedź nożem i postaw gorący kubek. Taki test mówi więcej niż opis „odporny”.
+
+## Na co patrzeć
+
+- [ ] uszczelnienie krawędzi przy zlewie i zmywarce
+- [ ] miejsce łączenia ustalone na rysunku
+- [ ] pomiar po ustawieniu szafek
+
+## O co zapytać
+
+1. Gdzie wypadnie łączenie?
+2. Czy cena obejmuje wycięcia pod zlew, płytę i gniazda?
+3. Czy na ten blat można odstawić gorący garnek?
+
+## Najczęstsza pomyłka
+
+⚠️ Blat zamówiony z wymiarów na projekcie, a nie z pomiaru gotowych szafek.
+
 ---
 
 [← Kto wykona kuchnię](kto-wykona-kuchnie.md) · [wszystkie wybory w dziale](README.md) · [Fronty →](fronty.md)

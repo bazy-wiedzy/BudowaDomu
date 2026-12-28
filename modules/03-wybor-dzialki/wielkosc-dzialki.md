@@ -44,6 +44,34 @@ Duży teren.
 - **Minusy:** ogrodzenie, utrzymanie, dłuższe przyłącza
 - **Wybierz, gdy:** ogród jest dla Ciebie hobby
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom piętrowy, mały ogród, blisko miasta | do ok. 600 m² |
+| Dom parterowy z garażem i ogrodem | ok. 800–1200 m² |
+| Chcesz sadu, zwierząt lub oczyszczalni | ponad 1500 m² |
+
+## Przykład
+
+Narysuj działkę w skali na kartce w kratkę. Odetnij po bokach pasy, w których nie wolno stawiać ścian, potem podjazd i taras. To, co zostało, jest Twoim ogrodem. Na działce 20 na 30 m bywa go mniej, niż się wydaje.
+
+## Na co patrzeć
+
+- [ ] szerokość frontu, bo ważniejsza niż sama powierzchnia
+- [ ] dopuszczalna powierzchnia zabudowy i wymagana zieleń
+- [ ] miejsce na studnię lub oczyszczalnię, gdy nie ma sieci
+
+## O co zapytać
+
+1. Ile godzin tygodniowo chcę kosić i podlewać?
+2. Czy zmieści się dom, który mi się podoba, razem z podjazdem?
+3. Czy działkę można kiedyś podzielić?
+
+## Najczęstsza pomyłka
+
+⚠️ Ocenianie po samych metrach. Działka 1000 m² o szerokości 14 m jest trudniejsza niż 700 m² o szerokości 24 m.
+
 ---
 
 [← Gdzie szukać działki](gdzie-szukac-dzialki.md) · [wszystkie wybory w dziale](README.md) · [Wjazd od północy czy od południa →](wjazd-od-polnocy-czy-od-poludnia.md)

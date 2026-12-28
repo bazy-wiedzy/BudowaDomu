@@ -46,6 +46,34 @@ Dwa rozdzielone obiegi.
 - **Minusy:** dwa koszty
 - **Wybierz, gdy:** masz duży ogród
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Rura jest w ulicy | wodociąg |
+| Do sieci kilkaset metrów | porównaj z wyceną studni i uzdatniania |
+| Duży ogród do podlewania | wodociąg i płytka studnia do ogrodu |
+
+## Przykład
+
+Studnia to nie tylko wiercenie. Dochodzi pompa, zbiornik ciśnieniowy, badanie wody, często odżelazianie i prąd. Gdy zabraknie prądu, zabraknie też wody. Zestaw te kwoty z ceną przyłącza.
+
+## Na co patrzeć
+
+- [ ] wynik badania wody z laboratorium, chemia i bakterie
+- [ ] wydajność studni zmierzona po kilku godzinach pompowania
+- [ ] odległość studni od szamba, oczyszczalni i granicy
+
+## O co zapytać
+
+1. Na jakiej głębokości wodę mają sąsiedzi?
+2. Ile zapłacę, jeśli pierwszy odwiert nie trafi?
+3. Czy instalacje studni i wodociągu będą całkowicie rozdzielone?
+
+## Najczęstsza pomyłka
+
+⚠️ Połączenie rur studni i wodociągu jednym zaworem. Woda ze studni może cofnąć się do sieci, dlatego takie połączenia są niedozwolone.
+
 ## Uwaga
 
 ⚠️ Instalacji ze studni nie wolno łączyć na stałe z wodociągiem bez właściwego rozdzielenia. Zapytaj zakład wodociągowy o zasady.

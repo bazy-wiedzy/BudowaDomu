@@ -44,6 +44,34 @@ Trasy w przestrzeni sufitu.
 - **Minusy:** tylko tam, gdzie jest sufit
 - **Wybierz, gdy:** planujesz zabudowę
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom murowany z tynkami | w ścianach |
+| Długie trasy między odległymi pokojami | w podłodze, w rurach |
+| Strop z sufitem podwieszanym | nad sufitem |
+
+## Przykład
+
+Kable biegną poziomo i pionowo, nigdy na skos. Dzięki temu, patrząc na gniazdko, wiesz, że przewód idzie prosto w górę lub w dół. Kabel poprowadzony na skróty znajdzie dopiero wiertło, gdy wieszasz obraz.
+
+## Na co patrzeć
+
+- [ ] zdjęcie każdej ściany przed tynkiem, z miarką
+- [ ] rury na kable w podłodze bez ostrych zgięć
+- [ ] odstęp od rur z ciepłą wodą
+
+## O co zapytać
+
+1. Które trasy są stałe, a które na przyszłość?
+2. Czy w podłodze miną się z ogrzewaniem?
+3. Czy dostanę plan powykonawczy?
+
+## Najczęstsza pomyłka
+
+⚠️ Brak zdjęć przed tynkowaniem. To najtańsza dokumentacja, jaką można mieć.
+
 ## Uwaga
 
 ⚠️ Zrób zdjęcia każdej ściany z miarką, zanim zniknie pod tynkiem.

@@ -44,6 +44,34 @@ Twarda okładzina.
 - **Minusy:** wymaga detalu
 - **Wybierz, gdy:** projekt jest nowoczesny
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Prosty dom z tynkiem | tynk mozaikowy |
+| Przy podjeździe i wejściu | klinkier lub kamień |
+| Nowoczesna bryła | cofnięty cokół |
+
+## Przykład
+
+Popatrz po deszczu, jak wysoko sięgają krople błota na ścianie domu bez opaski. Zwykle 20–30 cm. Tyle powinien mieć cokół z materiału, który umyjesz szczotką.
+
+## Na co patrzeć
+
+- [ ] hydroizolacja pod wykończeniem, ok. 30 cm nad teren
+- [ ] opaska ze żwiru wokół domu
+- [ ] kapinos lub listwa na styku z tynkiem
+
+## O co zapytać
+
+1. Jak połączona jest izolacja cokołu i fundamentu?
+2. Czym przykleimy płytki do ocieplenia?
+3. Czy da się wymienić jeden kawałek?
+
+## Najczęstsza pomyłka
+
+⚠️ Zasypanie cokołu ziemią przy robieniu ogrodu. Wilgoć omija izolację i wchodzi w ścianę.
+
 ---
 
 [← Rodzaj tynku elewacyjnego](rodzaj-tynku-elewacyjnego.md) · [wszystkie wybory w dziale](README.md)

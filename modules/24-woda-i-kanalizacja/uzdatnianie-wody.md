@@ -49,6 +49,35 @@ Filtr do wody pitnej.
 - **Minusy:** odrzut wody, wymiana filtrów
 - **Wybierz, gdy:** problem dotyczy tylko wody do picia
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Woda z wodociągu, miękka | sam filtr mechaniczny |
+| Biały osad na baterii i czajniku | zmiękczacz po badaniu twardości |
+| Woda ze studni | stacja dobrana do wyniku badania |
+| Przeszkadza Ci tylko smak | filtr pod zlewem |
+
+## Przykład
+
+Sprawdź twardość paskiem za kilka złotych albo na stronie wodociągów. Dopiero powyżej średniej twardości zmiękczacz ma sens. Sprzedawca, który „mierzy” wodę podczas prezentacji, nie jest laboratorium.
+
+## Na co patrzeć
+
+- [ ] obejście, które pozwala wyłączyć urządzenie
+- [ ] odpływ i gniazdko obok
+- [ ] osobna linia twardej wody do ogrodu
+
+## O co zapytać
+
+1. Ile soli i wody zużywa rocznie?
+2. Kto robi serwis i za ile?
+3. Co dokładnie w wyniku badania wymaga usunięcia?
+
+## Najczęstsza pomyłka
+
+⚠️ Kupno drogiej stacji przed badaniem wody.
+
 ---
 
 [← Ciepła woda](ciepla-woda.md) · [wszystkie wybory w dziale](README.md) · [Kanalizacja niskoszumowa czy zwykła →](kanalizacja-niskoszumowa-czy-zwykla.md)

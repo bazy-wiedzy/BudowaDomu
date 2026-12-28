@@ -31,6 +31,33 @@ Standard w domach.
 - **Minusy:** grubsza ściana
 - **Wybierz, gdy:** budujesz typowy dom
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mały dom, regularne ściany, mocny materiał | ok. 18 cm, jeśli tak policzy konstruktor |
+| Duże okna, ciężki strop lub piętro | 24–25 cm |
+
+## Przykład
+
+Przy 45 m obwodu ściana cieńsza o 6 cm daje prawie 3 m² podłogi. To tyle co spiżarnia. Zysk jest prawdziwy, ale konstruktor musi sprawdzić oparcie stropu i słupki między oknami.
+
+## Na co patrzeć
+
+- [ ] klasa wytrzymałości bloczka zgodna z projektem
+- [ ] długość oparcia stropu i nadproży
+- [ ] miejsca bruzd: cieńszy mur znosi ich mniej
+
+## O co zapytać
+
+1. Które ściany są nośne?
+2. Czy zmiana grubości wymaga nowego projektu?
+3. Jak wypadnie akustyka od ulicy?
+
+## Najczęstsza pomyłka
+
+⚠️ Zamiana 24 cm na 18 cm w trakcie budowy, bo „inni tak robią”.
+
 ---
 
 [← Ile warstw ma mieć ściana](ile-warstw-ma-miec-sciana.md) · [wszystkie wybory w dziale](README.md) · [Czym murować →](czym-murowac.md)

@@ -35,6 +35,33 @@ Klasyczna podłogówka nad dodatkową izolacją.
 - **Minusy:** grubsza podłoga
 - **Wybierz, gdy:** chcesz elastyczności
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom bardzo ciepły, temperatura stała całą dobę | rury w płycie |
+| Lubisz zmieniać temperaturę, a pokoje mają dużo słońca | rury w wylewce |
+
+## Przykład
+
+Płyta 20 cm waży prawie pół tony na metr kwadratowy. Nagrzewa się i stygnie przez wiele godzin. Gdy w marcu wyjdzie słońce, nie da się jej szybko „wyłączyć”. Cieńsza wylewka reaguje szybciej, ale kosztuje osobną warstwę.
+
+## Na co patrzeć
+
+- [ ] rury pod ciśnieniem podczas betonowania, z manometrem
+- [ ] zdjęcia rur z miarką, żeby nie przewiercić
+- [ ] projekt ogrzewania gotowy przed zbrojeniem
+
+## O co zapytać
+
+1. Kto naprawi rurę zalaną w konstrukcji?
+2. Jak ustawimy różną temperaturę w sypialni i łazience?
+3. Jaka podłoga pasuje do tego układu?
+
+## Najczęstsza pomyłka
+
+⚠️ Decyzja o rurach w płycie w ostatnim tygodniu, bez projektu pętli i przepływów.
+
 ---
 
 [← Beton zwykły czy wodoszczelny](beton-zwykly-czy-wodoszczelny.md) · [wszystkie wybory w dziale](README.md)

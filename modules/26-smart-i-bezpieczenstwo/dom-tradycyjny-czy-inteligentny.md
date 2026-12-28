@@ -40,6 +40,34 @@ System z centralą lub KNX.
 - **Minusy:** projekt, cena, mniej serwisantów
 - **Wybierz, gdy:** decyzja zapada przed instalacją, a budżet jest duży
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz po prostu wygodnych łączników | tradycyjna z głębokimi puszkami |
+| Lubisz aplikacje i dokładanie rzeczy | bezprzewodowa |
+| Duży dom, dużo rolet i stref | magistrala, z projektem i serwisem |
+
+## Przykład
+
+Zapisz pięć rzeczy, które mają dziać się same, na przykład: rolety w dół przy upale, światło w korytarzu w nocy, wyłączenie wszystkiego przy wyjściu. Jeśli lista kończy się na dwóch, nie potrzebujesz drogiego systemu.
+
+## Na co patrzeć
+
+- [ ] wszystko działa zwykłym łącznikiem także bez internetu
+- [ ] przewód neutralny w puszkach
+- [ ] dokumentacja i hasła u Ciebie, nie tylko u instalatora
+
+## O co zapytać
+
+1. Co przestanie działać, gdy firma zniknie z rynku?
+2. Kto poza instalatorem potrafi to zmienić?
+3. Ile kosztuje jedna zmiana ustawień?
+
+## Najczęstsza pomyłka
+
+⚠️ Kupowanie „inteligentnego domu” zamiast rozwiązania konkretnego problemu.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Sieć domowa →](siec-domowa.md)

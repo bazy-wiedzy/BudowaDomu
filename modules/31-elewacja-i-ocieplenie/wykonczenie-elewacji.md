@@ -70,6 +70,35 @@ Tynk, kompozyt lub płyta z wzorem.
 - **Minusy:** widać różnicę z bliska
 - **Wybierz, gdy:** chcesz akcentu bez konserwacji
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budżet i prostota | tynk |
+| Nie chcesz nic robić przez lata | klinkier lub włóknocement |
+| Lubisz naturę i akceptujesz szarzenie | drewno |
+| Fragment przy wejściu | płytki lub imitacja drewna |
+
+## Przykład
+
+Drewno bez oleju po dwóch latach szarzeje, nierówno pod okapem i na słońcu. Dla jednych to urok, dla innych powód do corocznego malowania. Zdecyduj, do której grupy należysz, zanim zapłacisz.
+
+## Na co patrzeć
+
+- [ ] szczelina wentylacyjna za okładziną
+- [ ] siatka przeciw owadom na dole i u góry
+- [ ] detale przy oknach narysowane przed zamówieniem
+
+## O co zapytać
+
+1. Co i co ile lat trzeba odnawiać?
+2. Ile waży okładzina i na czym wisi?
+3. Czy uszkodzony element da się wymienić?
+
+## Najczęstsza pomyłka
+
+⚠️ Pięć materiałów na jednej elewacji. Dwa dobrze dobrane wyglądają lepiej i kosztują mniej.
+
 ---
 
 [← Grubość ocieplenia](grubosc-ocieplenia.md) · [wszystkie wybory w dziale](README.md) · [Rodzaj tynku elewacyjnego →](rodzaj-tynku-elewacyjnego.md)

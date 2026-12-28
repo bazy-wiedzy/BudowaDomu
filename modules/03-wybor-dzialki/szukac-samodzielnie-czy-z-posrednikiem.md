@@ -40,6 +40,34 @@ Zakup od gminy lub instytucji.
 - **Minusy:** wadium, terminy, mało czasu na decyzję
 - **Wybierz, gdy:** możesz szybko zapłacić
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Masz czas i znasz okolicę | samodzielnie |
+| Szukasz z daleka | pośrednik, który pracuje dla Ciebie |
+| Nie spieszy Ci się | śledź przetargi gminne |
+
+## Przykład
+
+Zadzwoń do trzech sołtysów i rozwieś kartkę w sklepie. Część działek nigdy nie trafia do internetu. Równolegle zaglądaj co tydzień na stronę gminy, do działu z przetargami na nieruchomości.
+
+## Na co patrzeć
+
+- [ ] numer działki poznajesz przed oględzinami i sprawdzasz go w Geoportalu
+- [ ] umowa z pośrednikiem mówi, kto płaci i za co
+- [ ] w przetargu znasz wysokość wadium i warunki jego zwrotu
+
+## O co zapytać
+
+1. Dlaczego właściciel sprzedaje i od kiedy?
+2. Kto płaci prowizję i kiedy?
+3. Czy mogę zobaczyć dokumenty przed rezerwacją?
+
+## Najczęstsza pomyłka
+
+⚠️ Płacenie za rezerwację działki, której numeru jeszcze nie znasz.
+
 ---
 
 [← Droga dojazdowa](droga-dojazdowa.md) · [wszystkie wybory w dziale](README.md)

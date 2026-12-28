@@ -42,6 +42,34 @@ Przeglądy i drobne naprawy.
 - **Minusy:** koszt
 - **Wybierz, gdy:** dom często stoi pusty
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Lubisz mieć kontrolę | własny kalendarz |
+| Pompa ciepła i rekuperator na gwarancji | umowy serwisowe na te urządzenia |
+| Często Cię nie ma | firma opiekująca się domem |
+
+## Przykład
+
+Ustaw w telefonie cztery powtarzające się wydarzenia: filtry, rynny, kominiarz, serwis ogrzewania. Zajmie to pięć minut. Brak jednego wpisu serwisowego potrafi unieważnić gwarancję wartą kilkanaście tysięcy.
+
+## Na co patrzeć
+
+- [ ] książka przeglądów lub folder ze zdjęciami
+- [ ] terminy z kart gwarancyjnych
+- [ ] telefony do trzech sprawdzonych fachowców
+
+## O co zapytać
+
+1. Które przeglądy są obowiązkowe dla mojego domu?
+2. Kto może je robić, żeby gwarancja działała?
+3. Co mogę zrobić sam?
+
+## Najczęstsza pomyłka
+
+⚠️ Przypomnienie sobie o serwisie dopiero, gdy ogrzewanie stanie w mróz.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Ubezpieczenie domu →](ubezpieczenie-domu.md)

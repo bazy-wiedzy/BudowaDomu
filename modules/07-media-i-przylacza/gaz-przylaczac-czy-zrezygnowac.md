@@ -44,6 +44,34 @@ Ogrzewanie i gotowanie na prąd.
 - **Minusy:** zależność od prądu
 - **Wybierz, gdy:** planujesz pompę ciepła i indukcję
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budujesz od nowa i planujesz pompę ciepła | dom bez gazu |
+| Gaz jest w ulicy, a dom jest słabo ocieplony | gaz z sieci, po policzeniu przyszłych kosztów |
+| Brak sieci, a bardzo chcesz kuchenki gazowej | butla lub zbiornik, z zachowaniem odległości |
+
+## Przykład
+
+Rezygnacja z gazu to nie tylko przyłącze. Odpadają też kotłownia z kominem, przeglądy, opłata stała i rura przez ogród. Dodaj te kwoty do porównania, zanim powiesz, że pompa ciepła jest droższa.
+
+## Na co patrzeć
+
+- [ ] pisemne warunki i termin od gazowni, jeśli gaz ma być
+- [ ] odległość zbiornika od domu, okien i granicy
+- [ ] opłata stała, którą płacisz także latem
+
+## O co zapytać
+
+1. Do czego oprócz ogrzewania potrzebuję gazu?
+2. Jakie przepisy o kotłach na gaz będą obowiązywać za kilkanaście lat?
+3. Co zrobię, gdy przyłącze będzie dopiero za dwa lata?
+
+## Najczęstsza pomyłka
+
+⚠️ Doprowadzenie gazu „na wszelki wypadek”. Płacisz za przyłącze i stałe opłaty, a potem gotujesz na indukcji.
+
 ---
 
 [← Ścieki: kanalizacja, szambo czy oczyszczalnia](scieki-kanalizacja-szambo-czy-oczyszczalnia.md) · [wszystkie wybory w dziale](README.md) · [Moc przyłączeniowa →](moc-przylaczeniowa.md)

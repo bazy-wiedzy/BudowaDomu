@@ -53,6 +53,35 @@ Całość składa się na bok.
 - **Minusy:** wiele uszczelek, słabsza izolacja
 - **Wybierz, gdy:** chcesz pełnego otwarcia latem
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Wyjście do 2 m, mały budżet | drzwi balkonowe |
+| Codziennie z salonu na taras | podnoszono-przesuwne HS |
+| Trochę miejsca, niższa cena | uchylno-przesuwne PSK |
+| Chcesz otworzyć całą ścianę latem | harmonijkowe |
+
+## Przykład
+
+Otwarte skrzydło drzwi balkonowych zabiera metr salonu, akurat tam, gdzie stoi stół. System przesuwny nie zabiera nic, za to otwiera tylko połowę szerokości. Narysuj na rzucie jedno i drugie razem z meblami.
+
+## Na co patrzeć
+
+- [ ] próg równo z podłogą i odwodnienie po stronie tarasu
+- [ ] podwalina pod progiem z ciepłego, twardego materiału
+- [ ] dźwig lub ludzie do wniesienia ciężkiej tafli
+
+## O co zapytać
+
+1. Ile waży skrzydło i czy dziecko je otworzy?
+2. Czy da się je zostawić uchylone na noc?
+3. Kto odpowiada za szczelność na styku z tarasem?
+
+## Najczęstsza pomyłka
+
+⚠️ Zamówienie drzwi bez ustalenia poziomu tarasu. Kończy się progiem 8 cm albo wodą w salonie.
+
 ---
 
 [← Osłony przeciwsłoneczne](oslony-przeciwsloneczne.md) · [wszystkie wybory w dziale](README.md) · [Drzwi wejściowe →](drzwi-wejsciowe.md)

@@ -44,6 +44,34 @@ Słońce po południu.
 - **Minusy:** ciemniej i chłodniej zimą
 - **Wybierz, gdy:** w tę stronę jest widok lub ogród
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Ogród od południa | salon na południe z osłoną przed słońcem |
+| W domu jesteś głównie wieczorem | salon na zachód |
+| Piękny widok jest na północ | duże okno tam, a słońce wpuść z boku |
+
+## Przykład
+
+Wytnij z kartki rzut domu i połóż na mapie działki. Zaznacz, gdzie jest słońce o 8, 12 i 17. Obracaj kartkę, aż kuchnia dostanie poranek, salon popołudnie, a sypialnia nie będzie się nagrzewać przed snem.
+
+## Na co patrzeć
+
+- [ ] osłony przeciwsłoneczne na rysunku, a nie „na potem”
+- [ ] drzewa liściaste, które dadzą cień latem
+- [ ] pokoje techniczne, garaż i schody od północy
+
+## O co zapytać
+
+1. Które okna będą miały słońce w lipcu o 16?
+2. Co zasłania je zimą?
+3. Czy na dachu zostanie południowa połać na panele?
+
+## Najczęstsza pomyłka
+
+⚠️ Wielkie okna na zachód bez rolet. Letnie słońce jest wtedy nisko i wchodzi w głąb domu akurat wtedy, gdy wracasz.
+
 ---
 
 [← Garaż](garaz.md) · [wszystkie wybory w dziale](README.md)

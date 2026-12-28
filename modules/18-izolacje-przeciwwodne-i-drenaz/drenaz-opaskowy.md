@@ -44,6 +44,34 @@ Woda zbierana i pompowana.
 - **Minusy:** zależny od prądu
 - **Wybierz, gdy:** nie ma niższego miejsca
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Piasek i woda głęboko | bez drenażu |
+| Glina, a obok jest rów lub studnia chłonna w przepuszczalnej warstwie | drenaż z odpływem |
+| Glina i brak odpływu | drenaż z przepompownią albo mocniejsza izolacja |
+
+## Przykład
+
+Dom w glinie dostał drenaż zakończony na końcu działki, „w ziemi”. Wykop wokół domu działa teraz jak wanna: zbiera wodę i trzyma ją przy ścianie. Bez drenażu byłoby suszej.
+
+## Na co patrzeć
+
+- [ ] spadek rury i jej poziom względem ławy na rysunku
+- [ ] studzienki w narożnikach do płukania
+- [ ] rura owinięta żwirem i geowłókniną
+
+## O co zapytać
+
+1. Dokąd dokładnie spłynie woda?
+2. Czy mam zgodę na zrzut do rowu?
+3. Jak i co ile lat będę go czyścić?
+
+## Najczęstsza pomyłka
+
+⚠️ Podłączenie rynien do drenażu. Podczas ulewy wpuszczasz wodę z dachu prosto pod fundament.
+
 ## Uwaga
 
 ⚠️ Drenaż w glinie bez odpływu potrafi zebrać wodę przy fundamencie, zamiast ją usunąć.

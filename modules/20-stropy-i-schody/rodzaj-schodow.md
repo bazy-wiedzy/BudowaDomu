@@ -21,6 +21,35 @@ Betonowe są ciche i dostępne już podczas budowy. Lekkie wybierz, gdy liczy si
 | **C. Stalowe ze stopniami** | wysoki | schody są ozdobą salonu |
 | **D. Prefabrykowane betonowe** | średni | używasz też prefabrykowanego stropu |
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz ciszy i masz ekipę na budowie | żelbetowe |
+| Mały salon, liczy się lekkość | stalowe ze stopniami z drewna |
+| Remont lub dom szkieletowy | drewniane |
+| Kilka identycznych biegów lub szybkie tempo | prefabrykowane |
+
+## Przykład
+
+Betonowe schody wylane razem ze stropem służą ekipom od pierwszego dnia. Przy lekkich schodach przez rok chodzi się po drabinie, a płyty i wannę trzeba wciągać inaczej. Za to salon z nimi wygląda na większy.
+
+## Na co patrzeć
+
+- [ ] wysokość wszystkich stopni równa także po ułożeniu podłogi
+- [ ] wysokość nad głową co najmniej 2 m
+- [ ] miejsce na poręcz i jej mocowanie
+
+## O co zapytać
+
+1. Jaką grubość okładziny przyjęto?
+2. Kto mierzy: stolarz po tynkach czy z projektu?
+3. Jak głośno słychać kroki?
+
+## Najczęstsza pomyłka
+
+⚠️ Pierwszy stopień wyższy lub niższy od pozostałych, bo nikt nie policzył grubości podłogi. Na nim się potkniesz.
+
 ## Ile to kosztuje
 
 ![Schody gotowe, tys. zł: Proste samonośne, np. na strych 7–12, Stalowo-drewniane modułowe 8–15, Dębowe na policzkach 28–38, Dębowe dywanowe 42–60](../../assets/schematy/cena-schody.svg)

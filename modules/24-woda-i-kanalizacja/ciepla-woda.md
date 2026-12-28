@@ -53,6 +53,35 @@ Niezależny zasobnik z małą pompą.
 - **Minusy:** hałas, chłodzi pomieszczenie
 - **Wybierz, gdy:** ogrzewasz dom gazem lub prądem
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Łazienka i kuchnia blisko zasobnika | bez cyrkulacji |
+| Łazienka 15 m dalej | cyrkulacja na przycisk lub czas |
+| Jeden odległy kran używany rzadko | mały ogrzewacz przepływowy |
+| Kocioł zimą, a latem nie chcesz go włączać | osobna pompa ciepła do wody |
+
+## Przykład
+
+W rurze długości 15 m stoi około 2–3 litrów zimnej wody. Dziesięć razy dziennie to ponad 25 litrów do kanalizacji i pół minuty czekania za każdym razem. Cyrkulacja rozwiązuje to, ale pracująca całą dobę grzeje ściany zamiast wody.
+
+## Na co patrzeć
+
+- [ ] otulina na całej długości rur, także w ścianach
+- [ ] zawór bezpieczeństwa z odpływem
+- [ ] możliwość podgrzania zasobnika do ok. 60°C przeciw bakteriom
+
+## O co zapytać
+
+1. Jaka pojemność wystarczy na poranek całej rodziny?
+2. Jak sterowana jest cyrkulacja?
+3. Ile prądu zużywa samo utrzymanie ciepła?
+
+## Najczęstsza pomyłka
+
+⚠️ Pompa cyrkulacyjna włączona dzień i noc bez zegara.
+
 ---
 
 [← Układ instalacji wodnej](uklad-instalacji-wodnej.md) · [wszystkie wybory w dziale](README.md) · [Uzdatnianie wody →](uzdatnianie-wody.md)

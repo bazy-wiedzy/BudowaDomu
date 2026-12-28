@@ -44,6 +44,34 @@ Droga z boku.
 - **Minusy:** potrzebna szersza działka
 - **Wybierz, gdy:** działka ma co najmniej dwadzieścia kilka metrów szerokości
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz słonecznego ogrodu za domem | wjazd od północy |
+| Wjazd od południa, ale działka jest głęboka | odsuń dom i zrób ogród z boku |
+| Wjazd ze wschodu lub zachodu | ustaw dom bokiem do drogi |
+
+## Przykład
+
+Stań na działce w południe i odwróć się plecami do słońca. Jeśli patrzysz na drogę, ogród za domem będzie w słońcu, a droga po stronie wejścia. Jeśli patrzysz na głąb działki, taras i brama będą konkurować o tę samą stronę.
+
+## Na co patrzeć
+
+- [ ] kierunek północy na mapie, a nie w pamięci
+- [ ] co rzuca cień: las, wysoki dom, skarpa
+- [ ] odległość, o jaką plan każe odsunąć dom od drogi
+
+## O co zapytać
+
+1. Gdzie wypije się kawę rano, a gdzie zje kolację?
+2. Czy podjazd zabierze słoneczną część działki?
+3. Czy projekt ma wersję odbicia lustrzanego?
+
+## Najczęstsza pomyłka
+
+⚠️ Skreślanie każdej działki z wjazdem od południa. Przy szerokiej lub głębokiej działce dobry układ rozwiązuje problem.
+
 ---
 
 [← Wielkość działki](wielkosc-dzialki.md) · [wszystkie wybory w dziale](README.md) · [Działka płaska czy ze spadkiem →](dzialka-plaska-czy-ze-spadkiem.md)

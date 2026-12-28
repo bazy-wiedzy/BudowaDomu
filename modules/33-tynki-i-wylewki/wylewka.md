@@ -16,6 +16,34 @@ Anhydryt świetnie przewodzi ciepło z podłogówki, a cement jest bezpieczniejs
 | **B. Anhydrytowa** | średni | masz podłogówkę w suchych pokojach |
 | **C. Suchy jastrych** | wysoki | strop jest drewniany |
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Podłogówka i suche pokoje | anhydrytowa |
+| Łazienka, garaż, pralnia | cementowa |
+| Drewniany strop lub remont | suchy jastrych |
+
+## Przykład
+
+Anhydryt wypływa z węża i sam się poziomuje. W ciągu dnia gotowe jest 150 m². Trzeba go jednak zeszlifować przed klejeniem płytek i chronić przed wodą. Zapytaj, czy szlifowanie jest w cenie.
+
+## Na co patrzeć
+
+- [ ] rury podłogówki pod ciśnieniem i z manometrem
+- [ ] dylatacje w drzwiach i przy dużych pokojach
+- [ ] poziom sprawdzony laserem przed wylaniem
+
+## O co zapytać
+
+1. Jaka grubość nad rurami?
+2. Kiedy można wejść, a kiedy obciążyć?
+3. Czy w łazience jest spadek i obniżenie pod odpływ?
+
+## Najczęstsza pomyłka
+
+⚠️ Wylanie jednego poziomu w całym domu bez sprawdzenia grubości podłóg. Płytka i deska kończą się na różnych wysokościach.
+
 ## Ile to kosztuje
 
 ![Wylewka, zł/m²: Cementowa z miksokreta 45–70, Anhydrytowa 55–90](../../assets/schematy/cena-wylewka.svg)

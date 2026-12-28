@@ -40,6 +40,34 @@ Badania pod projekt.
 - **Minusy:** niespodzianka jest już Twoja
 - **Wybierz, gdy:** sąsiednie działki mają znane, dobre warunki
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Działka przy łące, rowie lub w dolinie | przed zakupem |
+| Właściciel nie zgadza się na odwierty bez umowy | warunek w umowie przedwstępnej |
+| Działka już jest Twoja | zanim wybierzesz projekt |
+
+## Przykład
+
+Wpisz do umowy przedwstępnej: jeśli badanie wykaże grunt nienośny lub wodę płycej niż metr, kupujący może odstąpić, a wpłata wraca. Kosztuje to jedno zdanie, a może uratować kilkadziesiąt tysięcy złotych.
+
+## Na co patrzeć
+
+- [ ] zgoda właściciela na odwierty na piśmie
+- [ ] miejsca odwiertów zaznaczone na mapie
+- [ ] pora roku: latem woda bywa znacznie niżej niż wiosną
+
+## O co zapytać
+
+1. Ile wynosił najwyższy poziom wody w okolicy?
+2. Czy sąsiedzi mają piwnice i czy są suche?
+3. Czy badania obejmą miejsce domu i oczyszczalni?
+
+## Najczęstsza pomyłka
+
+⚠️ Zamawianie badań dopiero, gdy projekt fundamentu jest gotowy. Wtedy wynik oznacza przeróbkę zamiast wyboru.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Zakres badań →](zakres-badan.md)

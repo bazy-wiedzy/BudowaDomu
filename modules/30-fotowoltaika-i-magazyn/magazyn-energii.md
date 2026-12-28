@@ -16,6 +16,34 @@ Przygotuj miejsce i trasę, a decyzję podejmij po roku pomiarów. Opłacalnoś�
 | **B. Magazyn domowy** | wysoki | wieczorem zużycie jest wysokie |
 | **C. Magazynowanie w cieple** | niski | masz zasobnik i pompę ciepła |
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dopiero się wprowadzasz | przygotuj miejsce i poczekaj rok |
+| Masz panele i wieczorem dużo zużywasz | magazyn domowy |
+| Masz zasobnik i podłogówkę | najpierw magazynuj w cieple |
+
+## Przykład
+
+Zapisz z aplikacji, ile energii zużywasz od zachodu do rana. Jeśli 5 kWh, magazyn 15 kWh będzie stał w większości pusty. Dobierz go do nocy, a nie do dachu.
+
+## Na co patrzeć
+
+- [ ] miejsce suche, chłodne, z dala od sypialni i drogi ucieczki
+- [ ] możliwość dołożenia modułów
+- [ ] funkcja pracy awaryjnej, jeśli na niej zależy
+
+## O co zapytać
+
+1. Ile cykli i lat obejmuje gwarancja?
+2. Ile zaoszczędzę rocznie przy mojej taryfie?
+3. Czy będzie działał, gdy zabraknie sieci?
+
+## Najczęstsza pomyłka
+
+⚠️ Zakup największego magazynu z powodu dotacji. Dotacja nie zwraca reszty rachunku.
+
 ## Ile to kosztuje
 
 Sam magazyn 10 kWh kosztuje ok. 6–18 tys. zł, a z montażem 20–30 tys. zł. Skoro urządzenie bywa mniejszą częścią rachunku, poproś o rozpisanie oferty: magazyn, falownik, zabezpieczenia, robocizna.

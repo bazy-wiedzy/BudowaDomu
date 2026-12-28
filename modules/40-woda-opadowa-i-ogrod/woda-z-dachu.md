@@ -62,6 +62,35 @@ Odpływ do sieci.
 - **Minusy:** opłaty, wymagana zgoda
 - **Wybierz, gdy:** sieć istnieje, a grunt nie chłonie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mały ogród i niski budżet | zbiornik naziemny |
+| Duży ogród | zbiornik podziemny z przelewem |
+| Piasek w gruncie | skrzynki lub studnia chłonna |
+| Glina i dużo miejsca | ogród deszczowy lub kanalizacja deszczowa, jeśli jest |
+
+## Przykład
+
+Wykop dołek głęboki na 30 cm i wlej wiadro wody. Po namoczeniu wlej drugie i zmierz czas. Gdy woda stoi po kilku godzinach, skrzynki rozsączające nie zadziałają bez badań i większej powierzchni.
+
+## Na co patrzeć
+
+- [ ] osadnik na liście przed zbiornikiem
+- [ ] przelew awaryjny w bezpieczne miejsce
+- [ ] rozsączanie z dala od domu i granicy
+
+## O co zapytać
+
+1. Ile wody spadnie z mojego dachu w ulewie?
+2. Co na to gmina i sąsiad?
+3. Czy jest dotacja na zbiornik?
+
+## Najczęstsza pomyłka
+
+⚠️ Wypuszczenie rynien na trawnik przy granicy. Woda płynie do sąsiada, a przepisy zabraniają kierowania jej na cudzy grunt.
+
 ## Uwaga
 
 ⚠️ Nie wolno odprowadzać deszczówki na działkę sąsiada ani do kanalizacji sanitarnej.

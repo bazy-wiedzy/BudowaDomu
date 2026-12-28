@@ -49,6 +49,34 @@ Grunt rodzimy.
 - **Minusy:** glina osiada i pęcznieje
 - **Wybierz, gdy:** geotechnik potwierdził, że się nadaje
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Zasypujesz wokół ścian fundamentowych | piasek zasypowy lub pospółka |
+| Robisz podbudowę pod płytę lub podjazd | pospółka albo kruszywo łamane, według projektu |
+| Z wykopu wyszedł czysty piasek | można go użyć, jeśli geotechnik się zgodzi |
+
+## Przykład
+
+Ekipa wsypuje metr piasku naraz i przejeżdża zagęszczarką po wierzchu. Góra jest twarda, a dół luźny. Po roku podłoga na gruncie siada i odchodzi od ścian. Ta sama ilość piasku w czterech warstwach trzymałaby się latami.
+
+## Na co patrzeć
+
+- [ ] warstwy po ok. 20–30 cm, każda zagęszczona
+- [ ] brak gruzu, gliny, korzeni i zamarzniętych brył
+- [ ] wynik badania zagęszczenia na piśmie
+
+## O co zapytać
+
+1. Jaki stopień zagęszczenia jest w projekcie?
+2. Kto i czym go zmierzy?
+3. Jakie dokumenty ma przywiezione kruszywo?
+
+## Najczęstsza pomyłka
+
+⚠️ Zasypanie fundamentu ziemią z wykopu, bo leży obok i jest za darmo. Glina trzyma wodę i pracuje na mrozie.
+
 ---
 
 [← Ziemia z wykopu](ziemia-z-wykopu.md) · [wszystkie wybory w dziale](README.md) · [Poziom podłogi parteru →](poziom-podlogi-parteru.md)

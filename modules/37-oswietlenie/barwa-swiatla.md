@@ -40,6 +40,34 @@ Regulowana w ciągu dnia.
 - **Minusy:** cena i sterowanie
 - **Wybierz, gdy:** łączysz kuchnię z salonem
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Salon i sypialnia | ciepła, ok. 2700–3000 K |
+| Biurko, garaż, pralnia | neutralna, ok. 4000 K |
+| Kuchnia z jadalnią | osobne obwody albo barwa zmienna |
+
+## Przykład
+
+Kup trzy żarówki o różnych barwach i wkręć je kolejno wieczorem nad stołem. Po dziesięciu minutach wiesz, która jest Twoja. Dopiero wtedy zamawiaj oprawy z wbudowanym światłem, w których barwy nie zmienisz.
+
+## Na co patrzeć
+
+- [ ] wskaźnik oddawania barw Ra co najmniej 80, w łazience i kuchni 90
+- [ ] ta sama barwa we wszystkich oprawach pokoju
+- [ ] ściemniacz pasujący do zasilacza
+
+## O co zapytać
+
+1. Czy źródło światła da się wymienić?
+2. Czy oprawa nie migocze po ściemnieniu?
+3. Ile lumenów, a nie watów, daje?
+
+## Najczęstsza pomyłka
+
+⚠️ Zimne, białe światło w całym domu, bo „jaśniej”. Wieczorem trudniej odpocząć.
+
 ---
 
 [← Rodzaj opraw](rodzaj-opraw.md) · [wszystkie wybory w dziale](README.md) · [Oświetlenie zewnętrzne →](oswietlenie-zewnetrzne.md)

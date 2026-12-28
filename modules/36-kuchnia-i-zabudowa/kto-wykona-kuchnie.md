@@ -40,6 +40,34 @@ Gotowe szafki z marketu.
 - **Minusy:** blendy, mniejsze dopasowanie
 - **Wybierz, gdy:** układ jest prosty
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Nietypowe wnęki, skosy | stolarz |
+| Chcesz projektu, sprzętu i montażu w jednym miejscu | studio |
+| Prosty układ i budżet | meble modułowe |
+
+## Przykład
+
+Narysuj jedną kuchnię i wyślij ją trzem wykonawcom z tą samą listą: liczba szuflad, marka okuć, blat, oświetlenie, montaż i transport. Bez wspólnej listy porównujesz trzy różne kuchnie.
+
+## Na co patrzeć
+
+- [ ] pomiar po tynkach i podłodze
+- [ ] rysunek techniczny z gniazdami, wodą i wentylacją
+- [ ] termin i kara za opóźnienie w umowie
+
+## O co zapytać
+
+1. Kto podłącza sprzęt i odpowiada za przeciek?
+2. Ile wynosi zaliczka i co za nią dostaję?
+3. Kto poprawi fronty po miesiącu?
+
+## Najczęstsza pomyłka
+
+⚠️ Projekt kuchni po tynkach. Gniazda, odpływ i wentylacja są wtedy w miejscach, które wybrał elektryk.
+
 ---
 
 [← Układ kuchni](uklad-kuchni.md) · [wszystkie wybory w dziale](README.md) · [Blat →](blat.md)

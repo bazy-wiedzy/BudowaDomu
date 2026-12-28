@@ -44,6 +44,34 @@ Wyciąg w płycie indukcyjnej.
 - **Minusy:** cena, zajęta szafka
 - **Wybierz, gdy:** płyta jest na wyspie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom z rekuperacją | pochłaniacz z wymiennym filtrem |
+| Dom z wentylacją grawitacyjną i nawiewnikiem | wyciąg na zewnątrz |
+| Wyspa pod oknem, bez szafek nad płytą | okap w płycie |
+
+## Przykład
+
+Okap wyciąga 400 m³ powietrza na godzinę. Tyle samo musi skądś wejść. W szczelnym domu zassie je z komina kominka albo z kratki w łazience. Dlatego przy kominku i wyciągu potrzebne jest osobne powietrze i zgoda kominiarza.
+
+## Na co patrzeć
+
+- [ ] gniazdko lub rura w miejscu z instrukcji
+- [ ] filtr tłuszczowy, który wejdzie do zmywarki
+- [ ] hałas podany dla biegu, którego naprawdę używasz
+
+## O co zapytać
+
+1. Ile kosztuje wymiana filtra węglowego i co ile?
+2. Skąd napłynie powietrze?
+3. Jaką odległość od płyty podaje producent?
+
+## Najczęstsza pomyłka
+
+⚠️ Podłączenie okapu do kanału rekuperacji. Tłuszcz osiada w rurach i wymienniku.
+
 ## Uwaga
 
 ⚠️ Silny wyciąg i palenisko w jednym domu mogą cofnąć spaliny do pokoju. Skonsultuj to z kominiarzem.

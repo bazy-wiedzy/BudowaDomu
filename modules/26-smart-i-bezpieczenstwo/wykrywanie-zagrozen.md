@@ -40,6 +40,34 @@ Czujniki zalania i zawór z siłownikiem.
 - **Minusy:** montaż przy głównym zaworze
 - **Wybierz, gdy:** często wyjeżdżasz
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Każdy dom | czujka dymu na każdej kondygnacji |
+| Kominek, kocioł na gaz lub paliwo | czujka tlenku węgla obok sypialni i przy urządzeniu |
+| Często wyjeżdżasz | system z odcięciem wody |
+
+## Przykład
+
+Wężyk pod umywalką pęka w piątek po Waszym wyjeździe. Woda leci do niedzieli, czyli dziesiątki tysięcy litrów. Zawór, który zamyka się sam albo jednym przyciskiem przy drzwiach, sprowadza to do jednej mokrej ścierki.
+
+## Na co patrzeć
+
+- [ ] data ważności na czujce
+- [ ] test przyciskiem raz w miesiącu
+- [ ] czujki zalania pod zlewem, pralką, zmywarką i zasobnikiem
+
+## O co zapytać
+
+1. Czy wszystkie zawyją, gdy jedna wykryje dym?
+2. Na jakiej wysokości montuje się czujkę według instrukcji?
+3. Czy dostanę powiadomienie poza domem?
+
+## Najczęstsza pomyłka
+
+⚠️ Czujka dymu w kuchni nad płytą. Włącza się przy smażeniu, więc ktoś wyjmuje baterię i już jej nie wkłada.
+
 ---
 
 [← Wejście do domu](wejscie-do-domu.md) · [wszystkie wybory w dziale](README.md)

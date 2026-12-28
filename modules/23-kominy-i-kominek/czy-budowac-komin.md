@@ -44,6 +44,34 @@ Izolowana rura po elewacji.
 - **Minusy:** wygląd, konserwacja
 - **Wybierz, gdy:** decyzja o kozie zapadnie po budowie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pompa ciepła, rekuperacja, brak kominka | bez komina |
+| Kominek lub kocioł na paliwo stałe | jeden komin systemowy przy kalenicy |
+| Decyzja o kozie przyszła po budowie | stalowy na zewnątrz |
+
+## Przykład
+
+Komin systemowy to fundament pod nim, kilka metrów pustaków, obróbka na dachu, czapa i coroczny kominiarz. Jeśli jedynym powodem jest „może kiedyś kominek”, zostaw w projekcie miejsce, przez które da się później wyprowadzić rurę stalową.
+
+## Na co patrzeć
+
+- [ ] odległość drewna od komina według instrukcji producenta
+- [ ] wyjście ponad dach w pobliżu kalenicy
+- [ ] dostęp do wyczystki i do wylotu
+
+## O co zapytać
+
+1. Jakie urządzenie i jakie paliwo będzie podłączone?
+2. Czy średnica pasuje do urządzenia?
+3. Kto uszczelni przejście przez dach i membranę?
+
+## Najczęstsza pomyłka
+
+⚠️ Podłączenie okapu, wentylacji i kominka do jednego przewodu. Grozi cofnięciem dymu i tlenku węgla.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Kominek →](kominek.md)

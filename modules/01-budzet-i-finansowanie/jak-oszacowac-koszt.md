@@ -40,6 +40,34 @@ Wyceny na ten sam zakres.
 - **Minusy:** różne zakresy, trzeba je wyrównać
 - **Wybierz, gdy:** masz projekt i listę robót
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dopiero marzysz i szukasz działki | wskaźnik za metr |
+| Masz projekt i idziesz do banku | kosztorys inwestorski |
+| Za chwilę podpisujesz umowę | oferty co najmniej trzech wykonawców na ten sam zakres |
+
+## Przykład
+
+Trzy firmy podają 420, 465 i 380 tys. zł za stan surowy. Najtańsza nie wpisała wywozu ziemi, dźwigu i rynien. Po dopisaniu braków wszystkie mieszczą się w podobnej kwocie, a wybór zależy już od jakości i terminu.
+
+## Na co patrzeć
+
+- [ ] przy każdej cenie jest napisane, do jakiego stanu i z jakim podatkiem VAT
+- [ ] kosztorys ma datę, bo ceny szybko się starzeją
+- [ ] osobno policzone są przyłącza, teren i formalności
+
+## O co zapytać
+
+1. Czego ta cena nie obejmuje?
+2. Z jakiego miesiąca są ceny materiałów?
+3. Co najbardziej może podnieść ten wynik?
+
+## Najczęstsza pomyłka
+
+⚠️ Mnożenie ceny za metr przez metry użytkowe, gdy wskaźnik dotyczył innej powierzchni albo innego stanu wykończenia.
+
 ---
 
 [← Skąd wziąć pieniądze na budowę](skad-wziac-pieniadze-na-budowe.md) · [wszystkie wybory w dziale](README.md) · [Ile rezerwy odłożyć →](ile-rezerwy-odlozyc.md)

@@ -22,6 +22,35 @@ Najpierw zatrzymaj słońce na zewnątrz. Do sypialni przygotuj trasy pod klimat
 | **D. Chłodzenie podłogowe** | niski | masz pompę ciepła z tą funkcją |
 | **E. Klimakonwektory** | wysoki | planujesz wszystko od początku |
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom dopiero projektujesz | osłony, okap i nocne wietrzenie |
+| Gorąco głównie w sypialniach | klimatyzacja split |
+| Sufity podwieszane i większy budżet | kanałowa |
+| Pompa ciepła i podłogówka | chłodzenie podłogowe jako wsparcie |
+
+## Przykład
+
+Podłoga może oddać tylko tyle chłodu, żeby nie zaczęła się na niej skraplać woda. W upał obniży temperaturę o 2–3 stopnie, ale nie osuszy powietrza. Klimatyzator zrobi jedno i drugie, za to słychać go i widać.
+
+## Na co patrzeć
+
+- [ ] przygotowane trasy, odpływ skroplin i kabel
+- [ ] miejsce na jednostkę zewnętrzną
+- [ ] czujnik wilgotności przy chłodzeniu podłogą
+
+## O co zapytać
+
+1. Które pokoje przegrzewają się najbardziej i dlaczego?
+2. Dokąd spłynie woda z klimatyzatora?
+3. Czy nawiew nie dmucha na łóżko?
+
+## Najczęstsza pomyłka
+
+⚠️ Kupno klimatyzacji zamiast rolet. Najpierw wpuszczasz słońce, a potem płacisz za jego usuwanie.
+
 ## Ile to kosztuje
 
 ![Klimatyzacja, tys. zł: Jeden split 3,5 kW 4,5–7, Większy zestaw na kilka pokoi 20–30](../../assets/schematy/cena-chlodzenie.svg)

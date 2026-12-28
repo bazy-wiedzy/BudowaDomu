@@ -49,6 +49,34 @@ Mały zasilacz.
 - **Minusy:** minuty lub godziny
 - **Wybierz, gdy:** chodzi o elektronikę
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Miasto, przerwy w prądzie kilka razy w roku na godzinę | UPS do internetu i bramy |
+| Wieś, awarie po burzach | agregat z przełącznikiem |
+| Masz panele i myślisz o magazynie | magazyn z funkcją pracy awaryjnej |
+
+## Przykład
+
+Lodówka, światło, router i sterownik ogrzewania biorą razem kilkaset watów. Pompa ciepła i indukcja kilka tysięcy. Jeśli wydzielisz pierwszą grupę na osobny obwód, wystarczy małe źródło i zmieści się w budżecie.
+
+## Na co patrzeć
+
+- [ ] przełącznik, który odcina dom od sieci
+- [ ] wydzielone, opisane obwody
+- [ ] miejsce na agregat na zewnątrz, z dala od okien
+
+## O co zapytać
+
+1. Co musi działać przez pierwsze 24 godziny?
+2. Czy falownik fotowoltaiki pracuje bez sieci?
+3. Kto zrobi podłączenie zgodnie z przepisami?
+
+## Najczęstsza pomyłka
+
+⚠️ Podłączenie agregatu kablem do zwykłego gniazdka. Zagraża domownikom i energetykom naprawiającym linię, a spaliny agregatu w garażu zabijają.
+
 ## Uwaga
 
 ⚠️ Agregatu nigdy nie podłączaj przez zwykłe gniazdko. Musi być przełącznik oddzielający dom od sieci.

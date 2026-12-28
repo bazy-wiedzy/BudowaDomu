@@ -49,6 +49,34 @@ Lepsze okucia, szyby, zamki.
 - **Minusy:** brak powiadomienia
 - **Wybierz, gdy:** chronisz okna parteru
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budujesz i ściany są otwarte | przewody, a system później |
+| Dom gotowy | bezprzewodowy |
+| Najbardziej boisz się włamania przez taras | najpierw mocne okna i rolety, potem elektronika |
+
+## Przykład
+
+Złodziej patrzy na czas i ciszę. Okno z okuciami antywłamaniowymi zatrzyma go na kilka minut, a alarm z syreną skróci chęć próbowania. Same kamery pokażą Ci najwyżej film.
+
+## Na co patrzeć
+
+- [ ] czujki tak, by pies ich nie wzbudzał
+- [ ] zasilanie awaryjne centrali
+- [ ] powiadomienie na telefon i do kogoś, kto mieszka blisko
+
+## O co zapytać
+
+1. Kto przyjedzie, gdy alarm zawyje?
+2. Czy ubezpieczyciel daje za to zniżkę i czego wymaga?
+3. Ile kosztuje abonament?
+
+## Najczęstsza pomyłka
+
+⚠️ Kamera skierowana na ulicę lub ogród sąsiada. Nagrywaj własny teren.
+
 ---
 
 [← Sieć domowa](siec-domowa.md) · [wszystkie wybory w dziale](README.md) · [Wejście do domu →](wejscie-do-domu.md)

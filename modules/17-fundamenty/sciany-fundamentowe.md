@@ -44,6 +44,34 @@ Beton w szalunku.
 - **Minusy:** szalunki, wyższy koszt
 - **Wybierz, gdy:** budujesz piwnicę
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom bez piwnicy, dobry grunt | bloczki betonowe |
+| Wysokie ściany lub szybkie tempo | pustaki szalunkowe ze zbrojeniem |
+| Piwnica, skarpa, napór ziemi | ściana żelbetowa |
+
+## Przykład
+
+Ściana z bloczków ma pięć warstw i jeden metr wysokości. Murarz stawia ją w dwa dni. Gdy ma 2,5 m i trzyma ziemię, bloczki bez zbrojenia mogą się wybrzuszyć. Wtedy decyduje konstruktor, a nie cena sztuki.
+
+## Na co patrzeć
+
+- [ ] pełne spoiny i przewiązanie warstw
+- [ ] równa górna krawędź pod izolację poziomą
+- [ ] zasypywanie z obu stron na zmianę
+
+## O co zapytać
+
+1. Czy ściana jest liczona na napór ziemi?
+2. Kiedy wolno ją zasypać?
+3. Jak połączy się izolacja ściany z izolacją podłogi?
+
+## Najczęstsza pomyłka
+
+⚠️ Zasypanie wysokiej ściany z jednej strony, zanim powstanie strop, który ją podpiera.
+
 ---
 
 [← Płyta fundamentowa czy ławy](plyta-fundamentowa-czy-lawy.md) · [wszystkie wybory w dziale](README.md) · [Beton z wytwórni czy z betoniarki →](beton-z-wytworni-czy-z-betoniarki.md)

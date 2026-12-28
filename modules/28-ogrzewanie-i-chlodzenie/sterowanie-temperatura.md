@@ -40,6 +40,34 @@ Regulator w każdym pomieszczeniu.
 - **Minusy:** koszt, częste włączanie pompy
 - **Wybierz, gdy:** źródłem jest kocioł
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pompa ciepła i podłogówka wszędzie | krzywa grzewcza bez siłowników |
+| Pokój gościnny lub nasłoneczniony salon | termostaty tylko tam |
+| Grzejniki i kocioł na gaz | sterowanie w każdym pokoju ma więcej sensu |
+
+## Przykład
+
+Ustaw wszystkie pętle otwarte i przez tydzień zapisuj temperatury. Gdzie jest za ciepło, przykręć przepływ na rozdzielaczu o odrobinę. Po dwóch–trzech tygodniach dom sam trzyma 21–22 stopnie bez jednego termostatu.
+
+## Na co patrzeć
+
+- [ ] przepływomierze na rozdzielaczu
+- [ ] tabela ustawień powieszona w środku szafki
+- [ ] czujnik temperatury zewnętrznej od północy
+
+## O co zapytać
+
+1. Jaką temperaturę wody ustawiono na −20 i na +5 stopni?
+2. Kto wyreguluje przepływy i kiedy?
+3. Czy przewód do termostatów kładziemy mimo wszystko?
+
+## Najczęstsza pomyłka
+
+⚠️ Obniżanie temperatury na noc jak przy kaloryferach. Podłoga stygnie godzinami, a rano pompa musi pracować z największą mocą.
+
 ---
 
 [← Jak rozprowadzić ciepło](jak-rozprowadzic-cieplo.md) · [wszystkie wybory w dziale](README.md) · [Chłodzenie domu →](chlodzenie-domu.md)

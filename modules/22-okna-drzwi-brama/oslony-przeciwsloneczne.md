@@ -62,6 +62,35 @@ Materiał za szybą.
 - **Minusy:** ciepło już jest w środku
 - **Wybierz, gdy:** osłaniasz tylko przed wzrokiem
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Salon od południa, chcesz światła i cienia | żaluzje fasadowe |
+| Sypialnia, potrzebna ciemność | rolety zewnętrzne |
+| Zależy Ci na widoku | screeny |
+| Dom parterowy z wyjściem na taras | okap lub pergola |
+
+## Przykład
+
+Połóż dłoń na szybie od środka w lipcowe popołudnie, raz z zasłoną wewnętrzną, raz z roletą na zewnątrz. Zasłona zatrzymuje światło, ale ciepło już jest w pokoju. Dlatego osłona ma stać przed szybą.
+
+## Na co patrzeć
+
+- [ ] miejsce na skrzynkę i jej ocieplenie
+- [ ] kabel do każdego okna, także gdy osłony będą później
+- [ ] czujnik wiatru przy żaluzjach i pergoli
+
+## O co zapytać
+
+1. Przy jakim wietrze trzeba je zwinąć?
+2. Jak otworzę je, gdy nie ma prądu?
+3. Kto naprawi silnik zabudowany w elewacji?
+
+## Najczęstsza pomyłka
+
+⚠️ Rezygnacja z kabli, bo „na razie bez rolet”. Pierwsze upalne lato zmienia zdanie, a elewacja jest już gotowa.
+
 ## Uwaga
 
 ⚠️ Miejsce na kasetę i kabel do silnika trzeba przygotować na etapie murów.

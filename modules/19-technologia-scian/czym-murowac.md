@@ -44,6 +44,34 @@ Klej poliuretanowy z pistoletu.
 - **Minusy:** tylko w dopuszczonych systemach, zero tolerancji
 - **Wybierz, gdy:** producent i projekt to dopuszczają
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pustaki i bloczki o nierównych bokach | zaprawa zwykła |
+| Beton komórkowy, silikat i bloczki szlifowane | zaprawa klejowa |
+| Producent dopuszcza pianę do swoich bloczków | piana, tylko z jego systemu |
+
+## Przykład
+
+Cienka spoina ma 1–3 mm, więc nie wyrówna krzywej pierwszej warstwy. Jeśli ta ma 1 cm błędu, zniekształci cały mur. Dlatego murarz poświęca na pierwszą warstwę prawie cały dzień i ma rację.
+
+## Na co patrzeć
+
+- [ ] pierwsza warstwa sprawdzona niwelatorem
+- [ ] spoiny pełne tam, gdzie wymaga ich system
+- [ ] w upał bloczki lekko zwilżone, w mróz przerwa lub zaprawa zimowa
+
+## O co zapytać
+
+1. Co mówi instrukcja producenta tego bloczka?
+2. Czy piana jest dopuszczona do ścian nośnych w projekcie?
+3. Jak długo zaprawa nadaje się do użycia?
+
+## Najczęstsza pomyłka
+
+⚠️ Rozrabianie zaschniętej zaprawy wodą, żeby jej nie wyrzucić. Taka spoina już nie trzyma.
+
 ---
 
 [← Grubość muru nośnego](grubosc-muru-nosnego.md) · [wszystkie wybory w dziale](README.md) · [Nadproża →](nadproza.md)

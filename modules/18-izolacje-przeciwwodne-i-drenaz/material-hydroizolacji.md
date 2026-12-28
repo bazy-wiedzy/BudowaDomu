@@ -53,6 +53,35 @@ Osłona z wytłoczeniami.
 - **Minusy:** sama nie uszczelnia
 - **Wybierz, gdy:** jest dodatkiem
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pozioma na ławie i pod ścianami | papa termozgrzewalna |
+| Pionowa na ścianie fundamentowej | grubowarstwowa masa bitumiczna |
+| Cokół i miejsca pod tynk | szlam mineralny |
+| Ochrona gotowej izolacji | folia kubełkowa jako osłona |
+
+## Przykład
+
+Masa bitumiczna ma mieć po wyschnięciu 3 mm. Ekipa rozciąga wiadro na dwa razy większej ścianie i zostaje 1,5 mm. Policz: powierzchnia ściany razy zużycie z opakowania. Jeśli zostało pół palety wiader, izolacja jest za cienka.
+
+## Na co patrzeć
+
+- [ ] podłoże równe, zagruntowane i bez ostrych krawędzi
+- [ ] zaokrąglenie w narożniku ława–ściana
+- [ ] dwie warstwy z przerwą na schnięcie
+
+## O co zapytać
+
+1. Ile kilogramów na metr przewiduje producent?
+2. Czy masa nie rozpuści styropianu?
+3. Kiedy można zasypywać?
+
+## Najczęstsza pomyłka
+
+⚠️ Jedna warstwa cienkiego „dysperbitu” nazwana hydroizolacją przeciwwodną.
+
 ---
 
 [← Rodzaj hydroizolacji](rodzaj-hydroizolacji.md) · [wszystkie wybory w dziale](README.md) · [Ocieplenie fundamentu →](ocieplenie-fundamentu.md)

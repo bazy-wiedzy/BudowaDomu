@@ -22,6 +22,35 @@ Na podłogówce sprawdź opór cieplny. Płytki przewodzą najlepiej, a deska wa
 | **D. Winyl** | średni | są dzieci i zwierzęta |
 | **E. Gres** | średni | wykańczasz kuchnię, hol i łazienkę |
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Ogrzewanie podłogowe i pies | gres lub winyl |
+| Ciepło pod stopą i prawdziwe drewno | deska warstwowa klejona |
+| Niski budżet | panele laminowane dobrej klasy |
+| Bez podłogówki, na pokolenia | deska lita |
+
+## Przykład
+
+Opór cieplny podłogi z podkładem powinien być mały, zwykle do 0,15 m²K/W. Grube panele na miękkiej piance potrafią to przekroczyć. Woda w rurach musi być wtedy cieplejsza, a pompa zużywa więcej prądu.
+
+## Na co patrzeć
+
+- [ ] wilgotność wylewki zmierzona i zapisana
+- [ ] podłoga leży w domu kilka dni przed montażem
+- [ ] równość podłoża sprawdzona łatą 2 m
+
+## O co zapytać
+
+1. Czy producent dopuszcza ogrzewanie podłogowe i do jakiej temperatury?
+2. Ile razy da się ją odnowić?
+3. Jaka jest klasa ścieralności?
+
+## Najczęstsza pomyłka
+
+⚠️ Wybór po małej próbce w sklepie. Poproś o kilka desek i połóż je na dzień w swoim salonie.
+
 ## Ile to kosztuje
 
 ![Podłoga, zł/m²: Panele laminowane 110–180, Panele winylowe 165–290, Płytki gresowe 160–350, Drewno 200–350](../../assets/schematy/cena-podlogi.svg)

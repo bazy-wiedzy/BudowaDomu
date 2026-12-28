@@ -53,6 +53,35 @@ Drobne elementy.
 - **Minusy:** mnóstwo fug
 - **Wybierz, gdy:** układasz dno prysznica
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Podłoga w łazience | gres średniego formatu o dobrej antypoślizgowości |
+| Duża równa ściana | wielki format z doświadczoną ekipą |
+| Podłoga prysznica | mozaika, bo łatwo układa się w spadku |
+| Tylko ściany, niski budżet | glazura |
+
+## Przykład
+
+Płytka 120 na 60 w łazience o szerokości 170 cm daje jedną całą i wąski docinek 50 cm. Format 60 na 60 daje prawie trzy równe. Narysuj układ przed zakupem i dolicz 10–15% zapasu na docinki.
+
+## Na co patrzeć
+
+- [ ] jedna partia i kalibracja na wszystkich pudełkach
+- [ ] podłoże równe, sprawdzone długą łatą
+- [ ] klej na całej powierzchni, bez pustek
+
+## O co zapytać
+
+1. Jaka jest klasa antypoślizgowości na mokro i bosą stopę?
+2. Ile kosztuje układanie tego formatu?
+3. Skąd zaczynamy, żeby docinki były niewidoczne?
+
+## Najczęstsza pomyłka
+
+⚠️ Błyszczący gres na podłodze. Wygląda pięknie do pierwszego mokrego kroku.
+
 ---
 
 [← Czym wykończyć ściany łazienki](czym-wykonczyc-sciany-lazienki.md) · [wszystkie wybory w dziale](README.md) · [Baterie →](baterie.md)

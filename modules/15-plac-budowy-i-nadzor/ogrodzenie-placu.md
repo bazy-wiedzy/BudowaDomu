@@ -40,6 +40,34 @@ Ciężkie przęsła budowlane.
 - **Minusy:** koszt najmu przez wiele miesięcy
 - **Wybierz, gdy:** budowa jest krótka
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budowa przy ulicy i dzieci w okolicy | pełne panele lub mocna siatka od pierwszego dnia |
+| Wiesz, jakie będzie docelowe ogrodzenie | zrób teraz boki i tył |
+| Potrzebujesz płotu na kilka miesięcy | wynajem |
+
+## Przykład
+
+Docelowy płot od frontu postawiony przed budową prawie zawsze ucierpi od koparki i betoniarki. Boki i tył zwykle przetrwają. Od frontu daj więc szeroką bramę tymczasową, co najmniej 4–5 m.
+
+## Na co patrzeć
+
+- [ ] tablica informacyjna widoczna z drogi
+- [ ] brama otwierana na tyle szeroko, żeby wjechała betoniarka
+- [ ] zabezpieczone wykopy, także w weekend
+
+## O co zapytać
+
+1. Kto odpowiada za zamykanie placu?
+2. Czy granice są wznowione przez geodetę?
+3. Czy płot nie blokuje przyłączy i dojazdu dźwigu?
+
+## Najczęstsza pomyłka
+
+⚠️ Stawianie docelowego ogrodzenia „na oko”, bez geodety. Przesunięcie o 30 cm kończy się sporem.
+
 ---
 
 [← Inspektor nadzoru](inspektor-nadzoru.md) · [wszystkie wybory w dziale](README.md) · [Zaplecze i ochrona budowy →](zaplecze-i-ochrona-budowy.md)

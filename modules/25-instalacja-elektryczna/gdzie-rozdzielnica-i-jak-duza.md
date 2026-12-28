@@ -40,6 +40,34 @@ Szafa przygotowana pod sterowniki.
 - **Minusy:** miejsce i koszt
 - **Wybierz, gdy:** planujesz system przewodowy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom parterowy | jedna centralna |
+| Dwie kondygnacje | główna i mała na piętrze |
+| Fotowoltaika, ładowarka, automatyka | duża, z osobnym miejscem na urządzenia |
+
+## Przykład
+
+Dziś potrzebujesz 36 miejsc. Rozdzielnica na 48 wygląda na zapas, ale po dodaniu licznika do paneli, zabezpieczenia ładowarki i przekaźników zostaje kilka. Większa obudowa na etapie budowy to niewielka dopłata.
+
+## Na co patrzeć
+
+- [ ] dostęp bez drabiny i bez odsuwania szafy
+- [ ] opis każdego obwodu po polsku
+- [ ] wolne miejsce co najmniej 20–30%
+
+## O co zapytać
+
+1. Ile wyłączników różnicowoprądowych będzie i co odetnie każdy?
+2. Czy zostaną puste rury na poddasze i do garażu?
+3. Czy buczenie nie przeszkodzi w sypialni?
+
+## Najczęstsza pomyłka
+
+⚠️ Rozdzielnica w ścianie sypialni lub łazienki.
+
 ---
 
 [← Podejście do liczby gniazd](podejscie-do-liczby-gniazd.md) · [wszystkie wybory w dziale](README.md) · [Gdzie poprowadzić przewody →](gdzie-poprowadzic-przewody.md)

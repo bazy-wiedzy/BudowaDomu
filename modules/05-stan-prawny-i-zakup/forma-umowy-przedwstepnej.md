@@ -40,6 +40,34 @@ Zakup bez umowy wstępnej.
 - **Minusy:** brak czasu na sprawdzenia
 - **Wybierz, gdy:** wszystko zostało sprawdzone, a pieniądze są gotowe
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Kupujesz od rodziny lub znajomych, mała kwota | pisemna |
+| Czekasz na kredyt lub decyzję urzędu | akt notarialny |
+| Masz gotówkę i sprawdzone dokumenty | od razu umowa końcowa |
+
+## Przykład
+
+Sprzedający dostał lepszą ofertę i się wycofuje. Przy zwykłej umowie pisemnej możesz walczyć głównie o pieniądze. Przy akcie notarialnym możesz żądać przed sądem przeniesienia własności.
+
+## Na co patrzeć
+
+- [ ] numer księgi wieczystej i wszyscy właściciele w umowie
+- [ ] termin umowy końcowej i warunki, od których zależy
+- [ ] co się dzieje z wpłatą, gdy bank odmówi albo wyjdzie wada działki
+
+## O co zapytać
+
+1. Czy roszczenie można wpisać do księgi wieczystej?
+2. Kto płaci notariusza?
+3. Czy współmałżonek sprzedającego też podpisuje?
+
+## Najczęstsza pomyłka
+
+⚠️ Podpisanie wzoru z internetu bez warunków dotyczących kredytu, badań gruntu i warunków zabudowy.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Zadatek czy zaliczka →](zadatek-czy-zaliczka.md)

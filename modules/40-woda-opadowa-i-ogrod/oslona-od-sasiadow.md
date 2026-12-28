@@ -53,6 +53,35 @@ Wyższa bariera.
 - **Minusy:** liście, korzenie, odległość od domu
 - **Wybierz, gdy:** sąsiad ma okna na piętrze
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Taras widoczny z okien obok | panele lub pergola teraz, zieleń na później |
+| Długa granica | żywopłot |
+| Wąski pas ziemi | pnącza na siatce |
+| Okna na piętrze sąsiada | drzewo w dobrze dobranym miejscu |
+
+## Przykład
+
+Usiądź na krześle tam, gdzie będzie stół, i zaznacz tyczkami, skąd Cię widać. Zwykle to jedno lub dwa miejsca. Jeden krzew w odległości 3 m od stołu zasłania więcej niż 30 m tui przy płocie.
+
+## Na co patrzeć
+
+- [ ] docelowa szerokość i wysokość roślin
+- [ ] odległość od granicy i rur
+- [ ] miejsce na przycinanie z obu stron
+
+## O co zapytać
+
+1. Jak szybko rośnie i ile wody potrzebuje?
+2. Kto będzie to strzygł za dziesięć lat?
+3. Czy plan pozwala na wysoki płot?
+
+## Najczęstsza pomyłka
+
+⚠️ Sadzenie co 30 cm, żeby było gęsto od razu. Po kilku latach połowa usycha.
+
 ---
 
 [← Podlewanie ogrodu](podlewanie-ogrodu.md) · [wszystkie wybory w dziale](README.md)

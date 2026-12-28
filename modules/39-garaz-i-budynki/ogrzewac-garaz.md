@@ -40,6 +40,34 @@ Część ciepłej bryły.
 - **Minusy:** ocieplenie, brama, rachunki
 - **Wybierz, gdy:** urządzasz warsztat lub siłownię
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Tylko samochód i rowery | nieogrzewany |
+| W garażu są rury z wodą, pralka lub zasobnik | temperowany do kilku stopni |
+| Warsztat, siłownia | w pełni ogrzewany, z dobrą bramą |
+
+## Przykład
+
+Brama ma 12 m² i przepuszcza kilka razy więcej ciepła niż ściana. Ogrzewany garaż traci więc głównie przez nią. Zanim założysz grzejnik, sprawdź uszczelki: włóż kartkę pod zamkniętą bramę i pociągnij.
+
+## Na co patrzeć
+
+- [ ] ocieplona ściana i strop od strony domu
+- [ ] szczelne drzwi do domu
+- [ ] rury z wodą poza strefą mrozu
+
+## O co zapytać
+
+1. Jaką temperaturę naprawdę chcę tam mieć?
+2. Czy garaż jest w obliczeniach ciepła domu?
+3. Jak wyschnie mokry samochód?
+
+## Najczęstsza pomyłka
+
+⚠️ Ciepły, zamknięty garaż bez wentylacji. Mokre auto i sól rdzewieją w nim szybciej niż na mrozie.
+
 ---
 
 [← Posadzka garażu](posadzka-garazu.md) · [wszystkie wybory w dziale](README.md) · [Basen →](basen.md)

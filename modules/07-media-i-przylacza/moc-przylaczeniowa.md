@@ -42,6 +42,34 @@ Automatyka ogranicza ładowanie, gdy pracuje reszta.
 - **Minusy:** bardziej złożona instalacja
 - **Wybierz, gdy:** operator nie daje większej mocy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mały dom, bez auta elektrycznego | moc z niewielkim zapasem |
+| Pompa ciepła, indukcja i auto elektryczne | moc policzona przez projektanta, z zapasem |
+| Sieć nie da więcej | sterowanie, które nie włącza wszystkiego naraz |
+
+## Przykład
+
+Pompa bierze 4 kW, indukcja 7 kW, piekarnik 3 kW, a ładowarka 11 kW. Razem 25 kW, ale prawie nigdy naraz. Ładowarka, która sama zmniejsza moc podczas gotowania, pozwala zmieścić się w niższym przyłączu.
+
+## Na co patrzeć
+
+- [ ] lista urządzeń z mocami przekazana projektantowi
+- [ ] przyłącze trójfazowe
+- [ ] moc wpisana w warunkach i w umowie jest taka sama
+
+## O co zapytać
+
+1. Ile kosztuje każdy dodatkowy kilowat dziś, a ile później?
+2. Czy opłata stała rośnie z mocą?
+3. Czy ładowarka i pompa potrafią ograniczać pobór?
+
+## Najczęstsza pomyłka
+
+⚠️ Sumowanie wszystkich tabliczek znamionowych albo odwrotnie: wpisanie najniższej mocy, bo tak zrobił sąsiad.
+
 ---
 
 [← Gaz: przyłączać czy zrezygnować](gaz-przylaczac-czy-zrezygnowac.md) · [wszystkie wybory w dziale](README.md) · [Prąd na czas budowy →](prad-na-czas-budowy.md)

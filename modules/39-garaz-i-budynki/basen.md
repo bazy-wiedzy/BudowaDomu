@@ -53,6 +53,35 @@ Woda filtrowana roślinami.
 - **Minusy:** duża powierzchnia, wiedza
 - **Wybierz, gdy:** ogród jest rozległy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dzieci i pierwsze lato w domu | sezonowy, rozporowy lub stelażowy |
+| Kąpiecie się codziennie od maja do września | wkopany z kompozytu |
+| Nietypowy kształt i duży budżet | betonowy |
+| Lubisz naturę i masz dużo miejsca | staw kąpielowy |
+
+## Przykład
+
+Kup basen za kilkaset złotych i zapisuj na kalendarzu dni, w których ktoś pływał. Jeśli po sezonie jest ich mniej niż dwadzieścia, wkopany basen będzie kosztował kilkaset złotych za każde wejście do wody.
+
+## Na co patrzeć
+
+- [ ] zamykana furtka, przykrycie lub alarm, gdy są małe dzieci
+- [ ] miejsce na pompę, filtr i zrzut wody
+- [ ] osobny obwód z wyłącznikiem różnicowoprądowym
+
+## O co zapytać
+
+1. Ile rocznie kosztuje prąd, chemia, woda i serwis?
+2. Czy potrzebuję zgłoszenia?
+3. Dokąd odprowadzę wodę na zimę?
+
+## Najczęstsza pomyłka
+
+⚠️ Basen bez zabezpieczenia przed dziećmi. Małe dziecko tonie w ciszy i w kilka chwil, także u sąsiadów.
+
 ## Uwaga
 
 ⚠️ Zabezpiecz wodę przed dziećmi: ogrodzenie, przykrycie, alarm. Sprawdź też wymagane formalności.

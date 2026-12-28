@@ -44,6 +44,34 @@ Profil w grubości tynku.
 - **Minusy:** bardzo dokładna ekipa
 - **Wybierz, gdy:** wnętrze jest minimalistyczne
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Salon i sypialnie | MDF lub drewno |
+| Łazienka, wiatrołap, kuchnia | listwa wodoodporna lub cokół z płytek |
+| Minimalistyczne wnętrze | cokół zlicowany, zaplanowany przed tynkami |
+
+## Przykład
+
+Podłoga drewniana potrzebuje szczeliny około 1 cm przy ścianie. Listwa o grubości 1,2 cm ledwie ją zakryje, zwłaszcza na krzywej ścianie. Zmierz szczelinę, zanim zakochasz się w cienkiej listwie.
+
+## Na co patrzeć
+
+- [ ] listwa mocowana do ściany, a nie do podłogi
+- [ ] narożniki docięte, a nie zatkane akrylem
+- [ ] kolor zgodny z drzwiami lub ścianą
+
+## O co zapytać
+
+1. Jaka jest szczelina dylatacyjna?
+2. Czy pod listwą przejdzie kabel?
+3. Czy odkurzacz i robot jej nie obiją?
+
+## Najczęstsza pomyłka
+
+⚠️ Kupno listew na samym końcu, gdy ościeżnice mają już inną grubość i odcień.
+
 ---
 
 [← Gładź](gladz.md) · [wszystkie wybory w dziale](README.md)

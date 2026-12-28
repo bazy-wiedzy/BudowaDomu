@@ -40,6 +40,34 @@ Pomiary, kamera termowizyjna, protokół.
 - **Minusy:** koszt
 - **Wybierz, gdy:** odbierasz dom od firmy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Drobne prace wykończeniowe | samodzielnie z listą |
+| Konstrukcja, izolacje, dach | kierownik budowy |
+| Odbiór domu od dewelopera lub generalnego wykonawcy | niezależny inspektor |
+
+## Przykład
+
+Inspektor przyjeżdża z laserem, wilgotnościomierzem i kamerą na dwie godziny. Znajduje krzywe ościeża, nieszczelne okno i brak spadku pod prysznicem. Wykonawca poprawia to, bo jeszcze czeka na ostatnią ratę.
+
+## Na co patrzeć
+
+- [ ] protokół z listą usterek, terminem i podpisami
+- [ ] zdjęcia każdej usterki
+- [ ] zatrzymana część zapłaty do czasu poprawek
+
+## O co zapytać
+
+1. Według jakich tolerancji oceniamy?
+2. Kiedy sprawdzimy poprawki?
+3. Czy odbiór obejmuje próby: woda, prąd, wentylacja?
+
+## Najczęstsza pomyłka
+
+⚠️ Podpisanie protokołu „bez uwag”, bo ekipa się spieszy. Uwagi wpisz od razu, choćby ręcznie.
+
 ---
 
 [← Kiedy się wprowadzić](kiedy-sie-wprowadzic.md) · [wszystkie wybory w dziale](README.md)

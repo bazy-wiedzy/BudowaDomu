@@ -44,6 +44,34 @@ Miska z funkcją bidetu.
 - **Minusy:** cena, prąd przy misce
 - **Wybierz, gdy:** przygotujesz gniazdo
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Nowa łazienka | podwieszana |
+| Szybki remont bez kucia | stojąca kompaktowa |
+| Osoba starsza lub z ograniczoną sprawnością | myjąca, na wyższej wysokości |
+
+## Przykład
+
+Stelaż przykręca się do ściany raz na trzydzieści lat. Wysokość misy wybiera się przy montażu, zwykle 40–43 cm, a dla wysokich i starszych kilka centymetrów wyżej. Usiądź w sklepie i zmierz.
+
+## Na co patrzeć
+
+- [ ] stelaż przykręcony do ściany nośnej lub podłogi
+- [ ] mata wygłuszająca między misą a płytką
+- [ ] gniazdko obok, nawet gdy na razie bez deski myjącej
+
+## O co zapytać
+
+1. Czy przez przycisk da się wymienić części?
+2. Ile miejsca zostaje przed misą?
+3. Czy spłuczka nie sąsiaduje z łóżkiem za ścianą?
+
+## Najczęstsza pomyłka
+
+⚠️ Zabudowanie stelaża bez dostępu do zaworu.
+
 ---
 
 [← Wanna czy prysznic](wanna-czy-prysznic.md) · [wszystkie wybory w dziale](README.md) · [Czym wykończyć ściany łazienki →](czym-wykonczyc-sciany-lazienki.md)

@@ -57,6 +57,35 @@ Twarde lub elastyczne włókno drzewne.
 - **Minusy:** cena, grubość
 - **Wybierz, gdy:** zależy Ci na naturalnych materiałach
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowa więźba i dobra ekipa od zabudowy | wełna w dwóch warstwach |
+| Skomplikowany dach | piana otwartokomórkowa |
+| Nieużytkowe poddasze, płaski strop | celuloza wdmuchiwana |
+| Upały pod skosem | płyty drzewne |
+
+## Przykład
+
+Między krokwiami mieści się 18 cm wełny, a potrzebujesz około 30. Druga warstwa pod krokwiami przykrywa drewno, które inaczej byłoby zimnym paskiem co 80 cm. Zobaczysz je na zdjęciu z kamery termowizyjnej.
+
+## Na co patrzeć
+
+- [ ] wełna docięta z zapasem, bez dziur przy krokwiach
+- [ ] paroizolacja i taśmy dopiero po sprawdzeniu wilgotności drewna
+- [ ] brak ucisku na membranę dachową
+
+## O co zapytać
+
+1. Jaka łączna grubość i lambda?
+2. Jak rozwiązano murłatę i ścianę kolankową?
+3. Jak znajdziemy przeciek pod pianą?
+
+## Najczęstsza pomyłka
+
+⚠️ Zakrycie mokrej wełny lub mokrych krokwi płytami. Wilgoć zostaje na lata.
+
 ## Uwaga
 
 ⚠️ Przed pianą sprawdź, czy producent membrany i systemu dopuszcza takie połączenie.

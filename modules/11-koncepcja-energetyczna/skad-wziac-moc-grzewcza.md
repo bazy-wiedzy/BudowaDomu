@@ -40,6 +40,34 @@ Straty każdego pokoju według normy.
 - **Minusy:** wymaga projektanta instalacji
 - **Wybierz, gdy:** zamawiasz urządzenia
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Rozmawiasz wstępnie o budżecie | przelicznik z metrażu, tylko orientacyjnie |
+| Masz gotowy projekt | charakterystyka energetyczna jako punkt wyjścia |
+| Zamawiasz pompę ciepła | obliczenie obciążenia cieplnego |
+
+## Przykład
+
+Dom 130 m² według „100 W na metr” potrzebuje 13 kW. Obliczenie dla dobrze ocieplonego budynku potrafi dać około połowy tego. Pompa dwa razy za duża jest droższa, częściej się włącza i szybciej zużywa.
+
+## Na co patrzeć
+
+- [ ] temperatura zewnętrzna przyjęta dla Twojej strefy
+- [ ] wynik osobno dla każdego pokoju
+- [ ] dane okien i ocieplenia takie, jak naprawdę zamówiono
+
+## O co zapytać
+
+1. Jaką metodą policzono tę moc?
+2. Co przyjęto dla wentylacji?
+3. Jak pompa poradzi sobie w najzimniejsze dni?
+
+## Najczęstsza pomyłka
+
+⚠️ Dobieranie mocy „z zapasem, żeby nie zabrakło”. Przy kotle to drobiazg, przy pompie ciepła błąd na lata.
+
 ---
 
 [← Na co dopłacić najpierw](na-co-doplacic-najpierw.md) · [wszystkie wybory w dziale](README.md)

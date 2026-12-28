@@ -49,6 +49,35 @@ Rezygnacja z zakupu.
 - **Minusy:** dalsze szukanie
 - **Wybierz, gdy:** nie podpisano jeszcze umowy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Projekt nie jest jeszcze kupiony | wybierz inny |
+| Nie zgadza się jedna rzecz, np. kąt dachu | przeróbka |
+| Działka jeszcze nie jest Twoja | rozważ inną |
+| Plan jest przestarzały, a Tobie się nie spieszy | wniosek o zmianę planu |
+
+## Przykład
+
+Plan wymaga dachu od 30 stopni, a projekt ma 25. Podniesienie kąta zmienia więźbę, wysokość domu i skosy, ale jest wykonalne. Gdy projekt jest o trzy metry za szeroki, przeróbka oznacza właściwie nowy dom.
+
+## Na co patrzeć
+
+- [ ] wszystkie punkty planu odhaczone jeden po drugim
+- [ ] wycena przeróbki razem z konstrukcją, a nie samej elewacji
+- [ ] zgoda autora projektu na zmiany
+
+## O co zapytać
+
+1. Ile zmian robi z tego projekt indywidualny?
+2. Czy można oddać lub wymienić kupiony projekt?
+3. Kto sprawdzi zgodność na piśmie przed złożeniem?
+
+## Najczęstsza pomyłka
+
+⚠️ Liczenie, że urząd nie zauważy różnicy kilku stopni lub centymetrów. Zauważy, a Ty stracisz tygodnie.
+
 ---
 
 [← Działka z planem, z WZ czy bez niczego](dzialka-z-planem-z-wz-czy-bez-niczego.md) · [wszystkie wybory w dziale](README.md) · [Działka budowlana, rolna czy leśna →](dzialka-budowlana-rolna-czy-lesna.md)

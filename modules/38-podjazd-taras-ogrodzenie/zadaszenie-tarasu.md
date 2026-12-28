@@ -53,6 +53,35 @@ Lekka osłona.
 - **Minusy:** składanie przed wiatrem
 - **Wybierz, gdy:** testujesz, gdzie potrzebny jest cień
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Cień tylko w upały | markiza lub parasol |
+| Siedzisz na zewnątrz od kwietnia do października | pergola z ruchomymi lamelami |
+| Mocno pada i masz meble na zewnątrz | stały dach |
+| Mały budżet | żagiel, zdejmowany na zimę |
+
+## Przykład
+
+Stały dach o głębokości 4 m zabiera słońce z salonu także w styczniu. Przezroczyste pokrycie pomaga, ale latem grzeje jak szklarnia. Zrób próbę z plandeką na tydzień, zanim zamówisz konstrukcję.
+
+## Na co patrzeć
+
+- [ ] wzmocnienie w ścianie przygotowane przed ociepleniem
+- [ ] odpływ wody z zadaszenia
+- [ ] zakotwienie w fundamencie, a nie w płytkach
+
+## O co zapytać
+
+1. Jaki wiatr i śnieg wytrzyma?
+2. Czy potrzebne jest zgłoszenie lub pozwolenie?
+3. Kto uszczelni styk z elewacją?
+
+## Najczęstsza pomyłka
+
+⚠️ Przykręcenie ciężkiej markizy do samego styropianu na zwykłych kołkach.
+
 ---
 
 [← Taras](taras.md) · [wszystkie wybory w dziale](README.md) · [Ogrodzenie →](ogrodzenie.md)

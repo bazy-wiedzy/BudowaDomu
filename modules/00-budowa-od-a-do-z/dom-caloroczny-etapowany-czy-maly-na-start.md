@@ -42,6 +42,34 @@ Projekt przewiduje późniejsze skrzydło.
 - **Minusy:** druga budowa, nowe formalności, łączenie starego z nowym
 - **Wybierz, gdy:** potrzeby naprawdę wzrosną dopiero za lata
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Masz pieniądze na całość i mieszkasz w wynajętym | całość od razu |
+| Starcza na dom, ale nie na poddasze i ogród | cała bryła, wykończenie etapami |
+| Jest Was dwoje, a działka jest duża | mały dom z miejscem na rozbudowę |
+
+## Przykład
+
+Rodzina kończy parter, a na poddaszu zostawia ocieplony dach, doprowadzone rury i kable zakończone w puszkach. Po trzech latach robi tam pokoje bez kucia parteru. Gdyby pominęła rury, musiałaby rozbierać gotową łazienkę.
+
+## Na co patrzeć
+
+- [ ] instalacje doprowadzone i opisane tam, gdzie będzie drugi etap
+- [ ] ocieplenie i szczelność zrobione w całości już teraz
+- [ ] drzwi lub klapa, która oddziela kurz drugiego etapu od mieszkania
+
+## O co zapytać
+
+1. Które roboty wykonane później będą dwa razy droższe?
+2. Czy formalnie mogę zamieszkać w części domu?
+3. Kto i kiedy dokończy resztę?
+
+## Najczęstsza pomyłka
+
+⚠️ Odkładanie rzeczy, których nie widać: izolacji, okablowania i odwodnienia. Wykończenie może poczekać, one nie.
+
 ## Uwaga
 
 ⚠️ Rozbudowę trzeba przewidzieć w projekcie: fundament, dach i trasy instalacji.

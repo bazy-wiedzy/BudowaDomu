@@ -31,6 +31,33 @@ Płytki w strefach mokrych, drewno w suchych.
 - **Minusy:** łączenia i różne grubości
 - **Wybierz, gdy:** chcesz drewna w salonie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mały dom, otwarty parter | jeden materiał |
+| Wejście z ogrodu prosto do kuchni | dwa materiały |
+
+## Przykład
+
+Styk drewna i płytek to dwie grubości: 14 mm deski z klejem i 10 mm płytki z klejem. Bez zaplanowania w wylewce zostanie próg. Ustal grubości i linię styku przed wylewką, a potem wystarczy cienki profil lub elastyczna fuga.
+
+## Na co patrzeć
+
+- [ ] różnica grubości uwzględniona w wylewce
+- [ ] styk pod drzwiami lub w linii zabudowy
+- [ ] dylatacja w miejscu styku
+
+## O co zapytać
+
+1. Gdzie dokładnie przebiega linia podziału?
+2. Czy wyspa stoi na jednym materiale?
+3. Jak wykończymy próg na taras?
+
+## Najczęstsza pomyłka
+
+⚠️ Podział w środku pokoju, bo „tu kończyła się paczka”.
+
 ---
 
 [← Podłoga w pokojach](podloga-w-pokojach.md) · [wszystkie wybory w dziale](README.md) · [Drzwi wewnętrzne →](drzwi-wewnetrzne.md)

@@ -40,6 +40,34 @@ Wszystkie branże w jednym modelu.
 - **Minusy:** wyższa cena, mało biur
 - **Wybierz, gdy:** dom ma dużo instalacji
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Projekt gotowy, prosta bryła | rysunki 2D i jedna wizualizacja |
+| Trudno Ci wyobrazić sobie rzut | wizualizacje i spacer 3D |
+| Rekuperacja, klimatyzacja i dużo rur | model 3D z instalacjami |
+
+## Przykład
+
+Na płaskich rysunkach kanał wentylacyjny i belka stropowa są na dwóch różnych kartkach. Dopiero w modelu widać, że mają się minąć w tym samym miejscu. Poprawka na ekranie trwa minuty, a na budowie kończy się obniżonym sufitem.
+
+## Na co patrzeć
+
+- [ ] przekroje przez schody, łazienki i najniższe miejsca
+- [ ] pliki, które otworzy też instalator
+- [ ] wymiary na rysunkach, bo ekipa buduje z nich, a nie z obrazka
+
+## O co zapytać
+
+1. Czy instalacje będą sprawdzone ze stropem i belkami?
+2. W jakim formacie dostanę pliki?
+3. Ile zmian w modelu jest w cenie?
+
+## Najczęstsza pomyłka
+
+⚠️ Zachwyt wizualizacją. Ładny obrazek nie mówi, jak uszczelnić okno ani gdzie poprowadzić rurę.
+
 ---
 
 [← Kto prowadzi projekt](kto-prowadzi-projekt.md) · [wszystkie wybory w dziale](README.md)

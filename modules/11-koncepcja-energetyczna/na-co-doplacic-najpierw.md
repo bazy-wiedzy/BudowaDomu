@@ -49,6 +49,35 @@ Produkcja własnego prądu.
 - **Minusy:** zależna od zasad rozliczeń
 - **Wybierz, gdy:** dom i tak jest dobrze ocieplony
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Projekt dopiero powstaje | ocieplenie i szczelność |
+| Dużo szkła od południa i zachodu | lepsze okna i osłony |
+| Szczelny dom i alergia lub hałas ulicy | rekuperacja |
+| Dom gotowy, wysokie rachunki za prąd | fotowoltaika |
+
+## Przykład
+
+Masz 30 tys. zł do wydania. Panele dołożysz za trzy lata w dwa dni. Dziesięciu centymetrów ocieplenia pod podłogą nie dołożysz nigdy. Najpierw kup to, czego później nie da się poprawić.
+
+## Na co patrzeć
+
+- [ ] ciągłość ocieplenia na każdym styku
+- [ ] próba szczelności zapisana w umowie
+- [ ] przygotowane trasy pod rzeczy odłożone na później
+
+## O co zapytać
+
+1. Ile kilowatogodzin rocznie oszczędza ta dopłata?
+2. Czy da się to zrobić później bez kucia?
+3. Czy jest na to dotacja i jakie ma warunki?
+
+## Najczęstsza pomyłka
+
+⚠️ Kupowanie najmocniejszego urządzenia do słabo ocieplonego domu. Taniej jest nie tracić ciepła, niż je produkować.
+
 ---
 
 [← Nowe czy dotychczasowe warunki techniczne](nowe-czy-dotychczasowe-warunki-techniczne.md) · [wszystkie wybory w dziale](README.md) · [Skąd wziąć moc grzewczą →](skad-wziac-moc-grzewcza.md)

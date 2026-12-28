@@ -40,6 +40,34 @@ Grzałki pod szkłem.
 - **Minusy:** wolniejsza i mniej oszczędna
 - **Wybierz, gdy:** bardzo rzadko gotujesz
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Nowy dom | indukcja |
+| Masz gaz i lubisz ogień | gazowa, z wentylacją |
+| Stare garnki i bardzo mały budżet | ceramiczna |
+
+## Przykład
+
+Przyłóż magnes do dna swoich garnków. Jeśli trzyma mocno, zadziałają na indukcji. Zagotowanie litra wody trwa na niej zwykle krócej niż na gazie, a kuchnia mniej się nagrzewa.
+
+## Na co patrzeć
+
+- [ ] osobny obwód i przewód o właściwym przekroju
+- [ ] wentylacja pod płytą
+- [ ] odległość od okna, ściany i wysokiej szafy
+
+## O co zapytać
+
+1. Czy moc płyty mieści się w przyłączu?
+2. Czy można ograniczyć jej moc?
+3. Ile pól użyję naraz?
+
+## Najczęstsza pomyłka
+
+⚠️ Podłączenie płyty przez montera bez uprawnień. Tracisz gwarancję i ryzykujesz przegrzany przewód.
+
 ---
 
 [← Okap](okap.md) · [wszystkie wybory w dziale](README.md)

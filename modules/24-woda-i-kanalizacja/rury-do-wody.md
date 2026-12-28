@@ -40,6 +40,34 @@ Lutowane lub zaprasowane rury.
 - **Minusy:** cena, wrażliwość na niektórą wodę
 - **Wybierz, gdy:** rury są widoczne w pomieszczeniu technicznym
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Nowy dom, układ rozdzielaczowy | PEX wielowarstwowy |
+| Długie proste odcinki w kotłowni | polipropylen lub miedź |
+| Widoczna instalacja w dobrym wnętrzu | miedź |
+
+## Przykład
+
+Zamów projekt, w którym rura od rozdzielacza do kranu jest jednym kawałkiem. Wtedy pod podłogą nie ma ani jednej złączki, a przeciek może powstać tylko tam, gdzie da się go zobaczyć.
+
+## Na co patrzeć
+
+- [ ] próba ciśnieniowa z manometrem przed zakryciem, z protokołem
+- [ ] rury w otulinie
+- [ ] zdjęcia tras z miarką
+
+## O co zapytać
+
+1. Czy zaciskarka pasuje do systemu tych złączek?
+2. Jaki dokument potwierdza dopuszczenie do wody pitnej?
+3. Ile lat gwarancji daje system, a ile instalator?
+
+## Najczęstsza pomyłka
+
+⚠️ Mieszanie rur jednego producenta ze złączkami drugiego. Gwarancji nie uzna żaden.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Układ instalacji wodnej →](uklad-instalacji-wodnej.md)

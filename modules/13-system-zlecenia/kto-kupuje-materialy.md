@@ -40,6 +40,34 @@ Materiały budowlane wykonawca, wykończenie inwestor.
 - **Minusy:** wymaga listy, kto co dostarcza
 - **Wybierz, gdy:** budujesz z jedną główną firmą
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pracujesz na etacie | wykonawca |
+| Masz czas, rabaty i miejsce na magazyn | inwestor |
+| Chcesz kontroli nad tym, co widać | podział: konstrukcja wykonawca, wykończenie Ty |
+
+## Przykład
+
+Kupujesz sam bloczki i oszczędzasz 3 tys. zł. Dostawa spóźnia się o dwa dni, a czteroosobowa ekipa stoi. Rachunek za przestój zjada oszczędność. Kto kupuje, ten pilnuje terminów.
+
+## Na co patrzeć
+
+- [ ] lista materiałów z nazwą, klasą i ilością w umowie
+- [ ] kto rozładowuje i liczy przy dostawie
+- [ ] co się dzieje z resztkami i zwrotami
+
+## O co zapytać
+
+1. Jaka jest cena materiału, a jaka robocizny?
+2. Jaki podatek VAT zapłacę w każdym wariancie?
+3. Kto odpowiada, gdy materiał okaże się wadliwy?
+
+## Najczęstsza pomyłka
+
+⚠️ Zapis „materiały równoważne” bez Twojej zgody. Każda zamiana powinna być potwierdzona wiadomością.
+
 ---
 
 [← Do jakiego stanu zlecić](do-jakiego-stanu-zlecic.md) · [wszystkie wybory w dziale](README.md) · [Skąd wziąć wykonawcę →](skad-wziac-wykonawce.md)

@@ -21,6 +21,35 @@ PVC daje najlepszy stosunek ceny do parametrów. Aluminium wybierz do dużych pr
 | **C. Drewno i aluminium** | wysoki | chcesz drewna bez malowania z zewnątrz |
 | **D. Aluminium** | wysoki | przeszklenia są bardzo duże |
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowe okna, rozsądny budżet | PVC |
+| Dom tradycyjny, lubisz dbać o drewno | drewno |
+| Ciepło drewna bez malowania | drewno z aluminium na zewnątrz |
+| Szerokie przesuwne tafle | aluminium |
+
+## Przykład
+
+Nie musisz wybierać jednego materiału. Częsty układ to PVC w pokojach i aluminiowe drzwi przesuwne w salonie, w tym samym kolorze od zewnątrz. Poproś o próbki obu, bo odcienie potrafią się różnić.
+
+## Na co patrzeć
+
+- [ ] wzmocnienie stalowe w ramach z PVC
+- [ ] otwieranie sprawdzone w salonie na dużym skrzydle
+- [ ] podział okna taki, żeby dało się je umyć
+
+## O co zapytać
+
+1. Jaka jest gwarancja na okleinę od południa?
+2. Kto reguluje okucia po pierwszym roku?
+3. Ile tygodni trwa dostawa?
+
+## Najczęstsza pomyłka
+
+⚠️ Ciemne okna z PVC od południa o bardzo dużych wymiarach. Nagrzewają się i pracują, a skrzydło zaczyna ocierać.
+
 ## Ile to kosztuje
 
 ![Okna, zł/m²: PVC, trzy szyby 650–1 350, Drewno 900–1 500, Aluminium 1 200–2 000](../../assets/schematy/cena-okna.svg)

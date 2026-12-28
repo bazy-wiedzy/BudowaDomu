@@ -53,6 +53,35 @@ Kaseta w ścianie działowej.
 - **Minusy:** słabsza akustyka, kaseta zajmuje ścianę
 - **Wybierz, gdy:** pomieszczenie to spiżarnia lub garderoba
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Ograniczony budżet | przylgowe |
+| Nowoczesny wygląd bez ryzyka | bezprzylgowe z regulowaną ościeżnicą |
+| Gładka ściana jest dla Ciebie ważna | ukryta ościeżnica, zamówiona przed tynkami |
+| Brak miejsca na skrzydło | przesuwne w ścianie |
+
+## Przykład
+
+Rekuperator nawiewa do sypialni, a wyciąga z łazienki. Powietrze musi przejść pod drzwiami, więc potrzebna jest szczelina około 1 cm albo kratka. Drzwi szczelne do podłogi zatrzymają wentylację całego domu.
+
+## Na co patrzeć
+
+- [ ] otwory jednej wysokości, mierzone od gotowej podłogi
+- [ ] kierunek otwierania zaznaczony na rzucie
+- [ ] montaż po podłogach i malowaniu, przy normalnej wilgotności
+
+## O co zapytać
+
+1. Jaką grubość ściany obejmie ościeżnica?
+2. Ile decybeli tłumi skrzydło?
+3. Czy do łazienki jest wersja z wentylacją?
+
+## Najczęstsza pomyłka
+
+⚠️ Zakup drzwi przed zmierzeniem otworów po tynkach i wylewkach.
+
 ---
 
 [← Układ jednej podłogi czy podział](uklad-jednej-podlogi-czy-podzial.md) · [wszystkie wybory w dziale](README.md) · [Farba →](farba.md)

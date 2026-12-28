@@ -40,6 +40,34 @@ Możliwość zabudowy nieznana.
 - **Minusy:** nowa WZ wymaga obowiązującego planu ogólnego, a wynik jest niepewny
 - **Wybierz, gdy:** umowa zależy od uzyskania decyzji
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz budować bez niespodzianek | działka z planem miejscowym |
+| Sprzedający pokazuje decyzję WZ | sprawdź, czy jest ostateczna, ważna i pasuje do Twojego domu |
+| Nie ma planu ani WZ | najpierw gmina, potem pieniądze |
+
+## Przykład
+
+Decyzja WZ mówi: dach dwuspadowy 35–45 stopni, szerokość frontu do 12 m. Ty chcesz parterowy dom o szerokości 18 m z płaskim dachem. Działka jest „budowlana”, ale nie dla tego domu.
+
+## Na co patrzeć
+
+- [ ] numer uchwały planu i symbol terenu, na którym leży działka
+- [ ] data i termin ważności decyzji WZ oraz na kogo jest wydana
+- [ ] co plan przewiduje na sąsiednich działkach
+
+## O co zapytać
+
+1. Czy gmina ma już plan ogólny i co mówi o tym miejscu?
+2. Czy WZ da się przenieść na mnie i kto to załatwi?
+3. Czy mój projekt mieści się we wszystkich punktach decyzji?
+
+## Najczęstsza pomyłka
+
+⚠️ Przeczytanie tylko pierwszej strony decyzji. Najważniejsze liczby są w środku: linia zabudowy, wysokość, dach, zieleń.
+
 ## Uwaga
 
 ⚠️ Dla wniosków złożonych od 1 września 2026 r. gmina bez obowiązującego planu ogólnego nie wyda nowej WZ.

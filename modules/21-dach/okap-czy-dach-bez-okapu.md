@@ -35,6 +35,33 @@ Dach wystaje poza ściany.
 - **Minusy:** zacieki, słońce, trudny detal rynny
 - **Wybierz, gdy:** elewacja jest odporna, a wykonawca doświadczony
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Jasny tynk, duże okna od południa | okap |
+| Nowoczesna bryła i trwała elewacja | bez okapu, z dopracowanym detalem |
+
+## Przykład
+
+Obejdź osiedle po kilku latach od budowy. Porównaj jasne ściany domów z okapem i bez. Szare smugi pod parapetami i przy rynnach pokażą Ci, jak będzie wyglądał Twój dom.
+
+## Na co patrzeć
+
+- [ ] detal styku dachu ze ścianą narysowany w skali
+- [ ] rynna, która nie leje na elewację
+- [ ] siatka przeciw ptakom i gryzoniom w szczelinie wentylacyjnej
+
+## O co zapytać
+
+1. Jak głęboki okap zasłoni słońce w lipcu, a wpuści w styczniu?
+2. Gdzie jest ukryta rynna i jak ją wyczyścić?
+3. Czy okap mieści się w odległości od granicy?
+
+## Najczęstsza pomyłka
+
+⚠️ Obcięcie okapu w gotowym projekcie, żeby było taniej, bez zmiany detalu ściany i okien.
+
 ---
 
 [← Rynny](rynny.md) · [wszystkie wybory w dziale](README.md) · [Doświetlenie poddasza →](doswietlenie-poddasza.md)

@@ -44,6 +44,34 @@ Małe zmiany co kilka dni.
 - **Minusy:** cierpliwość
 - **Wybierz, gdy:** instalacja jest już wyrównana
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dopiero uruchomiono pompę | regulacja z instalatorem |
+| Działa, ale w jednych pokojach jest za ciepło | samodzielne strojenie małymi krokami |
+| Wyjeżdżasz na długo | zostaw ustawienia, obniż tylko o 1–2 stopnie |
+
+## Przykład
+
+Zapisz w zeszycie: data, temperatura na dworze, w salonie i w sypialni, zużycie prądu. Zmień jedną rzecz i poczekaj dwa–trzy dni. Podłoga reaguje wolno, więc codzienne kręcenie niczego Ci nie powie.
+
+## Na co patrzeć
+
+- [ ] zdjęcie ustawień początkowych
+- [ ] wszystkie pętle otwarte i odpowietrzone
+- [ ] ciśnienie w instalacji w zakresie z instrukcji
+
+## O co zapytać
+
+1. Jaką krzywą grzewczą ustawiono?
+2. Czy grzałka się włącza i kiedy?
+3. Jakie zużycie w pierwszym roku jest normalne?
+
+## Najczęstsza pomyłka
+
+⚠️ Ocena rachunku po pierwszej zimie. Mokry dom zużywa więcej, druga zima pokaże prawdę.
+
 ---
 
 [← Kiedy wykańczać poddasze i zabudowy](kiedy-wykanczac-poddasze-i-zabudowy.md) · [wszystkie wybory w dziale](README.md)

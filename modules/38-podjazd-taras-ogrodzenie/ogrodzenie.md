@@ -22,6 +22,35 @@ Front reprezentacyjny, boki i tył z paneli lub siatki z żywopłotem to najleps
 | **D. Murowane lub gabiony** | wysoki | działka jest przy ruchliwej drodze |
 | **E. Drewno** | średni | pasuje do domu i masz czas na olejowanie |
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Boki i tył | siatka z żywopłotem lub panele |
+| Front | przęsła metalowe |
+| Hałas z drogi | pełny mur lub gabiony, po sprawdzeniu planu |
+| Wiejska okolica | drewno |
+
+## Przykład
+
+Działka 25 na 40 m ma 130 m obwodu. Różnica 200 zł na metrze to 26 tys. zł. Dlatego ładny płot daj na 25 metrach frontu, a na reszcie prosty z krzewami.
+
+## Na co patrzeć
+
+- [ ] granice wznowione przez geodetę
+- [ ] słupki na głębokości poniżej mrozu lub zgodnie z systemem
+- [ ] przejście dla jeży i miejsce na wodę pod podmurówką
+
+## O co zapytać
+
+1. Co mówi plan miejscowy o wysokości i prześwitach?
+2. Czy sąsiad dorzuci się do wspólnego odcinka?
+3. Gdzie staną śmietnik, licznik i skrzynka?
+
+## Najczęstsza pomyłka
+
+⚠️ Pełna podmurówka na terenie ze spadkiem. Woda zbiera się przed nią albo u sąsiada.
+
 ## Ile to kosztuje
 
 ![Ogrodzenie, zł/m bieżący: Siatka 80–160, Panele 130–280, Murowane 400–1 200](../../assets/schematy/cena-ogrodzenie.svg)

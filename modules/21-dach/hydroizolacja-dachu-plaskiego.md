@@ -55,6 +55,35 @@ Roślinność nad hydroizolacją.
 - **Minusy:** ciężar i pielęgnacja
 - **Wybierz, gdy:** konstrukcja to uwzględnia
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Prosty dach i lokalni dekarze | papa dwuwarstwowa |
+| Duża połać, panele na dachu | membrana PVC lub TPO |
+| Mały dach nad garażem | EPDM w jednym kawałku |
+| Widok z piętra na dach | dach zielony na pewnej izolacji |
+
+## Przykład
+
+Po deszczu wejdź na drabinę. Jeśli po dwóch dniach stoi kałuża wielkości stołu, spadek jest za mały. Woda sama w sobie nie szkodzi od razu, ale zimą zamarza, a brud i korzenie szukają łączeń.
+
+## Na co patrzeć
+
+- [ ] spadek w całej warstwie, a nie tylko „w kierunku wpustu”
+- [ ] wywinięcie izolacji na attykę i kominy
+- [ ] dodatkowy przelew awaryjny w attyce
+
+## O co zapytać
+
+1. Kto robi próbę szczelności i jak?
+2. Czy po dachu można chodzić do paneli?
+3. Co ile lat trzeba przeglądu, żeby gwarancja działała?
+
+## Najczęstsza pomyłka
+
+⚠️ Jeden wpust bez przelewu awaryjnego. Zatyka go garść liści, a dach zamienia się w basen.
+
 ---
 
 [← Warstwa pod pokryciem](warstwa-pod-pokryciem.md) · [wszystkie wybory w dziale](README.md) · [Ocieplenie dachu skośnego →](ocieplenie-dachu-skosnego.md)

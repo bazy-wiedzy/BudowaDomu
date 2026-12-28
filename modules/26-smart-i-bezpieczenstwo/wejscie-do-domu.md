@@ -40,6 +40,34 @@ Nakładka lub zamek elektroniczny.
 - **Minusy:** bateria, bezpieczeństwo aplikacji
 - **Wybierz, gdy:** często przyjmujesz gości lub ekipy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Lubisz prostotę | dobry klucz i wkładka |
+| Dzieci gubią klucze | klawiatura lub czytnik |
+| Wpuszczasz opiekunkę, kuriera, ekipę | zamek z telefonu, z kodami czasowymi |
+
+## Przykład
+
+Jest zima, telefon padł, a bateria zamka też. Bez zwykłej wkładki lub zewnętrznego styku do zasilenia stoisz na mrozie. Zapytaj sprzedawcę właśnie o ten scenariusz.
+
+## Na co patrzeć
+
+- [ ] awaryjne otwarcie kluczem
+- [ ] ostrzeżenie o słabej baterii
+- [ ] kabel do drzwi, jeśli elektrozamek ma być zasilany na stałe
+
+## O co zapytać
+
+1. Jak usunę dostęp zgubionego telefonu?
+2. Czy zamek działa bez internetu?
+3. Czy zachowuje klasę odporności na włamanie?
+
+## Najczęstsza pomyłka
+
+⚠️ Jeden kod dla wszystkich, od lat ten sam, z widocznie wytartymi cyframi.
+
 ---
 
 [← Alarm](alarm.md) · [wszystkie wybory w dziale](README.md) · [Wykrywanie zagrożeń →](wykrywanie-zagrozen.md)

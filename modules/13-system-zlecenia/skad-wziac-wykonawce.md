@@ -40,6 +40,34 @@ Przedsiębiorstwo z biurem i historią.
 - **Minusy:** wyższa cena
 - **Wybierz, gdy:** zależy Ci na trwałości i gwarancji
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Znajomi skończyli dom w ostatnich dwóch latach | polecenie |
+| Nie znasz nikogo | portale, ale tylko jako lista do sprawdzenia |
+| Chcesz jednej umowy na większość prac | lokalna firma |
+
+## Przykład
+
+Wsiądź w samochód i poszukaj budów w okolicy. Porządek na placu, równe spoiny i przykryte materiały mówią więcej niż strona internetowa. Zatrzymaj się i zapytaj właściciela, kto buduje.
+
+## Na co patrzeć
+
+- [ ] dwa adresy: budowa w toku i dom sprzed kilku lat
+- [ ] dane firmy w CEIDG lub KRS
+- [ ] polisa OC z datą ważności
+
+## O co zapytać
+
+1. Czy mogę zobaczyć budowę, którą teraz prowadzisz?
+2. Kto konkretnie będzie u mnie pracował?
+3. Co poprawiałeś po ostatnim odbiorze?
+
+## Najczęstsza pomyłka
+
+⚠️ Wybór ekipy, która może zacząć jutro, w środku sezonu. Zapytaj, dlaczego jest wolna.
+
 ---
 
 [← Kto kupuje materiały](kto-kupuje-materialy.md) · [wszystkie wybory w dziale](README.md)

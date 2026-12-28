@@ -40,6 +40,34 @@ Ciepły profil i panel.
 - **Minusy:** cena
 - **Wybierz, gdy:** drzwi są szerokie i nasłonecznione
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dobry stosunek ceny do ciepła | stalowe |
+| Zadaszone wejście i tradycyjny dom | drewniane |
+| Duże, przeszklone, nowoczesne | aluminiowe |
+
+## Przykład
+
+Drzwi mają na ulotce U 0,8, a w małym druku: „dla panelu”. Dla całych drzwi z ościeżnicą i szybą wychodzi 1,2. Poproś o wartość dla Twojego wymiaru i konfiguracji.
+
+## Na co patrzeć
+
+- [ ] ciepły próg na podwalinie, a nie na styropianie
+- [ ] trzy punkty ryglowania lub więcej
+- [ ] miejsce na wycieraczkę i grubość podłogi pod skrzydłem
+
+## O co zapytać
+
+1. Czy montaż ciepły jest w cenie?
+2. Jaką klasę odporności na włamanie ma cały zestaw?
+3. Co stanie się z kolorem od południa?
+
+## Najczęstsza pomyłka
+
+⚠️ Montaż docelowych drzwi przed tynkami i wylewkami. Lepiej założyć tanie, budowlane, a dobre zamontować pod koniec.
+
 ---
 
 [← Wyjście na taras](wyjscie-na-taras.md) · [wszystkie wybory w dziale](README.md) · [Brama garażowa →](brama-garazowa.md)

@@ -53,6 +53,34 @@ Przeszklenie, które można zamknąć.
 - **Minusy:** koszt i miejsce na skrzydła
 - **Wybierz, gdy:** chcesz mieć oba warianty
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Gotujesz, pilnując dzieci | otwarta |
+| Smażysz często i lubisz porządek | zamknięta |
+| Nie możesz się zdecydować | półotwarta lub ściana przesuwna |
+
+## Przykład
+
+Zostań na godzinę w salonie znajomych z otwartą kuchnią, gdy ktoś gotuje i działa zmywarka. Usłyszysz okap, zapach poczujesz na zasłonach. Jeśli to Ci nie przeszkadza, wybór jest prosty.
+
+## Na co patrzeć
+
+- [ ] cicha zmywarka i okap, podane w decybelach
+- [ ] co widać z kanapy: zlew czy ładny blat
+- [ ] miejsce na drzwi przesuwne przewidziane przed murowaniem
+
+## O co zapytać
+
+1. Czy ściana między kuchnią a salonem jest nośna?
+2. Kto sprząta blat przed wizytą gości?
+3. Dokąd pójdzie para i zapach?
+
+## Najczęstsza pomyłka
+
+⚠️ Odkładanie decyzji. Od niej zależą ściany, belka w stropie, okap, gniazda i ogrzewanie podłogowe.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Spiżarnia →](spizarnia.md)

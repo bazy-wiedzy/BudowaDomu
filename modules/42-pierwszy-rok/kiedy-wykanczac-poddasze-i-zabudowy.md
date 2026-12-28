@@ -40,6 +40,34 @@ Zostają surowe, ale ocieplone.
 - **Minusy:** kurz
 - **Wybierz, gdy:** nie wszystkie pokoje są potrzebne
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom sechł jedną zimę i wilgotność jest niska | wszystko od razu |
+| Tynki skończone kilka miesięcy temu | malowanie docelowe po roku |
+| Budżet się kończy | część pokoi później |
+
+## Przykład
+
+W pierwszym roku na styku ścian i sufitu z płyt pojawią się włosowate rysy. Jeśli pomalujesz teraz tanią, białą farbą, za rok zaszpachlujesz je i nałożysz docelowy kolor. Zapłacisz raz za dobre malowanie zamiast dwa razy.
+
+## Na co patrzeć
+
+- [ ] wilgotność powietrza i ścian przed montażem szaf
+- [ ] odstęp mebli od ścian zewnętrznych
+- [ ] zdjęcia rys z datą, żeby sprawdzić, czy rosną
+
+## O co zapytać
+
+1. Które rysy są normalne, a które trzeba pokazać kierownikowi?
+2. Co zniszczy kurz z późniejszych prac?
+3. Czy mogę zamknąć niewykończoną część i ogrzewać ją minimalnie?
+
+## Najczęstsza pomyłka
+
+⚠️ Szafa na wymiar na zewnętrznej, wciąż wilgotnej ścianie. Za plecami rośnie pleśń, której długo nie widać.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Ustawienia ogrzewania w pierwszej zimie →](ustawienia-ogrzewania-w-pierwszej-zimie.md)

@@ -49,6 +49,35 @@ Cienka warstwa drewna.
 - **Minusy:** światło zmienia kolor
 - **Wybierz, gdy:** chcesz drewnianego akcentu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dzieci, wynajem, codzienność | płyta laminowana |
+| Fronty frezowane w dobrej cenie | MDF foliowany |
+| Idealna gładź i dowolny kolor | MDF lakierowany |
+| Naturalne drewno | fornir |
+
+## Przykład
+
+Dotknij matowego, ciemnego frontu dłonią posmarowaną kremem. Jeśli odcisk zostaje, wyobraź sobie dwadzieścia takich frontów i dwoje dzieci. Jasny mat ukrywa więcej.
+
+## Na co patrzeć
+
+- [ ] krawędzie oklejone szczelnie, zwłaszcza przy zmywarce i piekarniku
+- [ ] regulacja zawiasów po obciążeniu szafek
+- [ ] zapasowy front lub dokładny kod koloru
+
+## O co zapytać
+
+1. Czy za pięć lat domówię jeden front?
+2. Jak czyścić tłuszcz?
+3. Jaka marka zawiasów i prowadnic?
+
+## Najczęstsza pomyłka
+
+⚠️ Oszczędność na okuciach, żeby starczyło na lakier. Fronty są ładne, a szuflady się zacinają.
+
 ---
 
 [← Blat](blat.md) · [wszystkie wybory w dziale](README.md) · [Okap →](okap.md)

@@ -40,6 +40,34 @@ Efektowna przestrzeń.
 - **Minusy:** pogłos, ciepło pod sufitem, tracone metry
 - **Wybierz, gdy:** akceptujesz wyższy koszt i akustykę
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Zwykły dom i rozsądny budżet | ok. 2,6–2,7 m |
+| Duży salon z kanałami w suficie | ok. 2,8 m w stanie surowym lub więcej |
+| Lubisz przestrzeń i masz zapas | salon na dwie kondygnacje |
+
+## Przykład
+
+Między stropem a surową podłogą jest 2,80 m. Styropian, wylewka i podłoga zabierają około 18 cm, a sufit podwieszany kolejne 10. Zostaje około 2,52 m. Pytaj zawsze o wysokość po wykończeniu.
+
+## Na co patrzeć
+
+- [ ] wysokość gotowa, zapisana na przekroju
+- [ ] miejsce na kanały wentylacyjne
+- [ ] wysokość nadproży, drzwi i okien razem z grubością podłogi
+
+## O co zapytać
+
+1. Ile centymetrów zabiorą warstwy podłogi i sufitu?
+2. Ile schodów doda wyższy parter?
+3. Czy w wysokim salonie będzie słychać piętro?
+
+## Najczęstsza pomyłka
+
+⚠️ Mylenie wysokości w stanie surowym z wysokością, w której się mieszka.
+
 ---
 
 [← Piwnica](piwnica.md) · [wszystkie wybory w dziale](README.md) · [Garaż →](garaz.md)

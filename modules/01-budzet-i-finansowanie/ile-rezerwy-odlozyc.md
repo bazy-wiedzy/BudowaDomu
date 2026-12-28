@@ -40,6 +40,34 @@ Cały budżet rozpisany co do złotówki.
 - **Minusy:** ryzyko zatrzymania budowy
 - **Kiedy wybrać:** nigdy, lepiej zmniejszyć metraż
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dokładny projekt, zbadany grunt, umowa ryczałtowa | ok. 10% |
+| Osobne ekipy, trochę niewiadomych | 15–20% |
+| Remont lub budowa na trudnym gruncie | co najmniej 20% |
+
+## Przykład
+
+Przy budżecie 800 tys. zł rezerwa 15% to 120 tys. zł. Trzymaj ją na osobnym koncie i zapisuj, na co poszła. Jeśli po stanie surowym zniknęła już połowa, wykończenie trzeba odchudzić teraz, a nie w ostatnim miesiącu.
+
+## Na co patrzeć
+
+- [ ] rezerwa jest osobną pozycją, a nie „tym, co zostanie”
+- [ ] po każdym etapie porównujesz plan z wydatkami
+- [ ] decyzje „a może ładniejsze” nie idą z rezerwy
+
+## O co zapytać
+
+1. Które pozycje w kosztorysie są tylko szacunkiem?
+2. Co zrobię, gdy skończy się rezerwa?
+3. Czy bank uwzględnia ją w kosztach?
+
+## Najczęstsza pomyłka
+
+⚠️ Wydanie rezerwy na lepsze płytki, zanim skończą się roboty, które mogą zaskoczyć. Rezerwa jest na błędy i grunt, a nie na zachcianki.
+
 ---
 
 [← Jak oszacować koszt](jak-oszacowac-koszt.md) · [wszystkie wybory w dziale](README.md) · [Na czym ciąć koszty →](na-czym-ciac-koszty.md)

@@ -57,6 +57,35 @@ Taca równo z podłogą.
 - **Minusy:** dokładny montaż
 - **Wybierz, gdy:** chcesz kompromisu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mały budżet, łatwa naprawa | brodzik |
+| Podłogówka i projekt od początku | odpływ liniowy |
+| Remont z płytką podłogą | płaski brodzik zlicowany |
+| Dom na lata | strefa bez progu |
+
+## Przykład
+
+Odpływ z syfonem i spadkiem potrzebuje zwykle około 10 cm w podłodze i jeszcze spadku rury do pionu. Na piętrze to miejsce musi być w warstwach nad stropem. Jeśli dowiesz się o tym po wylewce, zostaje próg.
+
+## Na co patrzeć
+
+- [ ] spadek ok. 2% do odpływu, bez kałuż
+- [ ] hydroizolacja sklejona z kołnierzem odpływu
+- [ ] próba zalania na dobę przed płytkami
+
+## O co zapytać
+
+1. Ile litrów na minutę odbiera odpływ, a ile daje deszczownica?
+2. Jak wyjmę i wyczyszczę syfon?
+3. Gdzie skończy się ścianka z szkła?
+
+## Najczęstsza pomyłka
+
+⚠️ Wielka deszczownica i mały odpływ. Woda stoi po kostki.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Wanna czy prysznic →](wanna-czy-prysznic.md)

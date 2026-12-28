@@ -40,6 +40,34 @@ Peszle na przyszłe przewody.
 - **Minusy:** trochę więcej pracy
 - **Wybierz, gdy:** nie wszystko jest ustalone
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom na wynajem lub domek letni | minimum z małym zapasem |
+| Znasz układ mebli | plan pod meble i sprzęty |
+| Nie wiesz, co będzie w pokoju | plan i puste rury |
+
+## Przykład
+
+Policz ładowarki i wtyczki przy swoim łóżku i biurku. Zwykle wychodzi sześć przy biurku i po dwie z każdej strony łóżka. Teraz sprawdź, ile jest na projekcie. Różnica to przyszłe przedłużacze.
+
+## Na co patrzeć
+
+- [ ] gniazda po obu stronach łóżka i przy każdym blacie
+- [ ] gniazdo do odkurzacza w korytarzu i przy schodach
+- [ ] gniazda zewnętrzne: taras, ogród, okap na lampki
+
+## O co zapytać
+
+1. Ile kosztuje dodatkowy punkt teraz, a ile po tynkach?
+2. Które urządzenia mają mieć własny obwód?
+3. Na jakiej wysokości będą nad blatem?
+
+## Najczęstsza pomyłka
+
+⚠️ Gniazdo narysowane za szafą lub zasłonięte drzwiami. Rozrysuj meble przed rozmową z elektrykiem.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Gdzie rozdzielnica i jak duża →](gdzie-rozdzielnica-i-jak-duza.md)

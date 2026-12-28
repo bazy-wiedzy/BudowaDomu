@@ -40,6 +40,34 @@ Prywatna łazienka rodziców.
 - **Minusy:** koszt, hałas nocą
 - **Wybierz, gdy:** masz budżet i przestrzeń
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dwie osoby | jedna łazienka i osobna toaleta |
+| Rodzina z dziećmi | pełna i mała z prysznicem |
+| Dwoje dorosłych wstaje o tej samej porze | dodatkowa przy sypialni |
+
+## Przykład
+
+Czwórka domowników wychodzi o 7.30. Jeśli każdy potrzebuje 15 minut, jedna łazienka jest zajęta przez godzinę. Druga toaleta z małym prysznicem rozwiązuje ten problem za ułamek kosztu trzeciej łazienki.
+
+## Na co patrzeć
+
+- [ ] łazienki jedna nad drugą lub za ścianą, wspólny pion
+- [ ] prysznic na parterze na czas choroby
+- [ ] grzejnik i wentylacja w każdej z nich
+
+## O co zapytać
+
+1. Kto i o której korzysta rano?
+2. Ile kosztuje wyposażenie i sprzątanie kolejnej?
+3. Czy z toalety gościa nie słychać wszystkiego w salonie?
+
+## Najczęstsza pomyłka
+
+⚠️ Trzy łazienki i ani jednego schowka na odkurzacz, mop i papier.
+
 ---
 
 [← Pralnia](pralnia.md) · [wszystkie wybory w dziale](README.md) · [Garderoba czy szafy →](garderoba-czy-szafy.md)

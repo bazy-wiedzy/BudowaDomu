@@ -56,6 +56,34 @@ Lekka ściana z wełną.
 - **Minusy:** wzmocnienia pod szafki trzeba zaplanować
 - **Wybierz, gdy:** ściana stoi na poddaszu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Ściana między sypialniami | silikat lub cegła |
+| Garderoba, schowek | beton komórkowy |
+| Poddasze albo układ do zmiany za kilka lat | płyty na profilach, podwójnie i z wełną |
+
+## Przykład
+
+Zapukaj w ścianę w mieszkaniu znajomych i poproś, by ktoś mówił za nią normalnym głosem. Jeśli rozumiesz słowa, zapytaj, z czego jest. To najlepszy test przed wyborem na najbliższe trzydzieści lat.
+
+## Na co patrzeć
+
+- [ ] szczelina pod stropem wypełniona elastycznie, a nie zaprawą na sztywno
+- [ ] pas izolacji pod pierwszą warstwą
+- [ ] wzmocnienia pod szafki, umywalkę i telewizor
+
+## O co zapytać
+
+1. Ile decybeli tłumi ta ściana?
+2. Co na niej powiesimy?
+3. Czy strop udźwignie ją w tym miejscu?
+
+## Najczęstsza pomyłka
+
+⚠️ Puszki elektryczne po obu stronach ściany dokładnie naprzeciw siebie. Robi się okienko dla dźwięku.
+
 ---
 
 [← Nadproża](nadproza.md) · [wszystkie wybory w dziale](README.md)

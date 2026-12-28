@@ -53,6 +53,34 @@ Profil stalowy.
 - **Minusy:** mostek cieplny, ochrona ppoż. i antykorozyjna
 - **Wybierz, gdy:** brakuje miejsca nad oknem
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowe okna i drzwi | gotowe belki |
+| Otwór nad 2,5 m | kształtki U lub żelbet według projektu |
+| Duże przeszklenie narożne lub mało miejsca na wysokość | belka stalowa lub żelbet od konstruktora |
+
+## Przykład
+
+Okno tarasowe ma 4 m, a nad nim ma być skrzynka rolety. Belka 25 cm i skrzynka 20 cm razem obniżają otwór. Jeśli nikt tego nie narysował, okno będzie niższe, niż zamówiono, albo roleta trafi na elewację.
+
+## Na co patrzeć
+
+- [ ] oparcie belki po obu stronach zgodne z projektem
+- [ ] strzałka lub napis „góra” na belce
+- [ ] podpory zostają tak długo, jak każe kierownik
+
+## O co zapytać
+
+1. Czy jest miejsce na roletę i ocieplenie?
+2. Jak ocieplone jest nadproże od zewnątrz?
+3. Kiedy można zdjąć podpory?
+
+## Najczęstsza pomyłka
+
+⚠️ Oparcie belki na kawałku docinki. Pod końcem belki ma być cały bloczek albo poduszka betonowa.
+
 ---
 
 [← Czym murować](czym-murowac.md) · [wszystkie wybory w dziale](README.md) · [Ściany działowe →](sciany-dzialowe.md)

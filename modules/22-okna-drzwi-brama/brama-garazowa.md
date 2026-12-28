@@ -53,6 +53,34 @@ Dwa skrzydła.
 - **Minusy:** śnieg i wiatr
 - **Wybierz, gdy:** budynek jest gospodarczy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Typowy garaż | segmentowa z napędem |
+| Brak miejsca pod sufitem | rolowana |
+| Garaż wolnostojący bez prądu | uchylna lub rozwierna |
+
+## Przykład
+
+Zmierz auto z bagażnikiem dachowym. Brama o wysokości 2,00 m po odjęciu progu i skrzydła zostawia mniej, niż myślisz. Podniesienie otworu o jedną warstwę bloczków kosztuje niewiele, ale tylko przed wylaniem nadproża.
+
+## Na co patrzeć
+
+- [ ] nadproże i miejsce po bokach według karty producenta
+- [ ] uszczelka na dole i równy próg
+- [ ] ręczne odblokowanie napędu przy braku prądu
+
+## O co zapytać
+
+1. Jakie jest U całej bramy, a nie samego panelu?
+2. Czy brama zatrzyma się na przeszkodzie?
+3. Kto serwisuje sprężyny?
+
+## Najczęstsza pomyłka
+
+⚠️ Zamówienie bramy przed zmierzeniem gotowego otworu i ostatecznego poziomu posadzki.
+
 ---
 
 [← Drzwi wejściowe](drzwi-wejsciowe.md) · [wszystkie wybory w dziale](README.md)

@@ -44,6 +44,34 @@ Skarpa.
 - **Minusy:** mury oporowe, projekt indywidualny, droższy transport
 - **Wybierz, gdy:** budżet uwzględnia dodatkowe roboty
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz parteru i prostego kosztorysu | płaska |
+| Spadek jest ledwie widoczny | lekki spadek, z wodą odprowadzoną od domu |
+| Zachwyca Cię widok i masz zapas w budżecie | duży spadek, po rozmowie z architektem i geotechnikiem |
+
+## Przykład
+
+Na długości domu 12 m teren opada o 1,2 m. To metr dodatkowej ściany z jednej strony albo wykop z drugiej. Spytaj o koszt projektanta, zanim uznasz, że działka jest tańsza od sąsiedniej.
+
+## Na co patrzeć
+
+- [ ] różnica wysokości na długości domu, zmierzona lub odczytana z mapy
+- [ ] dokąd spływa woda po ulewie
+- [ ] czy działka powyżej nie odprowadza wody na Twoją
+
+## O co zapytać
+
+1. Jaki dom pasuje do tego spadku bez wielkich murów?
+2. Gdzie wjedzie samochód zimą?
+3. Ile ziemi trzeba przesunąć i dokąd?
+
+## Najczęstsza pomyłka
+
+⚠️ Wyrównanie skarpy koparką przed rozmową z projektantem. Spadek bywa zaletą, a rozkopana skarpa zaczyna się osuwać.
+
 ---
 
 [← Wjazd od północy czy od południa](wjazd-od-polnocy-czy-od-poludnia.md) · [wszystkie wybory w dziale](README.md) · [Działka z mediami czy tańsza bez mediów →](dzialka-z-mediami-czy-tansza-bez-mediow.md)

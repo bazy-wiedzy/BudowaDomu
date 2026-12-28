@@ -44,6 +44,34 @@ Prawo przejazdu przez cudzą działkę.
 - **Minusy:** spory o utrzymanie i media w drodze
 - **Wybierz, gdy:** jest wpisana w księdze i obejmuje także media
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Działka przy gminnym asfalcie | droga publiczna, sprawdź tylko zjazd |
+| Osiedle z prywatną ulicą | kup udział razem z działką |
+| Przejazd przez pole sąsiada | służebność wpisana do księgi wieczystej, zanim zapłacisz |
+
+## Przykład
+
+Betoniarka waży z ładunkiem ponad 30 ton i potrzebuje miejsca, żeby skręcić. Przejedź drogą po deszczu i wyobraź sobie ją na niej. Jeśli musisz utwardzić 100 m drogi, dolicz to do ceny działki.
+
+## Na co patrzeć
+
+- [ ] numer działki drogowej i jej właściciel
+- [ ] szerokość drogi w najwęższym miejscu i ciężar dopuszczony na mostkach
+- [ ] czy w służebności jest przejazd sprzętu i prowadzenie rur, a nie tylko przechód
+
+## O co zapytać
+
+1. Kto odśnieża i naprawia tę drogę?
+2. Czy w drodze mogę położyć wodę, prąd i gaz?
+3. Czy bank przyjmie taki dostęp do drogi?
+
+## Najczęstsza pomyłka
+
+⚠️ Wiara, że skoro wszyscy tędy jeżdżą, to wolno. Zwyczaj nie jest prawem przejazdu.
+
 ## Uwaga
 
 ⚠️ Sprawdź, czy służebność obejmuje prowadzenie rur i kabli, a nie tylko przejazd.

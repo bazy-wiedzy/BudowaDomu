@@ -44,6 +44,34 @@ Dobór mocy, kątów i scen.
 - **Minusy:** koszt projektanta
 - **Wybierz, gdy:** dom jest duży lub otwarty
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Garderoba, spiżarnia | jeden punkt |
+| Salon, sypialnia, kuchnia | kilka warstw |
+| Wysokie wnętrza i sufity podwieszane | projekt oświetlenia |
+
+## Przykład
+
+W salonie zrób trzy obwody: ogólne, nad stołem i kinkiety przy kanapie. Do filmu zostawiasz jeden, do sprzątania wszystkie. Trzy przewody zamiast jednego to drobny koszt na etapie kabli, a po tynkach remont.
+
+## Na co patrzeć
+
+- [ ] łączniki przy każdym wejściu, a w korytarzu i na schodach na obu końcach
+- [ ] meble narysowane na planie
+- [ ] światło pod szafkami kuchennymi i przy lustrze z boków
+
+## O co zapytać
+
+1. Co robię w tym miejscu wieczorem?
+2. Skąd zapalę światło, wchodząc z pełnymi rękami?
+3. Czy z łóżka zgaszę wszystko?
+
+## Najczęstsza pomyłka
+
+⚠️ Dwadzieścia jednakowych punktów w suficie w równych rzędach. Jest jasno i nieprzytulnie.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Rodzaj opraw →](rodzaj-opraw.md)

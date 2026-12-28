@@ -53,6 +53,35 @@ Dodatkowy blok na środku.
 - **Minusy:** instalacje w podłodze, metraż
 - **Wybierz, gdy:** przestrzeń jest otwarta i duża
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Wąskie pomieszczenie do 2 m | jednorzędowa |
+| Kuchnia otwarta na salon | w kształcie L |
+| Osobne pomieszczenie około 3 na 3 m | w kształcie U |
+| Szeroka kuchnia od około 3,6 m | z wyspą |
+
+## Przykład
+
+Oklej podłogę taśmą malarską w skali 1:1. Otwórz na niej wyobrażoną zmywarkę, która wystaje 60 cm, i przejdź obok z garnkiem. Jeśli się przeciskasz, wyspa jest za duża albo stoi za blisko.
+
+## Na co patrzeć
+
+- [ ] blat odkładczy obok lodówki, płyty i zlewu
+- [ ] przejście 100–120 cm przy wyspie
+- [ ] kosz pod zlewem i zmywarka obok
+
+## O co zapytać
+
+1. Kto gotuje i czy we dwoje?
+2. Gdzie stawiam zakupy po wejściu?
+3. Czy do wyspy da się doprowadzić prąd i wodę?
+
+## Najczęstsza pomyłka
+
+⚠️ Wyspa ze zdjęcia w pokoju, który ma 3 m szerokości.
+
 ---
 
 [wszystkie wybory w dziale](README.md) · [Kto wykona kuchnię →](kto-wykona-kuchnie.md)

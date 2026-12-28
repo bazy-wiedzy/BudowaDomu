@@ -53,6 +53,35 @@ Mebel na środku.
 - **Minusy:** sprzątanie, podejścia w podłodze
 - **Wybierz, gdy:** łazienka jest duża
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Jedna łazienka i małe dzieci | wanna z parawanem lub oba |
+| Dwie łazienki | w jednej wanna, w drugiej prysznic |
+| Mała łazienka bez dzieci | tylko prysznic |
+| Duża łazienka i lubisz kąpiele | wolnostojąca |
+
+## Przykład
+
+Przypomnij sobie, ile razy w ostatnim miesiącu ktoś leżał w wannie. Jeśli raz, to 1,5 m² i kilka tysięcy złotych mogą pójść na większy prysznic i szafę. Zostaw jednak podejścia, bo dom może kiedyś kupić rodzina z dziećmi.
+
+## Na co patrzeć
+
+- [ ] rewizja do syfonu wanny
+- [ ] dojście do okna i sprzątania wokół wanny wolnostojącej
+- [ ] uchwyt lub wzmocnienie w ścianie
+
+## O co zapytać
+
+1. Ile litrów ma wanna, a ile zasobnik?
+2. Jak łatwo wejść do niej i z niej wyjść?
+3. Czy strop utrzyma pełną, dużą wannę?
+
+## Najczęstsza pomyłka
+
+⚠️ Wanna wolnostojąca wciśnięta 5 cm od ściany. Tam nie wejdzie żadna szczotka.
+
 ---
 
 [← Prysznic](prysznic.md) · [wszystkie wybory w dziale](README.md) · [Toaleta →](toaleta.md)

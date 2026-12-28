@@ -40,6 +40,34 @@ Konstrukcja, instalacje i aranżacja razem.
 - **Minusy:** duży koszt na początku
 - **Wybierz, gdy:** budujesz z jednym wykonawcą na ryczałt
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budujesz z jedną sprawdzoną firmą | projekt z detalami newralgicznych miejsc |
+| Zbierasz oferty od wielu ekip | im więcej szczegółów, tym lepsze porównanie |
+| Chcesz mieć wszystko dopięte | pełny projekt z wnętrzami |
+
+## Przykład
+
+W minimalnym projekcie jest napisane „okno 240 na 220”. Nie ma, jak je zamontować i uszczelnić na dole. Zdecyduje o tym monter w dniu montażu. Jedna strona z detalem progu kosztuje mniej niż jedna wizyta z powodu przecieku.
+
+## Na co patrzeć
+
+- [ ] rysunki: cokół, próg tarasu, parapet, okap, balkon, przejście przez dach
+- [ ] zestawienie okien i drzwi
+- [ ] plan gniazd i punktów wody z wymiarami
+
+## O co zapytać
+
+1. Które detale narysuje Pan w tej cenie?
+2. Kto odpowie na pytania ekipy w trakcie budowy?
+3. Czy projekt techniczny jest w zakresie?
+
+## Najczęstsza pomyłka
+
+⚠️ Przekonanie, że „ekipa będzie wiedziała”. Każda wie coś innego.
+
 ---
 
 [← Projekt gotowy czy indywidualny](projekt-gotowy-czy-indywidualny.md) · [wszystkie wybory w dziale](README.md) · [Kto prowadzi projekt →](kto-prowadzi-projekt.md)

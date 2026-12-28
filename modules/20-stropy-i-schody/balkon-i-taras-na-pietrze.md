@@ -53,6 +53,34 @@ Dach płaski z posadzką.
 - **Minusy:** wysokie ryzyko przecieku
 - **Wybierz, gdy:** zapewnisz bardzo dobre wykonanie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Nie masz pomysłu, kiedy będziesz tam siedzieć | bez balkonu |
+| Balkon jest ważny, dom murowany | dostawiany albo z łącznikiem termicznym |
+| Pod spodem jest pokój | taras z ociepleniem i hydroizolacją jak dach płaski |
+
+## Przykład
+
+Policz, ile razy w zeszłym roku ktoś siedział na balkonie rodziców. Potem porównaj to z ceną płyty, izolacji, barierki, drzwi i płytek, które po kilku zimach zwykle trzeba naprawiać.
+
+## Na co patrzeć
+
+- [ ] spadek na zewnątrz i kapinos
+- [ ] hydroizolacja wywinięta na próg i ścianę
+- [ ] barierka mocowana tak, żeby nie dziurawić izolacji
+
+## O co zapytać
+
+1. Jak rozwiązany jest próg drzwi?
+2. Jakie U i jaka temperatura wewnątrz wychodzi na styku?
+3. Kto odpowiada za izolację, a kto za płytki?
+
+## Najczęstsza pomyłka
+
+⚠️ Wypuszczenie zwykłej płyty stropowej na zewnątrz bez łącznika. Balkon staje się radiatorem, a w rogu pokoju pojawia się pleśń.
+
 ---
 
 [← Układ schodów](uklad-schodow.md) · [wszystkie wybory w dziale](README.md)

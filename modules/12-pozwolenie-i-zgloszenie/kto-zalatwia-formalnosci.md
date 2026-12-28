@@ -40,6 +40,34 @@ Firma lub osoba od formalności.
 - **Minusy:** kolejna osoba w łańcuchu
 - **Wybierz, gdy:** mieszkasz daleko od działki
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Masz czas i prostą sprawę | samodzielnie |
+| Architekt i tak przygotowuje dokumenty | pełnomocnictwo dla architekta |
+| Budujesz z zagranicy | pełnomocnik |
+
+## Przykład
+
+Urząd wysyła wezwanie do uzupełnienia w ciągu określonej liczby dni. Jeśli list czeka na poczcie, a architekt o nim nie wie, sprawa może zostać bez rozpoznania. Ustalcie, na czyj adres idzie korespondencja.
+
+## Na co patrzeć
+
+- [ ] zakres pełnomocnictwa wypisany punkt po punkcie
+- [ ] kopia każdego złożonego pisma z datą
+- [ ] kalendarz terminów odpowiedzi
+
+## O co zapytać
+
+1. Co dokładnie obejmuje cena: wniosek, uzupełnienia, odbiór decyzji?
+2. Kto płaci opłaty?
+3. Jak często dostanę informację o postępie?
+
+## Najczęstsza pomyłka
+
+⚠️ Pełnomocnictwo „do wszystkiego” bez listy spraw i bez kopii dokumentów.
+
 ---
 
 [← Pozwolenie, zgłoszenie czy dom do 70 m²](pozwolenie-zgloszenie-czy-dom-do-70-m2.md) · [wszystkie wybory w dziale](README.md) · [Wniosek papierowy czy elektroniczny →](wniosek-papierowy-czy-elektroniczny.md)
