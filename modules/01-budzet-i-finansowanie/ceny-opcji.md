@@ -20,6 +20,8 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 | Podłogówka zamiast grzejników | cały dom | ok. 12 tys. zł |
 | Panele zamiast siatki na ogrodzeniu | 80 m | ok. 7 tys. zł |
 | Wylewka anhydrytowa zamiast cementowej | 120 m² | ok. 2 tys. zł |
+| Trawnik z rolki zamiast z siewu | 250 m² | ok. 7 tys. zł |
+| KNX zamiast automatyki bezprzewodowej | cały dom | ok. 56 tys. zł |
 | Beton komórkowy, ceramika czy silikat | 180 m² ścian | kilka tys. zł, mniej niż rozrzut ofert |
 | Tynk gipsowy czy cementowo-wapienny | cały dom | praktycznie zero |
 
@@ -106,6 +108,28 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 ### [Ogrodzenie](../38-podjazd-taras-ogrodzenie/ogrodzenie.md)
 
 ![Ogrodzenie, zł/m bieżący: Siatka 80–160, Panele 130–280, Murowane 400–1 200](../../assets/schematy/cena-ogrodzenie.svg)
+
+## Automatyka, ogród i dodatki
+
+### [Trawnik](../40-woda-opadowa-i-ogrod/trawnik.md)
+
+![Trawnik, zł/m²: Z siewu 15–35, Z rolki 35–70](../../assets/schematy/cena-trawnik.svg)
+
+### [Automatyka domu](../68-automatyka-od-czego-zaczac/ile-automatyki-potrzebujesz.md)
+
+![Automatyka domu, tys. zł: Bezprzewodowo 8–25, Loxone 20–60, KNX 35–110](../../assets/schematy/cena-automatyka.svg)
+
+### [Basen ogrodowy](../75-basen-i-sauna/jaki-basen.md)
+
+![Basen ogrodowy, tys. zł: Gotowa niecka, mała 55–120, Murowany z folią 8 × 4 m 100–180](../../assets/schematy/cena-basen.svg)
+
+### [Sauna](../75-basen-i-sauna/jaka-sauna.md)
+
+![Sauna, tys. zł: Na podczerwień, gotowa 3,4–9, Fińska, gotowa 6,5–25, Fińska na wymiar 15–35](../../assets/schematy/cena-sauna.svg)
+
+### [Domowy serwer](../73-automatyka-dla-hobbysty/na-czym-postawic-serwer.md)
+
+![Domowy serwer, zł: Używany mały komputer 390–530, Nowy mały komputer 850–1 800, Gotowe pudełko 1 480–1 510](../../assets/schematy/cena-serwer.svg)
 
 ## Jak czytać takie ceny
 

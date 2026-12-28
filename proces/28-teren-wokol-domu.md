@@ -86,6 +86,7 @@ Trasy kabli i rur przed zasypaniem.
 - **[Deszczówka i ogród](../modules/40-woda-opadowa-i-ogrod/README.md):** [woda z dachu](../modules/40-woda-opadowa-i-ogrod/woda-z-dachu.md), [trawnik](../modules/40-woda-opadowa-i-ogrod/trawnik.md), [podlewanie ogrodu](../modules/40-woda-opadowa-i-ogrod/podlewanie-ogrodu.md), [osłona od sąsiadów](../modules/40-woda-opadowa-i-ogrod/oslona-od-sasiadow.md)
 - **[Garaż, budynki gospodarcze i basen](../modules/39-garaz-i-budynki/README.md):** [budynek gospodarczy](../modules/39-garaz-i-budynki/budynek-gospodarczy.md), [posadzka garażu](../modules/39-garaz-i-budynki/posadzka-garazu.md), [ogrzewać garaż](../modules/39-garaz-i-budynki/ogrzewac-garaz.md), [basen](../modules/39-garaz-i-budynki/basen.md)
 - **[Basen i sauna](../modules/75-basen-i-sauna/README.md):** miejsce, bezpieczeństwo i formalności
+- **[Ogród krok po kroku](../modules/76-ogrod-krok-po-kroku/README.md):** kolejność prac, ziemia, drzewa i budżet
 
 ---
 

@@ -119,4 +119,4 @@ Licz dwie, trzy godziny w tygodniu w sezonie. Chemię trzymaj w oryginalnych opa
 
 ---
 
-[← Dom na wynajem](../74-dom-na-wynajem/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Dom na wynajem](../74-dom-na-wynajem/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Ogród krok po kroku →](../76-ogrod-krok-po-kroku/README.md)

@@ -16,6 +16,14 @@ Najlepszy stosunek ceny do możliwości daje używany mały komputer biurowy z d
 | **B. Mały komputer** | średni | chcesz zapasu mocy, na przykład na kamery |
 | **C. Raspberry Pi** | średni | masz już taką płytkę lub budujesz własne czujniki |
 
+## Ile to kosztuje
+
+![Domowy serwer, zł: Używany mały komputer 390–530, Nowy mały komputer 850–1 800, Gotowe pudełko 1 480–1 510](../../assets/schematy/cena-serwer.svg)
+
+Zestaw z Raspberry Pi to ok. 600 zł plus dysk. Do urządzeń Zigbee dolicz odbiornik za 100–200 zł.
+
+Źródła: [DobryPC: sprzęt do Home Assistanta w 2026](https://dobrypc.pl/smart-home/jaki-sprzet-do-home-assistant-2026/). Ceny z internetu, stan na 28 grudnia 2026 r.
+
 ## A. Gotowe pudełko
 
 Home Assistant Green ma program już w środku. W polskich sklepach kosztował pod koniec 2026 roku ok. 1480–1510 zł, a radio Zigbee trzeba dokupić.

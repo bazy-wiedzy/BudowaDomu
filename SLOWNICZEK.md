@@ -55,6 +55,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Plan ogólny** | Dokument całej gminy, od którego zależy między innymi możliwość wydania WZ | [04](modules/04-plan-miejscowy-i-wz/README.md) |
 | **Podciąg** | Belka, która zastępuje ścianę pod stropem | [20](modules/20-stropy-i-schody/README.md) |
 | **Podlicznik** | Mały licznik za głównym, który pokazuje zużycie jednej części domu | [66](modules/66-dom-dwupokoleniowy/README.md) |
+| **Podrozdzielnica** | Mała szafka z zabezpieczeniami dla części domu lub warsztatu | [77](modules/77-domowe-biuro-i-warsztat/README.md) |
 | **Podwalina** | Dolna belka ściany szkieletowej, przykręcona do fundamentu | [50](modules/50-dom-szkieletowy/README.md) |
 | **Połać** | Jedna płaszczyzna dachu | [21](modules/21-dach/README.md) |
 | **Powierzchnia użytkowa** | Powierzchnia pomieszczeń, z której się korzysta. Nie mylić z powierzchnią zabudowy | [08](modules/08-uklad-i-bryla-domu/README.md) |
@@ -67,6 +68,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Rekuperator** | Urządzenie, które wymienia powietrze i oddaje świeżemu ciepło z zużytego | [29](modules/29-wentylacja/README.md) |
 | **Rzędna** | Wysokość punktu, podana względem poziomu morza lub podłogi parteru | [16](modules/16-roboty-ziemne/README.md) |
 | **Scena** | Jeden przycisk, który ustawia kilka urządzeń naraz | [68](modules/68-automatyka-od-czego-zaczac/README.md) |
+| **Ściółka** | Warstwa kory lub zrębków, która trzyma wilgoć i hamuje chwasty | [76](modules/76-ogrod-krok-po-kroku/README.md) |
 | **SG Ready** | Prosty sygnał dla pompy ciepła, że prąd jest teraz tani | [72](modules/72-energia-pod-kontrola/README.md) |
 | **Służebność** | Prawo korzystania z cudzej działki, na przykład do przejazdu, wpisane do księgi wieczystej | [61](modules/61-waska-dzialka/README.md) |
 | **Stan deweloperski** | Tynki, wylewki i instalacje bez wykończenia. Zakres zawsze ustala umowa | [00](modules/00-budowa-od-a-do-z/README.md) |

@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-292 wybory i 955 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+300 wyborów i 979 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -703,3 +703,21 @@
 | [Jaki basen](modules/75-basen-i-sauna/jaki-basen.md) | Rozstawiany na lato / Gotowa niecka / Murowany lub betonowy | przed projektem ogrodu |
 | [Gdzie umieścić basen](modules/75-basen-i-sauna/gdzie-umiescic-basen.md) | Przy tarasie / W głębi ogrodu / W domu | przed projektem zagospodarowania |
 | [Jaka sauna](modules/75-basen-i-sauna/jaka-sauna.md) | Fińska w domu / Na podczerwień / Domek w ogrodzie | przed projektem instalacji |
+
+### Ogród krok po kroku
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Co zrobić z ziemią po budowie](modules/76-ogrod-krok-po-kroku/co-zrobic-z-ziemia-po-budowie.md) | Naprawić własną / Dowieźć żyzną / Skrzynie i podwyższone rabaty | zanim odjedzie koparka |
+| [Kto zrobi ogród](modules/76-ogrod-krok-po-kroku/kto-zrobi-ogrod.md) | Sam / Projekt i podział prac / Firma od A do Z | razem z planem podjazdu i tarasu |
+| [Jaki ogród dla domowników](modules/76-ogrod-krok-po-kroku/jaki-ogrod-dla-domownikow.md) | Rodzinny / Prawie bez obsługi / Naturalny z warzywami | przed wyznaczeniem ścieżek |
+| [Jakie drzewa i gdzie](modules/76-ogrod-krok-po-kroku/jakie-drzewa-i-gdzie.md) | Małe drzewa / Duże drzewo / Na razie pnącza i duże krzewy | zanim położysz rury i ścieżki |
+
+### Domowe biuro i warsztat
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Gdzie urządzić biuro](modules/77-domowe-biuro-i-warsztat/gdzie-urzadzic-biuro.md) | Osobny pokój / Kącik / Domek w ogrodzie | przed wyborem projektu |
+| [Jak ustawić biurko](modules/77-domowe-biuro-i-warsztat/jak-ustawic-biurko.md) | Bokiem do okna / Przodem do okna / Tyłem do okna | przed rozmieszczeniem gniazd |
+| [Gdzie urządzić warsztat](modules/77-domowe-biuro-i-warsztat/gdzie-urzadzic-warsztat.md) | W garażu / Osobny budynek / W piwnicy | przed projektem garażu |
+| [Prąd do warsztatu](modules/77-domowe-biuro-i-warsztat/prad-do-warsztatu.md) | Kilka gniazd na osobnym obwodzie / Podrozdzielnica w warsztacie / Gniazdo trójfazowe 400 V | przed rozpoczęciem elektryki |

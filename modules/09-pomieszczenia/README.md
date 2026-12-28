@@ -20,6 +20,8 @@ Które pomieszczenia ułatwiają życie, a które tylko zajmują metry.
 
 Mieszkacie z rodzicami albo z małymi dziećmi? Zobacz [dom dwupokoleniowy](../66-dom-dwupokoleniowy/README.md) i [dom bezpieczny dla dzieci](../67-dom-bezpieczny-dla-dzieci/README.md).
 
+Pracujesz z domu? Zobacz [domowe biuro i warsztat](../77-domowe-biuro-i-warsztat/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Wymiary, które działają

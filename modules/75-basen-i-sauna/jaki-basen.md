@@ -16,6 +16,14 @@ Zacznij od basenu rozstawianego. Po dwóch latach będziesz wiedzieć, czy napra
 | **B. Gotowa niecka** | wysoki | chcesz prawdziwego basenu bez długiej budowy |
 | **C. Murowany lub betonowy** | wysoki | zależy Ci na własnym kształcie i trwałości |
 
+## Ile to kosztuje
+
+![Basen ogrodowy, tys. zł: Gotowa niecka, mała 55–120, Murowany z folią 8 × 4 m 100–180](../../assets/schematy/cena-basen.svg)
+
+Basen betonowy zaczyna się od ok. 150 tys. zł. Starsze cenniki podają za małą nieckę tylko 20–60 tys. zł. Do każdej oferty dolicz wywóz ziemi, obrzeże, prąd, pokrywę i ok. 1,5–4 tys. zł rocznie na utrzymanie.
+
+Źródła: [Darlas: koszt basenu w 2026](https://darlas.pl/blog/ile-kosztuje-budowa-basenu-2026/), [Ekolignum: realne koszty basenu](https://ekolignum.pl/ile-kosztuje-budowa-basenu-sprawdz-realne-ceny-i-ukryte-koszty). Ceny z internetu, stan na 28 grudnia 2026 r.
+
 ## A. Rozstawiany na lato
 
 Rama lub dmuchany brzeg, pompa z filtrem i mata pod spodem. Potrzebuje równego, utwardzonego placu, bo woda waży tonę na każdy metr sześcienny.

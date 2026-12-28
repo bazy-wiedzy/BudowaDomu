@@ -21,6 +21,14 @@ Siew jest tani, a dobrze przygotowana gleba ważniejsza od metody. Na mało uży
 | **C. Łąka kwietna** | niski | działka jest duża |
 | **D. Rośliny okrywowe** | średni | teren jest zacieniony lub stromy |
 
+## Ile to kosztuje
+
+![Trawnik, zł/m²: Z siewu 15–35, Z rolki 35–70](../../assets/schematy/cena-trawnik.svg)
+
+Przy 300 m² siew kosztuje ok. 4,5–10,5 tys. zł, a rolka 10,5–21 tys. zł. Inne cenniki podają za siew nawet 30–48 zł/m², więc sprawdź, ile jest w ofercie przygotowania ziemi. Automatyczne podlewanie to zwykle kolejne 20–50 zł/m².
+
+Źródła: [Murator: ile kosztuje ogród od zera](https://muratordom.pl/ogrod/aranzacja-ogrodu/patrzysz-na-ogrod-sasiada-i-myslisz-tez-taki-chce-sprawdz-ile-to-kosztuje-aa-i8wQ-1RdE-aQud.html), [Cenniki Budowlane: prace ogrodowe 2026](https://cennikibudowlane.com.pl/cenniki/prace-ogrodowe/), [GreenQL: ile kosztuje założenie ogrodu](https://www.greenql.pl/ile-kosztuje-zalozenie-ogrodu-elementy-ktore-najmocniej-wplywaja-na-budzet/). Ceny z internetu, stan na 28 grudnia 2026 r.
+
 ## A. Z siewu
 
 Nasiona na przygotowanej glebie. Po dwóch–trzech tygodniach robi się zielono, a po kilku miesiącach można na nim grać. Przez ten czas ziemia musi być stale wilgotna.

@@ -17,6 +17,8 @@ Deszcz z dachu musi zostać na działce i nie może wrócić do fundamentów ani
 
 Planujesz basen lub saunę w ogrodzie? Zobacz [basen i sauna](../75-basen-i-sauna/README.md).
 
+Kolejność prac od gruzu do trawnika: [ogród krok po kroku](../76-ogrod-krok-po-kroku/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Ukształtowanie terenu

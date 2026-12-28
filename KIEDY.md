@@ -77,6 +77,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Gdzie postawić auto](modules/61-waska-dzialka/gdzie-postawic-auto-na-waskiej-dzialce.md) | przed wyborem projektu | Dom na wąskiej działce |
 | [Do czego ma służyć piwnica](modules/62-piwnica/do-czego-ma-sluzyc-piwnica.md) | przed wyborem projektu | Piwnica bez wilgoci |
 | [Jak podzielić dom na dwa mieszkania](modules/66-dom-dwupokoleniowy/jak-podzielic-dom-na-dwa-mieszkania.md) | przed projektem | Dom dwupokoleniowy i dwa mieszkania |
+| [Gdzie urządzić biuro](modules/77-domowe-biuro-i-warsztat/gdzie-urzadzic-biuro.md) | przed wyborem projektu | Domowe biuro i warsztat |
 
 ## W trakcie projektowania
 
@@ -161,6 +162,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Czym zarządzać energią](modules/72-energia-pod-kontrola/czym-zarzadzac-energia.md) | przed wyborem falownika i pompy | Energia pod kontrolą |
 | [Gdzie umieścić basen](modules/75-basen-i-sauna/gdzie-umiescic-basen.md) | przed projektem zagospodarowania | Basen i sauna |
 | [Jaka sauna](modules/75-basen-i-sauna/jaka-sauna.md) | przed projektem instalacji | Basen i sauna |
+| [Jak ustawić biurko](modules/77-domowe-biuro-i-warsztat/jak-ustawic-biurko.md) | przed rozmieszczeniem gniazd | Domowe biuro i warsztat |
+| [Gdzie urządzić warsztat](modules/77-domowe-biuro-i-warsztat/gdzie-urzadzic-warsztat.md) | przed projektem garażu | Domowe biuro i warsztat |
 
 ## Przed startem budowy
 
@@ -201,6 +204,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak prowadzić przewody do światła](modules/70-przewody-pod-automatyke/jak-prowadzic-przewody-do-swiatla.md) | przed rozpoczęciem elektryki | Przewody i rozdzielnica pod automatykę |
 | [Co położyć przy łącznikach](modules/70-przewody-pod-automatyke/co-polozyc-przy-lacznikach.md) | przed rozpoczęciem elektryki | Przewody i rozdzielnica pod automatykę |
 | [Jaka rozdzielnica pod automatykę](modules/70-przewody-pod-automatyke/rozdzielnica-pod-automatyke.md) | przed zamknięciem projektu instalacji | Przewody i rozdzielnica pod automatykę |
+| [Prąd do warsztatu](modules/77-domowe-biuro-i-warsztat/prad-do-warsztatu.md) | przed rozpoczęciem elektryki | Domowe biuro i warsztat |
 
 ## Przy stanie zero
 
@@ -324,6 +328,10 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Podlewanie ogrodu](modules/40-woda-opadowa-i-ogrod/podlewanie-ogrodu.md) | przed trawnikiem | Deszczówka i ogród |
 | [Osłona od sąsiadów](modules/40-woda-opadowa-i-ogrod/oslona-od-sasiadow.md) | po ogrodzeniu | Deszczówka i ogród |
 | [Jaki basen](modules/75-basen-i-sauna/jaki-basen.md) | przed projektem ogrodu | Basen i sauna |
+| [Co zrobić z ziemią po budowie](modules/76-ogrod-krok-po-kroku/co-zrobic-z-ziemia-po-budowie.md) | zanim odjedzie koparka | Ogród krok po kroku |
+| [Kto zrobi ogród](modules/76-ogrod-krok-po-kroku/kto-zrobi-ogrod.md) | razem z planem podjazdu i tarasu | Ogród krok po kroku |
+| [Jaki ogród dla domowników](modules/76-ogrod-krok-po-kroku/jaki-ogrod-dla-domownikow.md) | przed wyznaczeniem ścieżek | Ogród krok po kroku |
+| [Jakie drzewa i gdzie](modules/76-ogrod-krok-po-kroku/jakie-drzewa-i-gdzie.md) | zanim położysz rury i ścieżki | Ogród krok po kroku |
 
 ## Po przeprowadzce
 

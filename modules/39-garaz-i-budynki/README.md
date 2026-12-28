@@ -15,6 +15,8 @@ Wszystko, co stanie obok domu, zajmuje miejsce, wymaga kabli i czasem formalnoś
 | [Ogrzewać garaż](ogrzewac-garaz.md) | Nieogrzewany / Temperowany / W pełni ogrzewany | Garaż oddziel od domu ociepleniem i zostaw chłodny. Ogrzewanie ma sens tylko dla warsztatu. | przed ociepleniem i instalacjami |
 | [Basen](basen.md) | Rozporowy lub stelażowy / Wkopany z tworzywa lub kompozytu / Betonowy / Staw kąpielowy | Zacznij od taniego basenu sezonowego i sprawdź, jak często ktoś z niego korzysta. | w projekcie zagospodarowania działki |
 
+Garaż ma być też warsztatem? Prąd, układ i bezpieczeństwo: [domowe biuro i warsztat](../77-domowe-biuro-i-warsztat/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Co można postawić bez pozwolenia

@@ -53,6 +53,17 @@ S={
 'bj1':('Murator: nawierzchnia podjazdu 2026',M+'ogrod/nawierzchnie/koszt-wymiany-nawierzchni-podjazdu-2026-ile-zaplacisz-za-remont-podjazdu-aa-aXPy-YQpN-YoJM.html'),
 'sc1':('Murator: schody drewniane, luty 2026',M+'cenniki-budowlane/drewniane-schody-jakie-drewno-wybrac-i-ile-to-kosztuje-w-lutym-2026-aa-HXDN-EGAc-9wzx.html'),
 'sc2':('Cenauslug: schody samonośne 2026','https://cenauslug.pl/poradniki/jak-wybrac-schody-samonosne-proste-vs-dywanowe-koszty-montaz-i-trendy'),
+'tr1':('Murator: ile kosztuje ogród od zera','https://muratordom.pl/ogrod/aranzacja-ogrodu/patrzysz-na-ogrod-sasiada-i-myslisz-tez-taki-chce-sprawdz-ile-to-kosztuje-aa-i8wQ-1RdE-aQud.html'),
+'tr2':('Cenniki Budowlane: prace ogrodowe 2026','https://cennikibudowlane.com.pl/cenniki/prace-ogrodowe/'),
+'og6':('GreenQL: ile kosztuje założenie ogrodu','https://www.greenql.pl/ile-kosztuje-zalozenie-ogrodu-elementy-ktore-najmocniej-wplywaja-na-budzet/'),
+'au1':('Megabajty: ile kosztuje smart home w 2026','https://megabajty.pl/blog/smart-home-lodz-warszawa-cena'),
+'au2':('Home Systems: koszty Loxone (2024)','https://homesystems.pl/inteligentny-dom-koszty-instalacji/'),
+'au3':('KoordynatorBudowy: KNX w domu','https://koordynatorbudowy.pl/wiedza/technologie/knx-smart-home-od-czego-zaczac/'),
+'bs1':('Darlas: koszt basenu w 2026','https://darlas.pl/blog/ile-kosztuje-budowa-basenu-2026/'),
+'bs2':('Ekolignum: realne koszty basenu','https://ekolignum.pl/ile-kosztuje-budowa-basenu-sprawdz-realne-ceny-i-ukryte-koszty'),
+'sa1':('Kochany Dom: koszt sauny 2026','https://kochanydom.pl/budowa-i-remont/koszt-sauny-w-domu/'),
+'sa2':('KoordynatorBudowy: sauna fińska w domu','https://koordynatorbudowy.pl/wiedza/technologie/sauna-finska-w-domu-jednorodzinnym/'),
+'hb':('DobryPC: sprzęt do Home Assistanta w 2026','https://dobrypc.pl/smart-home/jaki-sprzet-do-home-assistant-2026/'),
 }
 # nazwa, strona, tytuł, jednostka, zakres, wiersze, wniosek, źródła
 D=[
@@ -116,6 +127,21 @@ D=[
  'Instalacja 6 kWp bez magazynu kosztuje ok. 25–30 tys. zł z montażem. Magazyn 10 kWh to kolejne 20–30 tys. zł, więc te dwa wydatki licz osobno. Samo przygotowanie (rura z dachu do rozdzielnicy i miejsce na falownik) podczas budowy kosztuje niewiele, a później wymaga kucia.',['pv1','pv2']),
 ('mag','30-fotowoltaika-i-magazyn/magazyn-energii','Magazyn energii','tys. zł','z montażem',[],
  'Sam magazyn 10 kWh kosztuje ok. 6–18 tys. zł, a z montażem 20–30 tys. zł. Skoro urządzenie bywa mniejszą częścią rachunku, poproś o rozpisanie oferty: magazyn, falownik, zabezpieczenia, robocizna.',['pv2']),
+('trawnik','40-woda-opadowa-i-ogrod/trawnik','Trawnik','zł/m²','materiał z robocizną i przygotowaniem podłoża',
+ [('Z siewu',15,35),('Z rolki',35,70)],
+ 'Przy 300 m² siew kosztuje ok. 4,5–10,5 tys. zł, a rolka 10,5–21 tys. zł. Inne cenniki podają za siew nawet 30–48 zł/m², więc sprawdź, ile jest w ofercie przygotowania ziemi. Automatyczne podlewanie to zwykle kolejne 20–50 zł/m².',['tr1','tr2','og6']),
+('automatyka','68-automatyka-od-czego-zaczac/ile-automatyki-potrzebujesz','Automatyka domu','tys. zł','cały dom ok. 150 m²; zakres funkcji różny w każdym źródle',
+ [('Bezprzewodowo',8,25),('Loxone',20,60),('KNX',35,110)],
+ 'Rozsądny mały zestaw bez montażu to według naszego szacunku 4–8 tys. zł, a samo przygotowanie kabli 2–6 tys. zł. Cena systemu zależy głównie od liczby funkcji, więc wysyłaj wszystkim tę samą listę.',['au1','au2','au3']),
+('basen','75-basen-i-sauna/jaki-basen','Basen ogrodowy','tys. zł','z montażem, zakres robót ziemnych bywa różny',
+ [('Gotowa niecka, mała',55,120),('Murowany z folią 8 × 4 m',100,180)],
+ 'Basen betonowy zaczyna się od ok. 150 tys. zł. Starsze cenniki podają za małą nieckę tylko 20–60 tys. zł. Do każdej oferty dolicz wywóz ziemi, obrzeże, prąd, pokrywę i ok. 1,5–4 tys. zł rocznie na utrzymanie.',['bs1','bs2']),
+('sauna','75-basen-i-sauna/jaka-sauna','Sauna','tys. zł','kabina; piec, prąd i montaż bywają osobno',
+ [('Na podczerwień, gotowa',3.4,9),('Fińska, gotowa',6.5,25),('Fińska na wymiar',15,35)],
+ 'Najniższe ceny saun fińskich często nie obejmują pieca, obwodu trójfazowego i wentylacji. Poproś o cenę gotowej, działającej sauny.',['sa1','sa2']),
+('serwer','73-automatyka-dla-hobbysty/na-czym-postawic-serwer','Domowy serwer','zł','sam sprzęt',
+ [('Używany mały komputer',390,530),('Nowy mały komputer',850,1800),('Gotowe pudełko',1480,1510)],
+ 'Zestaw z Raspberry Pi to ok. 600 zł plus dysk. Do urządzeń Zigbee dolicz odbiornik za 100–200 zł.',['hb']),
 ]
 OG='''**Rachunek na 10 lat** dla domu 150 m²: urządzenie plus ogrzewanie, bez serwisu, przyłącza gazu i wymiany części.
 
@@ -128,7 +154,7 @@ OG='''**Rachunek na 10 lat** dla domu 150 m²: urządzenie plus ogrzewanie, bez 
 
 Do gazu dolicz przyłącze, komin i stałe opłaty. Od 1 stycznia 2030 r. nowe przepisy nie pozwalają na kotły gazowe w nowych domach. Inne modele podają wyższe rachunki, na przykład GLOBEnergia od 4 256 zł rocznie dla domu według norm z 2017 r., razem z ciepłą wodą, więc patrz na różnice między opcjami, a nie na same kwoty.'''
 NOWE={'wylewka','ogrodzenie','podlogowka','prefabrykat'}
-def dz(n): return 28 if n in ('okna','ocieplenie','bale','grunt','dom70','piwnica') else 27 if n in NOWE else 26
+def dz(n): return 28 if n in ('trawnik','automatyka','basen','sauna','serwer','okna','ocieplenie','bale','grunt','dom70','piwnica') else 27 if n in NOWE else 26
 def num(v): return (f"{v:.1f}".rstrip('0').rstrip('.').replace('.',',') if isinstance(v,float) else f(v))
 def rys(n,_p,t,j,z,w,*r):
     mx=max(x[2] for x in w); st=next(s for s in (1,2,5,10,20,50,100,200,300,500,1000,2000,5000) if mx/s<=6); X0,W=24,540; k=W/(mx*1.12)

@@ -16,6 +16,14 @@ Klasyczne gorąco daje sauna fińska z piecem elektrycznym. Kabina na podczerwie
 | **B. Na podczerwień** | niski | masz mało miejsca |
 | **C. Domek w ogrodzie** | średni | chcesz schładzać się na dworze |
 
+## Ile to kosztuje
+
+![Sauna, tys. zł: Na podczerwień, gotowa 3,4–9, Fińska, gotowa 6,5–25, Fińska na wymiar 15–35](../../assets/schematy/cena-sauna.svg)
+
+Najniższe ceny saun fińskich często nie obejmują pieca, obwodu trójfazowego i wentylacji. Poproś o cenę gotowej, działającej sauny.
+
+Źródła: [Kochany Dom: koszt sauny 2026](https://kochanydom.pl/budowa-i-remont/koszt-sauny-w-domu/), [KoordynatorBudowy: sauna fińska w domu](https://koordynatorbudowy.pl/wiedza/technologie/sauna-finska-w-domu-jednorodzinnym/). Ceny z internetu, stan na 28 grudnia 2026 r.
+
 ## A. Fińska w domu
 
 Kabina z drewna, piec z kamieniami, 70–100°C. Orientacyjnie 1 kW pieca na 1 m³ kabiny, zwykle na osobnym obwodzie trójfazowym.

@@ -17,6 +17,14 @@ Przygotuj kable i puszki wszędzie, a kup tylko to, co chroni dom i rozwiązuje 
 | **C. Cały dom w jednym systemie** | wysoki | budujesz duży dom i lubisz spójność |
 | **D. Automatyka jako hobby** | średni | lubisz ustawiać i naprawiać |
 
+## Ile to kosztuje
+
+![Automatyka domu, tys. zł: Bezprzewodowo 8–25, Loxone 20–60, KNX 35–110](../../assets/schematy/cena-automatyka.svg)
+
+Rozsądny mały zestaw bez montażu to według naszego szacunku 4–8 tys. zł, a samo przygotowanie kabli 2–6 tys. zł. Cena systemu zależy głównie od liczby funkcji, więc wysyłaj wszystkim tę samą listę.
+
+Źródła: [Megabajty: ile kosztuje smart home w 2026](https://megabajty.pl/blog/smart-home-lodz-warszawa-cena), [Home Systems: koszty Loxone (2024)](https://homesystems.pl/inteligentny-dom-koszty-instalacji/), [KoordynatorBudowy: KNX w domu](https://koordynatorbudowy.pl/wiedza/technologie/knx-smart-home-od-czego-zaczac/). Ceny z internetu, stan na 28 grudnia 2026 r.
+
 ## A. Samo przygotowanie
 
 Głębokie puszki, przewód neutralny przy każdym łączniku, zasilanie rolet, skrętka i większa rozdzielnica. Dom działa zwyczajnie, ale każdą rzecz da się dodać bez kucia.
