@@ -1,70 +1,108 @@
-Dachstuhl Neubau
-roof truss house construction
-window installation construction
-Fenstereinbau
-bathroom waterproofing membrane
-Abdichtung Bad
-heat recovery ventilation unit
-Lüftungsanlage Wohnhaus
-ventilation ducts ceiling house
-electrical wiring house construction wall
-Elektroinstallation Rohbau
-plumbing pipes house construction
-sewer pipe trench house
-concrete block foundation wall
-foundation waterproofing bitumen
-drainage pipe gravel foundation
-strip foundation
-rebar slab
-brick wall construction mason
-calcium silicate brick wall
-roof tiles laying
-roof membrane underlay battens
-flat roof membrane welding
-skylight roof window installation
-gutter downspout house
-garage door sectional
-solar panels house roof installation
-home battery inverter
-fireplace stove living room
-chimney house roof construction
-staircase concrete construction
-wooden stairs interior
-plastering machine wall
-drywall installation
-ceramic tile laying
-parquet installation
-laminate flooring installation
-painting wall roller
-kitchen installation cabinets
-paving stones driveway
-gravel driveway
-wooden terrace deck construction
-fence panel garden
-sliding gate
-rainwater tank garden
-lawn sowing
-turf laying
-drip irrigation garden
-mould on wall
-cracked wall plaster
-condensation window
-efflorescence brick wall
-concrete vibrator
-excavator house foundation pit
-scaffolding house facade
-mineral wool insulation wall
-retaining wall gabion
-green roof house
-log house construction
-crane prefabricated house
-smoke detector
-carbon monoxide detector
-water meter house
-fuse box distribution board
-wood fibre insulation
-spray foam insulation
-screed floor concrete
-floor heating manifold
-air conditioner indoor unit
-pellet boiler
+Dachstuhl Sparren
+Zimmermann Dachstuhl
+Dachlattung
+Unterspannbahn
+Dachdecker Ziegel
+Bitumenbahn
+roofing felt torch
+EPDM roof
+Dachfenster Einbau
+Dachrinne
+Fensterbau
+Fenster Montage
+Haustür Neubau
+Garagentor
+deepcat:"Heat recovery ventilation"
+deepcat:"Domestic ventilation"
+Lüftungsrohr
+deepcat:"Electrical wiring in buildings"
+Unterputzdose
+Hausanschluss
+deepcat:"Drainage pipes"
+Dränage
+PVC sewer pipe
+copper pipe plumbing
+PEX pipe
+Bewehrung
+rebar foundation
+Fundament Haus
+Bodenplatte
+deepcat:"Waterproofing"
+Kellerwand
+Kalksandstein
+Porenbeton
+Maurer Kelle
+Porotherm
+lintel concrete
+Estrich
+Fußbodenheizung
+Putzmaschine
+Innenputz
+Trockenbau
+Fliesenleger
+tiling bathroom floor
+parquet laying
+Laminat verlegen
+click flooring
+wall paint can
+kitchen renovation cabinets
+Pflasterer
+Randstein
+Rüttelplatte
+Terrasse Holz
+decking boards
+Doppelstabmatte
+welded mesh fence
+rainwater barrel
+Zisterne Garten
+rotary sprinkler lawn
+roll of turf
+Schimmel Wand
+mold wall room
+plaster crack
+Kondenswasser Fenster
+Betonrüttler
+Baugrube Einfamilienhaus
+Baugerüst Einfamilienhaus
+Mineralwolle
+Steinwolle
+Gabione
+sedum roof
+Betonpumpe
+Rohbau Einfamilienhaus
+Einfamilienhaus Baustelle
+Wasserzähler
+Sicherungskasten
+Holzfaserdämmung
+Polyurethane foam insulation
+deepcat:"Heat pumps"
+Speicher Warmwasser
+Wechselrichter Photovoltaik
+photovoltaic roof house installers
+wall box electric car home
+Kaminofen
+Schornstein Neubau
+Betontreppe
+Holztreppe
+Rauchmelder
+septic tank
+Kelleraußenwand
+frost heave
+spirit level tool
+laser level
+moisture meter
+cement bags
+pallet bricks
+roof tiles pallet
+insulation facade polystyrene
+Wärmedämmverbundsystem
+external blinds
+Raffstore
+roller shutter window
+pergola terrace
+awning house
+garden shed
+carport
+swimming pool construction
+natural swimming pond
+electric gate

@@ -10,7 +10,7 @@ seen=set();out=[]
 for l in open('szukaj/zapytania.txt'):
     q=l.strip()
     if not q: continue
-    u='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(dict(action='query',format='json',generator='search',gsrsearch=q+' filetype:bitmap',gsrnamespace=6,gsrlimit=8,prop='imageinfo',iiprop='url|size|extmetadata',iiurlwidth=330))
+    u='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(dict(action='query',format='json',generator='search',gsrsearch=q+' filetype:bitmap',gsrnamespace=6,gsrlimit=10,prop='imageinfo',iiprop='url|size|extmetadata',iiurlwidth=330))
     d=get(u)
     if not d: print('X',q);continue
     for p in sorted(json.loads(d).get('query',{}).get('pages',{}).values(),key=lambda p:p.get('index',0)):
