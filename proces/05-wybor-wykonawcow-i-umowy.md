@@ -16,10 +16,10 @@ Dobre ekipy mają długie kolejki, więc szukasz ich równolegle z formalnościa
 
 1. Zdecyduj: jedna firma czy osobne ekipy
 2. Przygotuj jeden opis zakresu dla wszystkich
-3. Zbierz co najmniej trzy oferty
+3. Zbierz co najmniej trzy oferty i [doprowadź je do tego samego zakresu](../modules/13-system-zlecenia/jak-czytac-oferte.md)
 4. Obejrzyj dwie budowy każdego kandydata i porozmawiaj z inwestorami
 5. Sprawdź firmę w rejestrach
-6. Podpisz umowę z zakresem, terminami, odbiorami i kaucją
+6. Podpisz [umowę](../modules/14-umowy-i-odpowiedzialnosc/umowa-punkt-po-punkcie.md) z zakresem, terminami, odbiorami i kaucją
 7. Zatrudnij kierownika i ewentualnie inspektora
 8. Wykup ubezpieczenie budowy
 

@@ -48,6 +48,8 @@ Odmowa w punktach 4–6 zwykle kończy rozmowę.
 | Sposób płatności | | | |
 | **Suma po wyrównaniu** | | | |
 
+Czego szukać w wycenie i jak policzyć braki: [jak czytać ofertę](../modules/13-system-zlecenia/jak-czytac-oferte.md).
+
 ## 6. Ocena punktowa
 
 | Kryterium | Waga |
@@ -71,6 +73,8 @@ Cena jest ważna, ale dopiero wtedy, gdy porównujesz to samo.
 - [ ] odpowiedzialność za odpady, media, sprzęt i szkody
 - [ ] gwarancja, terminy usuwania wad, dokumenty końcowe
 - [ ] zasady zakończenia współpracy
+
+Gotowe zdania do wklejenia: [umowa punkt po punkcie](../modules/14-umowy-i-odpowiedzialnosc/umowa-punkt-po-punkcie.md). Kartka do druku: [przed podpisaniem umowy](../listy-kontrolne/przed-podpisaniem-umowy.md).
 
 ## Kiedy zrezygnować od razu
 

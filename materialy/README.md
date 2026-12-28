@@ -35,3 +35,5 @@
 ## Zamiennik: czy się zgodzić
 
 Zamiennik jest dobry, jeśli ma nie gorsze parametry z projektu, pasuje do systemu i zaakceptował go projektant lub kierownik. Porównuj liczby, a nie nazwy marek. Dla styropianu będą to lambda i wytrzymałość, dla bloczków klasa i gęstość, dla okna Uw i g, a dla kleju klasa. Różnicę ceny rozlicz na piśmie.
+
+**Ile tego wszystkiego potrzeba?** [Ile materiału idzie na dom 122 m²](ile-na-dom.md): beton, bloczki, dach, instalacje i wykończenie, razem ze wzorami.

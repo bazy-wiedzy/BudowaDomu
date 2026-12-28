@@ -17,6 +17,8 @@ Jedna firma, kilka ekip czy własne ręce. Od tego zależy cena, ilość nerwów
 
 Mieszkasz daleko od budowy? Zacznij od działu [budowa na odległość](../65-budowa-na-odleglosc/README.md).
 
+**[Jak czytać ofertę i porównać dwie wyceny](jak-czytac-oferte.md):** czego zwykle brakuje, co znaczą zwroty z ofert i przykład, w którym tańsza okazała się droższa.
+
 ## Co jeszcze warto wiedzieć
 
 ### Zapytanie ofertowe i porównanie ofert

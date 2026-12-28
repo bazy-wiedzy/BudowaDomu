@@ -48,4 +48,6 @@ Metry pod skosem liczą się tylko częściowo. Podłoga poddasza ma 66 m², a p
 | Ogrzewanie | pompa ciepła powietrze–woda, podłogówka |
 | Wentylacja | mechaniczna z odzyskiem ciepła |
 
+Ile materiału na niego poszło: [beton, bloczki, dachówka i reszta](../materialy/ile-na-dom.md).
+
 **Następny krok:** [decyzje i powody](decyzje.md).

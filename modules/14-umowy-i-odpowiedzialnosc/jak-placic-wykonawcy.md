@@ -49,6 +49,10 @@ Bank wypłaca po spełnieniu warunków. Wpłacasz pieniądze na specjalne konto,
 - **Minusy:** koszt i formalności
 - **Wybierz, gdy:** wartość umowy jest wysoka
 
+## Przykład z kwotami
+
+Tabela etapów dla umowy na 360 000 zł, z kaucją: [umowa punkt po punkcie](umowa-punkt-po-punkcie.md#jak-rozłożyć-płatności).
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

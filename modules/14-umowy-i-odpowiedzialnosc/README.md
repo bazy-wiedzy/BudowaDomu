@@ -14,6 +14,8 @@ Dobra umowa to nie brak zaufania, tylko wspólna lista ustaleń. Bez niej spór 
 | [Jak płacić wykonawcy](jak-placic-wykonawcy.md) | Duża zaliczka / Płatność za etapy / Etapy i kaucja gwarancyjna / Rachunek powierniczy | Płać za odebrane etapy i zatrzymaj część kwoty do usunięcia usterek. | przed podpisaniem umowy |
 | [Ubezpieczenie budowy](ubezpieczenie-budowy.md) | Bez ubezpieczenia / Polisa na mury i żywioły / Rozszerzona z kradzieżą i OC | Polisa domu w budowie obejmująca ogień, żywioły i kradzież materiałów to niewielki koszt. Przy kredycie bywa wymagana. | przed rozpoczęciem robót |
 
+**[Umowa punkt po punkcie](umowa-punkt-po-punkcie.md):** 14 punktów z gotowymi zdaniami, rozkład płatności na przykładzie i lista zapisów, których nie podpisywać.
+
 ## Co jeszcze warto wiedzieć
 
 ### Co musi być w umowie o roboty budowlane
