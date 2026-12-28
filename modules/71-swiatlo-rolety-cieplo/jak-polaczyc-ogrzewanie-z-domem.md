@@ -40,6 +40,11 @@ Centrala decyduje o strefach, temperaturze wody i chłodzeniu. Zapisz w umowie, 
 - **Minusy:** ryzyko sporu, utrata gwarancji przy złym sterowaniu
 - **Wybierz, gdy:** integrator ma doświadczenie z Twoją pompą
 
+## Na zdjęciach
+
+![Regulator temperatury na ścianie. Powinien wisieć z dala od słońca, grzejnika i drzwi.](../../assets/foto/termostat-na-scianie.jpg)
+*Regulator temperatury na ścianie. Powinien wisieć z dala od słońca, grzejnika i drzwi.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

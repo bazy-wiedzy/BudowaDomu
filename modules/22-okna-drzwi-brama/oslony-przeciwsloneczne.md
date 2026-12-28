@@ -62,6 +62,14 @@ Materiał za szybą. Chronią przed oślepianiem i spojrzeniami. Ciepło jest ju
 - **Minusy:** ciepło już jest w środku
 - **Wybierz, gdy:** osłaniasz tylko przed wzrokiem
 
+## Na zdjęciach
+
+![Napęd żaluzji w górnej szynie. Czarny przewód musi mieć gdzie dojść, dlatego planuje się go przed tynkami.](../../assets/foto/zaluzje-naped.jpg)
+*Napęd żaluzji w górnej szynie. Czarny przewód musi mieć gdzie dojść, dlatego planuje się go przed tynkami.*
+
+![Żaluzje fasadowe z ustawionymi lamelami: wpuszczają światło, a zatrzymują gorące słońce.](../../assets/foto/zaluzje-fasadowe.jpg)
+*Żaluzje fasadowe z ustawionymi lamelami: wpuszczają światło, a zatrzymują gorące słońce.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

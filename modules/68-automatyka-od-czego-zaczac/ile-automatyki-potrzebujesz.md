@@ -49,6 +49,11 @@ Własny serwer, tanie urządzenia i setki możliwości. Najpierw zrób solidną 
 - **Minusy:** kosztuje dużo wolnych wieczorów, a pomóc umiesz tylko Ty
 - **Wybierz, gdy:** lubisz ustawiać i naprawiać
 
+## Na zdjęciach
+
+![Sterowane gniazdo: wkładasz je w zwykłe i już możesz mierzyć prąd lub wyłączać lampę. Najtańszy sposób na próbę.](../../assets/foto/gniazdo-sterowane.jpg)
+*Sterowane gniazdo: wkładasz je w zwykłe i już możesz mierzyć prąd lub wyłączać lampę. Najtańszy sposób na próbę.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

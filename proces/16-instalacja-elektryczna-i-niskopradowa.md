@@ -27,6 +27,9 @@ Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
 ![Duża rozdzielnica: rzędy zabezpieczeń po lewej i część internetowa po prawej.](../assets/foto/rozdzielnica-automatyka.jpg)
 *Duża rozdzielnica: rzędy zabezpieczeń po lewej i część internetowa po prawej.*
 
+![Puste rury wystają z muru i czekają na przewody. Taka rura pozwala dołożyć kabel bez kucia.](../assets/foto/peszle-w-murze.jpg)
+*Puste rury wystają z muru i czekają na przewody. Taka rura pozwala dołożyć kabel bez kucia.*
+
 ## Co sprawdzić jako inwestor
 
 Do druku: [kable przed tynkami](../listy-kontrolne/kable-przed-tynkami.md).

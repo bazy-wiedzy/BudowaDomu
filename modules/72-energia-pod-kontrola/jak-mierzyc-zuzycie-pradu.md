@@ -40,6 +40,11 @@ Wykres dla każdego pokoju i sprzętu. Po miesiącu większość osób przestaje
 - **Minusy:** koszt bez zwrotu
 - **Wybierz, gdy:** lubisz dane
 
+## Na zdjęciach
+
+![Sterowane gniazdo: wkładasz je w zwykłe i już możesz mierzyć prąd lub wyłączać lampę. Najtańszy sposób na próbę.](../../assets/foto/gniazdo-sterowane.jpg)
+*Sterowane gniazdo: wkładasz je w zwykłe i już możesz mierzyć prąd lub wyłączać lampę. Najtańszy sposób na próbę.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

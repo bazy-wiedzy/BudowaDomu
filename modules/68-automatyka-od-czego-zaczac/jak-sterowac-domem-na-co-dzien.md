@@ -49,6 +49,11 @@ Głośnik włącza światło, odlicza czas i opuszcza rolety. Większość gło�
 - **Minusy:** prywatność, hałas, słabsza obsługa języka polskiego
 - **Wybierz, gdy:** masz zajęte ręce albo trudno Ci chodzić
 
+## Na zdjęciach
+
+![Głośniki i ekran do sterowania głosem. Wygodny dodatek, ale nie zamiast łączników.](../../assets/foto/glosniki-i-ekran.jpg)
+*Głośniki i ekran do sterowania głosem. Wygodny dodatek, ale nie zamiast łączników.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

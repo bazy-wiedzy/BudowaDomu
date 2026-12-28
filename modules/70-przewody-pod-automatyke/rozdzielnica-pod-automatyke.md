@@ -40,6 +40,11 @@ Jedna szafka z zabezpieczeniami, druga ze sterownikami i siecią. Na piętrze mo
 - **Minusy:** więcej miejsca i połączeń
 - **Wybierz, gdy:** dom jest duży lub piętrowy
 
+## Na zdjęciach
+
+![Panel krosowy: tu kończą się wszystkie skrętki z domu, każda w swoim numerowanym gnieździe.](../../assets/foto/panel-krosowy.jpg)
+*Panel krosowy: tu kończą się wszystkie skrętki z domu, każda w swoim numerowanym gnieździe.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

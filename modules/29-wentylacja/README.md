@@ -21,6 +21,9 @@ Szczelny dom sam nie oddycha. Wentylację wybiera się przed projektem, bo kana�
 ![Próba szczelności: wentylator w drzwiach wytwarza różnicę ciśnień.](../../assets/foto/blower-door-1.jpg)
 *Próba szczelności: wentylator w drzwiach wytwarza różnicę ciśnień.*
 
+![Rekuperator podwieszony w pomieszczeniu technicznym domu testowego. Od góry dochodzą ocieplone rury, od dołu jest dostęp do filtrów.](../../assets/foto/rekuperator-w-domu.jpg)
+*Rekuperator podwieszony w pomieszczeniu technicznym domu testowego. Od góry dochodzą ocieplone rury, od dołu jest dostęp do filtrów.*
+
 ## Wybory
 
 | Wybór | Opcje | Co zwykle warto | Najpóźniej |

@@ -40,6 +40,11 @@ Każde mieszkanie ma własną umowę z dostawcą i własny licznik. Najdroższe 
 - **Minusy:** wyższy koszt przyłączy i więcej miejsca na urządzenia
 - **Wybierz, gdy:** planujesz wynajem albo wyodrębnienie lokalu
 
+## Na zdjęciach
+
+![Wodomierz, który wysyła odczyt radiem. Przydaje się przy dwóch mieszkaniach w jednym domu.](../../assets/foto/wodomierz-radiowy.jpg)
+*Wodomierz, który wysyła odczyt radiem. Przydaje się przy dwóch mieszkaniach w jednym domu.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

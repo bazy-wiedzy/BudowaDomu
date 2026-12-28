@@ -14,6 +14,14 @@ Ta część jest dla osób, które lubią grzebać: własny serwer, wykresy, czu
 | [Jak robić własne urządzenia](jak-robic-wlasne-urzadzenia.md) | Gotowe z lokalnym dostępem / Płytka ESP z gotowym programem / Własna elektronika od zera | Zacznij od gotowych urządzeń z lokalnym dostępem. Własne płytki rób wyłącznie na niskim napięciu, z zasilaczem ze sklepu. | gdy znasz już podstawy |
 | [Jak łączyć się z domem z zewnątrz](jak-laczyc-sie-z-domem-z-zewnatrz.md) | Usługa w abonamencie / Własny VPN / Port otwarty w routerze | Użyj płatnej usługi projektu albo własnego VPN. Nie otwieraj w routerze portu wprost do domowego serwera. | zanim wyjedziesz na urlop |
 
+## Na zdjęciach
+
+![Ten sam czujnik po złożeniu. Zielone, żółte i czerwone światło mówi, kiedy przewietrzyć pokój.](../../assets/foto/czujnik-co2-gotowy.jpg)
+*Ten sam czujnik po złożeniu. Zielone, żółte i czerwone światło mówi, kiedy przewietrzyć pokój.*
+
+![Płytka stykowa z czujnikiem i małym ekranem. Działa na niskim napięciu, więc nadaje się do nauki.](../../assets/foto/plytka-z-czujnikiem.jpg)
+*Płytka stykowa z czujnikiem i małym ekranem. Działa na niskim napięciu, więc nadaje się do nauki.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Pomysły na weekend

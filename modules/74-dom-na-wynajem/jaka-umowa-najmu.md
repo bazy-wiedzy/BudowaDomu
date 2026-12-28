@@ -40,6 +40,11 @@ Szuka najemców, pobiera czynsz i wzywa fachowców. Sprawdź, kto trzyma kaucję
 - **Minusy:** stały koszt i zależność od jakości firmy
 - **Wybierz, gdy:** mieszkasz daleko lub masz kilka lokali
 
+## Na zdjęciach
+
+![Przekazanie kluczy to moment na protokół, zdjęcia i odczyt liczników, a nie na pośpiech.](../../assets/foto/klucze-w-dloni.jpg)
+*Przekazanie kluczy to moment na protokół, zdjęcia i odczyt liczników, a nie na pośpiech.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

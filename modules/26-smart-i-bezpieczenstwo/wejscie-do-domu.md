@@ -40,6 +40,11 @@ Nakładka lub zamek elektroniczny. Otwierasz drzwi kurierowi, będąc w pracy, i
 - **Minusy:** bateria, bezpieczeństwo aplikacji
 - **Wybierz, gdy:** często przyjmujesz gości lub ekipy
 
+## Na zdjęciach
+
+![Zamek zakładany od środka na zwykłą wkładkę. Z zewnątrz nadal działa klucz.](../../assets/foto/zamek-z-telefonem.jpg)
+*Zamek zakładany od środka na zwykłą wkładkę. Z zewnątrz nadal działa klucz.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

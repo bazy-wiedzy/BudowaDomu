@@ -40,6 +40,14 @@ Przy silnym wietrze osłony chowają się same, a okno dachowe zamyka się przed
 - **Minusy:** czujnik na dachu trzeba czyścić i sprawdzać
 - **Wybierz, gdy:** masz żaluzje fasadowe, markizę lub okna dachowe
 
+## Na zdjęciach
+
+![Wiatromierz na maszcie przy kominie. Taki czujnik każe żaluzjom się schować, zanim uszkodzi je wiatr.](../../assets/foto/wiatromierz-na-kominie.jpg)
+*Wiatromierz na maszcie przy kominie. Taki czujnik każe żaluzjom się schować, zanim uszkodzi je wiatr.*
+
+![Żaluzje fasadowe z ustawionymi lamelami: wpuszczają światło, a zatrzymują gorące słońce.](../../assets/foto/zaluzje-fasadowe.jpg)
+*Żaluzje fasadowe z ustawionymi lamelami: wpuszczają światło, a zatrzymują gorące słońce.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

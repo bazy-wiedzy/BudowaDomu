@@ -40,6 +40,11 @@ Regulator w każdym pomieszczeniu. W każdym pokoju ustawisz własną temperatur
 - **Minusy:** koszt, częste włączanie pompy
 - **Wybierz, gdy:** źródłem jest kocioł
 
+## Na zdjęciach
+
+![Regulator temperatury na ścianie. Powinien wisieć z dala od słońca, grzejnika i drzwi.](../../assets/foto/termostat-na-scianie.jpg)
+*Regulator temperatury na ścianie. Powinien wisieć z dala od słońca, grzejnika i drzwi.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

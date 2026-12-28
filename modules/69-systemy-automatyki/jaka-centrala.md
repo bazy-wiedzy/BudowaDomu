@@ -49,6 +49,11 @@ Stoi w rozdzielnicy i jest częścią projektu. KNX i Ampio działają także be
 - **Minusy:** zmiany zwykle płatne
 - **Wybierz, gdy:** masz KNX, Loxone, Grenton lub Ampio
 
+## Na zdjęciach
+
+![Domowy serwer wielkości dłoni, podłączony kablem do przełącznika sieciowego.](../../assets/foto/serwer-na-przelaczniku.jpg)
+*Domowy serwer wielkości dłoni, podłączony kablem do przełącznika sieciowego.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

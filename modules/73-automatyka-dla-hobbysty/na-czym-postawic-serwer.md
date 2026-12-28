@@ -40,6 +40,11 @@ Mała płytka za ok. 600 zł w zestawie. Koniecznie z dyskiem SSD, bo karta pami
 - **Minusy:** dolicz obudowę, dysk i zasilacz
 - **Wybierz, gdy:** masz już taką płytkę lub budujesz własne czujniki
 
+## Na zdjęciach
+
+![Domowy serwer wielkości dłoni, podłączony kablem do przełącznika sieciowego.](../../assets/foto/serwer-na-przelaczniku.jpg)
+*Domowy serwer wielkości dłoni, podłączony kablem do przełącznika sieciowego.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

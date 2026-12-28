@@ -15,6 +15,11 @@ Tu są konkretne zasady, które sprawdzają się w zwykłym domu: kiedy światł
 | [Jaki czujnik do pokoju](jaki-czujnik-do-pokoju.md) | Czujnik ruchu / Czujnik obecności / Bez czujnika | Czujnik ruchu wystarcza w przejściach. W łazience i biurze potrzebny jest czujnik obecności, a w sypialni najlepszy jest brak czujnika. | przed tynkami, jeśli ma być na kablu |
 | [Jak połączyć ogrzewanie z resztą domu](jak-polaczyc-ogrzewanie-z-domem.md) | Każde osobno / Prosta współpraca / Jeden system steruje wszystkim | Zostaw pompie lub kotłowi własny sterownik. Z domem połącz go lekko: niższa temperatura, gdy wyjeżdżasz, i cień przed włączeniem chłodzenia. | przed zakupem źródła ciepła |
 
+## Na zdjęciach
+
+![Zamek zakładany od środka na zwykłą wkładkę. Z zewnątrz nadal działa klucz.](../../assets/foto/zamek-z-telefonem.jpg)
+*Zamek zakładany od środka na zwykłą wkładkę. Z zewnątrz nadal działa klucz.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Gotowe zasady do przepisania

@@ -14,6 +14,11 @@ Automatykę można kupić za pięć lat, ale kabla w ścianie już nie dołożys
 | [Co położyć przy łącznikach](co-polozyc-przy-lacznikach.md) | Zwykła puszka / Głęboka z przewodem neutralnym / Dodatkowa skrętka lub magistrala | Głęboka puszka i przewód neutralny przy każdym łączniku to najlepiej wydane pieniądze w całej automatyce. | przed rozpoczęciem elektryki |
 | [Jaka rozdzielnica pod automatykę](rozdzielnica-pod-automatyke.md) | Zwykła z zapasem / Duża na wszystko / Dwie: prąd i automatyka | Zostaw co najmniej jedną trzecią wolnego miejsca. Przy systemie przewodowym planuj szafkę na 96 modułów i więcej, w miejscu, do którego łatwo dojść. | przed zamknięciem projektu instalacji |
 
+## Na zdjęciach
+
+![Napęd żaluzji w górnej szynie. Czarny przewód musi mieć gdzie dojść, dlatego planuje się go przed tynkami.](../../assets/foto/zaluzje-naped.jpg)
+*Napęd żaluzji w górnej szynie. Czarny przewód musi mieć gdzie dojść, dlatego planuje się go przed tynkami.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Puszka gotowa na wszystko

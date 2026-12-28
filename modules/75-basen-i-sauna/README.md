@@ -14,6 +14,11 @@ Basen to nie tylko dziura z wodą, a sauna to nie tylko drewniana kabina. Obie r
 | [Gdzie umieścić basen](gdzie-umiescic-basen.md) | Przy tarasie / W głębi ogrodu / W domu | Najlepsze miejsce to słoneczne, osłonięte od wiatru i widoczne z kuchni. Z dala od drzew, szamba i kabli w ziemi. | przed projektem zagospodarowania |
 | [Jaka sauna](jaka-sauna.md) | Fińska w domu / Na podczerwień / Domek w ogrodzie | Klasyczne gorąco daje sauna fińska z piecem elektrycznym. Kabina na podczerwień jest tańsza i podłączysz ją do gniazdka, ale to inne, łagodniejsze ciepło. | przed projektem instalacji |
 
+## Na zdjęciach
+
+![Sauna z piecem na drewno. Za piecem jest mur z cegły, który znosi wysoką temperaturę.](../../assets/foto/sauna-wnetrze-piec.jpg)
+*Sauna z piecem na drewno. Za piecem jest mur z cegły, który znosi wysoką temperaturę.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Ile to kosztuje

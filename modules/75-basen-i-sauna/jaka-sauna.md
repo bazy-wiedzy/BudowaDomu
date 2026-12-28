@@ -40,6 +40,14 @@ Beczka lub mały domek, z piecem na prąd albo drewno. Przy drewnie potrzebny je
 - **Minusy:** dłuższa droga zimą, konserwacja drewna
 - **Wybierz, gdy:** chcesz schładzać się na dworze
 
+## Na zdjęciach
+
+![Elektryczny piec do sauny z kamieniami i drewnianą barierką, która chroni przed oparzeniem.](../../assets/foto/piec-sauna-elektryczny.jpg)
+*Elektryczny piec do sauny z kamieniami i drewnianą barierką, która chroni przed oparzeniem.*
+
+![Mała sauna z bali w ogrodzie. Z komina i drewna wynika większy odstęp od granicy i zabudowań.](../../assets/foto/sauna-domek.jpg)
+*Mała sauna z bali w ogrodzie. Z komina i drewna wynika większy odstęp od granicy i zabudowań.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

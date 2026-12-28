@@ -40,6 +40,11 @@ Płyta, ściany, izolacja i folia lub płytki. Budowa trwa miesiącami, a szczel
 - **Minusy:** najdroższy, wiele miejsc na błąd
 - **Wybierz, gdy:** zależy Ci na własnym kształcie i trwałości
 
+## Na zdjęciach
+
+![Basen na stelażu przy tarasie, po zmroku. Widać też, że do ogrodu przychodzą nocni goście: ten nie jest niczym ogrodzony.](../../assets/foto/basen-stelazowy.jpg)
+*Basen na stelażu przy tarasie, po zmroku. Widać też, że do ogrodu przychodzą nocni goście: ten nie jest niczym ogrodzony.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

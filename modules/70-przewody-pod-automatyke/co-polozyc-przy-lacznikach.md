@@ -40,6 +40,11 @@ Obok przewodu prądowego biegnie cienki kabel do rozdzielnicy. W KNX jest to prz
 - **Minusy:** bez projektu łatwo położyć nie to, co trzeba
 - **Wybierz, gdy:** rozważasz system przewodowy
 
+## Na zdjęciach
+
+![Puste rury wystają z muru i czekają na przewody. Taka rura pozwala dołożyć kabel bez kucia.](../../assets/foto/peszle-w-murze.jpg)
+*Puste rury wystają z muru i czekają na przewody. Taka rura pozwala dołożyć kabel bez kucia.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

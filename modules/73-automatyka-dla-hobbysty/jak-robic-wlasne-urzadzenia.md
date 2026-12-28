@@ -40,6 +40,14 @@ Projekt płytki, lutowanie i druk obudowy. Trzymaj się 5–24 V, a 230 V zostaw
 - **Minusy:** najwięcej czasu, brak gwarancji i serwisu
 - **Wybierz, gdy:** elektronika jest Twoim zawodem lub pasją
 
+## Na zdjęciach
+
+![Zestaw do samodzielnego złożenia czujnika dwutlenku węgla: płytka, czujnik, wentylator, diody i obudowa.](../../assets/foto/czujnik-co2-czesci.jpg)
+*Zestaw do samodzielnego złożenia czujnika dwutlenku węgla: płytka, czujnik, wentylator, diody i obudowa.*
+
+![Ten sam czujnik po złożeniu. Zielone, żółte i czerwone światło mówi, kiedy przewietrzyć pokój.](../../assets/foto/czujnik-co2-gotowy.jpg)
+*Ten sam czujnik po złożeniu. Zielone, żółte i czerwone światło mówi, kiedy przewietrzyć pokój.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

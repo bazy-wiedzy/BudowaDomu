@@ -30,6 +30,9 @@ Kanały są największe, więc zwykle układa się je przed drobniejszymi instal
 ![Kratka wentylacji na elewacji z zewnątrz. Żaluzje chronią przed deszczem i cofaniem się powietrza.](../assets/foto/wyrzutnia-powietrza.jpg)
 *Kratka wentylacji na elewacji z zewnątrz. Żaluzje chronią przed deszczem i cofaniem się powietrza.*
 
+![Rekuperator podwieszony w pomieszczeniu technicznym domu testowego. Od góry dochodzą ocieplone rury, od dołu jest dostęp do filtrów.](../assets/foto/rekuperator-w-domu.jpg)
+*Rekuperator podwieszony w pomieszczeniu technicznym domu testowego. Od góry dochodzą ocieplone rury, od dołu jest dostęp do filtrów.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

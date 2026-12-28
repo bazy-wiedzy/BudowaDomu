@@ -40,6 +40,11 @@ Do szafki idą rolety, oświetlenie ogrodu, salon i zawory ogrzewania. Pokoje dz
 - **Minusy:** trzeba dobrze opisać, co jest gdzie
 - **Wybierz, gdy:** chcesz zostawić sobie wybór
 
+## Na zdjęciach
+
+![Kolorowe przewody i karbowana rura osłonowa. Kolor mówi elektrykowi, do czego służy żyła.](../../assets/foto/peszle-przewody.jpg)
+*Kolorowe przewody i karbowana rura osłonowa. Kolor mówi elektrykowi, do czego służy żyła.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

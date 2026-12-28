@@ -40,6 +40,11 @@ Gniazda sieciowe i nadajniki zasilane kablem. Każdy nadajnik ma własny kabel, 
 - **Minusy:** plan przed tynkami
 - **Wybierz, gdy:** dom jest w budowie
 
+## Na zdjęciach
+
+![Panel krosowy: tu kończą się wszystkie skrętki z domu, każda w swoim numerowanym gnieździe.](../../assets/foto/panel-krosowy.jpg)
+*Panel krosowy: tu kończą się wszystkie skrętki z domu, każda w swoim numerowanym gnieździe.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |
