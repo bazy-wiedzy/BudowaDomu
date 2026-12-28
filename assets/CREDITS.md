@@ -116,3 +116,24 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `wiazary-na-domu.jpg` | Ron Clausen | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Home_construction_in_Auburn_WA.jpg) |
 | `okap-warstwy.png` | Steffen Baur | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:D19_traufdetail-dachgeschossausbauhamburg.png) |
 | `szczyt-dachu-warstwy.png` | Steffen Baur | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:D20_ortgangdetail-dachgeschossausbauhamburg.png) |
+| `glosniki-i-ekran.jpg` | Y2kcrazyjoker4 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Google_Home_with_Home_Hub_and_Home_Mini_on_table.jpg) |
+| `gniazdo-sterowane.jpg` | TBWABusted | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Smart-plug.jpg) |
+| `wiatromierz-na-kominie.jpg` | Famartin | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2022-04-11_13_46_48_Anemometer_on_the_chimney_of_a_house_along_Tranquility_Court_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg) |
+| `czujnik-co2-czesci.jpg` | Florian Schäffer | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Co2-guard1.jpg) |
+| `czujnik-co2-gotowy.jpg` | Florian Schäffer | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Co2-guard0.jpg) |
+| `plytka-z-czujnikiem.jpg` | Mitch Altman from Berlin, Germany | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brno,_Oct-2022_(52451521942).jpg) |
+| `termostat-na-scianie.jpg` | Jiří Sedláček | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Overview_of_Netatmo_Thermostat_in_Michle,_Prague.jpg) |
+| `klucze-w-dloni.jpg` | U.S. Air Force photo by Airman 1st Class Jessi Roth | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:48th_FW_housing_office_reduces_hassle_for_newcomers_(6389124).jpg) |
+| `zaluzje-naped.jpg` | Cschirp | CC BY-SA 3.0 de | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raffstore_Antrieb.JPG) |
+| `zaluzje-fasadowe.jpg` | XDAS123 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Au%C3%9Fenjalousien.jpg) |
+| `zamek-z-telefonem.jpg` | Nuki Smart Lock (Flickr User) | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nuki_Smart_Lock.jpg) |
+| `serwer-na-przelaczniku.jpg` | RAIL P (RAIL.PHOTOGRAPHY) | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_on_a_network_switch.jpg) |
+| `panel-krosowy.jpg` | Phiarc | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:19%22_patchpanel_for_up_to_24_keystone_modules.jpg) |
+| `rekuperator-w-domu.jpg` | National Institute of Standards and Technology | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NIST_1770_(7788039192).jpg) |
+| `peszle-przewody.jpg` | Friedrich Haag | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sieben_prismatische_Farben_002_2021_02_27.jpg) |
+| `peszle-w-murze.jpg` | User:MarkusHagenlocher | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leerrohr.jpg) |
+| `piec-sauna-elektryczny.jpg` | m:User:Taylor_49 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:S%C3%A4hk%C3%B6kiuas.png) |
+| `sauna-wnetrze-piec.jpg` | Riisipuuro | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sauna_stove_narvi_001.JPG) |
+| `sauna-domek.jpg` | Sillerkiil | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maakivist_postvundamendil,_tahutud_palgist_ja_moodulkorstnaga_saun.jpg) |
+| `wodomierz-radiowy.jpg` | Boutboul | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WMBUS_Water_Meter_for_submetering.jpg) |
+| `basen-stelazowy.jpg` | Bart Everson | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raccoons_Mid-City_New_Orleans.jpg) |
