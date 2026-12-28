@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-243 wybory i 803 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+247 wyborów i 816 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -579,3 +579,12 @@
 | [Jak wykryć awarię wcześniej](modules/60-awarie-w-domu/jak-wykryc-awarie-wczesniej.md) | Kontrola własna / Czujniki z alarmem / Automatyczne zamknięcie wody | przed przeprowadzką |
 | [Co, gdy długo nie ma prądu](modules/60-awarie-w-domu/co-gdy-dlugo-nie-ma-pradu.md) | Zapas podstawowy / Agregat / Magazyn energii z zasilaniem awaryjnym | w trakcie projektu elektryki |
 | [Kogo wezwać do awarii](modules/60-awarie-w-domu/kto-naprawia-awarie.md) | Pogotowie sieci / Pomoc z polisy / Własny fachowiec | zanim coś się zepsuje |
+
+### Dom na wąskiej działce
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak ustawić dom na wąskiej działce](modules/61-waska-dzialka/jak-ustawic-dom-na-waskiej-dzialce.md) | Na środku, po 3 m z obu stron / Bliżej jednej granicy, 1,5 m / Na granicy / Bliźniak z sąsiadem | przed zakupem działki |
+| [Jak doświetlić wąski dom](modules/61-waska-dzialka/jak-doswietlic-waski-dom.md) | Wcięcie lub patio / Okna dachowe i świetliki / Otwarty plan i szyby w środku | w trakcie projektowania |
+| [Gdzie postawić auto](modules/61-waska-dzialka/gdzie-postawic-auto-na-waskiej-dzialce.md) | Miejsce lub wiata przed domem / Garaż w bryle od frontu / Garaż w głębi działki | przed wyborem projektu |
+| [Jak dogadać się z sąsiadem](modules/61-waska-dzialka/jak-dogadac-sie-z-sasiadem.md) | Rozmowa z rysunkiem / Pisemne porozumienie / Droga urzędowa lub sąd | zanim złożysz wniosek |

@@ -41,6 +41,7 @@ Działka jest kupowana dopiero wtedy, gdy wiadomo, że wolno na niej zbudować T
 - **[Grunt i woda: badania geotechniczne](../modules/06-grunt-i-woda/README.md):** [kiedy zrobić badania gruntu](../modules/06-grunt-i-woda/kiedy-zrobic-badania-gruntu.md), [zakres badań](../modules/06-grunt-i-woda/zakres-badan.md), [co zrobić ze słabym gruntem](../modules/06-grunt-i-woda/co-zrobic-ze-slabym-gruntem.md)
 - **[Media i przyłącza](../modules/07-media-i-przylacza/README.md):** [woda: wodociąg czy studnia](../modules/07-media-i-przylacza/woda-wodociag-czy-studnia.md), [ścieki: kanalizacja, szambo czy oczyszczalnia](../modules/07-media-i-przylacza/scieki-kanalizacja-szambo-czy-oczyszczalnia.md), [gaz: przyłączać czy zrezygnować](../modules/07-media-i-przylacza/gaz-przylaczac-czy-zrezygnowac.md), [moc przyłączeniowa](../modules/07-media-i-przylacza/moc-przylaczeniowa.md), [prąd na czas budowy](../modules/07-media-i-przylacza/prad-na-czas-budowy.md), [internet](../modules/07-media-i-przylacza/internet.md)
 - **[Trudny grunt i skarpa](../modules/56-trudny-grunt-i-skarpa/README.md):** co zrobić ze słabą ziemią i ze stokiem
+- **[Wąska działka](../modules/61-waska-dzialka/README.md):** ile domu mieści się na 12 m i co sprawdzić przed zakupem
 
 ---
 

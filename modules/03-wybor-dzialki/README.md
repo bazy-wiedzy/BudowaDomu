@@ -32,7 +32,7 @@ Zapisz wszystkie stałe trasy: praca, szkoła, zajęcia, zakupy, lekarz. Pomnó�
 
 *Czy zmieści się tu dom z ogrodem od południa?*
 
-Wygodna działka jest zbliżona do prostokąta i ma co najmniej ok. 20–22 m szerokości, bo po odjęciu odległości od granic zostaje miejsce na dom. Wąską działkę opłaca się kupić tylko z gotowym pomysłem na projekt. Oceń, gdzie wypadnie ogród względem południa.
+Wygodna działka jest zbliżona do prostokąta i ma co najmniej ok. 20–22 m szerokości, bo po odjęciu odległości od granic zostaje miejsce na dom. Gotowe wyliczenia dla 12 m znajdziesz w dziale [Dom na wąskiej działce](../61-waska-dzialka/README.md). Wąską działkę opłaca się kupić tylko z gotowym pomysłem na projekt. Oceń, gdzie wypadnie ogród względem południa.
 
 ### Odległości od granic i sąsiadów
 

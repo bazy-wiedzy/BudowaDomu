@@ -30,6 +30,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak uporządkować pozwolenie](modules/58-przejecie-rozpoczetej-budowy/jak-przejac-pozwolenie.md) | przed aktem notarialnym | Przejęcie rozpoczętej budowy |
 | [Stan surowy czy pusta działka](modules/58-przejecie-rozpoczetej-budowy/kupic-stan-surowy-czy-pusta-dzialke.md) | przed zakupem | Przejęcie rozpoczętej budowy |
 | [Remontować czy rozebrać](modules/59-stary-dom-do-remontu/remont-czy-rozbiorka.md) | przed zakupem | Stary dom zamiast nowego |
+| [Jak ustawić dom na wąskiej działce](modules/61-waska-dzialka/jak-ustawic-dom-na-waskiej-dzialce.md) | przed zakupem działki | Dom na wąskiej działce |
 
 ## Zanim wybierzesz projekt
 
@@ -70,6 +71,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak ustawić dom na skarpie](modules/56-trudny-grunt-i-skarpa/jak-ustawic-dom-na-skarpie.md) | przed wyborem projektu | Trudny grunt i skarpa |
 | [Jaki układ małego domu](modules/57-maly-dom/jaki-maly-dom.md) | przed wyborem projektu | Mały dom do 70 m² |
 | [Uproszczona procedura czy zwykła](modules/57-maly-dom/prosta-procedura-czy-zwykla.md) | przed zleceniem projektu | Mały dom do 70 m² |
+| [Gdzie postawić auto](modules/61-waska-dzialka/gdzie-postawic-auto-na-waskiej-dzialce.md) | przed wyborem projektu | Dom na wąskiej działce |
 
 ## W trakcie projektowania
 
@@ -138,6 +140,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak zatrzymać ziemię](modules/56-trudny-grunt-i-skarpa/jak-zatrzymac-ziemie.md) | w projekcie zagospodarowania | Trudny grunt i skarpa |
 | [Jak ogrzać mały dom](modules/57-maly-dom/jak-ogrzac-maly-dom.md) | w trakcie projektowania | Mały dom do 70 m² |
 | [Co, gdy długo nie ma prądu](modules/60-awarie-w-domu/co-gdy-dlugo-nie-ma-pradu.md) | w trakcie projektu elektryki | Awarie w domu krok po kroku |
+| [Jak doświetlić wąski dom](modules/61-waska-dzialka/jak-doswietlic-waski-dom.md) | w trakcie projektowania | Dom na wąskiej działce |
+| [Jak dogadać się z sąsiadem](modules/61-waska-dzialka/jak-dogadac-sie-z-sasiadem.md) | zanim złożysz wniosek | Dom na wąskiej działce |
 
 ## Przed startem budowy
 

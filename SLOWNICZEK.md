@@ -54,6 +54,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Rękojmia** | Odpowiedzialność wykonawcy za wady, wynikająca z ustawy, bez osobnego dokumentu | [49](modules/49-reklamacje-i-wady/README.md) |
 | **Rekuperator** | Urządzenie, które wymienia powietrze i oddaje świeżemu ciepło z zużytego | [29](modules/29-wentylacja/README.md) |
 | **Rzędna** | Wysokość punktu, podana względem poziomu morza lub podłogi parteru | [16](modules/16-roboty-ziemne/README.md) |
+| **Służebność** | Prawo korzystania z cudzej działki, na przykład do przejazdu, wpisane do księgi wieczystej | [61](modules/61-waska-dzialka/README.md) |
 | **Stan deweloperski** | Tynki, wylewki i instalacje bez wykończenia. Zakres zawsze ustala umowa | [00](modules/00-budowa-od-a-do-z/README.md) |
 | **Stan surowy otwarty** | Ściany, stropy i dach, bez okien | [00](modules/00-budowa-od-a-do-z/README.md) |
 | **Stan surowy zamknięty** | To samo z oknami i drzwiami | [00](modules/00-budowa-od-a-do-z/README.md) |

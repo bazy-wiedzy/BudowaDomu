@@ -35,6 +35,7 @@ Powstaje komplet dokumentów, a urząd sprawdza zgodność z przepisami i planem
 - **[Pozwolenie na budowę i zgłoszenie](../modules/12-pozwolenie-i-zgloszenie/README.md):** [pozwolenie, zgłoszenie czy dom do 70 m²](../modules/12-pozwolenie-i-zgloszenie/pozwolenie-zgloszenie-czy-dom-do-70-m2.md), [kto załatwia formalności](../modules/12-pozwolenie-i-zgloszenie/kto-zalatwia-formalnosci.md), [wniosek papierowy czy elektroniczny](../modules/12-pozwolenie-i-zgloszenie/wniosek-papierowy-czy-elektroniczny.md)
 - **[Projekt domu](../modules/10-projekt-domu/README.md):** [projekt gotowy czy indywidualny](../modules/10-projekt-domu/projekt-gotowy-czy-indywidualny.md), [jak szczegółowy projekt](../modules/10-projekt-domu/jak-szczegolowy-projekt.md), [kto prowadzi projekt](../modules/10-projekt-domu/kto-prowadzi-projekt.md), [bIM i model 3D czy rysunki 2D](../modules/10-projekt-domu/bim-i-model-3d-czy-rysunki-2d.md)
 - **[Mały dom do 70 m²](../modules/57-maly-dom/README.md):** warunki uproszczonego zgłoszenia
+- **[Wąska działka](../modules/61-waska-dzialka/README.md):** odległości od granicy i rozmowa z sąsiadem
 
 ---
 

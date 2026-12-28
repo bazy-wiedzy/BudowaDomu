@@ -12,6 +12,8 @@ Najtaniej osłoni samochód wiata. Garaż w bryle wybierz dla wygody suchego prz
 
 ![Gdzie garaż: A W bryle domu, B Dobudowany, C Wolnostojący, D Wiata](../../assets/schematy/abc-garaz.svg)
 
+Na działce węższej niż ok. 16 m zobacz też [gdzie postawić auto na wąskiej działce](../61-waska-dzialka/gdzie-postawic-auto-na-waskiej-dzialce.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

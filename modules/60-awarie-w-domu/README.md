@@ -102,4 +102,4 @@ Raz w roku zrób próbę: każdy domownik pokazuje, gdzie zakręca wodę i wył�
 
 ---
 
-[← Stary dom zamiast nowego](../59-stary-dom-do-remontu/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Stary dom zamiast nowego](../59-stary-dom-do-remontu/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Dom na wąskiej działce →](../61-waska-dzialka/README.md)

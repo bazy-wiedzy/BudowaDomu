@@ -12,7 +12,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 |-------|-----------------------------|
 | [**Proces budowy**](proces/README.md) | Co się dzieje po kolei? 30 etapów z przebiegiem prac, kontrolą i typowymi błędami |
 | [**Działka od zera**](dzialka-od-zera/README.md) | Pusta działka bez planu, drogi i mediów: co, gdzie, kiedy i za ile załatwić? |
-| [**Wybory**](DECYZJE.md) | A, B czy C? 243 wybory i 803 opisane opcje: czym są, plusy, minusy, kiedy warto |
+| [**Wybory**](DECYZJE.md) | A, B czy C? 247 wyborów i 816 opisanych opcji: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
 | [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty |
@@ -168,6 +168,7 @@ Działy z wyborami, w kolejności budowy. Każdy zawiera też krótkie wyjaśnie
 | 58 | [Przejęcie rozpoczętej budowy](modules/58-przejecie-rozpoczetej-budowy/README.md) | 3 | kto oceni cudzą budowę; jak uporządkować pozwolenie; stan surowy czy pusta działka |
 | 59 | [Stary dom zamiast nowego](modules/59-stary-dom-do-remontu/README.md) | 3 | remontować czy rozebrać; w jakiej kolejności remontować; co zrobić z wilgocią w murach |
 | 60 | [Awarie w domu krok po kroku](modules/60-awarie-w-domu/README.md) | 3 | jak wykryć awarię wcześniej; co, gdy długo nie ma prądu; kogo wezwać do awarii |
+| 61 | [Dom na wąskiej działce](modules/61-waska-dzialka/README.md) | 4 | jak ustawić dom na wąskiej działce; jak doświetlić wąski dom; gdzie postawić auto; jak dogadać się z sąsiadem |
 
 <!-- mapa:end -->
 

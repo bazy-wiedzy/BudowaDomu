@@ -18,7 +18,7 @@ Trudna działka nie musi być zła. Musi być tylko **odpowiednio tańsza** i po
 | **Daleko od sieci** | najbliższy słup za kilkaset metrów | prąd, woda, ścieki | [plan bez sieci](gdy-nie-ma-sieci.md) |
 | **Przy ruchliwej drodze lub torach** | posłuchaj w dzień powszedni i nocą | okna, ściany, wentylacja | sypialnie z drugiej strony |
 
-Miękka ziemia i stok mają osobny dział z rysunkami i cenami: [trudny grunt i skarpa](../modules/56-trudny-grunt-i-skarpa/README.md).
+Wąskie działki, także 12 m, opisuje dział [Dom na wąskiej działce](../modules/61-waska-dzialka/README.md). Miękka ziemia i stok mają osobny dział z rysunkami i cenami: [trudny grunt i skarpa](../modules/56-trudny-grunt-i-skarpa/README.md).
 
 ## Jak policzyć, czy warto
 
