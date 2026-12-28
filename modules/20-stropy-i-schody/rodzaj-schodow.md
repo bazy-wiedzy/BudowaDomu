@@ -60,7 +60,7 @@ Różnica między najprostszymi a ozdobnymi schodami to kilkadziesiąt tysięcy 
 
 ## A. Żelbetowe
 
-Lane razem ze stropem.
+Lane razem ze stropem. Są sztywne, ciche i gotowe, gdy tylko stwardnieje strop. Okładzinę z drewna lub płytek kładzie się później.
 
 - **Plusy:** ciche, trwałe, służą ekipom
 - **Minusy:** ciężkie, nie do zmiany
@@ -68,7 +68,7 @@ Lane razem ze stropem.
 
 ## B. Drewniane samonośne
 
-Stolarskie, montowane na końcu.
+Stolarskie, montowane na końcu. Stolarz mierzy otwór po tynkach i przywozi gotowe elementy. Wyglądają lekko, ale mogą skrzypieć, jeśli drewno lub montaż są słabe.
 
 - **Plusy:** lekkość, ciepły wygląd
 - **Minusy:** skrzypienie, drabina na czas budowy
@@ -76,7 +76,7 @@ Stolarskie, montowane na końcu.
 
 ## C. Stalowe ze stopniami
 
-Konstrukcja policzkowa lub na belce.
+Konstrukcja policzkowa lub na belce. Metal pozwala na cienkie, nowoczesne kształty i ażurowe stopnie. Zadbaj o podkładki tłumiące i zamknięte przestrzenie, gdy są małe dzieci.
 
 - **Plusy:** nowoczesny wygląd
 - **Minusy:** cena, drgania, prześwity
@@ -84,7 +84,7 @@ Konstrukcja policzkowa lub na belce.
 
 ## D. Prefabrykowane betonowe
 
-Gotowy bieg z wytwórni.
+Gotowy bieg z wytwórni. Przyjeżdżają gotowe i dźwig ustawia je w kilka minut. Wymiary muszą się zgadzać co do centymetra, bo na miejscu nic już nie zmienisz.
 
 - **Plusy:** szybko i dokładnie
 - **Minusy:** dźwig i precyzyjny otwór

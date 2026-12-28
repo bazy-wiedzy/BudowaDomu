@@ -18,7 +18,7 @@ Zamykany schowek i toaleta to minimum. Cenne rzeczy zamawiaj z dostawą w dniu m
 
 ## A. Blaszak
 
-Składany garaż na narzędzia.
+Składany garaż na narzędzia. Mieści taczki, betoniarkę i worki z zaprawą, a po budowie możesz go sprzedać. Cienka blacha nie zatrzyma jednak kogoś z łomem.
 
 - **Plusy:** tani, przyda się później
 - **Minusy:** łatwo się włamać
@@ -26,7 +26,7 @@ Składany garaż na narzędzia.
 
 ## B. Kontener
 
-Wynajęty magazyn lub biuro.
+Wynajęty magazyn lub biuro. Stalowe ściany i solidny zamek trudniej sforsować. W większym zmieści się też stół, na którym ekipa rozłoży projekt i zje w suchym miejscu.
 
 - **Plusy:** bezpieczniejszy
 - **Minusy:** koszt i transport
@@ -34,7 +34,7 @@ Wynajęty magazyn lub biuro.
 
 ## C. Kamera z kartą SIM
 
-Podgląd i alarm.
+Podgląd i alarm. Działa bez kabla internetowego i wysyła zdjęcie na telefon, gdy ktoś wejdzie na plac. Potrzebuje prądu albo panelu z akumulatorem.
 
 - **Plusy:** odstrasza, dokumentuje postęp
 - **Minusy:** wymaga prądu lub panelu

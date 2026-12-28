@@ -18,7 +18,7 @@ Boczne światło z dużych okien pokaże każdą nierówność. Ustal standard p
 
 ## A. Bez gładzi
 
-Malowanie dobrego tynku gipsowego.
+Malowanie dobrego tynku gipsowego. Sprawdza się w garderobie, garażu i tam, gdzie światło pada na wprost. Oszczędzasz pieniądze i dwa tygodnie pyłu.
 
 - **Plusy:** tanio, mniej kurzu
 - **Minusy:** widoczna faktura
@@ -26,7 +26,7 @@ Malowanie dobrego tynku gipsowego.
 
 ## B. Gładź szlifowana
 
-Jedna lub dwie warstwy.
+Jedna lub dwie warstwy. Cienka masa zamyka pory i rysy, a po szlifowaniu ściana jest gładka jak papier. Pył wciska się wszędzie, więc drzwi i kanały trzeba okleić.
 
 - **Plusy:** gładko
 - **Minusy:** pył i czas
@@ -34,7 +34,7 @@ Jedna lub dwie warstwy.
 
 ## C. Tapeta lub flizelina
 
-Okładzina na wyrównanym tynku.
+Okładzina na wyrównanym tynku. Zakrywa drobne rysy i trzyma je razem, gdy dom pracuje. Możesz ją pomalować albo wybrać wzór, który ożywi jedną ścianę.
 
 - **Plusy:** maskuje mikrorysy
 - **Minusy:** trudniejsza zmiana

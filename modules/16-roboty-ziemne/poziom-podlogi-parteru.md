@@ -18,7 +18,7 @@ Bezpiecznie jest ok. 30 cm nad terenem i powyżej poziomu drogi. Wejście bez pr
 
 ## A. Kilkadziesiąt cm nad terenem
 
-Cokół i kilka stopni.
+Cokół i kilka stopni. Woda i śnieg nie sięgają progu, a ściana pozostaje sucha. Do wejścia prowadzą dwa lub trzy stopnie, czasem z podjazdem dla wózka.
 
 - **Plusy:** ochrona przed wodą
 - **Minusy:** schody, gorzej dla wózka
@@ -26,7 +26,7 @@ Cokół i kilka stopni.
 
 ## B. Prawie równo z terenem
 
-Wyjście na taras bez stopnia.
+Wyjście na taras bez stopnia. Wychodzisz do ogrodu bez potykania się o próg. Przy drzwiach potrzebne jest odwodnienie, a izolacja musi być zrobiona dokładnie.
 
 - **Plusy:** wygoda, nowoczesny wygląd
 - **Minusy:** odwodnienia liniowe, staranna izolacja
@@ -34,7 +34,7 @@ Wyjście na taras bez stopnia.
 
 ## C. Wyniesienie z nasypem
 
-Teren wokół podniesiony.
+Teren wokół podniesiony. Dom stoi wyżej, a ziemia łagodnie opada na wszystkie strony. Nasyp trzeba zagęścić i zaplanować tak, żeby woda nie płynęła do sąsiada.
 
 - **Plusy:** sucho i bez wielu schodów
 - **Minusy:** koszt ziemi, wpływ na sąsiadów

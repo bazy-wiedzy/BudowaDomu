@@ -19,7 +19,7 @@ W korytarzu, kuchni i pokoju dziecka dopłać do odporności na szorowanie. Na s
 
 ## A. Akrylowa podstawowa
 
-Zwykła emulsja.
+Zwykła emulsja. Dobrze kryje i przepuszcza parę, więc nadaje się na pierwszy raz i na sufit. Po przetarciu mokrą ściereczką może zostać ślad.
 
 - **Plusy:** tania, łatwe poprawki
 - **Minusy:** plamy
@@ -27,7 +27,7 @@ Zwykła emulsja.
 
 ## B. Lateksowa zmywalna
 
-Więcej żywicy.
+Więcej żywicy. Tworzy mocniejszą powłokę, którą można przetrzeć. Im bardziej matowa, tym lepiej ukrywa nierówności, a im bardziej błyszcząca, tym łatwiej ją umyć.
 
 - **Plusy:** odporna na mycie
 - **Minusy:** widoczne poprawki przy połysku
@@ -35,7 +35,7 @@ Więcej żywicy.
 
 ## C. Ceramiczna
 
-Bardzo odporna na plamy.
+Bardzo odporna na plamy. Drobinki ceramiki utrudniają wnikanie brudu, więc kredki i kawa schodzą. Kosztuje więcej, ale rzadziej malujesz ponownie.
 
 - **Plusy:** mocne szorowanie
 - **Minusy:** cena
@@ -43,7 +43,7 @@ Bardzo odporna na plamy.
 
 ## D. Wapienna lub silikatowa
 
-Mineralna, paroprzepuszczalna.
+Mineralna, paroprzepuszczalna. Nie tworzy szczelnej błony, dlatego pasuje do murów, które muszą schnąć. Na zwykłej farbie i gipsie nie zawsze się trzyma, więc sprawdź podłoże.
 
 - **Plusy:** mniej sprzyja pleśni, mat
 - **Minusy:** wymaga właściwego podłoża

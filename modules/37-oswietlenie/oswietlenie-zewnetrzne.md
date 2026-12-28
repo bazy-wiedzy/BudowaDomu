@@ -19,7 +19,7 @@ Przy wejściu i podjeździe czujnik ruchu, w ogrodzie kilka słabych punktów. K
 
 ## A. Czujnik ruchu
 
-Włącza się na chwilę.
+Włącza się na chwilę. Zapala się, gdy ktoś podchodzi, i gaśnie po minucie. Ustaw go tak, by nie reagował na ulicę, gałęzie i kota.
 
 - **Plusy:** oszczędny, wygodny
 - **Minusy:** reaguje na zwierzęta
@@ -27,7 +27,7 @@ Włącza się na chwilę.
 
 ## B. Wyłącznik zmierzchowy
 
-Świeci po zmroku.
+Świeci po zmroku. Czujnik jasności sam włącza lampy wieczorem i gasi rano. Wystarczy słabe światło, bo pracuje przez wiele godzin.
 
 - **Plusy:** stała orientacja
 - **Minusy:** świeci całą noc bez programatora
@@ -35,7 +35,7 @@ Włącza się na chwilę.
 
 ## C. Lampy solarne
 
-Bez kabli.
+Bez kabli. Wbijasz je w ziemię i gotowe. Zimą, gdy najbardziej ich potrzebujesz, świecą krótko i słabo.
 
 - **Plusy:** natychmiastowy montaż
 - **Minusy:** słabe zimą
@@ -43,7 +43,7 @@ Bez kabli.
 
 ## D. Oprawy ogrodowe na kablu
 
-Stałe zasilanie.
+Stałe zasilanie. Dają pewne światło przez cały rok i można nimi sterować z domu. Kabel układa się przed trawnikiem, w rurze i na odpowiedniej głębokości.
 
 - **Plusy:** pewne światło
 - **Minusy:** kable w ziemi

@@ -22,7 +22,7 @@ Cokół dostaje wodę, śnieg i sól. Wybierz materiał, który da się umyć i 
 
 ## A. Tynk mozaikowy
 
-Żywica z kruszywem.
+Żywica z kruszywem. Kolorowe kamyczki zatopione w żywicy łatwo umyć z błota. Tani i szybki, ale uszkodzenia od roweru trudno naprawić niewidocznie.
 
 - **Plusy:** tani i zmywalny
 - **Minusy:** może się odspajać przy zawilgoceniu
@@ -30,7 +30,7 @@ Cokół dostaje wodę, śnieg i sól. Wybierz materiał, który da się umyć i 
 
 ## B. Płytki klinkierowe lub kamień
 
-Twarda okładzina.
+Twarda okładzina. Zniesie uderzenia, sól i mycie szczotką. Płytki są ciężkie, więc ocieplenie pod nimi wymaga mocniejszego kleju i siatki.
 
 - **Plusy:** trwałość
 - **Minusy:** cena, fugi
@@ -38,7 +38,7 @@ Twarda okładzina.
 
 ## C. Cofnięty cokół z tynkiem
 
-Ściana wysunięta nad cokołem.
+Ściana wysunięta nad cokołem. Woda spada z krawędzi ściany, a nie spływa po cokole. Wygląda lekko i nowocześnie, o ile grubości ociepleń zaplanowano wcześniej.
 
 - **Plusy:** suchszy dół
 - **Minusy:** wymaga detalu

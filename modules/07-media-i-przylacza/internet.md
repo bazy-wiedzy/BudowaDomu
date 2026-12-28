@@ -20,7 +20,7 @@ Niezależnie od dzisiejszej oferty ułóż w ziemi pustą rurę od granicy dzia�
 
 ## A. Światłowód
 
-Kabel od operatora.
+Kabel od operatora. Daje najszybsze i najstabilniejsze łącze, niezależne od pogody. Na działce potrzebujesz tylko rury osłonowej od granicy do miejsca na router.
 
 - **Plusy:** szybki i stabilny
 - **Minusy:** nie wszędzie dostępny
@@ -28,7 +28,7 @@ Kabel od operatora.
 
 ## B. Internet komórkowy
 
-Router z anteną zewnętrzną.
+Router z anteną zewnętrzną. Antenę ustawia się w stronę nadajnika, najlepiej wysoko na elewacji lub dachu. Prędkość zależy od obciążenia sieci, więc sprawdź ją także wieczorem.
 
 - **Plusy:** szybkie uruchomienie
 - **Minusy:** zmienna prędkość wieczorami
@@ -36,7 +36,7 @@ Router z anteną zewnętrzną.
 
 ## C. Satelitarny
 
-Antena na dachu lub gruncie.
+Antena na dachu lub gruncie. Działa tam, gdzie nie ma kabla ani zasięgu, o ile antena widzi otwarte niebo. Sprzęt i abonament są droższe, a drzewa mogą przerywać sygnał.
 
 - **Plusy:** działa niemal wszędzie
 - **Minusy:** koszt sprzętu i abonamentu

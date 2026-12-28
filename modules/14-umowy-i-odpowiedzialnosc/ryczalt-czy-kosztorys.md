@@ -19,7 +19,7 @@ Ryczałt przy dokładnym projekcie. Rozliczenie z obmiaru tam, gdzie zakresu nie
 
 ## A. Ryczałt
 
-Stała kwota za opisany zakres.
+Stała kwota za opisany zakres. Cena się nie zmienia, nawet jeśli wykonawca pomylił się w obliczeniach. Zmienia się wtedy, gdy zmieniasz zakres, dlatego projekt musi być dokładny.
 
 - **Plusy:** przewidywalny budżet
 - **Minusy:** wykonawca dolicza ryzyko, każda zmiana kosztuje
@@ -27,7 +27,7 @@ Stała kwota za opisany zakres.
 
 ## B. Kosztorys powykonawczy
 
-Płatność za faktyczne ilości.
+Płatność za faktyczne ilości. Po pracach mierzy się, ile naprawdę wykopano, wymurowano lub ułożono. Uczciwe przy niewiadomych, ale ostateczną kwotę poznajesz na końcu.
 
 - **Plusy:** uczciwie przy niewiadomych
 - **Minusy:** nieznana końcowa kwota
@@ -35,7 +35,7 @@ Płatność za faktyczne ilości.
 
 ## C. Stawka godzinowa
 
-Płatność za czas pracy.
+Płatność za czas pracy. Pasuje do drobnych poprawek, których nie da się wycenić z góry. Ustal limit godzin i poproś o codzienny zapis, kto i ile pracował.
 
 - **Plusy:** elastyczność
 - **Minusy:** brak motywacji do tempa
@@ -43,7 +43,7 @@ Płatność za czas pracy.
 
 ## D. Mieszana
 
-Ryczałt i osobno roboty ziemne.
+Ryczałt i osobno roboty ziemne. To, co widać w projekcie, ma stałą cenę, a prace w ziemi rozlicza się z obmiaru. Wykonawca nie musi wtedy doliczać dużej rezerwy na ryzyko.
 
 - **Plusy:** dobry podział ryzyka
 - **Minusy:** wymaga starannej umowy

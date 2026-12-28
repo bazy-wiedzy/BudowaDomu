@@ -17,7 +17,7 @@ Jeden materiał powiększa wnętrze. Podział ma sens przy wejściu, kuchni i ta
 
 ## A. Jeden materiał
 
-Ta sama podłoga w strefie dziennej.
+Ta sama podłoga w strefie dziennej. Nie ma progów ani listew, a mały dom wydaje się większy. Materiał musi wytrzymać też kuchnię i wejście, nie tylko salon.
 
 - **Plusy:** spójność, brak progów
 - **Minusy:** kompromis między kuchnią a salonem
@@ -25,7 +25,7 @@ Ta sama podłoga w strefie dziennej.
 
 ## B. Dwa materiały
 
-Płytki w strefach mokrych, drewno w suchych.
+Płytki w strefach mokrych, drewno w suchych. Każde miejsce dostaje to, czego potrzebuje. Styk dwóch grubości trzeba przewidzieć w wylewce, inaczej powstanie próg.
 
 - **Plusy:** właściwy materiał w każdym miejscu
 - **Minusy:** łączenia i różne grubości

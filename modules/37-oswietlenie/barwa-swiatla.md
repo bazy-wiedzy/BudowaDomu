@@ -18,7 +18,7 @@ Ciepła 2700–3000 K do odpoczynku, neutralna ok. 4000 K do pracy. W jednym pom
 
 ## A. Ciepła
 
-Ok. 2700–3000 K.
+Ok. 2700–3000 K. Przypomina żarówkę i świece, więc uspokaja wieczorem. W kuchni może lekko zmieniać kolor jedzenia, jeśli oddawanie barw jest słabe.
 
 - **Plusy:** przytulna
 - **Minusy:** słabsza do precyzyjnej pracy
@@ -26,7 +26,7 @@ Ok. 2700–3000 K.
 
 ## B. Neutralna
 
-Ok. 4000 K.
+Ok. 4000 K. Zbliżona do światła poranka, pomaga widzieć szczegóły. Dobra nad blatem, biurkiem i pralką, w salonie bywa zbyt biurowa.
 
 - **Plusy:** dobra widoczność
 - **Minusy:** mniej nastrojowa wieczorem
@@ -34,7 +34,7 @@ Ok. 4000 K.
 
 ## C. Zmienna
 
-Regulowana w ciągu dnia.
+Regulowana w ciągu dnia. Rano ustawiasz chłodniejszą, wieczorem ciepłą, ręcznie lub automatycznie. Potrzebuje odpowiednich żarówek i sterowania.
 
 - **Plusy:** jedna oprawa do pracy i odpoczynku
 - **Minusy:** cena i sterowanie

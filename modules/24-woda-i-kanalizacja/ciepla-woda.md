@@ -23,7 +23,7 @@ Zasobnik dla całego domu, a cyrkulacja sterowana czasowo lub przyciskiem, gdy �
 
 ## A. Zasobnik bez cyrkulacji
 
-Zbiornik i krótkie rury.
+Zbiornik i krótkie rury. Ciepła woda czeka w zbiorniku, a do kranu dochodzi po chwili. Działa najlepiej, gdy łazienka i kuchnia są tuż obok kotłowni.
 
 - **Plusy:** małe straty
 - **Minusy:** czekanie na wodę w dalekich punktach
@@ -31,7 +31,7 @@ Zbiornik i krótkie rury.
 
 ## B. Zasobnik z cyrkulacją
 
-Woda krąży w pętli.
+Woda krąży w pętli. Pompka przepycha wodę dookoła, więc po odkręceniu od razu leci ciepła. Rury trzeba dobrze ocieplić, a pompkę włączać tylko w porach używania.
 
 - **Plusy:** ciepła od razu
 - **Minusy:** straty ciepła, sterowanie
@@ -39,7 +39,7 @@ Woda krąży w pętli.
 
 ## C. Ogrzewacze przepływowe
 
-Grzanie prądem przy kranie.
+Grzanie prądem przy kranie. Nic nie krąży i nic nie stoi, a woda grzeje się w chwili użycia. Prysznic wymaga jednak bardzo dużej mocy i osobnego kabla.
 
 - **Plusy:** brak strat postojowych
 - **Minusy:** bardzo duża moc, nie korzysta z pompy ciepła
@@ -47,7 +47,7 @@ Grzanie prądem przy kranie.
 
 ## D. Osobna pompa ciepła do wody
 
-Niezależny zasobnik z małą pompą.
+Niezależny zasobnik z małą pompą. Bierze ciepło z powietrza w pomieszczeniu lub z zewnątrz i grzeje własny zbiornik. Latem główne ogrzewanie może być całkiem wyłączone.
 
 - **Plusy:** latem nie pracuje główne źródło
 - **Minusy:** hałas, chłodzi pomieszczenie

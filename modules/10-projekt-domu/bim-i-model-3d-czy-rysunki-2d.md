@@ -18,7 +18,7 @@ Model bardzo pomaga osobie, która nie czyta rzutów. Nie zastąpi dokładnych r
 
 ## A. Tylko rysunki 2D
 
-Rzuty, przekroje, elewacje.
+Rzuty, przekroje, elewacje. Zawierają wszystkie wymiary potrzebne ekipom i urzędowi. Nauka ich czytania zajmuje wieczór, a oszczędza wiele nieporozumień.
 
 - **Plusy:** wystarcza ekipie
 - **Minusy:** trudne dla laika
@@ -26,7 +26,7 @@ Rzuty, przekroje, elewacje.
 
 ## B. Wizualizacje
 
-Obrazy domu i wnętrz.
+Obrazy domu i wnętrz. Pomagają ocenić proporcje, kolory i ilość światła. Nie zastępują rysunków, bo nikt z nich nie zbuduje ściany.
 
 - **Plusy:** łatwiej wybrać elewację
 - **Minusy:** potrafią upiększać
@@ -34,7 +34,7 @@ Obrazy domu i wnętrz.
 
 ## C. Model 3D z instalacjami
 
-Wszystkie branże w jednym modelu.
+Wszystkie branże w jednym modelu. Program sam pokazuje miejsca, w których rura trafia w belkę. Kosztuje więcej i ma sens, gdy projektanci wszystkich instalacji pracują na tym samym modelu.
 
 - **Plusy:** wykrywa kolizje rur i belek
 - **Minusy:** wyższa cena, mało biur

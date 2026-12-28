@@ -18,7 +18,7 @@ Skorzystaj z prostszej drogi, ale kierownika zatrudnij i tak. Bez niego sam odpo
 
 ## A. Uproszczona, bez kierownika
 
-Zgłoszenie z projektem i start po jego doręczeniu urzędowi.
+Zgłoszenie z projektem i start po jego doręczeniu urzędowi. Najszybsza droga na papierze, za to cała odpowiedzialność spada na Ciebie. Musisz sam wiedzieć, kiedy coś jest niebezpieczne.
 
 - **Plusy:** najszybciej i najtaniej
 - **Minusy:** pełna odpowiedzialność, brak dziennika, bank może odmówić
@@ -26,7 +26,7 @@ Zgłoszenie z projektem i start po jego doręczeniu urzędowi.
 
 ## B. Uproszczona, z kierownikiem
 
-Ta sama droga, ale z fachowcem na budowie.
+Ta sama droga, ale z fachowcem na budowie. Korzystasz z uproszczenia, a ktoś doświadczony odbiera zbrojenie i konstrukcję. Koszt jest niewielki w porównaniu z jednym poważnym błędem.
 
 - **Plusy:** szybki start i nadzór
 - **Minusy:** koszt kierownika
@@ -34,7 +34,7 @@ Ta sama droga, ale z fachowcem na budowie.
 
 ## C. Zwykłe zgłoszenie lub pozwolenie
 
-Standardowa procedura.
+Standardowa procedura. Dostajesz dokumenty, które bank i późniejszy kupujący znają. Dobre także wtedy, gdy dom ma być odrobinę większy lub bliżej granicy.
 
 - **Plusy:** jasna dla banku i kupującego
 - **Minusy:** trwa dłużej

@@ -26,7 +26,7 @@ Jeśli w okolicy nie ma sprawdzonej ekipy cieśli, wybierz panele z fabryki. Naj
 
 ## A. Cięcie i montaż na działce
 
-Cieśle składają ściany na płycie i podnoszą je ręcznie.
+Cieśle składają ściany na płycie i podnoszą je ręcznie. Nie potrzebujesz dźwigu ani dużej ciężarówki. Drewno leży jednak na dworze, dlatego musi być suche, przykryte i mierzone wilgotnościomierzem.
 
 - **Plusy:** łatwe zmiany, bez dźwigu
 - **Minusy:** pogoda, jakość zależy od ludzi na miejscu
@@ -34,7 +34,7 @@ Cieśle składają ściany na płycie i podnoszą je ręcznie.
 
 ## B. Panele otwarte
 
-Z fabryki przyjeżdża szkielet z poszyciem, wełnę i folię układa się w domu.
+Z fabryki przyjeżdża szkielet z poszyciem, wełnę i folię układa się w domu. Ściany stoją po kilku dniach, a przed zamknięciem możesz obejrzeć i sfotografować każdy kabel. To dobry kompromis dla kogoś, kto chce kontrolować jakość.
 
 - **Plusy:** widać i można sprawdzić środek ściany
 - **Minusy:** wciąż sporo pracy na budowie
@@ -42,7 +42,7 @@ Z fabryki przyjeżdża szkielet z poszyciem, wełnę i folię układa się w dom
 
 ## C. Panele zamknięte
 
-Ściana przyjeżdża z ociepleniem, folią, czasem z oknami.
+Ściana przyjeżdża z ociepleniem, folią, czasem z oknami. Dom jest szczelny najszybciej, bo większość pracy zrobiono pod dachem hali. Wnętrza ściany już nie zobaczysz, więc poproś o zdjęcia z produkcji.
 
 - **Plusy:** kilka dni montażu, sucha hala
 - **Minusy:** środka nie zobaczysz, decyzje o gniazdach zapadają wcześnie

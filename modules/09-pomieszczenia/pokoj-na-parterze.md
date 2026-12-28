@@ -20,7 +20,7 @@ Szerzej o domu na każdą sytuację: [Dom bez barier](../47-dom-na-lata/README.m
 
 ## A. Gabinet i pokój gościnny
 
-Jeden pokój, dwie funkcje.
+Jeden pokój, dwie funkcje. W tygodniu stoi tu biurko, a w weekend rozkładana kanapa dla gości. W razie choroby pokój staje się sypialnią bez schodów.
 
 - **Plusy:** elastyczność
 - **Minusy:** kompromis przy długich wizytach
@@ -28,7 +28,7 @@ Jeden pokój, dwie funkcje.
 
 ## B. Sypialnia główna na parterze
 
-Życie bez schodów.
+Życie bez schodów. Cały dzień mijasz na jednym poziomie, a góra jest dla dzieci i gości. Obok musi być łazienka z prysznicem, a od salonu dobra ściana.
 
 - **Plusy:** wygoda na starość
 - **Minusy:** mniej prywatności, daleko od dzieci
@@ -36,7 +36,7 @@ Jeden pokój, dwie funkcje.
 
 ## C. Bez dodatkowego pokoju
 
-Większy salon.
+Większy salon. Parter jest większy i jaśniejszy, ale praca przy stole w kuchni szybko męczy. Zostaw chociaż miejsce, które da się kiedyś wydzielić ścianką.
 
 - **Plusy:** niższy koszt
 - **Minusy:** brak miejsca przy chorobie lub pracy

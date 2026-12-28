@@ -20,7 +20,7 @@ Dla domu z pompą ciepła, indukcją i samochodem elektrycznym zamawia się zwyk
 
 ## A. Moc na styk
 
-Zapas minimalny.
+Zapas minimalny. Płacisz najmniej za przyłącze, ale piekarnik, pralka i ładowarka razem mogą wyłączyć zabezpieczenie. Pasuje do małego domu bez dużych urządzeń.
 
 - **Plusy:** niższa opłata za przyłączenie
 - **Minusy:** wyłączenia przy jednoczesnym grzaniu i gotowaniu
@@ -28,7 +28,7 @@ Zapas minimalny.
 
 ## B. Moc z zapasem
 
-Uwzględnia przyszły samochód i klimatyzację.
+Uwzględnia przyszły samochód i klimatyzację. Kilka kilowatów więcej na starcie kosztuje mniej niż późniejsze zwiększanie mocy i wymiana kabla. Projektant liczy je z listy sprzętów.
 
 - **Plusy:** spokój na lata
 - **Minusy:** wyższy koszt początkowy
@@ -36,7 +36,7 @@ Uwzględnia przyszły samochód i klimatyzację.
 
 ## C. Mniejsza moc i sterowanie obciążeniem
 
-Automatyka ogranicza ładowanie, gdy pracuje reszta.
+Automatyka ogranicza ładowanie, gdy pracuje reszta. Sterownik mierzy pobór całego domu i na chwilę zmniejsza ładowanie auta lub grzanie wody. Dzięki temu nie trzeba płacić za moc używaną godzinę w tygodniu.
 
 - **Plusy:** niższe opłaty
 - **Minusy:** bardziej złożona instalacja

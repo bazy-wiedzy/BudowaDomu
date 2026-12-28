@@ -17,7 +17,7 @@ W suchym gruncie wystarcza zwykły beton z izolacją. Wodoszczelny ma sens przy 
 
 ## A. Zwykły z izolacją
 
-Beton konstrukcyjny i powłoka.
+Beton konstrukcyjny i powłoka. Beton przenosi ciężar, a przed wodą chroni osobna warstwa na zewnątrz. To rozwiązanie w większości domów bez piwnicy.
 
 - **Plusy:** tańszy, powszechny
 - **Minusy:** trwałość zależy od powłoki
@@ -25,7 +25,7 @@ Beton konstrukcyjny i powłoka.
 
 ## B. Beton wodoszczelny
 
-Szczelna konstrukcja z uszczelnionymi przerwami.
+Szczelna konstrukcja z uszczelnionymi przerwami. Sam beton jest tak gęsty, że woda przez niego nie przechodzi. O szczelności decydują miejsca przerw, dlatego całość projektuje i nadzoruje specjalista.
 
 - **Plusy:** izolacją jest sama ściana
 - **Minusy:** rygor wykonania, trudna naprawa błędów

@@ -18,7 +18,7 @@ Czujnik dymu i czadu to podstawa. Do tego kilka tanich czujników zalania przy p
 
 ## A. Kontrola własna
 
-Raz w miesiącu rzut oka na wodomierz, zawory i kotłownię.
+Raz w miesiącu rzut oka na wodomierz, zawory i kotłownię. Dziesięć minut wystarcza, by zauważyć kroplę pod zasobnikiem. Zapisz stan wodomierza przed snem i porównaj rano.
 
 - **Plusy:** nic nie kosztuje
 - **Minusy:** nie działa, gdy Cię nie ma
@@ -26,7 +26,7 @@ Raz w miesiącu rzut oka na wodomierz, zawory i kotłownię.
 
 ## B. Czujniki z alarmem
 
-Dym, czad, gaz i zalanie. Część wysyła wiadomość na telefon.
+Dym, czad, gaz i zalanie. Część wysyła wiadomość na telefon. Ostrzegają, zanim zobaczysz lub poczujesz problem. Data ważności i test przyciskiem są tak samo ważne jak samo urządzenie.
 
 - **Plusy:** budzą w nocy
 - **Minusy:** baterie i test co jakiś czas
@@ -34,7 +34,7 @@ Dym, czad, gaz i zalanie. Część wysyła wiadomość na telefon.
 
 ## C. Automatyczne zamknięcie wody
 
-Elektrozawór połączony z czujnikami.
+Elektrozawór połączony z czujnikami. Zamyka dopływ, choć nikogo nie ma w domu. Zawór raz w miesiącu powinien wykonać próbny ruch, inaczej może się zaciąć.
 
 - **Plusy:** ogranicza szkodę do kilku litrów
 - **Minusy:** koszt, serwis, trzeba umieć otworzyć ręcznie

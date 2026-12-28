@@ -23,7 +23,7 @@ Dla typowego domu z nowoczesną rekuperacją zwykle się nie opłaca.
 
 ## A. Bez wymiennika
 
-Powietrze prosto z czerpni.
+Powietrze prosto z czerpni. Rekuperator sam radzi sobie z zimnym powietrzem, a w największy mróz pomaga mu mała grzałka. Mniej urządzeń oznacza mniej przeglądów.
 
 - **Plusy:** prosto
 - **Minusy:** wstępna nagrzewnica zimą
@@ -31,7 +31,7 @@ Powietrze prosto z czerpni.
 
 ## B. Glikolowy
 
-Rury z płynem w ziemi i nagrzewnica.
+Rury z płynem w ziemi i nagrzewnica. Pod trawnikiem krąży płyn, który zimą lekko ogrzewa, a latem chłodzi powietrze przed rekuperatorem. Nie ma kontaktu z powietrzem, więc jest higieniczny.
 
 - **Plusy:** higieniczny, chłodzi latem
 - **Minusy:** koszt, pompa
@@ -39,7 +39,7 @@ Rury z płynem w ziemi i nagrzewnica.
 
 ## C. Powietrzny rurowy
 
-Powietrze płynie rurą w ziemi.
+Powietrze płynie rurą w ziemi. Rura musi mieć spadek i miejsce, z którego odpłyną skropliny. Bez czyszczenia zbiera kurz i wilgoć, a tym oddycha cały dom.
 
 - **Plusy:** wstępnie grzeje i chłodzi
 - **Minusy:** ryzyko wilgoci i higieny

@@ -19,7 +19,7 @@ O materiale decyduje projekt i geotechnik. Najważniejsze jest zagęszczanie cie
 
 ## A. Piasek zasypowy
 
-Czysty piasek bez gliny.
+Czysty piasek bez gliny. Łatwo się zagęszcza i przepuszcza wodę, dlatego trafia pod podłogę i wokół ścian. Nie może być w nim gliny, korzeni ani gruzu.
 
 - **Plusy:** tani, łatwy w zagęszczaniu
 - **Minusy:** osypuje się, wymaga odpowiedniej wilgotności
@@ -27,7 +27,7 @@ Czysty piasek bez gliny.
 
 ## B. Pospółka
 
-Naturalna mieszanka piasku i żwiru.
+Naturalna mieszanka piasku i żwiru. Większe i mniejsze ziarna klinują się o siebie, więc warstwa jest stabilniejsza niż z samego piasku. Używa się jej pod płytę i podjazd.
 
 - **Plusy:** dobrze się klinuje
 - **Minusy:** zmienna jakość
@@ -35,7 +35,7 @@ Naturalna mieszanka piasku i żwiru.
 
 ## C. Kruszywo łamane
 
-Tłuczeń o dobranym uziarnieniu.
+Tłuczeń o dobranym uziarnieniu. Ostre krawędzie trzymają się mocno i nie rozsuwają pod kołami. Jest droższe, ale najlepiej przenosi duże obciążenia.
 
 - **Plusy:** bardzo nośne
 - **Minusy:** cena
@@ -43,7 +43,7 @@ Tłuczeń o dobranym uziarnieniu.
 
 ## D. Ziemia z wykopu
 
-Grunt rodzimy.
+Grunt rodzimy. Nadaje się tylko wtedy, gdy jest czystym piaskiem. Glina i humus zatrzymują wodę, puchną na mrozie i siadają pod podłogą.
 
 - **Plusy:** za darmo
 - **Minusy:** glina osiada i pęcznieje

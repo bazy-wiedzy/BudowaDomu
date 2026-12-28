@@ -18,7 +18,7 @@ Kupuj działkę z potwierdzoną możliwością zabudowy. Rolna i leśna mają se
 
 ## A. Budowlana
 
-Przeznaczona pod zabudowę.
+Przeznaczona pod zabudowę. Plan lub decyzja pozwala tu postawić dom, choć na określonych warunkach. Sam wpis „budowlana” w ogłoszeniu nie wystarcza, sprawdź dokument z gminy.
 
 - **Plusy:** prosta droga do pozwolenia
 - **Minusy:** cena
@@ -26,7 +26,7 @@ Przeznaczona pod zabudowę.
 
 ## B. Rolna
 
-Grunt rolny, czasem z możliwością zabudowy.
+Grunt rolny, czasem z możliwością zabudowy. O zabudowie decyduje plan, a czasem to, czy jesteś rolnikiem. Może dojść wyłączenie z produkcji rolnej, a przy zakupie ograniczenia dotyczące ziemi rolnej.
 
 - **Plusy:** niska cena, duża powierzchnia
 - **Minusy:** ograniczenia obrotu, klasa ziemi, wyłączenie z produkcji
@@ -34,7 +34,7 @@ Grunt rolny, czasem z możliwością zabudowy.
 
 ## C. Leśna
 
-Las w ewidencji lub planie.
+Las w ewidencji lub planie. Zmiana lasu w działkę budowlaną jest trudna i rzadka. Taki teren kupuje się dla drzew, a nie z nadzieją na dom.
 
 - **Plusy:** otoczenie
 - **Minusy:** zabudowa zwykle niemożliwa lub bardzo trudna

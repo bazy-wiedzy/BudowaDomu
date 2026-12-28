@@ -23,7 +23,7 @@ Najbezpieczniejsze są schody ze spocznikiem. Kręcone traktuj jako dodatkowe.
 
 ## A. Jednobiegowe
 
-Prosty bieg.
+Prosty bieg. Najprostsze do zrobienia i wygodne do wnoszenia mebli. Potrzebują jednak długiego miejsca, zwykle około czterech metrów, plus dojścia na obu końcach.
 
 - **Plusy:** łatwe wnoszenie mebli
 - **Minusy:** długie, upadek przez cały bieg
@@ -31,7 +31,7 @@ Prosty bieg.
 
 ## B. Dwubiegowe ze spocznikiem
 
-Dwa biegi i podest.
+Dwa biegi i podest. Po kilku stopniach stajesz na płaskim podeście i zawracasz. Upadek jest krótszy, a pod spodem mieści się schowek.
 
 - **Plusy:** wygodne i bezpieczne
 - **Minusy:** zajmują najwięcej miejsca
@@ -39,7 +39,7 @@ Dwa biegi i podest.
 
 ## C. Zabiegowe
 
-Zakręt ze stopniami klinowymi.
+Zakręt ze stopniami klinowymi. Trójkątne stopnie w zakręcie oszczędzają miejsce. Przy wewnętrznej krawędzi noga ma mało oparcia, więc dzieci i starsi powinni iść po zewnętrznej.
 
 - **Plusy:** oszczędność miejsca
 - **Minusy:** węższy stopień po wewnętrznej
@@ -47,7 +47,7 @@ Zakręt ze stopniami klinowymi.
 
 ## D. Kręcone
 
-Wokół słupa.
+Wokół słupa. Zajmują najmniej podłogi i ładnie wyglądają. Trudno nimi wnieść łóżko, a schodzenie z dzieckiem na ręku jest ryzykowne.
 
 - **Plusy:** najmniej miejsca
 - **Minusy:** niewygodne, nie wniesiesz szafy

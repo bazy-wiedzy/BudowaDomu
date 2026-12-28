@@ -22,7 +22,7 @@ Najlepszy moment jest przed zalaniem fundamentu. Przy płycie na styropianie zap
 
 ## A. Fundamentowy
 
-Stal w betonie ław mającym kontakt z gruntem.
+Stal w betonie ław mającym kontakt z gruntem. Bednarkę łączy się ze zbrojeniem i zostawia końcówkę do rozdzielnicy. Najtrwalszy, bo stal chroni beton, ale trzeba o nim pamiętać przed betonowaniem.
 
 - **Plusy:** trwały i tani
 - **Minusy:** tylko przed betonowaniem
@@ -30,7 +30,7 @@ Stal w betonie ław mającym kontakt z gruntem.
 
 ## B. Otokowy
 
-Bednarka w ziemi wokół domu.
+Bednarka w ziemi wokół domu. Płaskownik tworzy pętlę około metra od ścian, na głębokości z projektu. Stosuje się go, gdy fundament jest odizolowany od gruntu folią i styropianem.
 
 - **Plusy:** działa przy izolowanym fundamencie
 - **Minusy:** wykop dookoła
@@ -38,7 +38,7 @@ Bednarka w ziemi wokół domu.
 
 ## C. Pionowy
 
-Pręty wbijane w grunt.
+Pręty wbijane w grunt. Można je wykonać w gotowym domu, prawie bez kopania. Po każdym pręcie elektryk mierzy, czy opór jest już wystarczająco mały.
 
 - **Plusy:** możliwy w gotowym domu
 - **Minusy:** zależny od gruntu, wymaga pomiaru

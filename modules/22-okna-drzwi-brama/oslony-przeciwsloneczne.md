@@ -24,7 +24,7 @@ Osłona musi być na zewnątrz szyby. Żaluzje fasadowe najlepiej łączą cień
 
 ## A. Żaluzje fasadowe
 
-Regulowane lamele.
+Regulowane lamele. Obracasz listewki tak, żeby wpuścić światło, a zatrzymać słońce i spojrzenia. Przy silnym wietrze trzeba je zwinąć, najlepiej automatycznie.
 
 - **Plusy:** cień i widok, sterowanie światłem
 - **Minusy:** cena, wrażliwość na wiatr
@@ -32,7 +32,7 @@ Regulowane lamele.
 
 ## B. Rolety zewnętrzne
 
-Pełny pancerz.
+Pełny pancerz. Zaciemniają pokój całkowicie, chronią przed hałasem i utrudniają włamanie. Opuszczone latem odcinają też widok i światło.
 
 - **Plusy:** zaciemnienie, prywatność, dodatkowa ochrona
 - **Minusy:** ciemno w dzień
@@ -40,7 +40,7 @@ Pełny pancerz.
 
 ## C. Screeny
 
-Tkanina w prowadnicach.
+Tkanina w prowadnicach. Tkanina wpuszcza trochę światła i pozwala widzieć ogród. W nocy przy zapalonej lampie działa odwrotnie i to Ciebie widać z zewnątrz.
 
 - **Plusy:** widok na zewnątrz, nowoczesny wygląd
 - **Minusy:** słabsze zaciemnienie
@@ -48,7 +48,7 @@ Tkanina w prowadnicach.
 
 ## D. Okap lub pergola
 
-Stały cień z góry.
+Stały cień z góry. Działa bez silników i psucia się, gdy słońce stoi wysoko, czyli od południa. Nie pomoże przy niskim słońcu od zachodu.
 
 - **Plusy:** bezobsługowe
 - **Minusy:** słabe od zachodu przy niskim słońcu
@@ -56,7 +56,7 @@ Stały cień z góry.
 
 ## E. Rolety wewnętrzne
 
-Materiał za szybą.
+Materiał za szybą. Chronią przed oślepianiem i spojrzeniami. Ciepło jest już jednak w pokoju, więc od przegrzania nie uratują.
 
 - **Plusy:** tanie, prywatność
 - **Minusy:** ciepło już jest w środku

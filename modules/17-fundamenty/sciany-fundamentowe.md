@@ -22,7 +22,7 @@ Bloczki betonowe wystarczą w typowym domu bez piwnicy. Beton lany wybierz przy 
 
 ## A. Bloczki betonowe
 
-Murowane na ławie.
+Murowane na ławie. Pełne, ciężkie kostki układa się na zaprawie z przewiązaniem warstw. Prosta robota, którą zna każda ekipa murarska.
 
 - **Plusy:** proste i tanie
 - **Minusy:** wiele spoin do uszczelnienia
@@ -30,7 +30,7 @@ Murowane na ławie.
 
 ## B. Pustaki szalunkowe
 
-Puste bloczki zalewane betonem ze zbrojeniem.
+Puste bloczki zalewane betonem ze zbrojeniem. Ustawiasz je na sucho jak klocki, wkładasz pręty i wlewasz beton. Powstaje ściana mocniejsza niż murowana, bez osobnego szalunku.
 
 - **Plusy:** mocne, bez deskowania
 - **Minusy:** wymaga pionu i starannego zalania
@@ -38,7 +38,7 @@ Puste bloczki zalewane betonem ze zbrojeniem.
 
 ## C. Ściana żelbetowa
 
-Beton w szalunku.
+Beton w szalunku. Cieśla stawia formę, zbrojarz układa stal, a pompa podaje beton. Najlepiej znosi napór ziemi i wody, ale wymaga szalunków i dobrej organizacji.
 
 - **Plusy:** najszczelniejsza i najmocniejsza
 - **Minusy:** szalunki, wyższy koszt

@@ -17,7 +17,7 @@ Elektroniczny jest wygodniejszy przy uzupełnieniach, o ile projektant przygotuj
 
 ## A. Elektronicznie
 
-Portal e-Budownictwo.
+Portal e-Budownictwo. Wypełniasz formularz na stronie, dołączasz pliki i podpisujesz je profilem zaufanym lub podpisem elektronicznym. Dostajesz potwierdzenie z datą i numerem.
 
 - **Plusy:** bez wizyt i wydruków
 - **Minusy:** podpis elektroniczny, duże pliki
@@ -25,7 +25,7 @@ Portal e-Budownictwo.
 
 ## B. Papierowo
 
-Komplet wydruków w urzędzie.
+Komplet wydruków w urzędzie. Składasz formularz i wymaganą liczbę egzemplarzy projektu w biurze podawczym lub wysyłasz pocztą. Poproś o pieczątkę wpływu na swojej kopii.
 
 - **Plusy:** rozmowa z urzędnikiem na miejscu
 - **Minusy:** druk i dojazdy

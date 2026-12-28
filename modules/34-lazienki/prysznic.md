@@ -27,7 +27,7 @@ Strefa bez progu jest wygodna przez całe życie, ale wymaga miejsca w podłodze
 
 ## A. Brodzik
 
-Gotowa taca na podłodze.
+Gotowa taca na podłodze. Ma własny spadek i syfon, więc montaż jest prosty i przewidywalny. Zostaje jednak krawędź, przez którą trzeba przejść.
 
 - **Plusy:** szczelny, tani, łatwa wymiana
 - **Minusy:** próg
@@ -35,7 +35,7 @@ Gotowa taca na podłodze.
 
 ## B. Odpływ liniowy
 
-Rynienka i spadek z płytek.
+Rynienka i spadek z płytek. Cała podłoga opada lekko w jedną stronę, dzięki czemu można użyć dużych płytek. Rynnę z włosami trzeba regularnie wyjmować i myć.
 
 - **Plusy:** wejście bez progu, wygląd
 - **Minusy:** czyszczenie, precyzyjne spadki
@@ -43,7 +43,7 @@ Rynienka i spadek z płytek.
 
 ## C. Odpływ punktowy
 
-Kratka i spadek z czterech stron.
+Kratka i spadek z czterech stron. Tańszy odpływ, ale podłoga opada ku środkowi jak koperta. Najłatwiej ułożyć tu małe płytki lub mozaikę.
 
 - **Plusy:** tańszy
 - **Minusy:** trudny przy dużych płytkach
@@ -51,7 +51,7 @@ Kratka i spadek z czterech stron.
 
 ## D. Płaski brodzik zlicowany
 
-Taca równo z podłogą.
+Taca równo z podłogą. Wchodzisz bez potykania się, a pod nogami nie ma fug. Wymaga zagłębienia w podłodze, które trzeba zaplanować przed wylewką.
 
 - **Plusy:** brak fug pod stopami
 - **Minusy:** dokładny montaż

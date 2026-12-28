@@ -18,7 +18,7 @@ Jeśli zdrowe są fundament, ściany i strop, remont ma sens. Gdy trzeba wymieni
 
 ## A. Remont z wymianą instalacji
 
-Nowe instalacje, okna, ocieplenie i wykończenie.
+Nowe instalacje, okna, ocieplenie i wykończenie. Ma sens, gdy dach, stropy i fundament są zdrowe. Zostaje charakter domu, a sąsiedztwo i ogród masz od razu.
 
 - **Plusy:** można robić etapami, dom ma duszę
 - **Minusy:** niespodzianki pod tynkiem
@@ -26,7 +26,7 @@ Nowe instalacje, okna, ocieplenie i wykończenie.
 
 ## B. Generalna przebudowa
 
-Dodatkowo dach, stropy, zmiana układu.
+Dodatkowo dach, stropy, zmiana układu. Z domu pozostają głównie ściany, więc koszt bywa podobny do nowego. Zyskujesz, gdy obecne położenie budynku dziś nie dostałoby zgody.
 
 - **Plusy:** prawie nowy dom w dobrym miejscu
 - **Minusy:** koszt bywa bliski budowy, trudny nadzór
@@ -34,7 +34,7 @@ Dodatkowo dach, stropy, zmiana układu.
 
 ## C. Rozbiórka i nowy dom
 
-Kupujesz działkę z przyłączami.
+Kupujesz działkę z przyłączami. Dostajesz nowoczesny układ i ciepłe ściany. Dolicz rozbiórkę, wywóz gruzu i sprawdź, czy wolno postawić nowy dom w tym samym miejscu.
 
 - **Plusy:** nowy, ciepły dom po Twojemu
 - **Minusy:** koszt rozbiórki, dłużej, obowiązują dzisiejsze przepisy o odległościach

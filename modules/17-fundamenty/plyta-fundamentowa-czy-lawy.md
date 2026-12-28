@@ -34,7 +34,7 @@ Dobry grunt: porównaj koszt całego stanu zero. Słaby lub mokry: zwykle płyta
 
 ## A. Ławy i ściany fundamentowe
 
-Betonowe pasy pod ścianami, poniżej granicy przemarzania.
+Betonowe pasy pod ścianami, poniżej granicy przemarzania. Najpierw powstają wykopy pod ściany, potem beton, murek, zasypka i osobna podłoga. Każdą warstwę robi się po kolei, więc jest dużo miejsc do sprawdzenia.
 
 - **Plusy:** znane każdej ekipie, dobre na spadku
 - **Minusy:** wiele etapów, zasypka może osiąść
@@ -42,7 +42,7 @@ Betonowe pasy pod ścianami, poniżej granicy przemarzania.
 
 ## B. Płyta fundamentowa
 
-Jeden zbrojony blok na ociepleniu.
+Jeden zbrojony blok na ociepleniu. Dom stoi na równo podpartej płycie, a pod nią leżą ubite kruszywo i twarde ocieplenie. Rury muszą być na swoim miejscu przed betonem, bo później ich nie przesuniesz.
 
 - **Plusy:** szybka, ciepła, równomiernie rozkłada ciężar
 - **Minusy:** rur nie da się później przesunąć, wymaga doświadczonej ekipy
@@ -50,7 +50,7 @@ Jeden zbrojony blok na ociepleniu.
 
 ## C. Pale lub studnie
 
-Podpory sięgające nośnej warstwy.
+Podpory sięgające nośnej warstwy. Słupy schodzą przez torf lub nasyp do twardej warstwy, a na ich głowach opierają się belki lub płyta. Projekt i maszyna podnoszą koszt.
 
 - **Plusy:** działa na bardzo słabym gruncie
 - **Minusy:** koszt i specjalistyczny projekt

@@ -18,7 +18,7 @@ Zacznij od tymczasowego. Docelowe zrób po ciężkim sprzęcie, ewentualnie wcze
 
 ## A. Siatka lub panele tymczasowe
 
-Proste ogrodzenie na czas budowy.
+Proste ogrodzenie na czas budowy. Drewniane lub stalowe słupki i siatka zatrzymują ludzi oraz zwierzęta. Rozbierasz je po budowie albo przenosisz w inne miejsce.
 
 - **Plusy:** tanie, łatwo przesunąć
 - **Minusy:** słaba ochrona przed kradzieżą
@@ -26,7 +26,7 @@ Proste ogrodzenie na czas budowy.
 
 ## B. Docelowe z boków i z tyłu
 
-Front otwarty dla sprzętu.
+Front otwarty dla sprzętu. Od razu robisz to, co zostanie na lata, tam gdzie sprzęt nie przeszkodzi. Od ulicy stawiasz tymczasowy płot z szeroką bramą.
 
 - **Plusy:** brak podwójnych kosztów
 - **Minusy:** ryzyko uszkodzeń
@@ -34,7 +34,7 @@ Front otwarty dla sprzętu.
 
 ## C. Panele z wynajmu
 
-Ciężkie przęsła budowlane.
+Ciężkie przęsła budowlane. Firma przywozi, ustawia i zabiera gotowe przęsła na betonowych stopach. Płacisz za każdy miesiąc, więc przy długiej budowie policz, czy nie taniej kupić.
 
 - **Plusy:** solidne i szybkie
 - **Minusy:** koszt najmu przez wiele miesięcy

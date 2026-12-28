@@ -60,7 +60,7 @@ Różnice między cennikami są duże: dla aluminium trafiają się też kwoty 1
 
 ## A. PVC
 
-Profile z wkładką stalową.
+Profile z wkładką stalową. Tworzywo nie wymaga malowania, a stal w środku usztywnia ramę. Przy bardzo dużych i ciemnych oknach zapytaj o ograniczenia producenta.
 
 - **Plusy:** cena, mało obsługi, dobre parametry
 - **Minusy:** rozszerzalność, ograniczenia wielkości
@@ -68,7 +68,7 @@ Profile z wkładką stalową.
 
 ## B. Drewno
 
-Klejone profile.
+Klejone profile. Ciepłe, naturalne i możliwe do naprawy po latach. Co kilka lat trzeba odświeżyć powłokę, zwłaszcza od południa i zachodu.
 
 - **Plusy:** wygląd, sztywność, możliwość renowacji
 - **Minusy:** malowanie co kilka lat
@@ -76,7 +76,7 @@ Klejone profile.
 
 ## C. Drewno i aluminium
 
-Drewno w środku, osłona na zewnątrz.
+Drewno w środku, osłona na zewnątrz. Od środka masz drewno, a deszcz spływa po metalowej osłonie. Łączy zalety obu, dlatego należy do najdroższych.
 
 - **Plusy:** trwałość i wygląd
 - **Minusy:** cena
@@ -84,7 +84,7 @@ Drewno w środku, osłona na zewnątrz.
 
 ## D. Aluminium
 
-Ciepłe profile metalowe.
+Ciepłe profile metalowe. Smukłe ramy utrzymują wielkie szyby i nie wyginają się. Potrzebują dobrej przekładki termicznej, inaczej zimą rama jest zimna.
 
 - **Plusy:** wąskie ramy, wielkie skrzydła
 - **Minusy:** koszt, słabsze U tanich systemów

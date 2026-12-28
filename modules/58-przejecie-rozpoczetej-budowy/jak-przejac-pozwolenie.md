@@ -18,7 +18,7 @@ Uzależnij zakup od ważnego pozwolenia i kompletu dokumentów. Pozwolenie nie p
 
 ## A. Przeniesienie pozwolenia
 
-Wniosek nowego inwestora i decyzja urzędu.
+Wniosek nowego inwestora i decyzja urzędu. Poprzedni właściciel wyraża zgodę, a Ty przyjmujesz warunki decyzji. Dopiero po przeniesieniu możesz legalnie budować dalej jako inwestor.
 
 - **Plusy:** zwykle proste
 - **Minusy:** nie możesz budować we własnym imieniu przed decyzją
@@ -26,7 +26,7 @@ Wniosek nowego inwestora i decyzja urzędu.
 
 ## B. Przeniesienie i zmiana projektu
 
-Projektant ocenia zmiany i przygotowuje projekt zamienny.
+Projektant ocenia zmiany i przygotowuje projekt zamienny. Porównuje się to, co stoi, z projektem. Istotne różnice wymagają nowych rysunków i zgody urzędu, zanim ruszą prace.
 
 - **Plusy:** dom dopasowany do Ciebie
 - **Minusy:** koszt i czas, nie wszystko da się zmienić
@@ -34,7 +34,7 @@ Projektant ocenia zmiany i przygotowuje projekt zamienny.
 
 ## C. Nowa procedura
 
-Ustalenie trybu z urzędem, często z oceną tego, co stoi.
+Ustalenie trybu z urzędem, często z oceną tego, co stoi. Potrzebna, gdy pozwolenie wygasło lub nigdy go nie było. Trwa najdłużej i nie masz pewności wyniku, więc uwzględnij to w cenie.
 
 - **Plusy:** porządkuje sytuację
 - **Minusy:** ryzyko, czas i brak pewności

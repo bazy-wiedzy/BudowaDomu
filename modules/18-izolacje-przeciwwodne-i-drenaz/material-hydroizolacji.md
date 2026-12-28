@@ -23,7 +23,7 @@ Izolacja pozioma: papa. Pionowa: grubowarstwowa masa bitumiczna. Sama folia kube
 
 ## A. Papa termozgrzewalna
 
-Rolki zgrzewane palnikiem.
+Rolki zgrzewane palnikiem. Pracownik podgrzewa spód palnikiem i dociska pas do betonu. Świetna na płaskich powierzchniach, trudniejsza przy rurach i w narożnikach.
 
 - **Plusy:** trwała, kontrolowana grubość
 - **Minusy:** wymaga umiejętności, nie na styropian
@@ -31,7 +31,7 @@ Rolki zgrzewane palnikiem.
 
 ## B. Masa bitumiczna grubowarstwowa
 
-Nakładana pacą lub natryskiem.
+Nakładana pacą lub natryskiem. Gęsta, czarna pasta tworzy po wyschnięciu gumową warstwę bez łączeń. Nakłada się ją co najmniej dwa razy i mierzy grubość.
 
 - **Plusy:** bezszwowa, dobra w narożach
 - **Minusy:** musi wyschnąć, grubość trzeba kontrolować
@@ -39,7 +39,7 @@ Nakładana pacą lub natryskiem.
 
 ## C. Szlam mineralny
 
-Cementowa elastyczna powłoka.
+Cementowa elastyczna powłoka. Szara powłoka trzyma się także wilgotnego podłoża i można na niej kleić płytki lub tynk. Dlatego pasuje do cokołu.
 
 - **Plusy:** na wilgotne podłoże, można tynkować
 - **Minusy:** cieńszy, wrażliwy na rysy
@@ -47,7 +47,7 @@ Cementowa elastyczna powłoka.
 
 ## D. Folia kubełkowa
 
-Osłona z wytłoczeniami.
+Osłona z wytłoczeniami. Chroni izolację przed kamieniami podczas zasypywania. Sama nie uszczelnia ściany, bo woda wchodzi od góry i na łączeniach.
 
 - **Plusy:** chroni właściwą izolację
 - **Minusy:** sama nie uszczelnia

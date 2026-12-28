@@ -18,7 +18,7 @@ Narysuj wszystkie urządzenia w skali razem z miejscem na ich otwarcie i wymian�
 
 ## A. Szafa techniczna, ok. 1–2 m²
 
-Wszystko w jednej zabudowie.
+Wszystko w jednej zabudowie. Rozdzielnica, rekuperator i mały zasobnik chowają się za drzwiami w korytarzu. Każde urządzenie musi mieć front, do którego dosięgnie serwisant.
 
 - **Plusy:** prawie nie zajmuje miejsca
 - **Minusy:** ciasno, trudno coś dodać
@@ -26,7 +26,7 @@ Wszystko w jednej zabudowie.
 
 ## B. Małe pomieszczenie, ok. 4–6 m²
 
-Urządzenia przy ścianach, przejście w środku.
+Urządzenia przy ścianach, przejście w środku. Mieści pompę ciepła, zasobnik, rozdzielacz i pralkę. Rozrysuj urządzenia razem z miejscem na otwarcie drzwiczek i wyjęcie filtrów.
 
 - **Plusy:** wygodny serwis, miejsce na przyszły falownik
 - **Minusy:** trzeba dobrze zaplanować ściany
@@ -34,7 +34,7 @@ Urządzenia przy ścianach, przejście w środku.
 
 ## C. Duże, ok. 8 m² i więcej
 
-Miejsce na paliwo lub dodatkowe urządzenia.
+Miejsce na paliwo lub dodatkowe urządzenia. Potrzebne przy kotle na pellet, magazynie energii albo warsztacie. Poza sprzętem zostaje ściana na półki i zlew gospodarczy.
 
 - **Plusy:** swoboda, miejsce na zapas
 - **Minusy:** droższe metry domu

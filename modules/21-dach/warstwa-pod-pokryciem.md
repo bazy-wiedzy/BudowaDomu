@@ -24,7 +24,7 @@ Membrana wystarcza przy typowym dachu i szybkim ułożeniu pokrycia. Deskowanie 
 
 ## A. Membrana
 
-Paroprzepuszczalna folia na krokwiach.
+Paroprzepuszczalna folia na krokwiach. Przepuszcza parę z ocieplenia, a zatrzymuje wodę, która dostanie się pod dachówkę. Lekka i szybka, ale nie powinna długo leżeć na słońcu.
 
 - **Plusy:** tania, lekka, jedna szczelina wentylacyjna
 - **Minusy:** wrażliwa na słońce i uszkodzenia
@@ -32,7 +32,7 @@ Paroprzepuszczalna folia na krokwiach.
 
 ## B. Deskowanie z papą
 
-Pełne poszycie z desek i papa.
+Pełne poszycie z desek i papa. Powstaje twardy, cichy dach, który wytrzyma nawet całą zimę bez dachówki. Papa nie przepuszcza pary, więc między nią a ociepleniem potrzebna jest szczelina.
 
 - **Plusy:** sztywny, cichszy dach, chroni budowę przez zimę
 - **Minusy:** koszt, ciężar, wymaga dwóch szczelin wentylacyjnych
@@ -40,7 +40,7 @@ Pełne poszycie z desek i papa.
 
 ## C. Płyty z membraną
 
-OSB lub MFP i folia.
+OSB lub MFP i folia. Sztywne płyty usztywniają dach i tłumią deszcz, a folia na wierzchu odprowadza wodę. Pilnuj odstępów między płytami, bo pęcznieją od wilgoci.
 
 - **Plusy:** sztywność pod blachę
 - **Minusy:** opór dla pary, trzeba dobrze zaprojektować

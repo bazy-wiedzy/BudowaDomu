@@ -39,7 +39,7 @@ Inne źródło podaje dla samej podłogówki 170–260 zł/m², co dla 120 m² d
 
 ## A. Ogrzewanie podłogowe
 
-Rury w wylewce.
+Rury w wylewce. Cała podłoga lekko grzeje, więc wystarczy woda o niskiej temperaturze. Reaguje powoli, za to nie zajmuje ścian i nie widać jej wcale.
 
 - **Plusy:** komfort, niska temperatura wody, brak grzejników
 - **Minusy:** wolna reakcja, ograniczenia dla grubego drewna i dywanów
@@ -47,7 +47,7 @@ Rury w wylewce.
 
 ## B. Grzejniki
 
-Punktowe oddawanie ciepła.
+Punktowe oddawanie ciepła. Szybko podnoszą temperaturę i są tanie w montażu. Do pracy z pompą ciepła muszą być większe, bo woda jest chłodniejsza.
 
 - **Plusy:** szybka reakcja
 - **Minusy:** wyższa temperatura wody, zajęte ściany
@@ -55,7 +55,7 @@ Punktowe oddawanie ciepła.
 
 ## C. Podłogówka na dole, grzejniki na górze
 
-Dwa rodzaje obiegów.
+Dwa rodzaje obiegów. Na parterze masz ciepłą podłogę, a w sypialniach szybkie grzejniki. Instalator musi pogodzić dwie temperatury wody w jednym układzie.
 
 - **Plusy:** chłodniejsze sypialnie, szybka regulacja
 - **Minusy:** dwa układy, gorzej dla pompy ciepła
@@ -63,7 +63,7 @@ Dwa rodzaje obiegów.
 
 ## D. Ogrzewanie ścienne lub sufitowe
 
-Rury w tynku lub panelach.
+Rury w tynku lub panelach. Przyjemnie grzeje i najlepiej ze wszystkich chłodzi latem. Trzeba dokładnie wiedzieć, gdzie są rury, zanim powiesisz szafkę.
 
 - **Plusy:** dobre także do chłodzenia
 - **Minusy:** nie wolno wiercić na ślepo

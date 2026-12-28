@@ -28,7 +28,7 @@ Najmniej kłopotów sprawiają płyty 2 cm na podsypce lub wspornikach. Płytki 
 
 ## A. Płytki klejone na betonie
 
-Ceramika na płycie z izolacją.
+Ceramika na płycie z izolacją. Wygląda jak przedłużenie salonu i łatwo go zamieść. Woda, która dostanie się pod płytki, zamarza i je odspaja, więc warstwy muszą być bezbłędne.
 
 - **Plusy:** łatwe mycie
 - **Minusy:** odpadanie po mrozach przy błędach
@@ -36,7 +36,7 @@ Ceramika na płycie z izolacją.
 
 ## B. Gres 2 cm na podsypce lub wspornikach
 
-Luźno ułożone płyty.
+Luźno ułożone płyty. Grube płyty nie są przyklejone, dlatego woda spływa między nimi, a uszkodzoną podniesiesz ręką. Wolna przestrzeń pod wspornikami ukryje też rury.
 
 - **Plusy:** szybkie odprowadzenie wody, wymiana sztuki
 - **Minusy:** dobra podbudowa
@@ -44,7 +44,7 @@ Luźno ułożone płyty.
 
 ## C. Deska drewniana
 
-Naturalne deski na legarach.
+Naturalne deski na legarach. Jest przyjemne dla bosych stóp i mniej się nagrzewa. Olejowanie raz w roku zachowuje kolor, a bez niego deska szarzeje.
 
 - **Plusy:** ciepła w dotyku
 - **Minusy:** olejowanie, śliskość
@@ -52,7 +52,7 @@ Naturalne deski na legarach.
 
 ## D. Deska kompozytowa
 
-Mieszanka włókien i tworzywa.
+Mieszanka włókien i tworzywa. Nie wymaga oleju i nie ma drzazg. W słońcu potrafi mocno się nagrzać, a legary pod spodem muszą stać gęsto.
 
 - **Plusy:** mało obsługi
 - **Minusy:** nagrzewa się, rozszerza
@@ -60,7 +60,7 @@ Mieszanka włókien i tworzywa.
 
 ## E. Kostka lub płyty betonowe
 
-Jak ścieżka.
+Jak ścieżka. Prosty, tani i odporny na wszystko, co spadnie z grilla. Dobrze ubita podbudowa sprawia, że płyty nie zapadają się po zimie.
 
 - **Plusy:** tanio i trwale
 - **Minusy:** prostszy wygląd

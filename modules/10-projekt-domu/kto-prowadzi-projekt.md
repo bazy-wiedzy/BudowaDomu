@@ -18,7 +18,7 @@ Do adaptacji najwygodniejszy jest lokalny architekt, który zna urząd i okolicz
 
 ## A. Lokalny architekt
 
-Biuro z okolicy.
+Biuro z okolicy. Zna plan miejscowy, urzędników i grunt w okolicy. Może szybko przyjechać na budowę i obejrzeć działkę o różnych porach.
 
 - **Plusy:** zna urząd, przyjedzie na działkę
 - **Minusy:** ograniczona dostępność
@@ -26,7 +26,7 @@ Biuro z okolicy.
 
 ## B. Biuro z internetu
 
-Zdalna współpraca.
+Zdalna współpraca. Spotykacie się przez ekran, a wybór stylów i cen jest ogromny. Potrzebujesz kogoś na miejscu do adaptacji, mapy i ewentualnych wizyt.
 
 - **Plusy:** szeroki wybór, cena
 - **Minusy:** trudniej o wizytę na budowie
@@ -34,7 +34,7 @@ Zdalna współpraca.
 
 ## C. Projektant od wykonawcy
 
-Firma zapewnia projekt i budowę.
+Firma zapewnia projekt i budowę. Dostajesz jedną umowę, a projekt pasuje do technologii firmy. Poproś niezależną osobę o przejrzenie rysunków, bo nikt inny ich nie sprawdzi.
 
 - **Plusy:** jedna odpowiedzialność
 - **Minusy:** mniejsza niezależność

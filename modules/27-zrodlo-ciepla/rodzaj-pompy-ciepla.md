@@ -31,7 +31,7 @@ Powietrzna wystarcza w większości nowych domów. Gruntowa kosztuje więcej, al
 
 ## A. Powietrze–woda
 
-Jednostka zewnętrzna i instalacja wodna.
+Jednostka zewnętrzna i instalacja wodna. Najpopularniejsza, bo nie wymaga kopania ani wiercenia. W mroźne dni zużywa więcej prądu, a wentylator słychać na zewnątrz.
 
 - **Plusy:** rozsądna cena, prosty montaż
 - **Minusy:** hałas, spadek wydajności w mróz
@@ -39,7 +39,7 @@ Jednostka zewnętrzna i instalacja wodna.
 
 ## B. Gruntowa z odwiertami
 
-Ciepło z głębokich sond.
+Ciepło z głębokich sond. Kilkadziesiąt metrów pod ziemią temperatura prawie się nie zmienia, więc pompa pracuje równo cały rok. Wiercenie jest jednak drogie.
 
 - **Plusy:** stabilna, cicha, pasywne chłodzenie
 - **Minusy:** koszt i formalności odwiertów
@@ -47,7 +47,7 @@ Ciepło z głębokich sond.
 
 ## C. Gruntowa z kolektorem poziomym
 
-Rury na dużej powierzchni ogrodu.
+Rury na dużej powierzchni ogrodu. Rury leżą nieco poniżej metra pod trawnikiem. Potrzebujesz dużo miejsca, na którym nie postawisz budynku ani nie posadzisz drzew.
 
 - **Plusy:** tańsza od odwiertów
 - **Minusy:** ogranicza sadzenie i zabudowę
@@ -55,7 +55,7 @@ Rury na dużej powierzchni ogrodu.
 
 ## D. Powietrze–powietrze
 
-Klimatyzator z grzaniem.
+Klimatyzator z grzaniem. Dmucha ciepłem prosto do pokoju i latem chłodzi. Nie grzeje wody użytkowej, a zamknięte pokoje mogą zostać chłodniejsze.
 
 - **Plusy:** tanio grzeje i chłodzi
 - **Minusy:** nie grzeje wody, nawiew, głównie pokoje otwarte

@@ -18,7 +18,7 @@ Decyduje woda, a nie cena. Gdy badania pokazują wodę blisko podłogi albo glin
 
 ## A. Lekka izolacja
 
-Masa lub papa na ścianach i pod podłogą.
+Masa lub papa na ścianach i pod podłogą. Chroni przed wilgocią z ziemi, a nie przed zalaniem. Wystarcza w piasku, przez który deszcz szybko przelatuje w dół.
 
 - **Plusy:** tania, znana ekipom
 - **Minusy:** nie zatrzyma wody, która napiera
@@ -26,7 +26,7 @@ Masa lub papa na ścianach i pod podłogą.
 
 ## B. Ciężka izolacja przeciwwodna
 
-Kilka warstw papy albo grube masy, z osłoną.
+Kilka warstw papy albo grube masy, z osłoną. Otula piwnicę jak worek, bez jednej przerwy między podłogą a ścianą. Zakłada się ją tylko na suchym, równym podłożu i osłania płytami.
 
 - **Plusy:** sprawdzona także przy murowanych ścianach
 - **Minusy:** każda dziura po zasypaniu jest nie do znalezienia
@@ -34,7 +34,7 @@ Kilka warstw papy albo grube masy, z osłoną.
 
 ## C. Biała wanna
 
-Podłoga i ściany z betonu wodoszczelnego, z taśmami w miejscach przerw.
+Podłoga i ściany z betonu wodoszczelnego, z taśmami w miejscach przerw. Dodatkowej powłoki może nie być, bo wodę zatrzymuje konstrukcja. Styki podłogi, ścian i rur projektuje się osobno i odbiera przed betonem.
 
 - **Plusy:** beton sam jest izolacją, przeciek widać i da się go uszczelnić
 - **Minusy:** wymaga projektu, dobrej ekipy i nadzoru

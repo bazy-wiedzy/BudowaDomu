@@ -23,7 +23,7 @@ Podwieszaj tylko tam, gdzie coś ukrywasz: kanały, oświetlenie, klimatyzację.
 
 ## A. Tynk na stropie
 
-Gładki strop malowany.
+Gładki strop malowany. Zachowujesz całą wysokość pokoju i nic nie może spaść ani skrzypieć. Kable do lamp trzeba położyć wcześniej, w bruzdach lub na stropie.
 
 - **Plusy:** pełna wysokość, tanio
 - **Minusy:** brak miejsca na instalacje
@@ -31,7 +31,7 @@ Gładki strop malowany.
 
 ## B. Sufit z płyt
 
-Stelaż i płyty g-k.
+Stelaż i płyty g-k. Pod stropem powstaje przestrzeń na kanały, kable i oprawy. Łączenia wzmacnia się taśmą, bo inaczej po zimie pokażą się rysy.
 
 - **Plusy:** ukrywa instalacje, poprawia akustykę
 - **Minusy:** mniej wysokości, możliwe rysy
@@ -39,7 +39,7 @@ Stelaż i płyty g-k.
 
 ## C. Sufit napinany
 
-Folia lub tkanina w ramie.
+Folia lub tkanina w ramie. Montaż trwa jeden dzień i prawie nie pyli. Po zalaniu potrafi utrzymać wodę, ale ostry przedmiot łatwo go przebije.
 
 - **Plusy:** montaż w dzień, bez kurzu
 - **Minusy:** wrażliwy na przebicie

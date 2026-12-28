@@ -26,7 +26,7 @@ Widełki są bardzo szerokie, bo firmy wkładają do ceny różne rzeczy. Do kwo
 
 ## A. Stan surowy zamknięty
 
-Ściany, dach, okna i drzwi zewnętrzne.
+Ściany, dach, okna i drzwi zewnętrzne. Dom chroni przed deszczem, a Ty sam wybierasz instalatorów. Zapytaj, którędy mają iść kable, żeby nie naruszyć ścian z fabryki.
 
 - **Plusy:** najmniejsza umowa, swoboda dalej
 - **Minusy:** kilka ekip i spory o to, kto uszkodził folię
@@ -34,7 +34,7 @@ Widełki są bardzo szerokie, bo firmy wkładają do ceny różne rzeczy. Do kwo
 
 ## B. Stan deweloperski
 
-Dochodzą instalacje, tynki lub płyty, posadzki i zwykle elewacja.
+Dochodzą instalacje, tynki lub płyty, posadzki i zwykle elewacja. Fabryka i jej ekipy kończą to, co najtrudniejsze, więc odpowiedzialność jest po jednej stronie. Tobie zostają podłogi, drzwi, łazienki i kolory.
 
 - **Plusy:** jedna gwarancja na najważniejsze rzeczy
 - **Minusy:** zakres u każdej firmy jest inny
@@ -42,7 +42,7 @@ Dochodzą instalacje, tynki lub płyty, posadzki i zwykle elewacja.
 
 ## C. Pod klucz
 
-Podłogi, łazienki, drzwi, malowanie.
+Podłogi, łazienki, drzwi, malowanie. Jeden termin, jedna umowa i jedna lista usterek. Wszystko wybierasz z katalogu przed produkcją, a zmiany później są drogie albo niemożliwe.
 
 - **Plusy:** wprowadzasz się po odbiorze
 - **Minusy:** mały wybór materiałów, dopłaty za zmiany

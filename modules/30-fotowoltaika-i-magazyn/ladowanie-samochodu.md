@@ -18,7 +18,7 @@ Połóż kabel trójfazowy i sieciowy do miejsca postoju nawet bez elektryka w p
 
 ## A. Sam kabel na przyszłość
 
-Przewód zakończony puszką.
+Przewód zakończony puszką. Gruby przewód i kabel sieciowy czekają w puszce przy miejscu postoju. Kosztuje to niewiele, a później nie rozkopujesz podjazdu.
 
 - **Plusy:** tani teraz, drogi później
 - **Minusy:** jeszcze nie ładujesz
@@ -26,7 +26,7 @@ Przewód zakończony puszką.
 
 ## B. Gniazdo jednofazowe
 
-Wolne ładowanie.
+Wolne ładowanie. W ciągu nocy doda zwykle energii na kilkadziesiąt kilometrów. Gniazdo musi mieć własny obwód i być przystosowane do długiej pracy.
 
 - **Plusy:** niski koszt
 - **Minusy:** długotrwałe obciążenie, potrzebny osobny obwód
@@ -34,7 +34,7 @@ Wolne ładowanie.
 
 ## C. Wallbox
 
-Stacja z zabezpieczeniami.
+Stacja z zabezpieczeniami. Ładuje kilka razy szybciej, liczy energię i sama się wyłącza przy problemie. Lepsze modele korzystają głównie z nadwyżek ze słońca.
 
 - **Plusy:** szybko i bezpiecznie, sterowanie mocą
 - **Minusy:** koszt

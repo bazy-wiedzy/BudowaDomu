@@ -18,7 +18,7 @@ Co najmniej trzy odwierty w obrysie domu, sięgające wyraźnie poniżej fundame
 
 ## A. 2–3 płytkie odwierty
 
-Podstawowe rozpoznanie.
+Podstawowe rozpoznanie. Pokazują, czy blisko powierzchni jest piasek, glina, torf i woda. Wystarczają do decyzji o zakupie, ale nie do projektu trudnego fundamentu.
 
 - **Plusy:** tanie
 - **Minusy:** łatwo przeoczyć soczewkę torfu
@@ -26,7 +26,7 @@ Podstawowe rozpoznanie.
 
 ## B. 3–5 odwiertów pod domem
 
-Rozpoznanie pod narożnikami i środkiem.
+Rozpoznanie pod narożnikami i środkiem. Geotechnik wierci poniżej poziomu fundamentu i opisuje każdą warstwę. Dostajesz opinię z zaleceniem, jak posadowić dom, i to ona trafia do konstruktora.
 
 - **Plusy:** wystarcza dla większości domów
 - **Minusy:** trzeba znać położenie domu
@@ -34,7 +34,7 @@ Rozpoznanie pod narożnikami i środkiem.
 
 ## C. Sondowania i badania laboratoryjne
 
-Dokładne parametry podłoża.
+Dokładne parametry podłoża. Sonda mierzy, jak mocno stawia opór grunt, a laboratorium bada próbki. Potrzebne przy skarpach, torfach, nasypach i piwnicach w wodzie.
 
 - **Plusy:** podstawa do oszczędnego projektu przy trudnym gruncie
 - **Minusy:** wyższy koszt

@@ -26,7 +26,7 @@ Wełna mineralna jest najprostsza i nie pali się. Włókno drzewne lub celuloz�
 
 ## A. Wełna mineralna
 
-Płyty lub maty wciśnięte między słupki.
+Płyty lub maty wciśnięte między słupki. Płyta musi być odrobinę szersza od pola między słupkami, żeby się nie zsunęła. Tania, niepalna i znana każdej ekipie.
 
 - **Plusy:** niepalna, dostępna, każda ekipa ją zna
 - **Minusy:** traci działanie po zamoczeniu, szczeliny przy złym docięciu
@@ -34,7 +34,7 @@ Płyty lub maty wciśnięte między słupki.
 
 ## B. Włókno drzewne
 
-Sprężyste płyty z drewna.
+Sprężyste płyty z drewna. Cięższe od wełny, więc latem ciepło dociera do pokoju później. Wymagają ostrej piły i większego budżetu.
 
 - **Plusy:** cięższe, wolniej się nagrzewa, przyjemne w pracy
 - **Minusy:** droższe, palne, wymaga ochrony przed wodą
@@ -42,7 +42,7 @@ Sprężyste płyty z drewna.
 
 ## C. Celuloza wdmuchiwana
 
-Rozdrobniony papier z dodatkami, wdmuchiwany pod ciśnieniem.
+Rozdrobniony papier z dodatkami, wdmuchiwany pod ciśnieniem. Ekipa z maszyną wypełnia zamknięte pola w jeden dzień, bez docinania. O jakości decyduje gęstość, bo zbyt luźna z czasem osiądzie.
 
 - **Plusy:** wypełnia każdy zakamarek
 - **Minusy:** może osiąść, gdy jest za mało gęsta; trudno sprawdzić wzrokiem

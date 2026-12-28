@@ -18,7 +18,7 @@ Dla parteru dobrze sprawdza się 2,7–2,8 m w świetle, bo zostaje miejsce na k
 
 ## A. Ok. 2,5–2,6 m
 
-Standard zbliżony do przepisowego minimum.
+Standard zbliżony do przepisowego minimum. Jest przytulnie, a ogrzewanie i ściany kosztują najmniej. W dużym salonie taki sufit może jednak wydawać się niski, zwłaszcza po obniżeniu pod kanały.
 
 - **Plusy:** tanio, mniej kubatury
 - **Minusy:** mało miejsca na instalacje
@@ -26,7 +26,7 @@ Standard zbliżony do przepisowego minimum.
 
 ## B. Ok. 2,7–2,8 m
 
-Podniesiony parter.
+Podniesiony parter. Różnicę widać od razu, a kosztuje jedną warstwę bloczków więcej. Zostaje też zapas na rekuperację i oprawy w suficie.
 
 - **Plusy:** przestronność, łatwe prowadzenie kanałów
 - **Minusy:** trochę więcej muru i schodów
@@ -34,7 +34,7 @@ Podniesiony parter.
 
 ## C. 3 m i więcej lub salon na dwie kondygnacje
 
-Efektowna przestrzeń.
+Efektowna przestrzeń. Salon robi wrażenie i jest pełen światła. Trudniej w nim o ciszę i równą temperaturę, a do umycia okna lub wymiany żarówki potrzebne jest rusztowanie.
 
 - **Plusy:** światło i wrażenie
 - **Minusy:** pogłos, ciepło pod sufitem, tracone metry

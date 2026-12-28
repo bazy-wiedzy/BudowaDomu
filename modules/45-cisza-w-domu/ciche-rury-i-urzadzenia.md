@@ -18,7 +18,7 @@ Najpierw położenie, potem mocowania, na końcu izolacja. Rura z dala od łóż
 
 ## A. Dobre rozmieszczenie
 
-Pion w szachcie przy łazience, urządzenia na gruncie lub przy ścianie zewnętrznej.
+Pion w szachcie przy łazience, urządzenia na gruncie lub przy ścianie zewnętrznej. Kosztuje tylko uwagę podczas rysowania. Wystarczy, że pion nie sąsiaduje z łóżkiem, a pompa stoi z dala od sypialni.
 
 - **Plusy:** nic nie kosztuje
 - **Minusy:** trzeba pomyśleć przed projektem
@@ -26,7 +26,7 @@ Pion w szachcie przy łazience, urządzenia na gruncie lub przy ścianie zewnęt
 
 ## B. Kanalizacja niskoszumowa i obejmy z gumą
 
-Cięższe rury i miękkie mocowania.
+Cięższe rury i miękkie mocowania. Rura jest cięższa, a guma nie pozwala drganiom przejść na mur. Zadziała tylko wtedy, gdy rura nigdzie nie dotyka tynku.
 
 - **Plusy:** wyraźnie mniej szumu
 - **Minusy:** działa tylko cały system, razem z obejmami
@@ -34,7 +34,7 @@ Cięższe rury i miękkie mocowania.
 
 ## C. Obudowa rur z wełną
 
-Wełna i podwójna płyta na osobnym stelażu.
+Wełna i podwójna płyta na osobnym stelażu. Pomaga w gotowym domu, gdy hałas już słychać. Zabierasz kilka centymetrów pokoju i zostawiasz klapkę do czyszczenia.
 
 - **Plusy:** da się zrobić później
 - **Minusy:** zabiera kilka centymetrów

@@ -18,7 +18,7 @@ Meble na ścianach zewnętrznych i delikatne powłoki mogą poczekać, aż dom w
 
 ## A. Wszystko od razu
 
-Pełne wykończenie.
+Pełne wykończenie. Wprowadzasz się do skończonego domu i nie wracasz do remontu. Drobne pęknięcia pojawią się jednak na docelowej farbie.
 
 - **Plusy:** koniec remontu
 - **Minusy:** możliwe drobne rysy, wilgoć za szafami
@@ -26,7 +26,7 @@ Pełne wykończenie.
 
 ## B. Malowanie docelowe po roku
 
-Na start jedna tania warstwa.
+Na start jedna tania warstwa. Biała emulsja odświeża wnętrze na czas osiadania i schnięcia. Po pierwszej zimie wypełniasz rysy i malujesz na wybrane kolory.
 
 - **Plusy:** rysy naprawisz przy okazji
 - **Minusy:** drugi bałagan
@@ -34,7 +34,7 @@ Na start jedna tania warstwa.
 
 ## C. Część pokoi później
 
-Zostają surowe, ale ocieplone.
+Zostają surowe, ale ocieplone. Izolacja, okna i ogrzewanie działają, a brakuje tylko podłogi, drzwi i farby. Zamknięte pokoje mogą poczekać na pieniądze lub pomysł.
 
 - **Plusy:** rozłożone koszty
 - **Minusy:** kurz

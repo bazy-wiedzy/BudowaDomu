@@ -62,7 +62,7 @@ Anhydryt wypływa z węża i sam się poziomuje. W ciągu dnia gotowe jest 150 m
 
 ## A. Cementowa
 
-Mieszanka piasku i cementu.
+Mieszanka piasku i cementu. Ekipa rozprowadza ją i zaciera maszyną, od razu robiąc spadek w łazience. Schnie długo, ale znosi wodę i mróz.
 
 - **Plusy:** odporna na wodę, uniwersalna
 - **Minusy:** skurcz, dylatacje, grubsza
@@ -70,7 +70,7 @@ Mieszanka piasku i cementu.
 
 ## B. Anhydrytowa
 
-Samopoziomująca na bazie siarczanu wapnia.
+Samopoziomująca na bazie siarczanu wapnia. Rozlewa się prawie sama i dokładnie otula rury ogrzewania. Boi się stałej wody, dlatego łazienka wymaga szczelnej izolacji.
 
 - **Plusy:** równa, cieńsza nad rurami, mało dylatacji
 - **Minusy:** nie znosi stałej wilgoci, wymaga szlifowania
@@ -78,7 +78,7 @@ Samopoziomująca na bazie siarczanu wapnia.
 
 ## C. Suchy jastrych
 
-Płyty na podsypce lub styropianie.
+Płyty na podsypce lub styropianie. Układasz gotowe elementy i po dniu lub dwóch możesz chodzić. Lekki, więc pasuje do drewnianych stropów, ale kosztuje więcej.
 
 - **Plusy:** bez schnięcia, lekki
 - **Minusy:** cena, słabsza akumulacja

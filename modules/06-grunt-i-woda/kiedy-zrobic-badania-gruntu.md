@@ -18,7 +18,7 @@ Przed zakupem, za zgodą właściciela. To najtańsze ubezpieczenie w całej bud
 
 ## A. Przed zakupem
 
-Odwierty za zgodą sprzedającego.
+Odwierty za zgodą sprzedającego. Dowiadujesz się o torfie i wodzie, gdy możesz jeszcze zrezygnować. Kosztuje to niewiele w porównaniu z ceną działki, nawet jeśli jej nie kupisz.
 
 - **Plusy:** można zrezygnować lub negocjować
 - **Minusy:** koszt przepada, gdy nie kupisz
@@ -26,7 +26,7 @@ Odwierty za zgodą sprzedającego.
 
 ## B. Warunek w umowie przedwstępnej
 
-Zakup zależy od wyniku.
+Zakup zależy od wyniku. Działka jest zarezerwowana, a Ty masz kilka tygodni na odwierty. Umowa musi mówić, jaki wynik pozwala odstąpić i odzyskać wpłatę.
 
 - **Plusy:** działka zarezerwowana na czas badań
 - **Minusy:** trzeba precyzyjnie opisać, co jest złym wynikiem
@@ -34,7 +34,7 @@ Zakup zależy od wyniku.
 
 ## C. Po zakupie
 
-Badania pod projekt.
+Badania pod projekt. Wiesz już, gdzie stanie dom, więc odwierty trafiają dokładnie pod jego narożniki. Złe wiadomości wpływają jednak tylko na koszt, bo działka jest już Twoja.
 
 - **Plusy:** wiadomo dokładnie, gdzie stanie dom
 - **Minusy:** niespodzianka jest już Twoja

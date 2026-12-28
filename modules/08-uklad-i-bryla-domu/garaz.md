@@ -25,7 +25,7 @@ Na działce węższej niż ok. 16 m zobacz też [gdzie postawić auto na wąskie
 
 ## A. W bryle domu
 
-Garaż pod wspólnym dachem.
+Garaż pod wspólnym dachem. Wysiadasz w suchym i niesiesz zakupy prosto do kuchni. Ściany i strop między garażem a pokojami trzeba ocieplić i uszczelnić przed spalinami.
 
 - **Plusy:** wejście bez wychodzenia na deszcz
 - **Minusy:** mostki cieplne, spaliny, drogie metry
@@ -33,7 +33,7 @@ Garaż pod wspólnym dachem.
 
 ## B. Dobudowany
 
-Osobna konstrukcja przy ścianie domu.
+Osobna konstrukcja przy ścianie domu. Ma własny fundament i dach, a dom pozostaje prostą bryłą. Między budynkami zostaje dylatacja, czyli szczelina, która pozwala im osiadać niezależnie.
 
 - **Plusy:** cieplejszy dom, przejście możliwe
 - **Minusy:** dłuższy front
@@ -41,7 +41,7 @@ Osobna konstrukcja przy ścianie domu.
 
 ## C. Wolnostojący
 
-Osobny budynek.
+Osobny budynek. Hałas, spaliny i ryzyko pożaru są daleko od sypialni. Zimą idziesz po śniegu, a prąd i podjazd trzeba doprowadzić osobno.
 
 - **Plusy:** hałas i zapachy z dala, można dobudować później
 - **Minusy:** dojście na zewnątrz
@@ -49,7 +49,7 @@ Osobny budynek.
 
 ## D. Wiata
 
-Dach na słupach.
+Dach na słupach. Chroni auto przed śniegiem, gradem i słońcem, a wilgoć sama wysycha. Schowek na narzędzia możesz dobudować z boku.
 
 - **Plusy:** tania, przewiewna, auto nie rdzewieje w wilgoci
 - **Minusy:** mniejsza ochrona i brak schowka

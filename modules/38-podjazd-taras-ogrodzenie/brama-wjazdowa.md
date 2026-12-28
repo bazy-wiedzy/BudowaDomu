@@ -22,7 +22,7 @@ Przesuwna, gdy jest miejsce wzdłuż ogrodzenia. Kabel do napędu połóż w ka�
 
 ## A. Przesuwna
 
-Skrzydło jedzie wzdłuż płotu.
+Skrzydło jedzie wzdłuż płotu. Nie zabiera miejsca na podjeździe i nie przeszkadza jej śnieg. Potrzebuje wzdłuż płotu trochę więcej prostego miejsca, niż ma sam wjazd.
 
 - **Plusy:** nie zajmuje podjazdu, odporna na śnieg
 - **Minusy:** miejsce z boku, fundament
@@ -30,7 +30,7 @@ Skrzydło jedzie wzdłuż płotu.
 
 ## B. Dwuskrzydłowa
 
-Dwa skrzydła do środka.
+Dwa skrzydła do środka. Klasyczna, prosta i zwykle tańsza. Na podjeździe musi być pusto i płasko, żeby skrzydła mogły się otworzyć.
 
 - **Plusy:** tańsza
 - **Minusy:** wiatr, śnieg, miejsce
@@ -38,7 +38,7 @@ Dwa skrzydła do środka.
 
 ## C. Bez bramy
 
-Otwarty wjazd.
+Otwarty wjazd. Wjeżdżasz bez czekania i bez serwisu napędu. Obcy samochód też może zawrócić na podjeździe, a pies potrzebuje osobnego ogrodzenia.
 
 - **Plusy:** oszczędność, wygoda
 - **Minusy:** zwierzęta i dzieci bez ochrony

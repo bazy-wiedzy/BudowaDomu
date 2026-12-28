@@ -23,7 +23,7 @@
 
 ## A. Żywopłot zimozielony
 
-Gęste krzewy, np. cis lub tuja.
+Gęste krzewy, np. cis lub tuja. Zimą zasłania tak samo jak latem i tłumi trochę hałasu. Rośnie powoli, wymaga wody i strzyżenia co najmniej raz w roku.
 
 - **Plusy:** naturalny, tłumi kurz
 - **Minusy:** czas, cięcie, woda
@@ -31,7 +31,7 @@ Gęste krzewy, np. cis lub tuja.
 
 ## B. Pnącza na siatce
 
-Szybko rosnące rośliny.
+Szybko rosnące rośliny. Wspinają się po zwykłej siatce i zajmują tylko wąski pasek ziemi. Większość zrzuca liście, więc zimą znów wszystko widać.
 
 - **Plusy:** mało miejsca, szybki efekt
 - **Minusy:** część zrzuca liście
@@ -39,7 +39,7 @@ Szybko rosnące rośliny.
 
 ## C. Panele osłonowe
 
-Drewno, metal lub kompozyt.
+Drewno, metal lub kompozyt. Działają od dnia montażu i osłaniają dokładnie to miejsce, które chcesz. Muszą mieć mocne słupki, bo łapią wiatr jak żagiel.
 
 - **Plusy:** efekt natychmiast
 - **Minusy:** wiatr, koszt, dopuszczalna wysokość
@@ -47,7 +47,7 @@ Drewno, metal lub kompozyt.
 
 ## D. Drzewa
 
-Wyższa bariera.
+Wyższa bariera. Jedno dobrze ustawione drzewo zasłania okno na piętrze sąsiada. Sadź je z dala od domu, rur i granicy, bo korona będzie duża.
 
 - **Plusy:** cień i klimat
 - **Minusy:** liście, korzenie, odległość od domu

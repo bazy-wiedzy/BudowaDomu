@@ -18,7 +18,7 @@ Małą plamę na twardej powierzchni usuniesz sam, w masce i rękawicach. Dużą
 
 ## A. Samemu
 
-Wilgotne czyszczenie środkiem do pleśni, wietrzenie, wyrzucenie szmat w worku.
+Wilgotne czyszczenie środkiem do pleśni, wietrzenie, wyrzucenie szmat w worku. Otwórz okno, zamknij drzwi do reszty domu i załóż maskę. Po dwóch tygodniach obejrzyj to miejsce, bo nawrót oznacza, że przyczyna została.
 
 - **Plusy:** szybko i tanio
 - **Minusy:** na sucho zarodniki lecą po całym domu
@@ -26,7 +26,7 @@ Wilgotne czyszczenie środkiem do pleśni, wietrzenie, wyrzucenie szmat w worku.
 
 ## B. Firma od osuszania i odgrzybiania
 
-Pomiar, wydzielenie pokoju folią, usunięcie tynku, osuszanie.
+Pomiar, wydzielenie pokoju folią, usunięcie tynku, osuszanie. Pracownicy oddzielają pokój, żeby zarodniki nie rozeszły się po domu. Poproś o pomiar wilgotności przed i po oraz krótki protokół.
 
 - **Plusy:** bezpieczniej dla domowników
 - **Minusy:** sprawdź, czy szukają przyczyny, a nie tylko pryskają
@@ -34,7 +34,7 @@ Pomiar, wydzielenie pokoju folią, usunięcie tynku, osuszanie.
 
 ## C. Rzeczoznawca i reklamacja
 
-Opinia z przyczyną i sposobem naprawy.
+Opinia z przyczyną i sposobem naprawy. Potrzebujesz dowodu, zanim zaczniesz naprawiać. Rzeczoznawca mierzy, robi zdjęcia i wskazuje, który element wykonano źle.
 
 - **Plusy:** podstawa do rękojmi
 - **Minusy:** trwa dłużej, nie niszcz dowodów przed oględzinami

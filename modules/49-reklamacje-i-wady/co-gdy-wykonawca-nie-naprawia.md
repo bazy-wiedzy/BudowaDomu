@@ -18,7 +18,7 @@ Idź po kolei: wezwanie z terminem, bezpłatny rzecznik konsumentów, mediacja, 
 
 ## A. Wezwanie i rzecznik konsumentów
 
-Drugie pismo z krótkim terminem. Miejski lub powiatowy rzecznik pomaga bezpłatnie.
+Drugie pismo z krótkim terminem. Miejski lub powiatowy rzecznik pomaga bezpłatnie. Pismo pokazuje, że znasz swoje prawa, i często kończy sprawę. Wyślij je listem poleconym i podaj konkretną datę.
 
 - **Plusy:** często wystarcza, nic nie zamyka
 - **Minusy:** nie zmusi wykonawcy do naprawy
@@ -26,7 +26,7 @@ Drugie pismo z krótkim terminem. Miejski lub powiatowy rzecznik pomaga bezpłat
 
 ## B. Obniżenie ceny lub ugoda
 
-Ustalacie kwotę i zapisujecie ją na papierze.
+Ustalacie kwotę i zapisujecie ją na papierze. Dostajesz pieniądze i sam zlecasz naprawę komuś innemu. Zapiszcie, które wady obejmuje ugoda, żeby nie zamknąć drogi do pozostałych.
 
 - **Plusy:** szybki koniec sporu
 - **Minusy:** po ugodzie zwykle nie wrócisz do sprawy
@@ -34,7 +34,7 @@ Ustalacie kwotę i zapisujecie ją na papierze.
 
 ## C. Mediacja lub sąd
 
-Neutralny mediator albo pozew.
+Neutralny mediator albo pozew. Mediator pomaga dojść do zgody szybciej i taniej niż proces. Do sądu idzie się z dokumentami, opinią i kosztorysem naprawy.
 
 - **Plusy:** wiążące rozstrzygnięcie
 - **Minusy:** czas, koszt i nerwy; firma może już nie istnieć

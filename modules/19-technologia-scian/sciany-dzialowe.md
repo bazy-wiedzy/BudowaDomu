@@ -34,7 +34,7 @@ Między sypialnią a łazienką: [cicha ściana](../45-cisza-w-domu/sciana-sypia
 
 ## A. Beton komórkowy
 
-Lekkie bloczki 8–12 cm.
+Lekkie bloczki 8–12 cm. Szybko się muruje i łatwo w nich wyciąć bruzdę pod kabel. Cienka ściana słabo tłumi rozmowy, więc nie dawaj jej między sypialniami.
 
 - **Plusy:** tanio i szybko
 - **Minusy:** słaba akustyka
@@ -42,7 +42,7 @@ Lekkie bloczki 8–12 cm.
 
 ## B. Silikat lub ceramika
 
-Cięższy mur.
+Cięższy mur. Ciężar zatrzymuje dźwięk, a półkę powiesisz na zwykłym kołku. Strop musi jednak udźwignąć taką ścianę, co sprawdza konstruktor.
 
 - **Plusy:** cisza, mocne wieszanie szafek
 - **Minusy:** ciężar na stropie
@@ -50,7 +50,7 @@ Cięższy mur.
 
 ## C. Płyta g-k na profilach
 
-Lekka ściana z wełną.
+Lekka ściana z wełną. Stalowy stelaż obkłada się płytami, a środek wypełnia wełną. Z podwójnymi płytami potrafi być cichsza od cienkiego muru.
 
 - **Plusy:** sucha, łatwe instalacje, dobra akustyka przy podwójnym poszyciu
 - **Minusy:** wzmocnienia pod szafki trzeba zaplanować

@@ -61,7 +61,7 @@ Przy 100 m granicy siatka to 8–16 tys. zł, a panele 13–28 tys. zł. Tylko f
 
 ## A. Siatka
 
-Plecionka na słupkach.
+Plecionka na słupkach. Najtańszy sposób na długie boki działki. Znika w żywopłocie, choć z czasem trzeba ją naciągnąć.
 
 - **Plusy:** najtańsza
 - **Minusy:** mało estetyczna, odkształcenia
@@ -69,7 +69,7 @@ Plecionka na słupkach.
 
 ## B. Panele
 
-Sztywne kraty.
+Sztywne kraty. Zgrzewane druty nie zwisają i trudno je rozciąć. Montaż jest szybki, a między słupki można wsunąć płytę zatrzymującą ziemię.
 
 - **Plusy:** szybkie i trwałe
 - **Minusy:** przezroczyste
@@ -77,7 +77,7 @@ Sztywne kraty.
 
 ## C. Przęsła metalowe lub aluminiowe
 
-Profile pionowe lub poziome.
+Profile pionowe lub poziome. Dają ładny front i dopasujesz je do bramy oraz furtki. Aluminium nie rdzewieje, stal potrzebuje ocynku i dobrej farby.
 
 - **Plusy:** wygląd, prywatność
 - **Minusy:** cena
@@ -85,7 +85,7 @@ Profile pionowe lub poziome.
 
 ## D. Murowane lub gabiony
 
-Ciężkie ogrodzenie.
+Ciężkie ogrodzenie. Zasłania widok i hałas, ale rzuca cień i zatrzymuje wiatr. Wymaga fundamentu, a plan miejscowy często ogranicza wysokość i pełne ściany.
 
 - **Plusy:** prywatność, hałas
 - **Minusy:** fundament, koszt
@@ -93,7 +93,7 @@ Ciężkie ogrodzenie.
 
 ## E. Drewno
 
-Sztachety lub deski.
+Sztachety lub deski. Ciepłe i naturalne, dobre na wieś i do ogrodu. Co kilka lat potrzebuje impregnacji, a słupki powinny stać na metalowych stopach nad ziemią.
 
 - **Plusy:** naturalne
 - **Minusy:** konserwacja i gnicie

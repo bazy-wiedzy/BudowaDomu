@@ -18,7 +18,7 @@ Jeśli masz miejsce, zostaw łagodną, obsadzoną skarpę. Mur rób tam, gdzie b
 
 ## A. Łagodna skarpa z roślinami
 
-Nachylenie obsadzone krzewami i umocnione matą.
+Nachylenie obsadzone krzewami i umocnione matą. Korzenie trzymają ziemię, a woda spływa wolniej. Potrzebujesz miejsca, bo bezpieczne nachylenie zajmuje kilka metrów.
 
 - **Plusy:** tania, naturalna
 - **Minusy:** zabiera miejsce, trzeba pielęgnować
@@ -26,7 +26,7 @@ Nachylenie obsadzone krzewami i umocnione matą.
 
 ## B. Gabiony lub bloczki systemowe
 
-Kosze z kamieniem albo cięższe bloczki.
+Kosze z kamieniem albo cięższe bloczki. Woda przecieka między kamieniami i nie napiera od tyłu. Niski murek zrobisz bez ciężkiego sprzętu, wyższy wymaga projektu.
 
 - **Plusy:** przepuszczają wodę, szybki montaż
 - **Minusy:** potrzebują szerokiej podstawy
@@ -34,7 +34,7 @@ Kosze z kamieniem albo cięższe bloczki.
 
 ## C. Mur żelbetowy
 
-Ściana z szeroką stopą, zaprojektowana przez konstruktora.
+Ściana z szeroką stopą, zaprojektowana przez konstruktora. Zajmuje najmniej miejsca i utrzyma wysoką różnicę terenu. Bez drenażu za ścianą woda z czasem ją wypchnie.
 
 - **Plusy:** wąski i mocny
 - **Minusy:** koszt, zbrojenie, odwodnienie

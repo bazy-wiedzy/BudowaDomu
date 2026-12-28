@@ -23,7 +23,7 @@ Stały dach ogranicza światło w salonie. Pergola z ruchomymi lamelami jest wyg
 
 ## A. Markiza
 
-Rozwijana tkanina.
+Rozwijana tkanina. Wysuwasz ją, gdy grzeje, i chowasz, gdy przyjdzie wiatr. Potrzebuje mocnego zakotwienia w ścianie, najlepiej przygotowanego przed ociepleniem.
 
 - **Plusy:** światło zimą, cień latem
 - **Minusy:** wrażliwa na wiatr
@@ -31,7 +31,7 @@ Rozwijana tkanina.
 
 ## B. Pergola bioklimatyczna
 
-Obracane lamele.
+Obracane lamele. Listewki ustawiasz jak żaluzję, a zamknięte zatrzymują deszcz. Woda spływa słupami, więc trzeba przewidzieć odpływ i kabel.
 
 - **Plusy:** cień, deszcz i światło
 - **Minusy:** cena
@@ -39,7 +39,7 @@ Obracane lamele.
 
 ## C. Stały dach
 
-Konstrukcja z pokryciem.
+Konstrukcja z pokryciem. Siedzisz na zewnątrz także w deszczu, a meble pozostają suche. Salon za nim będzie ciemniejszy, chyba że wybierzesz przezroczyste pokrycie.
 
 - **Plusy:** sucho przez cały rok
 - **Minusy:** ciemniejszy salon, formalności do sprawdzenia
@@ -47,7 +47,7 @@ Konstrukcja z pokryciem.
 
 ## D. Żagiel lub parasol
 
-Lekka osłona.
+Lekka osłona. Rozwiesisz go w kwadrans i przesuniesz za słońcem. Przed burzą trzeba go złożyć, bo wiatr zamienia go w latawiec.
 
 - **Plusy:** tanio
 - **Minusy:** składanie przed wiatrem

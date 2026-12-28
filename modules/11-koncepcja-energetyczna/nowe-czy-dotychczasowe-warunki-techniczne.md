@@ -17,7 +17,7 @@ Zapytaj projektanta, co wybór zmienia w Twoim domu. Przepisy przejściowe dają
 
 ## A. Nowe przepisy
 
-Rozporządzenie obowiązujące od 1 grudnia 2026 r.
+Rozporządzenie obowiązujące od 1 grudnia 2026 r. Projekt od początku odpowiada aktualnym wymaganiom i nie zestarzeje się przy zmianach. Zapytaj architekta, które obliczenia wykonał już według nowych zasad.
 
 - **Plusy:** dom zgodny z aktualnym stanem prawnym
 - **Minusy:** projektanci i katalogi dopiero się dostosowują
@@ -25,7 +25,7 @@ Rozporządzenie obowiązujące od 1 grudnia 2026 r.
 
 ## B. Dotychczasowe przepisy
 
-Wybór w okresie przejściowym.
+Wybór w okresie przejściowym. Pozwala dokończyć projekt przygotowany wcześniej, bez przeliczania wszystkiego. Możliwość jest ograniczona w czasie i zależy od daty oraz rodzaju wniosku.
 
 - **Plusy:** znane zasady, większość gotowych projektów
 - **Minusy:** starsze wymagania

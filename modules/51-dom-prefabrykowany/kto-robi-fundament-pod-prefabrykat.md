@@ -18,7 +18,7 @@ Najbezpieczniej, gdy fundament robi producent albo jego stały podwykonawca. Je�
 
 ## A. Producent domu
 
-Fundament jest w tej samej umowie.
+Fundament jest w tej samej umowie. Jeśli coś nie pasuje, nikt nie przerzuca winy. Płacisz zwykle więcej, ale odpada pilnowanie milimetrów.
 
 - **Plusy:** nie ma sporu, czyja krzywizna
 - **Minusy:** czasem drożej, mniejszy wybór ekip
@@ -26,7 +26,7 @@ Fundament jest w tej samej umowie.
 
 ## B. Firma wskazana przez producenta
 
-Osobna umowa, ale ekipa zna wymagania.
+Osobna umowa, ale ekipa zna wymagania. Znają tolerancje i rysunki producenta, a Ty możesz negocjować cenę. Zapiszcie, kto odbiera wymiary przed przyjazdem domu.
 
 - **Plusy:** mniejsze ryzyko pomyłki w wymiarach
 - **Minusy:** dwie umowy, trzeba ustalić, kto odbiera
@@ -34,7 +34,7 @@ Osobna umowa, ale ekipa zna wymagania.
 
 ## C. Własna ekipa
 
-Fundament według rysunku producenta.
+Fundament według rysunku producenta. Najtaniej, ale fundament krzywy o dwa centymetry może zatrzymać montaż. Zamów pomiar geodety, zanim ciężarówka ruszy z fabryki.
 
 - **Plusy:** swoboda i cena
 - **Minusy:** krzywa płyta może zatrzymać montaż i dźwig na Twój koszt

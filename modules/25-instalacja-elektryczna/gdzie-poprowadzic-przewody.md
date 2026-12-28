@@ -22,7 +22,7 @@ Najczytelniejsze są trasy w ścianach w stałych strefach. Podłogę zostaw prz
 
 ## A. W ścianach pod tynkiem
 
-Poziome i pionowe strefy.
+Poziome i pionowe strefy. Kable biegną nad podłogą lub pod sufitem, a do gniazd schodzą prosto w dół. Wiesz więc, gdzie nie wiercić.
 
 - **Plusy:** łatwe do odnalezienia
 - **Minusy:** bruzdy lub grubszy tynk
@@ -30,7 +30,7 @@ Poziome i pionowe strefy.
 
 ## B. W podłodze w rurach
 
-Trasy pod wylewką.
+Trasy pod wylewką. Skraca drogę między odległymi pokojami, ale rury muszą ominąć podłogówkę. Do uszkodzonego kabla dostaniesz się tylko przez wyciągnięcie go z osłony.
 
 - **Plusy:** krótkie odcinki
 - **Minusy:** brak dostępu, kolizje z rurami
@@ -38,7 +38,7 @@ Trasy pod wylewką.
 
 ## C. Nad sufitem podwieszanym
 
-Trasy w przestrzeni sufitu.
+Trasy w przestrzeni sufitu. Łatwo dołożyć lub wymienić przewód, dopóki sufit jest otwarty. Po zabudowie potrzebne są klapki przy puszkach i zasilaczach.
 
 - **Plusy:** łatwa rozbudowa
 - **Minusy:** tylko tam, gdzie jest sufit

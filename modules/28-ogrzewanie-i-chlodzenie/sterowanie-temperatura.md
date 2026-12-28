@@ -18,7 +18,7 @@ Z pompą ciepła i podłogówką zacznij od dobrze ustawionej krzywej grzewczej 
 
 ## A. Krzywa grzewcza bez siłowników
 
-Temperatura wody zależna od pogody.
+Temperatura wody zależna od pogody. Im zimniej na dworze, tym cieplejsza woda płynie w podłodze. Proporcje między pokojami ustawia się raz, pokrętłami na rozdzielaczu.
 
 - **Plusy:** sprawnie i prosto
 - **Minusy:** wymaga cierpliwej regulacji
@@ -26,7 +26,7 @@ Temperatura wody zależna od pogody.
 
 ## B. Termostaty w wybranych pokojach
 
-Siłowniki tylko tam, gdzie trzeba.
+Siłowniki tylko tam, gdzie trzeba. Tam, gdzie świeci słońce albo rzadko ktoś bywa, regulator zamyka pętlę. Reszta domu pozostaje otwarta i zapewnia pompie stały przepływ.
 
 - **Plusy:** kompromis
 - **Minusy:** pilnowanie przepływu
@@ -34,7 +34,7 @@ Siłowniki tylko tam, gdzie trzeba.
 
 ## C. Pełne sterowanie pokojowe
 
-Regulator w każdym pomieszczeniu.
+Regulator w każdym pomieszczeniu. W każdym pokoju ustawisz własną temperaturę. Różnice przy podłogówce i tak są małe, a zamykane pętle mogą przeszkadzać pompie ciepła.
 
 - **Plusy:** dokładność
 - **Minusy:** koszt, częste włączanie pompy

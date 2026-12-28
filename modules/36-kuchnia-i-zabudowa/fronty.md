@@ -19,7 +19,7 @@ Matowy laminat lub folia dobrej jakości dobrze znosi codzienność. Lakier wygl
 
 ## A. Płyta laminowana
 
-Dekor na płycie.
+Dekor na płycie. Wzór jest zatopiony w twardej powłoce, więc trudno go zarysować. Widać za to krawędź obrzeża, która powinna być dobrze przyklejona.
 
 - **Plusy:** trwała i tania
 - **Minusy:** widoczne obrzeża
@@ -27,7 +27,7 @@ Dekor na płycie.
 
 ## B. MDF foliowany
 
-Front oklejony folią.
+Front oklejony folią. Folia obejmuje frezowania, dlatego możliwe są klasyczne kształty. Przy piekarniku i zmywarce może się z czasem odkleić od gorąca.
 
 - **Plusy:** frezowania, cena
 - **Minusy:** odklejanie przy gorącu
@@ -35,7 +35,7 @@ Front oklejony folią.
 
 ## C. MDF lakierowany
 
-Gładka powłoka.
+Gładka powłoka. Można wybrać dowolny kolor i idealny mat lub połysk. Uderzenia i odpryski trudno naprawić bez lakierowania całego frontu.
 
 - **Plusy:** dowolny kolor, brak obrzeży
 - **Minusy:** odpryski
@@ -43,7 +43,7 @@ Gładka powłoka.
 
 ## D. Fornir
 
-Cienka warstwa drewna.
+Cienka warstwa drewna. Prawdziwe drewno ma niepowtarzalny rysunek i ciepło. Zmienia odcień na słońcu, więc fronty domówione po latach będą się różnić.
 
 - **Plusy:** naturalny rysunek
 - **Minusy:** światło zmienia kolor

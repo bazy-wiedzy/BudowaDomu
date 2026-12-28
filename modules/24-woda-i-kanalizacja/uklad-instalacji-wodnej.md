@@ -22,7 +22,7 @@ Rozdzielacz upraszcza naprawy i ogranicza złączki pod podłogą.
 
 ## A. Trójnikowy
 
-Jedna rura z odgałęzieniami.
+Jedna rura z odgałęzieniami. Zużywa najmniej rury i jest szybki do zrobienia. Złączki zostają jednak pod podłogą, a dwa krany odkręcone naraz odbierają sobie ciśnienie.
 
 - **Plusy:** mniej rur
 - **Minusy:** złączki w podłodze, spadki ciśnienia
@@ -30,7 +30,7 @@ Jedna rura z odgałęzieniami.
 
 ## B. Rozdzielaczowy
 
-Osobna rura do każdego punktu.
+Osobna rura do każdego punktu. Z jednej szafki rozchodzą się wszystkie rury, każda z własnym zaworem. Kran możesz naprawić, nie zamykając wody w całym domu.
 
 - **Plusy:** brak złączek w podłodze, można zamknąć jeden punkt
 - **Minusy:** więcej rur, szafka
@@ -38,7 +38,7 @@ Osobna rura do każdego punktu.
 
 ## C. Pętlowy
 
-Rura przechodzi przez kolejne punkty.
+Rura przechodzi przez kolejne punkty. Woda płynie przez wszystkie krany po kolei i nigdzie długo nie stoi. Potrzebuje podwójnych podejść i dokładnego projektu.
 
 - **Plusy:** świeża woda, równe ciśnienie
 - **Minusy:** staranny projekt

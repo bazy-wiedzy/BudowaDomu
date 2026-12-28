@@ -18,7 +18,7 @@ Mocna folia na ramach z listew, z kilkoma szczelinami na przepływ powietrza. We
 
 ## A. Folia na drewnianych ramach
 
-Zbrojona folia przybita do listew.
+Zbrojona folia przybita do listew. Zatrzymuje śnieg i wiatr, a wpuszcza światło. Zostaw kilka szczelin, bo zamknięty, mokry dom zaczyna pleśnieć.
 
 - **Plusy:** tania, wpuszcza światło
 - **Minusy:** wiatr ją zrywa, nie chroni przed złodziejem
@@ -26,7 +26,7 @@ Zbrojona folia przybita do listew.
 
 ## B. Płyty lub deski
 
-Pełne zasłony przykręcone do muru.
+Pełne zasłony przykręcone do muru. Trudniej przez nie wejść, więc chronią też przed kradzieżą. W środku robi się ciemno, a płyty możesz później wykorzystać na budowie.
 
 - **Plusy:** mocne, utrudniają wejście
 - **Minusy:** ciemno, trzeba zostawić przewiew
@@ -34,7 +34,7 @@ Pełne zasłony przykręcone do muru.
 
 ## C. Montaż docelowych okien
 
-Dom od razu zamknięty.
+Dom od razu zamknięty. Można od razu ogrzewać i pracować w środku. Okna trzeba jednak chronić folią przed tynkiem, a dom wietrzyć, bo wilgoć nie ma gdzie uciec.
 
 - **Plusy:** możesz pracować w środku
 - **Minusy:** ryzyko uszkodzenia, konieczne wietrzenie

@@ -26,7 +26,7 @@ Odpowiedzialność wykonawcy z Kodeksu cywilnego. Przy wadach budynku trwa 5 lat
 
 ## B. Gwarancja
 
-Dobrowolna obietnica producenta lub wykonawcy, opisana w dokumencie.
+Dobrowolna obietnica producenta lub wykonawcy, opisana w dokumencie. Warunki ustala ten, kto ją daje, więc przeczytaj, jakich przeglądów wymaga. Nie zastępuje rękojmi, tylko działa obok niej.
 
 - **Plusy:** bywa dłuższa niż rękojmia, prosta ścieżka serwisu
 - **Minusy:** warunki: przeglądy, autoryzowany montaż, karta; często wyłącza robociznę
@@ -34,7 +34,7 @@ Dobrowolna obietnica producenta lub wykonawcy, opisana w dokumencie.
 
 ## C. Ubezpieczenie domu
 
-Zgłoszenie do ubezpieczyciela zgodnie z polisą.
+Zgłoszenie do ubezpieczyciela zgodnie z polisą. Pomaga po zalaniu, wichurze lub pożarze. Zwykle nie płaci za błąd wykonawcy, ale może zapłacić za jego skutki.
 
 - **Plusy:** pieniądze bez szukania winnego
 - **Minusy:** nie płaci za błędy wykonania i zwykłe zużycie

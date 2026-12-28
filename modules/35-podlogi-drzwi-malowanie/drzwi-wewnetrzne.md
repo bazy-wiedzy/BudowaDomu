@@ -23,7 +23,7 @@ Bezprzylgowe z regulowaną ościeżnicą dają nowoczesny wygląd bez ryzyka ukr
 
 ## A. Przylgowe
 
-Skrzydło nachodzi na ramę.
+Skrzydło nachodzi na ramę. Zakładka skrzydła zakrywa szczelinę i wybacza drobne nierówności. Tanie i sprawdzone, choć zawiasy i ramka są widoczne.
 
 - **Plusy:** tanie, szczelniejsze akustycznie
 - **Minusy:** tradycyjny wygląd
@@ -31,7 +31,7 @@ Skrzydło nachodzi na ramę.
 
 ## B. Bezprzylgowe
 
-Skrzydło równo z ramą.
+Skrzydło równo z ramą. Zawiasy chowają się w środku, a powierzchnia jest równa. Potrzebują prostej ściany i dokładnego montażu.
 
 - **Plusy:** estetyczne, regulacja
 - **Minusy:** dokładny montaż
@@ -39,7 +39,7 @@ Skrzydło równo z ramą.
 
 ## C. Z ukrytą ościeżnicą
 
-Drzwi w płaszczyźnie ściany.
+Drzwi w płaszczyźnie ściany. Skrzydło maluje się w kolorze ściany i prawie go nie widać. Metalową ramę osadza się przed tynkami, więc decyzja zapada wcześnie.
 
 - **Plusy:** prawie niewidoczne
 - **Minusy:** decyzja przed tynkami, trudna wymiana
@@ -47,7 +47,7 @@ Drzwi w płaszczyźnie ściany.
 
 ## D. Przesuwne w ścianie
 
-Kaseta w ścianie działowej.
+Kaseta w ścianie działowej. Nie zabierają miejsca przy otwieraniu. Słabiej tłumią dźwięk, a w ścianie z kasetą nie poprowadzisz gniazdek.
 
 - **Plusy:** oszczędność miejsca
 - **Minusy:** słabsza akustyka, kaseta zajmuje ścianę

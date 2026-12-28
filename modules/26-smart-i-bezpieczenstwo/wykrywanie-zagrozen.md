@@ -18,7 +18,7 @@ Czujka dymu na każdej kondygnacji i czadu przy każdym spalaniu to podstawa. Za
 
 ## A. Czujki bateryjne
 
-Samodzielne urządzenia.
+Samodzielne urządzenia. Przykręcasz je sam w pięć minut. W dużym domu alarm na parterze może nie obudzić kogoś za zamkniętymi drzwiami na piętrze.
 
 - **Plusy:** natychmiastowy montaż
 - **Minusy:** działają osobno
@@ -26,7 +26,7 @@ Samodzielne urządzenia.
 
 ## B. Czujki połączone
 
-Alarm włącza wszystkie naraz.
+Alarm włącza wszystkie naraz. Dym w garażu budzi także sypialnię na drugim końcu domu. Mogą łączyć się radiowo, więc nie potrzebują kabli.
 
 - **Plusy:** słychać go w całym domu
 - **Minusy:** koszt
@@ -34,7 +34,7 @@ Alarm włącza wszystkie naraz.
 
 ## C. System z odcięciem wody
 
-Czujniki zalania i zawór z siłownikiem.
+Czujniki zalania i zawór z siłownikiem. Gdy czujnik poczuje wodę, zawór przy wodomierzu zamyka się sam. Raz na jakiś czas trzeba go poruszyć, żeby się nie zapiekł.
 
 - **Plusy:** ogranicza szkody pod nieobecność
 - **Minusy:** montaż przy głównym zaworze

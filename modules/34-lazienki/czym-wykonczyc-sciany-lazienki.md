@@ -19,7 +19,7 @@ Płytki tam, gdzie leje się woda. Na reszcie farba do pomieszczeń wilgotnych: 
 
 ## A. Płytki na wszystkich ścianach
 
-Pełna okładzina.
+Pełna okładzina. Każde miejsce można umyć wodą i zapomnieć o malowaniu. Pokój jest za to głośniejszy, chłodniejszy w odbiorze i droższy.
 
 - **Plusy:** trwałość, mycie
 - **Minusy:** koszt, chłód, echo
@@ -27,7 +27,7 @@ Pełna okładzina.
 
 ## B. Płytki w strefie mokrej i farba
 
-Połączenie materiałów.
+Połączenie materiałów. Przy prysznicu i umywalce jest ceramika, a dalej farba odporna na wilgoć. Wnętrze wygląda cieplej, a kolor zmienisz w weekend.
 
 - **Plusy:** taniej, łatwa zmiana koloru
 - **Minusy:** farba wymaga dobrej wentylacji
@@ -35,7 +35,7 @@ Połączenie materiałów.
 
 ## C. Mikrocement lub żywica
 
-Cienka powłoka bez fug.
+Cienka powłoka bez fug. Powierzchnia jest jednolita, bez linii, w których zbiera się brud. Wszystko zależy od podłoża i ekipy, bo rysy trudno ukryć.
 
 - **Plusy:** jednolity wygląd
 - **Minusy:** wymaga specjalisty, trudne naprawy
@@ -43,7 +43,7 @@ Cienka powłoka bez fug.
 
 ## D. Panele ścienne
 
-Wodoodporne płyty.
+Wodoodporne płyty. Duże płyty przykleja się nawet na stare płytki, w jeden lub dwa dni. Sprawdź uszczelnienie łączeń i narożników, bo tam wchodzi woda.
 
 - **Plusy:** szybki montaż, mało fug
 - **Minusy:** widoczne łączenia

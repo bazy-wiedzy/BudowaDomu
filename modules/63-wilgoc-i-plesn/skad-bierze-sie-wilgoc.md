@@ -18,7 +18,7 @@ Zacznij od higrometru i kartki papieru przy kratce. To najtańsze badanie i wyja
 
 ## A. Za wilgotne powietrze
 
-Para z gotowania, prania, kąpieli i oddychania, a za mało świeżego powietrza.
+Para z gotowania, prania, kąpieli i oddychania, a za mało świeżego powietrza. Czteroosobowa rodzina oddaje do powietrza kilka litrów wody dziennie. Gdy nie ma ona drogi na zewnątrz, siada na szybach i w narożnikach.
 
 - **Plusy:** zwykle wystarczy naprawić wentylację i zmienić nawyki
 - **Minusy:** łatwo zrzucić na to winę, gdy naprawdę cieknie rura
@@ -26,7 +26,7 @@ Para z gotowania, prania, kąpieli i oddychania, a za mało świeżego powietrza
 
 ## B. Zimne miejsce w ścianie
 
-Mostek cieplny: brak ocieplenia przy wieńcu, oknie lub balkonie.
+Mostek cieplny: brak ocieplenia przy wieńcu, oknie lub balkonie. Powietrze w pokoju jest w normie, ale jeden róg ma kilka stopni mniej. Tam para zamienia się w krople i zaczyna się pleśń.
 
 - **Plusy:** widać go kamerą termowizyjną
 - **Minusy:** trzeba poprawić ocieplenie, czasem w ramach rękojmi
@@ -34,7 +34,7 @@ Mostek cieplny: brak ocieplenia przy wieńcu, oknie lub balkonie.
 
 ## C. Woda z zewnątrz lub z rury
 
-Dach, taras, fundament, rura, fuga.
+Dach, taras, fundament, rura, fuga. Plama ma często żółtą obwódkę i rośnie niezależnie od wietrzenia. Mokre miejsce bywa kilka metrów od dziury, bo woda płynie po stropie lub krokwi.
 
 - **Plusy:** po naprawie problem znika na dobre
 - **Minusy:** trudno znaleźć, bo woda wędruje daleko od dziury

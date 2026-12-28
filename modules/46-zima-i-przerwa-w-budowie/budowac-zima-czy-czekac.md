@@ -18,7 +18,7 @@ Roboty mokre, czyli beton, murowanie, tynki i wylewki, zostaw na dodatnie temper
 
 ## A. Przerwa do wiosny
 
-Budowa zabezpieczona, ekipa wraca wiosną.
+Budowa zabezpieczona, ekipa wraca wiosną. Beton i zaprawy nie ryzykują przemarznięcia, a dom ma czas osiąść. Ustal na piśmie, kiedy dokładnie ekipa wraca.
 
 - **Plusy:** mniejsze ryzyko błędów
 - **Minusy:** dłuższa budowa, trzeba zarezerwować ekipę
@@ -26,7 +26,7 @@ Budowa zabezpieczona, ekipa wraca wiosną.
 
 ## B. Tylko prace suche
 
-Elektryka, rury, zabudowy, ocieplenie od środka.
+Elektryka, rury, zabudowy, ocieplenie od środka. W zamkniętym domu można pracować nawet w mróz, bo te roboty nie potrzebują wody. Zadbaj o światło, trochę ciepła i wietrzenie.
 
 - **Plusy:** czas nie ucieka
 - **Minusy:** niektóre kleje i masy mają minimalną temperaturę
@@ -34,7 +34,7 @@ Elektryka, rury, zabudowy, ocieplenie od środka.
 
 ## C. Pełna praca z ogrzewaniem
 
-Domieszki, osłony, nagrzewnice i mierzenie temperatury.
+Domieszki, osłony, nagrzewnice i mierzenie temperatury. Mieszanka i świeży mur muszą mieć dodatnią temperaturę przez kilka dni. Ktoś pilnuje nagrzewnic także w nocy, a prąd lub paliwo kosztują.
 
 - **Plusy:** budowa idzie dalej
 - **Minusy:** koszt, ryzyko, wymaga dobrego kierownika

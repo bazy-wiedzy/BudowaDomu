@@ -18,7 +18,7 @@ Przy większej wpłacie lub długim czekaniu na kredyt wybierz akt notarialny.
 
 ## A. Pisemna
 
-Umowa podpisana między stronami.
+Umowa podpisana między stronami. Jest tania i szybka, wystarczą dwa egzemplarze i podpisy. Gdy sprzedający się rozmyśli, zwykle możesz żądać odszkodowania, a nie samej działki.
 
 - **Plusy:** tania i szybka
 - **Minusy:** gdy sprzedający się wycofa, zwykle zostaje tylko roszczenie o pieniądze
@@ -26,7 +26,7 @@ Umowa podpisana między stronami.
 
 ## B. Akt notarialny
 
-Umowa u notariusza.
+Umowa u notariusza. Płacisz notariuszowi, ale zyskujesz prawo, żeby sąd nakazał sprzedaż. Roszczenie można też wpisać do księgi wieczystej, więc nikt nie kupi działki za Twoimi plecami.
 
 - **Plusy:** można dochodzić zawarcia umowy przyrzeczonej
 - **Minusy:** taksa notarialna
@@ -34,7 +34,7 @@ Umowa u notariusza.
 
 ## C. Od razu umowa przyrzeczona
 
-Zakup bez umowy wstępnej.
+Zakup bez umowy wstępnej. Podpisujesz jeden akt i stajesz się właścicielem tego samego dnia. Dokumenty, pieniądze i sprawdzenie działki muszą być gotowe wcześniej.
 
 - **Plusy:** jeden akt, mniej kosztów
 - **Minusy:** brak czasu na sprawdzenia

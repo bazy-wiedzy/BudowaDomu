@@ -18,7 +18,7 @@ Przy podłogówce otwartej na wszystkich pętlach bufor często jest niepotrzebn
 
 ## A. Bez bufora
 
-Pompa pracuje bezpośrednio na podłogówkę.
+Pompa pracuje bezpośrednio na podłogówkę. Woda płynie prosto z urządzenia do podłogi, bez strat po drodze. Część pętli musi zostać stale otwarta, żeby przepływ się nie zatrzymał.
 
 - **Plusy:** prościej, taniej, sprawniej
 - **Minusy:** wymaga stałego przepływu
@@ -26,7 +26,7 @@ Pompa pracuje bezpośrednio na podłogówkę.
 
 ## B. Mały bufor szeregowy
 
-Dodatkowa pojemność wody.
+Dodatkowa pojemność wody. Niewielki zbiornik wpięty w powrót daje pompie zapas wody na rozmrażanie. Zajmuje mało miejsca i nie miesza temperatur.
 
 - **Plusy:** dłuższe cykle, odszranianie
 - **Minusy:** miejsce
@@ -34,7 +34,7 @@ Dodatkowa pojemność wody.
 
 ## C. Bufor równoległy
 
-Rozdziela źródło od odbiorników.
+Rozdziela źródło od odbiorników. Woda z różnych źródeł spotyka się w dużym zbiorniku, z którego bierze ją dom. Przydatny przy kominku z płaszczem, przy samej pompie zwykle zbędny.
 
 - **Plusy:** łączy różne obiegi
 - **Minusy:** straty, wyższa temperatura pracy

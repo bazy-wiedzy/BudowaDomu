@@ -20,7 +20,7 @@ Laminat dobrej jakości jest praktyczny. Kamień i konglomerat wybierz dla trwa�
 
 ## A. Laminat
 
-Płyta z powłoką.
+Płyta z powłoką. Pod dekorem jest płyta wiórowa, więc najsłabszym miejscem są krawędzie i wycięcia. Tani, lekki i łatwy do wymiany po latach.
 
 - **Plusy:** tani, wiele wzorów
 - **Minusy:** wrażliwe łączenia i gorąco
@@ -28,7 +28,7 @@ Płyta z powłoką.
 
 ## B. Drewno
 
-Klejone lite drewno.
+Klejone lite drewno. Jest ciepły i można go przeszlifować po zarysowaniu. Przy zlewie wymaga regularnego oleju, bo czernieje od wody.
 
 - **Plusy:** ciepły wygląd, można odnowić
 - **Minusy:** olejowanie, woda
@@ -36,7 +36,7 @@ Klejone lite drewno.
 
 ## C. Konglomerat kwarcowy
 
-Kruszywo z żywicą.
+Kruszywo z żywicą. Kamienny pył i żywica dają równy wzór bez porów. Nie lubi gorących garnków, bo żywica może się odbarwić.
 
 - **Plusy:** mało nasiąka, równy wzór
 - **Minusy:** nie lubi gorących garnków
@@ -44,7 +44,7 @@ Kruszywo z żywicą.
 
 ## D. Granit
 
-Naturalny kamień.
+Naturalny kamień. Zniesie garnek prosto z ognia i nóż. Raz na jakiś czas warto go zaimpregnować, żeby olej i wino nie wsiąkały.
 
 - **Plusy:** odporny na temperaturę i rysy
 - **Minusy:** impregnacja, ciężar
@@ -52,7 +52,7 @@ Naturalny kamień.
 
 ## E. Spiek
 
-Cienka płyta ceramiczna.
+Cienka płyta ceramiczna. Ceramika sprasowana pod ogromnym ciśnieniem nie boi się ciepła ani plam. Cienkie krawędzie mogą się wyszczerbić, a obróbka jest droga.
 
 - **Plusy:** odporny na gorąco i plamy
 - **Minusy:** krawędzie, wymagająca obróbka

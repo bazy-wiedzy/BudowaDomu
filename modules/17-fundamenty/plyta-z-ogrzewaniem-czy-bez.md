@@ -21,7 +21,7 @@ Ogrzewanie w wylewce na płycie jest łatwiejsze w sterowaniu. Płyta grzewcza s
 
 ## A. Rury w płycie
 
-Ogrzewanie w betonie konstrukcyjnym.
+Ogrzewanie w betonie konstrukcyjnym. Odpada osobna wylewka, a cała płyta działa jak wielki, powolny grzejnik. Błędu w rurach nie naprawisz bez rozkuwania konstrukcji.
 
 - **Plusy:** brak wylewki, duży magazyn ciepła
 - **Minusy:** bardzo wolna reakcja, brak naprawy
@@ -29,7 +29,7 @@ Ogrzewanie w betonie konstrukcyjnym.
 
 ## B. Rury w wylewce na płycie
 
-Klasyczna podłogówka nad dodatkową izolacją.
+Klasyczna podłogówka nad dodatkową izolacją. Płyta jest tylko fundamentem, a rury leżą wyżej, w cieńszej warstwie. Pokoje łatwiej ustawić osobno, a podłoga szybciej reaguje na słońce.
 
 - **Plusy:** szybsza reakcja, można poprawić układ
 - **Minusy:** grubsza podłoga

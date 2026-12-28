@@ -17,7 +17,7 @@ O grubości decyduje konstruktor. Cieńszy mocny mur daje więcej miejsca na oci
 
 ## A. Ok. 18 cm
 
-Mocny silikat lub beton komórkowy wyższej klasy.
+Mocny silikat lub beton komórkowy wyższej klasy. Cieńsza ściana oddaje miejsce ociepleniu lub pokojom. Projektant sprawdza, czy strop ma wystarczające oparcie, a wąskie fragmenty między oknami wytrzymają.
 
 - **Plusy:** więcej metrów w środku
 - **Minusy:** mniejszy zapas na bruzdy i oparcie stropu
@@ -25,7 +25,7 @@ Mocny silikat lub beton komórkowy wyższej klasy.
 
 ## B. 24–25 cm
 
-Standard w domach.
+Standard w domach. Większość projektów gotowych zakłada właśnie taką ścianę. Łatwiej w niej schować rury i oprzeć strop, a ekipy znają ją na pamięć.
 
 - **Plusy:** uniwersalny, łatwe oparcie stropu
 - **Minusy:** grubsza ściana

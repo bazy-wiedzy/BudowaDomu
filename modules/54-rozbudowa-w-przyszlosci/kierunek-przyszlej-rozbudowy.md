@@ -18,7 +18,7 @@ Najtaniej rosnąć do środka: poddasze przygotowane do wykończenia daje dodatk
 
 ## A. Do środka
 
-Przestrzeń stoi surowa, a wykańczasz ją po latach.
+Przestrzeń stoi surowa, a wykańczasz ją po latach. Dach i ściany już stoją, więc drugi etap nie zależy od pogody. Ocieplenie, rury i kable zrób od razu, bo później trudno do nich dojść.
 
 - **Plusy:** bez nowego fundamentu, dom z zewnątrz się nie zmienia
 - **Minusy:** trzeba od razu zapłacić za bryłę i miejsce na schody
@@ -26,7 +26,7 @@ Przestrzeń stoi surowa, a wykańczasz ją po latach.
 
 ## B. W bok
 
-Nowe skrzydło obok domu.
+Nowe skrzydło obok domu. Mieszkasz normalnie, a budowa toczy się za ścianą. Potrzebujesz wolnej działki i miejsca w planie miejscowym na większą zabudowę.
 
 - **Plusy:** mieszkasz w czasie prac, układ na jednym poziomie
 - **Minusy:** nowy fundament i dach, mniejszy ogród
@@ -34,7 +34,7 @@ Nowe skrzydło obok domu.
 
 ## C. W górę
 
-Dodatkowe piętro lub podniesiony dach.
+Dodatkowe piętro lub podniesiony dach. Nie tracisz ogrodu, ale podczas prac dom zostaje bez dachu. Fundamenty i ściany muszą być przewidziane na dodatkowy ciężar.
 
 - **Plusy:** nie zabiera ogrodu
 - **Minusy:** konstrukcja musi być na to policzona, na czas prac dom traci dach

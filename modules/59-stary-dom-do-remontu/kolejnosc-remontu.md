@@ -18,7 +18,7 @@ Zawsze od góry i od zewnątrz: dach, wilgoć, konstrukcja, okna, instalacje, oc
 
 ## A. Najpierw suchy i bezpieczny dom
 
-Dach, rynny, izolacja, konstrukcja, prąd i komin.
+Dach, rynny, izolacja, konstrukcja, prąd i komin. Zaczynasz od rzeczy, które niszczą resztę. Pokoje wyglądają źle najdłużej, ale nic nie trzeba robić dwa razy.
 
 - **Plusy:** zatrzymuje niszczenie
 - **Minusy:** długo nie widać efektu
@@ -26,7 +26,7 @@ Dach, rynny, izolacja, konstrukcja, prąd i komin.
 
 ## B. Najpierw jedna część do mieszkania
 
-Dwa pokoje, kuchnia i łazienka, reszta później.
+Dwa pokoje, kuchnia i łazienka, reszta później. Mieszkasz na miejscu i nie płacisz wynajmu. Kurz i brak wody przez parę dni trzeba jednak zaakceptować.
 
 - **Plusy:** nie płacisz za wynajem
 - **Minusy:** kurz i hałas, część prac robi się dwa razy
@@ -34,7 +34,7 @@ Dwa pokoje, kuchnia i łazienka, reszta później.
 
 ## C. Wszystko naraz
 
-Jedna duża budowa.
+Jedna duża budowa. Kończysz najszybciej, bo ekipy pracują bez omijania mebli. Potrzebujesz pełnego budżetu i mieszkania zastępczego.
 
 - **Plusy:** najkrócej i najczyściej
 - **Minusy:** potrzebna cała kwota i dobry projekt

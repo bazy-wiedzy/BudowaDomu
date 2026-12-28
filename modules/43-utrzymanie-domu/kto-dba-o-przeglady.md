@@ -20,7 +20,7 @@ Gotowy plan: [Przeglądy rok po roku](przeglady-rok-po-roku.md).
 
 ## A. Własny kalendarz
 
-Przypomnienia i lista kontaktów.
+Przypomnienia i lista kontaktów. Telefon przypomina o filtrach, rynnach i kominiarzu, a Ty dzwonisz do sprawdzonych osób. Najtaniej, o ile naprawdę reagujesz na przypomnienia.
 
 - **Plusy:** tanio, pełna wiedza
 - **Minusy:** trzeba pamiętać
@@ -28,7 +28,7 @@ Przypomnienia i lista kontaktów.
 
 ## B. Umowy serwisowe
 
-Stałe wizyty dla pompy ciepła czy rekuperacji.
+Stałe wizyty dla pompy ciepła czy rekuperacji. Serwisant sam umawia termin, czyści i wpisuje przegląd do karty. Często jest to warunek dłuższej gwarancji na drogie urządzenia.
 
 - **Plusy:** zachowana gwarancja
 - **Minusy:** opłata roczna
@@ -36,7 +36,7 @@ Stałe wizyty dla pompy ciepła czy rekuperacji.
 
 ## C. Firma opiekująca się domem
 
-Przeglądy i drobne naprawy.
+Przeglądy i drobne naprawy. Ktoś obchodzi dom, wymienia filtry i zgłasza usterki. Wygodne przy częstych wyjazdach, ale sprawdź referencje, bo przekazujesz klucze.
 
 - **Plusy:** odciążenie
 - **Minusy:** koszt

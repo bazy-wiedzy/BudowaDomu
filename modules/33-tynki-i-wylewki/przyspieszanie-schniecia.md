@@ -18,7 +18,7 @@ Czas i wietrzenie to najlepszy wybór. Osuszacz pomaga, ale nie zwalnia z pomiar
 
 ## A. Naturalne schnięcie
 
-Wietrzenie zgodne z zaleceniami.
+Wietrzenie zgodne z zaleceniami. Na początku chronisz wylewkę przed przeciągiem, a potem codziennie wietrzysz. Woda odchodzi równomiernie i ryzyko pęknięć jest najmniejsze.
 
 - **Plusy:** bezpieczne dla wylewki
 - **Minusy:** tygodnie lub miesiące
@@ -26,7 +26,7 @@ Wietrzenie zgodne z zaleceniami.
 
 ## B. Osuszacze
 
-Wynajęte urządzenia kondensacyjne.
+Wynajęte urządzenia kondensacyjne. Zbierają wodę z powietrza do zbiornika lub węża. Okna muszą być wtedy zamknięte, bo inaczej osuszasz pogodę.
 
 - **Plusy:** działa także w deszcz
 - **Minusy:** prąd, zbyt wczesne użycie daje rysy
@@ -34,7 +34,7 @@ Wynajęte urządzenia kondensacyjne.
 
 ## C. Wygrzewanie podłogówką
 
-Stopniowe podnoszenie temperatury.
+Stopniowe podnoszenie temperatury. Po kilku tygodniach podnosisz temperaturę wody po trochu, a później równie wolno obniżasz. Każdy dzień zapisuje się w protokole.
 
 - **Plusy:** wymagane przed wieloma podłogami
 - **Minusy:** trzeba zachować program

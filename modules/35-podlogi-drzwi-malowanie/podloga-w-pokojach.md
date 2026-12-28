@@ -61,7 +61,7 @@ Kwoty to suma ceny materiału i osobno podanego montażu; dla winylu przyjęto s
 
 ## A. Deska lita
 
-Jednolite drewno.
+Jednolite drewno. Można ją szlifować wiele razy i oddać wnukom. Pracuje jednak razem z wilgotnością, dlatego na podłogówce wymaga dużej ostrożności.
 
 - **Plusy:** wielokrotne cyklinowanie
 - **Minusy:** pracuje, słaba na podłogówce
@@ -69,7 +69,7 @@ Jednolite drewno.
 
 ## B. Deska warstwowa
 
-Drewno na stabilnym podkładzie.
+Drewno na stabilnym podkładzie. Na wierzchu jest kilka milimetrów szlachetnego drewna, a pod spodem warstwy, które ją stabilizują. Klejona do podłoża dobrze przewodzi ciepło.
 
 - **Plusy:** prawdziwe drewno, klejona na podłogówkę
 - **Minusy:** cena, rysy
@@ -77,7 +77,7 @@ Drewno na stabilnym podkładzie.
 
 ## C. Panele laminowane
 
-Dekor na płycie.
+Dekor na płycie. Zatrzask pozwala ułożyć pokój w jeden dzień. Odporne na zarysowania, ale woda w łączeniach je podnosi, a kroki bywają głośne.
 
 - **Plusy:** tanie, odporne na ścieranie
 - **Minusy:** odgłos kroków, wrażliwe łączenia
@@ -85,7 +85,7 @@ Dekor na płycie.
 
 ## D. Winyl
 
-Cienka warstwa z tworzywa.
+Cienka warstwa z tworzywa. Jest cichy, ciepły w dotyku i nie boi się wody. Pokazuje każdą nierówność podłoża, więc wylewka musi być bardzo gładka.
 
 - **Plusy:** cichy, odporny na wodę, cienki
 - **Minusy:** wymaga bardzo równego podłoża
@@ -93,7 +93,7 @@ Cienka warstwa z tworzywa.
 
 ## E. Gres
 
-Płytki.
+Płytki. Najlepiej oddaje ciepło z podłogówki i zniesie psa, piasek oraz wodę. Bez ogrzewania jest zimny, a upuszczony kubek nie ma szans.
 
 - **Plusy:** najlepszy na podłogówkę, trwały
 - **Minusy:** twardy, zimny bez ogrzewania

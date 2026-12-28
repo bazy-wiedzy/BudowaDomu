@@ -18,7 +18,7 @@ Przygotuj drobiazgi: puste rury, nadproże w przyszłym przejściu i wolny pas z
 
 ## A. Tylko miejsce na działce
 
-Pas bez rur, szamba, drzew i tarasu.
+Pas bez rur, szamba, drzew i tarasu. Nic dziś nie kosztuje, a oszczędza przyszłe przekładanie rur. Zaznacz ten pas na planie i nie stawiaj tam altany.
 
 - **Plusy:** prawie nic nie kosztuje
 - **Minusy:** więcej kucia w przyszłości
@@ -26,7 +26,7 @@ Pas bez rur, szamba, drzew i tarasu.
 
 ## B. Miejsce i drobiazgi w konstrukcji
 
-Nadproże w ścianie, zaślepione rury, zapas w rozdzielnicy i w źródle ciepła.
+Nadproże w ścianie, zaślepione rury, zapas w rozdzielnicy i w źródle ciepła. Za niewielką dopłatę unikasz kucia nośnej ściany i wymiany rozdzielnicy. Zrób zdjęcia zaślepionych rur i schowaj je z projektem.
 
 - **Plusy:** mały wydatek, duża oszczędność
 - **Minusy:** trzeba to narysować i nie zgubić rysunku
@@ -34,7 +34,7 @@ Nadproże w ścianie, zaślepione rury, zapas w rozdzielnicy i w źródle ciepł
 
 ## C. Pełna konstrukcja pod piętro lub skrzydło
 
-Mocniejszy fundament, ściany i strop.
+Mocniejszy fundament, ściany i strop. Dom od razu unosi to, co dopiero powstanie. Ma sens, gdy rozbudowa jest niemal pewna, bo płacisz teraz za coś, co może nie powstać.
 
 - **Plusy:** szybki drugi etap
 - **Minusy:** płacisz dziś za coś, co może nie powstać

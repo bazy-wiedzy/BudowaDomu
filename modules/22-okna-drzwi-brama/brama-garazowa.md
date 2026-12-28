@@ -23,7 +23,7 @@ Segmentowa z napędem to najczęściej najlepszy wybór. Zostaw odpowiednie nadp
 
 ## A. Segmentowa
 
-Panele chowane pod sufit.
+Panele chowane pod sufit. Jedzie pionowo do góry, więc możesz podjechać autem pod same drzwi. Jest najcieplejsza i najwygodniejsza z napędem.
 
 - **Plusy:** ciepła, nie wychyla się
 - **Minusy:** zajmuje sufit
@@ -31,7 +31,7 @@ Panele chowane pod sufit.
 
 ## B. Uchylna
 
-Jedna płyta.
+Jedna płyta. Wychyla się przed garaż, dlatego trzeba zostawić miejsce. Prosta i tania, ale słabo zatrzymuje ciepło. Potrzebuje prostego otworu i ręcznego smarowania raz w roku.
 
 - **Plusy:** tania
 - **Minusy:** potrzebuje miejsca przed bramą, słaba izolacja
@@ -39,7 +39,7 @@ Jedna płyta.
 
 ## C. Rolowana
 
-Pancerz w skrzyni.
+Pancerz w skrzyni. Zwija się nad otworem jak roleta i zostawia wolny sufit. Dobra przy niskim garażu, choć zwykle droższa i mniej ciepła.
 
 - **Plusy:** wolny sufit
 - **Minusy:** słabsza izolacja, wysokie nadproże
@@ -47,7 +47,7 @@ Pancerz w skrzyni.
 
 ## D. Rozwierna
 
-Dwa skrzydła.
+Dwa skrzydła. Otwiera się jak zwykłe drzwi, bez prądu i sprężyn. Skrzydła potrzebują miejsca przed garażem, a zimą trzeba odgarnąć śnieg.
 
 - **Plusy:** prosta, działa bez prądu
 - **Minusy:** śnieg i wiatr

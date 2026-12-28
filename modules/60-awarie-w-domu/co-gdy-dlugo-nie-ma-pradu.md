@@ -18,7 +18,7 @@ Większości domów wystarcza latarka, powerbank, woda i sposób na przetrwanie 
 
 ## A. Zapas podstawowy
 
-Latarki, powerbank, woda, koce, jedzenie bez gotowania.
+Latarki, powerbank, woda, koce, jedzenie bez gotowania. Kosztuje mało i mieści się w jednym pudełku. Raz w roku sprawdź baterie, daty na jedzeniu i to, czy każdy wie, gdzie ono stoi.
 
 - **Plusy:** tanio, dla każdego
 - **Minusy:** dom bez ogrzewania i pompy
@@ -26,7 +26,7 @@ Latarki, powerbank, woda, koce, jedzenie bez gotowania.
 
 ## B. Agregat
 
-Silnik na paliwo na zewnątrz domu i przełącznik wykonany przez elektryka.
+Silnik na paliwo na zewnątrz domu i przełącznik wykonany przez elektryka. Zasili lodówkę, sterowanie ogrzewaniem i światło tak długo, jak masz paliwo. Spaliny zabijają, więc nigdy nie uruchamiaj go w garażu ani przy oknie.
 
 - **Plusy:** działa, dopóki jest paliwo
 - **Minusy:** hałas, spaliny, nigdy w domu ani garażu
@@ -34,7 +34,7 @@ Silnik na paliwo na zewnątrz domu i przełącznik wykonany przez elektryka.
 
 ## C. Magazyn energii z zasilaniem awaryjnym
 
-Bateria zasila wybrane obwody.
+Bateria zasila wybrane obwody. Przełącza się sam i pracuje bez hałasu. Zimą słońca jest mało, dlatego policz, na ile godzin wystarczy sama bateria.
 
 - **Plusy:** cicho i samoczynnie
 - **Minusy:** cena, trzeba sprawdzić, czy zestaw naprawdę działa bez sieci

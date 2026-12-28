@@ -18,7 +18,7 @@ Standardem jest dylatacja: dwie konstrukcje obok siebie i elastyczna szczelina. 
 
 ## A. Dylatacja
 
-Szczelina z miękkim wypełnieniem przez ściany, strop i podłogę.
+Szczelina z miękkim wypełnieniem przez ściany, strop i podłogę. Stara część już osiadła, a nowa dopiero zacznie. Szczelina pozwala im ruszać się osobno, a listwa ukrywa ją w środku.
 
 - **Plusy:** każda część osiada osobno, bez pęknięć
 - **Minusy:** styk trzeba starannie uszczelnić i ukryć
@@ -26,7 +26,7 @@ Szczelina z miękkim wypełnieniem przez ściany, strop i podłogę.
 
 ## B. Lekki łącznik
 
-Przeszklony lub szkieletowy korytarz między budynkami.
+Przeszklony lub szkieletowy korytarz między budynkami. Oba budynki prawie się nie dotykają, więc fundament starego jest bezpieczny. Zyskujesz jasne przejście, które trzeba dobrze ocieplić.
 
 - **Plusy:** najmniej ingerencji w stary dom, ładny efekt
 - **Minusy:** zajmuje miejsce, więcej ścian do ogrzania
@@ -34,7 +34,7 @@ Przeszklony lub szkieletowy korytarz między budynkami.
 
 ## C. Sztywne połączenie
 
-Zbrojenie i mury związane ze starą ścianą.
+Zbrojenie i mury związane ze starą ścianą. Nie ma szczeliny, ale każdy ruch jednej części ciągnie drugą. Wymaga obliczeń, odkrywki starego fundamentu i zgody konstruktora.
 
 - **Plusy:** brak szczeliny
 - **Minusy:** przy nierównym osiadaniu pojawiają się rysy

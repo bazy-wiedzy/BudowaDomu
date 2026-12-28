@@ -21,7 +21,7 @@ Złóż wniosek o przyłącze wcześnie, bo na nie czeka się najdłużej. Agreg
 
 ## A. Przyłącze docelowe z rozdzielnicą budowlaną
 
-Docelowe złącze i tymczasowa rozdzielnica.
+Docelowe złącze i tymczasowa rozdzielnica. Od razu korzystasz z kabla i skrzynki, które zostaną na stałe. Elektryk ustawia obok rozdzielnicę budowlaną z gniazdami i zabezpieczeniami dla ekip.
 
 - **Plusy:** brak podwójnych kosztów
 - **Minusy:** długie oczekiwanie
@@ -29,7 +29,7 @@ Docelowe złącze i tymczasowa rozdzielnica.
 
 ## B. Tymczasowe przyłącze
 
-Zasilanie wyłącznie na budowę.
+Zasilanie wyłącznie na budowę. Dostawca podłącza plac na określony czas, a po budowie wszystko się rozbiera. Płacisz więc dwa razy, ale możesz zacząć wcześniej.
 
 - **Plusy:** czasem szybsze
 - **Minusy:** osobne formalności, wyższa taryfa
@@ -37,7 +37,7 @@ Zasilanie wyłącznie na budowę.
 
 ## C. Od sąsiada
 
-Podlicznik i kabel.
+Podlicznik i kabel. Sprawdza się przy małym poborze i krótkim czasie. Zapiszcie stan licznika i stawkę, a kabel poprowadźcie bezpiecznie i za zgodą dostawcy, jeśli umowa jej wymaga.
 
 - **Plusy:** natychmiast
 - **Minusy:** ograniczona moc, ryzyko sporu, wymaga zgodności z umową sąsiada
@@ -45,7 +45,7 @@ Podlicznik i kabel.
 
 ## D. Agregat
 
-Generator spalinowy.
+Generator spalinowy. Hałasuje i pali paliwo przez cały dzień pracy. Dobry na pierwsze tygodnie lub awarie, za drogi jako jedyne źródło na wiele miesięcy.
 
 - **Plusy:** niezależność
 - **Minusy:** paliwo, hałas, kradzieże

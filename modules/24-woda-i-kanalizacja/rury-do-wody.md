@@ -18,7 +18,7 @@ Wielowarstwowy PEX to dzisiejszy standard. Najważniejsze, by w podłodze nie by
 
 ## A. PEX wielowarstwowy
 
-Giętka rura z warstwą aluminium.
+Giętka rura z warstwą aluminium. Wygina się ją ręcznie, więc od rozdzielacza do kranu może biec w jednym kawałku. Aluminium w środku zatrzymuje tlen i ogranicza wydłużanie.
 
 - **Plusy:** szybki montaż, mało złączek
 - **Minusy:** zależny od narzędzi i systemu
@@ -26,7 +26,7 @@ Giętka rura z warstwą aluminium.
 
 ## B. Polipropylen
 
-Sztywne zgrzewane rury.
+Sztywne zgrzewane rury. Odcinki łączy się gorącym narzędziem w jedną całość. Tani materiał, ale rury są grube i potrzebują wielu kolanek.
 
 - **Plusy:** tani
 - **Minusy:** grubszy, dużo kształtek, rozszerza się
@@ -34,7 +34,7 @@ Sztywne zgrzewane rury.
 
 ## C. Miedź
 
-Lutowane lub zaprasowane rury.
+Lutowane lub zaprasowane rury. Trwała, cienka i odporna na słońce oraz temperaturę. Kosztuje więcej, wymaga wprawy i nie każda woda jej służy.
 
 - **Plusy:** trwałość, higiena
 - **Minusy:** cena, wrażliwość na niektórą wodę

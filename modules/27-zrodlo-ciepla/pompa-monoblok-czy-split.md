@@ -21,7 +21,7 @@ Monoblok ma prostszy montaż, bo układ chłodniczy jest zamknięty fabrycznie. 
 
 ## A. Monoblok
 
-Cały układ chłodniczy na zewnątrz.
+Cały układ chłodniczy na zewnątrz. Do domu wchodzą tylko dwie rury z wodą, więc montaż jest prostszy. W mróz bez prądu woda na zewnątrz może zamarznąć, dlatego potrzebne jest zabezpieczenie.
 
 - **Plusy:** prosty montaż, mniej miejsca w domu
 - **Minusy:** woda na zewnątrz może zamarznąć przy braku prądu
@@ -29,7 +29,7 @@ Cały układ chłodniczy na zewnątrz.
 
 ## B. Split
 
-Część chłodnicza podzielona.
+Część chłodnicza podzielona. Do domu biegną cienkie rurki z czynnikiem, a wymiennik wisi w środku. Montaż wymaga uprawnień do chłodnictwa i próby szczelności.
 
 - **Plusy:** brak wody na zewnątrz
 - **Minusy:** montaż z uprawnieniami, czynnik w domu

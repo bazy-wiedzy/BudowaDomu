@@ -22,7 +22,7 @@ Salon na południe lub południowy zachód z osłoną przed słońcem, sypialnie
 
 ## A. Salon na południe
 
-Duże okna po słonecznej stronie.
+Duże okna po słonecznej stronie. Zimą niskie słońce ogrzewa pokój za darmo, a latem łatwo je zatrzymać okapem lub żaluzją, bo stoi wysoko.
 
 - **Plusy:** ciepło zimą, łatwo osłonić latem okapem
 - **Minusy:** wymaga zacienienia
@@ -30,7 +30,7 @@ Duże okna po słonecznej stronie.
 
 ## B. Salon na zachód
 
-Słońce po południu.
+Słońce po południu. Masz światło po pracy i zachody słońca z kanapy. Latem promienie wpadają nisko i głęboko, więc zewnętrzne osłony są konieczne.
 
 - **Plusy:** wieczorne światło
 - **Minusy:** silne przegrzewanie, niskie słońce trudno osłonić
@@ -38,7 +38,7 @@ Słońce po południu.
 
 ## C. Salon na wschód lub północ
 
-Światło poranne lub rozproszone.
+Światło poranne lub rozproszone. Rano jest jasno, po południu chłodniej, a latem pokój się nie przegrzewa. Przydają się większe okna i jasne ściany, bo zimą światła jest mniej.
 
 - **Plusy:** chłodniej latem
 - **Minusy:** ciemniej i chłodniej zimą

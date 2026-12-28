@@ -18,7 +18,7 @@ Schody w domu są najwygodniejsze na co dzień. Jeśli masz rowery, opał lub wa
 
 ## A. Schody w domu
 
-Bieg pod schodami na piętro.
+Bieg pod schodami na piętro. Schodzisz w kapciach, a biegi stoją jeden nad drugim i oszczędzają miejsce. Drzwi na górze zatrzymują chłód oraz małe dzieci.
 
 - **Plusy:** wygodnie i sucho
 - **Minusy:** chłód i zapachy, jeśli brak szczelnych drzwi
@@ -26,7 +26,7 @@ Bieg pod schodami na piętro.
 
 ## B. Wejście z zewnątrz
 
-Schody w ziemi, odpływ, daszek.
+Schody w ziemi, odpływ, daszek. Rower i drewno nie jadą przez salon. Kratka na dole musi działać podczas ulewy, bo inaczej woda wejdzie pod drzwi.
 
 - **Plusy:** brud zostaje na dworze
 - **Minusy:** śnieg, liście i woda w zagłębieniu
@@ -34,7 +34,7 @@ Schody w ziemi, odpływ, daszek.
 
 ## C. Wyjście na ogród
 
-Drzwi na poziomie terenu od strony doliny.
+Drzwi na poziomie terenu od strony doliny. Wjedziesz taczką i kosiarką bez jednego stopnia. Teren przed drzwiami powinien opadać od domu, żeby deszcz odpływał.
 
 - **Plusy:** światło, wygoda, droga ucieczki
 - **Minusy:** tylko na skarpie

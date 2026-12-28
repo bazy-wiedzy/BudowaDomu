@@ -27,7 +27,7 @@ Nad parterem bez użytkowego poddasza wiązary zwykle są najszybsze i najtańsz
 
 ## A. Więźba tradycyjna
 
-Krokwie, jętki, płatwie montowane przez cieśli.
+Krokwie, jętki, płatwie montowane przez cieśli. Cieśla docina i łączy elementy na budowie, więc można dopasować je do trudnego kształtu. Zostawia wolne poddasze, w którym da się mieszkać.
 
 - **Plusy:** poddasze użytkowe, możliwość korekt
 - **Minusy:** zależna od cieśli i jakości drewna
@@ -35,7 +35,7 @@ Krokwie, jętki, płatwie montowane przez cieśli.
 
 ## B. Wiązary prefabrykowane
 
-Gotowe kratownice z fabryki.
+Gotowe kratownice z fabryki. Dźwig ustawia trójkątne ramy, które opierają się tylko na ścianach zewnętrznych. Środek domu może mieć dowolny układ, ale strych jest wypełniony listwami.
 
 - **Plusy:** montaż w 1–2 dni, duże rozpiętości, bez ścian nośnych w środku
 - **Minusy:** strych poprzecinany, potrzebny dźwig
@@ -43,7 +43,7 @@ Gotowe kratownice z fabryki.
 
 ## C. Strop żelbetowy pod dachem płaskim
 
-Płyta z izolacją.
+Płyta z izolacją. Nad pokojami jest zwykły strop, a na nim spadek, ocieplenie i hydroizolacja. Dom jest cichy i nie nagrzewa się tak szybko jak pod lekkim dachem.
 
 - **Plusy:** sztywność, cisza, akumulacja
 - **Minusy:** ciężar i koszt

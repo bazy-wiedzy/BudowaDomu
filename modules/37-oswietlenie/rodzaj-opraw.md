@@ -23,7 +23,7 @@ Szyna daje największą elastyczność, a oprawy wpuszczane wymagają sufitu pod
 
 ## A. Oprawy wpuszczane
 
-Punkty w suficie.
+Punkty w suficie. Sufit jest gładki, a światło pada dokładnie tam, gdzie wycięto otwór. Zmiana ustawienia mebli oznacza nowe dziury.
 
 - **Plusy:** dyskretne
 - **Minusy:** otwory, trudna zmiana, przebicia izolacji na poddaszu
@@ -31,7 +31,7 @@ Punkty w suficie.
 
 ## B. Szynoprzewody
 
-Lampy przesuwane po szynie.
+Lampy przesuwane po szynie. Jeden kabel zasila całą listwę, a reflektory przesuwasz i obracasz ręką. Dobre pod betonowym stropem, w którym nie da się nic schować.
 
 - **Plusy:** łatwa zmiana ustawienia
 - **Minusy:** widoczna szyna
@@ -39,7 +39,7 @@ Lampy przesuwane po szynie.
 
 ## C. Natynkowe i wiszące
 
-Lampy na stropie.
+Lampy na stropie. Wieszasz je na haku w suficie i wymieniasz, gdy zmieni się gust. Nad stołem dają skupione światło, a w niskim pokoju mogą przeszkadzać.
 
 - **Plusy:** proste, łatwa wymiana
 - **Minusy:** zajmują wysokość
@@ -47,7 +47,7 @@ Lampy na stropie.
 
 ## D. Taśmy LED w profilach
 
-Linie światła.
+Linie światła. Podświetlają blat, wnękę lub schody bez widocznej lampy. Aluminiowy profil odprowadza ciepło, a zasilacz musi być dostępny.
 
 - **Plusy:** równomierne i nastrojowe
 - **Minusy:** zasilacze wymagają dostępu

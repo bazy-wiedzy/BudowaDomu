@@ -18,7 +18,7 @@ Metalowa siatka w okapie i przy każdym otworze, dobrze przykręcona. Wlot powie
 
 ## A. Grzebień lub taśma okapowa z tworzywa
 
-Osłona szczeliny pod pokryciem.
+Osłona szczeliny pod pokryciem. Zatrzymuje ptaki i liście, a powietrze nadal przepływa pod dachówką. Kuna potrafi ją jednak przegryźć lub odgiąć.
 
 - **Plusy:** chroni przed ptakami, tania
 - **Minusy:** kuna potrafi ją wyrwać
@@ -26,7 +26,7 @@ Osłona szczeliny pod pokryciem.
 
 ## B. Metalowa siatka i blacha perforowana
 
-Przykręcona w okapie, koszach i kalenicy.
+Przykręcona w okapie, koszach i kalenicy. Drobne, mocne oczka przepuszczają powietrze, a zębów już nie. Najważniejsze są miejsca łatwe do pominięcia: kosze, kominy i styk z garażem.
 
 - **Plusy:** trwała, przepuszcza powietrze
 - **Minusy:** trzeba ją dopilnować w każdym miejscu
@@ -34,7 +34,7 @@ Przykręcona w okapie, koszach i kalenicy.
 
 ## C. Pełne deskowanie i szczelne obróbki
 
-Twarda warstwa pod pokryciem.
+Twarda warstwa pod pokryciem. Nawet jeśli zwierzę wejdzie pod dachówkę, nie dostanie się do wełny. Kosztuje najwięcej, więc zwykle wybiera się ją także z innych powodów.
 
 - **Plusy:** utrudnia wejście do ocieplenia
 - **Minusy:** droższy dach, słabe miejsca zostają przy okapie

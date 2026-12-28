@@ -18,7 +18,7 @@ Połóż kable do miejsc pracy, telewizora i punktów Wi-Fi na sufitach. Samo Wi
 
 ## A. Jeden router
 
-Wi-Fi z jednego miejsca.
+Wi-Fi z jednego miejsca. Wystarcza na jednym poziomie, jeśli stoi na środku domu. Przez strop i grube ściany zasięg szybko słabnie.
 
 - **Plusy:** bez pracy
 - **Minusy:** martwe strefy, zwłaszcza przy stropie żelbetowym
@@ -26,7 +26,7 @@ Wi-Fi z jednego miejsca.
 
 ## B. System mesh
 
-Kilka urządzeń łączonych radiowo.
+Kilka urządzeń łączonych radiowo. Stawiasz pudełka w kilku pokojach, a one podają sobie sygnał. Każdy skok przez powietrze zabiera część prędkości, więc kabel między nimi pomaga.
 
 - **Plusy:** można dodać po budowie
 - **Minusy:** słabsza prędkość bez kabla
@@ -34,7 +34,7 @@ Kilka urządzeń łączonych radiowo.
 
 ## C. Skrętka i punkty dostępowe
 
-Gniazda sieciowe i nadajniki zasilane kablem.
+Gniazda sieciowe i nadajniki zasilane kablem. Każdy nadajnik ma własny kabel, więc prędkość jest wszędzie podobna. Komputer i telewizor podłączasz wprost do gniazda.
 
 - **Plusy:** szybkość i stabilność
 - **Minusy:** plan przed tynkami

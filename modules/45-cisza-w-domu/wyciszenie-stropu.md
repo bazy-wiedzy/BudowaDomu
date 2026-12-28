@@ -18,7 +18,7 @@ Kroki tłumi się od góry, zanim wejdą w konstrukcję. Podłoga pływająca na
 
 ## A. Podłoga pływająca
 
-Wylewka leży na sprężystej warstwie i nie dotyka ścian.
+Wylewka leży na sprężystej warstwie i nie dotyka ścian. Kroki kończą się na wylewce i nie przechodzą na strop. Jedna grudka betonu przy ścianie potrafi zepsuć całą pracę.
 
 - **Plusy:** działa u źródła, na całe życie domu
 - **Minusy:** podnosi podłogę, wymaga ciągłej taśmy przy ścianach
@@ -26,7 +26,7 @@ Wylewka leży na sprężystej warstwie i nie dotyka ścian.
 
 ## B. Sufit podwieszany z wełną
 
-Płyty na sprężystych wieszakach.
+Płyty na sprężystych wieszakach. Pomaga na rozmowy i telewizor, mniej na tupanie. Obniża pokój o kilka–kilkanaście centymetrów i wymaga elastycznych wieszaków, nie zwykłych.
 
 - **Plusy:** ukryje instalacje, pomaga na rozmowy
 - **Minusy:** obniża pokój, słabiej działa na kroki
@@ -34,7 +34,7 @@ Płyty na sprężystych wieszakach.
 
 ## C. Miękka podłoga i podkłady
 
-Dywan, wykładzina, lepszy podkład pod panele.
+Dywan, wykładzina, lepszy podkład pod panele. Zatrzymuje stuk obcasów i zabawek tam, gdzie powstaje. Nie wycisza rozmów, za to możesz to zrobić w jeden weekend.
 
 - **Plusy:** szybko i tanio
 - **Minusy:** ogranicza wybór podłogi i osłabia podłogówkę

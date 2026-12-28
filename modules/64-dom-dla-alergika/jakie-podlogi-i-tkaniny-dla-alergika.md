@@ -18,7 +18,7 @@ Gładka podłoga i małe dywaniki do prania to najprostszy zestaw. Wykładzina o
 
 ## A. Płytki, panele lub winyl
 
-Twarde powierzchnie z małą liczbą szczelin.
+Twarde powierzchnie z małą liczbą szczelin. Kurz widać i można go zebrać na mokro w kilka minut. Listwy powinny przylegać, żeby brud nie zbierał się w szczelinie.
 
 - **Plusy:** łatwe sprzątanie, dobre do podłogówki
 - **Minusy:** twardsze i głośniejsze
@@ -26,7 +26,7 @@ Twarde powierzchnie z małą liczbą szczelin.
 
 ## B. Drewno lub korek
 
-Deska lub korek zabezpieczone olejem albo lakierem.
+Deska lub korek zabezpieczone olejem albo lakierem. Ciepłe w dotyku i mniej hałaśliwe niż płytki. Przed pierwszą nocą powłoka musi całkiem wyschnąć i przestać pachnieć.
 
 - **Plusy:** przyjemne, ciche
 - **Minusy:** szczeliny, zapach oleju przy pierwszym wykończeniu
@@ -34,7 +34,7 @@ Deska lub korek zabezpieczone olejem albo lakierem.
 
 ## C. Dywany i zasłony do prania
 
-Małe, lekkie, mieszczą się w pralce.
+Małe, lekkie, mieszczą się w pralce. Zostawiasz miękkość tam, gdzie naprawdę jej chcesz, a roztocza tracą spokój. Dwa komplety pozwalają prać bez przerwy w używaniu.
 
 - **Plusy:** mniej pogłosu
 - **Minusy:** trzeba je naprawdę prać

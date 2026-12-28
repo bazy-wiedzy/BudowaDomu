@@ -66,7 +66,7 @@ Jeden dobrze ustawiony split na piętrze często wystarcza. Rury i odpływ skrop
 
 ## A. Zacienienie i nocne wietrzenie
 
-Osłony i chłodne powietrze.
+Osłony i chłodne powietrze. Rano zasłaniasz okna, a w nocy otwierasz je na przestrzał. W dobrze ocieplonym domu często wystarcza przez większość lata.
 
 - **Plusy:** brak kosztów pracy
 - **Minusy:** może nie wystarczyć w fali upałów
@@ -74,7 +74,7 @@ Osłony i chłodne powietrze.
 
 ## B. Klimatyzacja split
 
-Jednostki w pokojach.
+Jednostki w pokojach. Cicha skrzynka pod sufitem chłodzi i osusza jeden pokój. Zostaw na etapie tynków rurki, kabel i odpływ wody.
 
 - **Plusy:** skuteczna, osusza powietrze
 - **Minusy:** nawiew, jednostka zewnętrzna
@@ -82,7 +82,7 @@ Jednostki w pokojach.
 
 ## C. Klimatyzacja kanałowa
 
-Ukryta w suficie.
+Ukryta w suficie. W pokoju widać tylko kratki, a urządzenie wisi nad korytarzem lub garderobą. Wymaga obniżonego sufitu i dostępu do serwisu.
 
 - **Plusy:** dyskretna
 - **Minusy:** miejsce, koszt, projekt
@@ -90,7 +90,7 @@ Ukryta w suficie.
 
 ## D. Chłodzenie podłogowe
 
-Chłodna woda w podłogówce.
+Chłodna woda w podłogówce. Rury od ogrzewania latem odbierają ciepło z podłogi. Jest cicho i bez przeciągów, ale spadek temperatury jest niewielki.
 
 - **Plusy:** bez nawiewu, tanio
 - **Minusy:** mała moc, ryzyko skroplenia, nie osusza
@@ -98,7 +98,7 @@ Chłodna woda w podłogówce.
 
 ## E. Klimakonwektory
 
-Jednostki na wodę z pompy.
+Jednostki na wodę z pompy. Grzeją zimą, a latem chłodzą i osuszają, korzystając z jednej pompy ciepła. Potrzebują odpływu skroplin i ocieplonych rur.
 
 - **Plusy:** grzeją i chłodzą
 - **Minusy:** odpływ skroplin, wentylator

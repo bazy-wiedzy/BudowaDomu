@@ -18,7 +18,7 @@ Przy czystej księdze wystarczy własna kontrola i notariusz. Gdy pojawia się s
 
 ## A. Samodzielnie
 
-Księga wieczysta online, urząd, geoportal.
+Księga wieczysta online, urząd, geoportal. Większość informacji jest publiczna i dostępna w jeden wieczór. Potrzebujesz numeru księgi, numeru działki i listy kontrolnej.
 
 - **Plusy:** prawie za darmo
 - **Minusy:** łatwo coś przeoczyć
@@ -26,7 +26,7 @@ Księga wieczysta online, urząd, geoportal.
 
 ## B. Notariusz
 
-Sporządza akt i bada stan w dniu umowy.
+Sporządza akt i bada stan w dniu umowy. Pilnuje, żeby umowa była ważna i zgodna z księgą wieczystą. Nie ocenia ceny, gruntu, drogi ani planów sąsiada.
 
 - **Plusy:** konieczny przy zakupie
 - **Minusy:** nie sprawdzi za Ciebie opłacalności ani gruntu
@@ -34,7 +34,7 @@ Sporządza akt i bada stan w dniu umowy.
 
 ## C. Prawnik od nieruchomości
 
-Analizuje ryzyka po Twojej stronie.
+Analizuje ryzyka po Twojej stronie. Czyta umowę, szuka haczyków i proponuje zapisy, które chronią Twoje pieniądze. Najbardziej przydaje się przy spadkach, współwłasności, służebnościach i hipotekach.
 
 - **Plusy:** wyłapie pułapki w umowie
 - **Minusy:** dodatkowy koszt

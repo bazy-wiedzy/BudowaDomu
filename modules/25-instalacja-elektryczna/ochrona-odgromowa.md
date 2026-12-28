@@ -17,7 +17,7 @@ Ograniczniki przepięć są potrzebne w każdym nowym domu. O piorunochronie dec
 
 ## A. Same ograniczniki przepięć
 
-Aparaty w rozdzielnicy.
+Aparaty w rozdzielnicy. Kierują nagły skok napięcia do ziemi, zanim dotrze do telewizora czy pompy. Działają tylko z dobrym uziemieniem i czasem wymagają wymiany wkładki.
 
 - **Plusy:** chronią elektronikę
 - **Minusy:** nie chronią budynku przed bezpośrednim uderzeniem
@@ -25,7 +25,7 @@ Aparaty w rozdzielnicy.
 
 ## B. Instalacja odgromowa i ograniczniki
 
-Zwody, przewody i uziom.
+Zwody, przewody i uziom. Druty na dachu przejmują uderzenie i prowadzą je do ziemi po zewnętrznej stronie domu. Zasięg i odstępy od paneli wyznacza projektant.
 
 - **Plusy:** pełna ochrona
 - **Minusy:** koszt, przeglądy

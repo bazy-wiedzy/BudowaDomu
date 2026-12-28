@@ -23,7 +23,7 @@ Do szerokiego wyjścia używanego codziennie najlepszy jest system podnoszono-pr
 
 ## A. Drzwi balkonowe
 
-Skrzydła otwierane do środka.
+Skrzydła otwierane do środka. Najtańsze i najszczelniejsze, bo działają jak duże okno. Otwarte skrzydło zajmuje miejsce w pokoju i ogranicza ustawienie mebli.
 
 - **Plusy:** tanie i szczelne
 - **Minusy:** zabierają miejsce w pokoju
@@ -31,7 +31,7 @@ Skrzydła otwierane do środka.
 
 ## B. Uchylno-przesuwne PSK
 
-Skrzydło odstawiane i przesuwane.
+Skrzydło odstawiane i przesuwane. Skrzydło najpierw odchyla się do środka, a potem przesuwa po szynie. Próg jest wyższy niż w HS, ale cena znacznie niższa.
 
 - **Plusy:** nie zajmuje miejsca
 - **Minusy:** cięższa obsługa, próg
@@ -39,7 +39,7 @@ Skrzydło odstawiane i przesuwane.
 
 ## C. Podnoszono-przesuwne HS
 
-Wielkie skrzydła na szynie.
+Wielkie skrzydła na szynie. Obrót klamki unosi skrzydło, które potem jedzie lekko mimo dużej wagi. Próg może być równy z podłogą, jeśli zaplanujesz go przed wylewką.
 
 - **Plusy:** lekki ruch, niski próg
 - **Minusy:** cena, wymaga idealnego podłoża
@@ -47,7 +47,7 @@ Wielkie skrzydła na szynie.
 
 ## D. Harmonijkowe
 
-Całość składa się na bok.
+Całość składa się na bok. Kilka wąskich skrzydeł składa się jak parawan i salon łączy się z tarasem. Dużo ram i zawiasów oznacza wyższą cenę i więcej regulacji.
 
 - **Plusy:** pełne otwarcie
 - **Minusy:** wiele uszczelek, słabsza izolacja

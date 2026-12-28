@@ -32,7 +32,7 @@ Kwoty to suma ceny materiału i osobno podanego montażu. Do gontu dolicz pełne
 
 ## A. Dachówka ceramiczna
 
-Wypalana glina.
+Wypalana glina. Ciężka, cicha w deszczu i trwała, a kolor nie blaknie. Więźba musi być policzona na jej wagę, a dach mieć odpowiedni spadek.
 
 - **Plusy:** bardzo trwała, cicha, stabilny kolor
 - **Minusy:** ciężka, droższa
@@ -40,7 +40,7 @@ Wypalana glina.
 
 ## B. Dachówka betonowa
 
-Barwiony beton.
+Barwiony beton. Tańsza od ceramicznej i podobnie cicha. Barwa z czasem matowieje, a w wilgotnym miejscu szybciej pojawia się mech.
 
 - **Plusy:** tańsza, wytrzymała
 - **Minusy:** cięższa, szybciej blaknie i porasta
@@ -48,7 +48,7 @@ Barwiony beton.
 
 ## C. Blachodachówka
 
-Profilowana blacha.
+Profilowana blacha. Duże arkusze układa się szybko i lekko obciążają dach. Deszcz słychać mocniej, więc przydaje się pełne deskowanie lub grubsza wełna.
 
 - **Plusy:** lekka, szybki montaż, lżejsza więźba
 - **Minusy:** głośniejsza w deszczu, wrażliwa na zarysowania
@@ -56,7 +56,7 @@ Profilowana blacha.
 
 ## D. Blacha na rąbek
 
-Gładkie pasy.
+Gładkie pasy. Długie pasy łączy się na wystający szew, bez dziur na wkręty. Sprawdza się przy małym spadku i wygląda nowocześnie, ale wymaga dobrego blacharza.
 
 - **Plusy:** działa przy małym kącie, nowoczesna, łatwy montaż paneli
 - **Minusy:** falowanie, wymaga dobrego dekarza
@@ -64,7 +64,7 @@ Gładkie pasy.
 
 ## E. Gont bitumiczny
 
-Elastyczne płytki na deskowaniu.
+Elastyczne płytki na deskowaniu. Daje się wyginać, więc pasuje do altan i trudnych kształtów. Potrzebuje pełnego, równego poszycia i zwykle żyje krócej niż dachówka.
 
 - **Plusy:** cichy, dobry na skomplikowane kształty
 - **Minusy:** krótsza trwałość, pełne poszycie

@@ -18,7 +18,7 @@ Przejdź przez każdy pokój z meblami na planie, a potem dodaj zapas. Dokładan
 
 ## A. Minimum
 
-Kilka gniazd na pokój.
+Kilka gniazd na pokój. Wystarcza na lampę, telewizor i ładowarkę. Po roku pojawiają się listwy i przedłużacze, które ciągną się pod dywanem.
 
 - **Plusy:** tanio
 - **Minusy:** przedłużacze
@@ -26,7 +26,7 @@ Kilka gniazd na pokój.
 
 ## B. Plan pod meble i sprzęty
 
-Punkty przypisane do konkretnych urządzeń.
+Punkty przypisane do konkretnych urządzeń. Rysujesz łóżko, biurko i telewizor, a potem dopisujesz do nich gniazda. Każdy punkt ma sens i trafia na właściwą wysokość.
 
 - **Plusy:** wygoda
 - **Minusy:** wymaga projektu wnętrz
@@ -34,7 +34,7 @@ Punkty przypisane do konkretnych urządzeń.
 
 ## C. Plan i puste rury
 
-Peszle na przyszłe przewody.
+Peszle na przyszłe przewody. Oprócz gniazd układasz cienkie rurki ze sznurkiem do miejsc, które mogą się zmienić. Później wciągasz kabel bez kucia ściany.
 
 - **Plusy:** elastyczność na lata
 - **Minusy:** trochę więcej pracy

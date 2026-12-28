@@ -23,7 +23,7 @@ Mała działka lub ograniczony budżet: piętro albo poddasze. Duża działka i 
 
 ## A. Parterowy
 
-Wszystko na jednym poziomie.
+Wszystko na jednym poziomie. Nie ma schodów, a z każdego pokoju można wyjść do ogrodu. Dom zajmuje jednak dużo działki, a dach i fundament są tak duże jak cała podłoga.
 
 - **Plusy:** brak schodów, łatwe wyjście do ogrodu
 - **Minusy:** duży dach i fundament, potrzebuje działki
@@ -31,7 +31,7 @@ Wszystko na jednym poziomie.
 
 ## B. Z poddaszem użytkowym
 
-Pokoje pod skosami.
+Pokoje pod skosami. Sypialnie są na górze, pod dachem, który i tak trzeba zbudować. Przy ścianach nie staniesz prosto, więc meble i okna planuje się pod skosy.
 
 - **Plusy:** mały obrys, tradycyjny wygląd
 - **Minusy:** skosy, przegrzewanie, trudniejsza szczelność
@@ -39,7 +39,7 @@ Pokoje pod skosami.
 
 ## C. Piętrowy
 
-Dwie pełne kondygnacje.
+Dwie pełne kondygnacje. Na górze masz proste ściany i zwykłe okna, bez skosów. Dom zajmuje najmniej działki, ale plan miejscowy musi pozwalać na taką wysokość.
 
 - **Plusy:** zwarta bryła, proste ściany, najlepszy stosunek metrażu do kosztu
 - **Minusy:** schody, nie każdy plan pozwala
@@ -47,7 +47,7 @@ Dwie pełne kondygnacje.
 
 ## D. Parterowy z poddaszem do adaptacji
 
-Strop i dach gotowe na późniejsze pokoje.
+Strop i dach gotowe na późniejsze pokoje. Dziś mieszkasz na parterze, a góra czeka. Już teraz trzeba zaplanować schody, nośny strop, okna i rury, żeby później nie rozbierać parteru.
 
 - **Plusy:** zapas miejsca
 - **Minusy:** płacisz za coś, czego możesz nigdy nie użyć

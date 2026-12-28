@@ -18,7 +18,7 @@
 
 ## A. Przelicznik z metrażu
 
-Moc na m².
+Moc na m². Mnożysz metry przez jedną liczbę, taką samą dla starego i nowego domu. Nadaje się do rozmowy o budżecie, nie do zamówienia urządzenia.
 
 - **Plusy:** szybki
 - **Minusy:** prowadzi do przewymiarowania
@@ -26,7 +26,7 @@ Moc na m².
 
 ## B. Projektowa charakterystyka energetyczna
 
-Dane z dokumentacji.
+Dane z dokumentacji. Dokument jest częścią projektu i pokazuje, ile energii dom zużyje w roku. To dobry punkt wyjścia, ale nie mówi, ile ciepła potrzeba w najzimniejszy dzień.
 
 - **Plusy:** jest już w projekcie
 - **Minusy:** nie dobiera mocy na mróz
@@ -34,7 +34,7 @@ Dane z dokumentacji.
 
 ## C. Obliczenie obciążenia cieplnego
 
-Straty każdego pokoju według normy.
+Straty każdego pokoju według normy. Projektant liczy osobno ściany, okna, dach i wentylację każdego pokoju. Z tego wynika moc pompy oraz długość rur w każdej podłodze.
 
 - **Plusy:** właściwy dobór pompy i podłogówki
 - **Minusy:** wymaga projektanta instalacji

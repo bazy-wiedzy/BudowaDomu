@@ -21,7 +21,7 @@ Okap chroni elewację i okna przed deszczem oraz słońcem. Brak okapu wymaga le
 
 ## A. Okap 60–90 cm
 
-Dach wystaje poza ściany.
+Dach wystaje poza ściany. Działa jak daszek czapki: osłania ścianę, okna i ludzi przy drzwiach. Latem rzuca cień, a zimą przepuszcza niskie słońce.
 
 - **Plusy:** sucha elewacja, cień latem
 - **Minusy:** bardziej tradycyjny wygląd
@@ -29,7 +29,7 @@ Dach wystaje poza ściany.
 
 ## B. Bez okapu
 
-Ściana łączy się z dachem.
+Ściana łączy się z dachem. Bryła jest gładka i nowoczesna, ale deszcz spływa po elewacji. Rynna, ocieplenie i styk z dachem wymagają dokładnych rysunków oraz trwałych materiałów.
 
 - **Plusy:** prosta nowoczesna bryła
 - **Minusy:** zacieki, słońce, trudny detal rynny

@@ -18,7 +18,7 @@ Niezależny kierownik jest lepszy dla inwestora. Jeśli zapewnia go wykonawca, d
 
 ## A. Własny, niezależny
 
-Zatrudniasz go bezpośrednio.
+Zatrudniasz go bezpośrednio. Płacisz mu Ty, więc może powiedzieć „stop” bez oglądania się na szefa ekipy. To on wpisuje postęp do dziennika i odbiera zbrojenia.
 
 - **Plusy:** pilnuje także Twojego interesu
 - **Minusy:** trzeba go znaleźć
@@ -26,7 +26,7 @@ Zatrudniasz go bezpośrednio.
 
 ## B. Od wykonawcy
 
-Kierownik firmy.
+Kierownik firmy. Jest stale na miejscu i zna ludzi, ale ocenia pracę własnej firmy. Dlatego przy takim układzie warto dodać niezależnego inspektora.
 
 - **Plusy:** sprawna organizacja
 - **Minusy:** trudno oczekiwać krytyki własnego pracodawcy
@@ -34,7 +34,7 @@ Kierownik firmy.
 
 ## C. Znajomy „do papierów”
 
-Podpis bez obecności.
+Podpis bez obecności. Podpisuje dokumenty, a budowy nie ogląda. Oszczędzasz niewiele, a tracisz jedyną osobę, która mogła zauważyć błąd przed zalaniem betonem.
 
 - **Plusy:** tanio
 - **Minusy:** brak realnej kontroli

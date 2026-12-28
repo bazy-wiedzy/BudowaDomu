@@ -23,7 +23,7 @@ Zastanów się, czy będziesz z niego korzystać. Jeśli tak, konstrukcja dostaw
 
 ## A. Bez balkonu
 
-Okna z barierką lub zwykłe.
+Okna z barierką lub zwykłe. Znika najtrudniejszy detal w domu i spory wydatek. Zamiast wychodzić, otwierasz wysokie okno zabezpieczone barierką.
 
 - **Plusy:** brak przecieków i kosztów
 - **Minusy:** mniej atrakcyjna sypialnia
@@ -31,7 +31,7 @@ Okna z barierką lub zwykłe.
 
 ## B. Płyta z łącznikiem termicznym
 
-Wspornik oddzielony izolacją.
+Wspornik oddzielony izolacją. Specjalny element z izolacją i prętami łączy płytę balkonu ze stropem, ale zatrzymuje zimno. Musi znaleźć się w projekcie przed wylaniem stropu.
 
 - **Plusy:** klasyczny wygląd, bez słupów
 - **Minusy:** drogi łącznik, wymagająca hydroizolacja
@@ -39,7 +39,7 @@ Wspornik oddzielony izolacją.
 
 ## C. Balkon dostawiany
 
-Osobne słupy i konstrukcja.
+Osobne słupy i konstrukcja. Stoi na własnych nogach i tylko dotyka domu, więc nie wychładza stropu. Można go dodać także po latach, jeśli zostaną drzwi.
 
 - **Plusy:** brak mostka cieplnego, można dodać później
 - **Minusy:** widoczne słupy
@@ -47,7 +47,7 @@ Osobne słupy i konstrukcja.
 
 ## D. Taras nad pomieszczeniem
 
-Dach płaski z posadzką.
+Dach płaski z posadzką. Pod posadzką są ocieplenie i hydroizolacja, tak jak na dachu. Każda dziura oznacza wodę w pokoju poniżej, więc wykonanie musi być bardzo staranne.
 
 - **Plusy:** duża powierzchnia
 - **Minusy:** wysokie ryzyko przecieku

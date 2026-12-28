@@ -22,7 +22,7 @@ Zwykła listwa MDF zakrywa dylatację i wybacza błędy. Ukryty cokół wymaga d
 
 ## A. Listwa MDF lub drewno
 
-Montowana na ścianie.
+Montowana na ścianie. Przykrywa szczelinę, której potrzebuje podłoga, i chroni ścianę przed odkurzaczem. Można ją pomalować na kolor ściany lub drzwi.
 
 - **Plusy:** proste i tanie
 - **Minusy:** kurz na krawędzi
@@ -30,7 +30,7 @@ Montowana na ścianie.
 
 ## B. Listwa wodoodporna
 
-Polimer lub aluminium.
+Polimer lub aluminium. Nie puchnie od mopa ani rozlanej wody. Dobra do kuchni, wiatrołapu i łazienki, gdzie MDF szybko traci kształt.
 
 - **Plusy:** odporna na mop
 - **Minusy:** cena
@@ -38,7 +38,7 @@ Polimer lub aluminium.
 
 ## C. Cokół zlicowany
 
-Profil w grubości tynku.
+Profil w grubości tynku. Ściana i listwa tworzą jedną płaszczyznę, więc nie zbiera się kurz. Metalowy profil montuje tynkarz, więc nie dodasz go na końcu.
 
 - **Plusy:** równa linia ściany
 - **Minusy:** bardzo dokładna ekipa

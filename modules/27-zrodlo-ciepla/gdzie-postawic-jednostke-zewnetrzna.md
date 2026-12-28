@@ -22,7 +22,7 @@ Z dala od sypialni swoich i sąsiada, na osobnym fundamencie, z odpływem skropl
 
 ## A. Przy ścianie technicznej
 
-Blisko pomieszczenia technicznego.
+Blisko pomieszczenia technicznego. Rury są najkrótsze, więc straty i koszt najmniejsze. Sprawdź tylko, czy nad urządzeniem nie ma okna sypialni.
 
 - **Plusy:** krótkie rury
 - **Minusy:** hałas przy domu
@@ -30,7 +30,7 @@ Blisko pomieszczenia technicznego.
 
 ## B. W ogrodzie
 
-Kilka metrów od domu.
+Kilka metrów od domu. Hałas i drgania są z dala od ścian, a urządzenie można zasłonić ażurowym płotkiem. Rury w ziemi muszą być bardzo dobrze ocieplone.
 
 - **Plusy:** ciszej w domu
 - **Minusy:** dłuższe ocieplone rury
@@ -38,7 +38,7 @@ Kilka metrów od domu.
 
 ## C. Na dachu płaskim
 
-Na tłumiącej podstawie.
+Na tłumiącej podstawie. Ogród zostaje wolny, a z dołu niczego nie widać. Dach musi unieść ciężar, a serwisant bezpiecznie tam wejść.
 
 - **Plusy:** nie zajmuje działki
 - **Minusy:** drgania, trudniejszy serwis

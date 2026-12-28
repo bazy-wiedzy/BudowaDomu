@@ -18,7 +18,7 @@ Jeśli zimą masz bardzo suche powietrze, rozważ wymiennik odzyskujący wilgoć
 
 ## A. Przeciwprądowy standardowy
 
-Odzyskuje ciepło.
+Odzyskuje ciepło. Powietrza płyną obok siebie w przeciwnych kierunkach, oddzielone cienką ścianką. Ma wysoki odzysk i potrzebuje odpływu na skropliny.
 
 - **Plusy:** sprawny, łatwy w myciu
 - **Minusy:** zimą suche powietrze, skropliny
@@ -26,7 +26,7 @@ Odzyskuje ciepło.
 
 ## B. Entalpiczny
 
-Odzyskuje ciepło i część wilgoci.
+Odzyskuje ciepło i część wilgoci. Specjalna błona przepuszcza część pary z powrotem do domu. Zimą nos i gardło mniej wysychają, a urządzenie rzadziej zamarza.
 
 - **Plusy:** mniej przesuszone powietrze
 - **Minusy:** cena, delikatniejszy
@@ -34,7 +34,7 @@ Odzyskuje ciepło i część wilgoci.
 
 ## C. Obrotowy
 
-Wirujące koło.
+Wirujące koło. Koło nagrzewa się od powietrza z domu i oddaje ciepło świeżemu. Dobrze znosi mróz, ale niewielka część zużytego powietrza może wracać.
 
 - **Plusy:** odzysk wilgoci, mało zamarzania
 - **Minusy:** możliwe przenoszenie zapachów, ruchome części

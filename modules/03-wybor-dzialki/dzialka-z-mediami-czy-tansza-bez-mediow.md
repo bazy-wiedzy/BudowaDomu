@@ -18,7 +18,7 @@ Wybierz uzbrojoną, chyba że masz pisemne warunki przyłączenia i policzony ko
 
 ## A. Uzbrojona
 
-Media na działce lub przy granicy.
+Media na działce lub przy granicy. W skrzynkach przy płocie jest prąd, a na działce studzienka i zawór wody. Możesz zacząć budowę bez czekania na dostawców.
 
 - **Plusy:** szybki start, przewidywalny koszt
 - **Minusy:** wyższa cena
@@ -26,7 +26,7 @@ Media na działce lub przy granicy.
 
 ## B. Media w drodze
 
-Sieci biegną obok.
+Sieci biegną obok. Rura i kabel są blisko, ale do działki trzeba je dopiero doprowadzić. Dostawcy wydają warunki przyłączenia, a termin bywa liczony w miesiącach.
 
 - **Plusy:** rozsądny kompromis
 - **Minusy:** projekt przyłączy, zgody, czekanie
@@ -34,7 +34,7 @@ Sieci biegną obok.
 
 ## C. Bez mediów
 
-Sieci daleko lub ich brak.
+Sieci daleko lub ich brak. Wodę bierzesz ze studni, ścieki trafiają do szamba lub oczyszczalni, a prąd wymaga przedłużenia linii. Cenę działki porównuj dopiero po doliczeniu tych rzeczy.
 
 - **Plusy:** niska cena
 - **Minusy:** studnia, szambo lub oczyszczalnia, długi kabel

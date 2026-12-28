@@ -19,7 +19,7 @@ Stal powlekana to dobry środek. Ważniejsze od materiału są średnica, spadek
 
 ## A. PVC
 
-Plastikowe elementy na klik.
+Plastikowe elementy na klik. Składasz je bez lutowania, więc poradzi sobie nawet amator. Na słońcu i mrozie z czasem kruszeją, dlatego pasują do garażu lub altany.
 
 - **Plusy:** tanie, nie rdzewieją
 - **Minusy:** kruchość na mrozie, odkształcenia
@@ -27,7 +27,7 @@ Plastikowe elementy na klik.
 
 ## B. Stal powlekana
 
-Ocynk z powłoką.
+Ocynk z powłoką. Mocna i dostępna w wielu kolorach dopasowanych do dachu. Miejsca cięcia i zarysowania trzeba zabezpieczyć farbą, bo tam zaczyna się rdza.
 
 - **Plusy:** sztywna, wiele kolorów
 - **Minusy:** rdza w miejscach uszkodzeń
@@ -35,7 +35,7 @@ Ocynk z powłoką.
 
 ## C. Tytan-cynk lub miedź
 
-Metal pokrywający się patyną.
+Metal pokrywający się patyną. Z czasem pokrywa się naturalną warstwą, która ją chroni, i służy dziesiątki lat. Nie każdy metal może się z nią stykać, więc zapytaj dekarza.
 
 - **Plusy:** bardzo trwałe
 - **Minusy:** cena, dobór do innych metali
@@ -43,7 +43,7 @@ Metal pokrywający się patyną.
 
 ## D. Rynny ukryte
 
-Schowane w dachu lub elewacji.
+Schowane w dachu lub elewacji. Z ulicy ich nie widać, bo leżą w grubości dachu lub za ociepleniem. Potrzebują szczelnej wanny, przelewu awaryjnego i łatwego dostępu do czyszczenia.
 
 - **Plusy:** czysta linia
 - **Minusy:** przeciek trafia w ścianę

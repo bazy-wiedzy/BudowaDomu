@@ -22,7 +22,7 @@ W dobrze ocieplonym nowym domu zwykle można go pominąć. Rozważ go tylko, gdy
 
 ## A. Gaz z sieci
 
-Przyłącze i kocioł lub kuchenka.
+Przyłącze i kocioł lub kuchenka. Rura dochodzi do skrzynki przy ogrodzeniu, a w domu potrzebne są instalacja, wentylacja i odprowadzenie spalin. Płacisz też stały abonament, nawet latem.
 
 - **Plusy:** tani kocioł, stabilna praca
 - **Minusy:** opłaty stałe, komin, niepewność przepisów i cen
@@ -30,7 +30,7 @@ Przyłącze i kocioł lub kuchenka.
 
 ## B. Gaz płynny ze zbiornika
 
-Zbiornik na działce.
+Zbiornik na działce. Cysterna napełnia zbiornik raz lub kilka razy w roku. Trzeba zachować odległości od domu i granicy oraz zapewnić dojazd dla auta dostawczego.
 
 - **Plusy:** działa bez sieci
 - **Minusy:** drogie paliwo, miejsce, umowy z dostawcą
@@ -38,7 +38,7 @@ Zbiornik na działce.
 
 ## C. Dom bez gazu
 
-Ogrzewanie i gotowanie na prąd.
+Ogrzewanie i gotowanie na prąd. Ciepło daje pompa ciepła, a kuchnię obsługuje indukcja. Odpadają komin, kotłownia i przeglądy, za to rośnie potrzebna moc przyłącza elektrycznego.
 
 - **Plusy:** jedno medium mniej, brak przeglądów kominowych
 - **Minusy:** zależność od prądu

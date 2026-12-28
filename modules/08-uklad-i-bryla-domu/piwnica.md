@@ -24,7 +24,7 @@ Jak zrobić ją suchą i ile kosztuje: [piwnica bez wilgoci](../62-piwnica/READM
 
 ## A. Bez piwnicy
 
-Dom na ławach lub płycie.
+Dom na ławach lub płycie. Rzeczy, które kiedyś trafiały pod ziemię, mieszczą się w garażu, spiżarni i pomieszczeniu technicznym. To najtańsze i najsuchsze rozwiązanie.
 
 - **Plusy:** taniej, szybciej, sucho
 - **Minusy:** technika i schowki zajmują parter
@@ -32,7 +32,7 @@ Dom na ławach lub płycie.
 
 ## B. Częściowa
 
-Piwnica pod fragmentem domu.
+Piwnica pod fragmentem domu. Na skarpie powstaje niemal sama, bo dom i tak ma jedną stronę wyższą. Uważaj na styk dwóch poziomów fundamentu, który projektuje konstruktor.
 
 - **Plusy:** miejsce na technikę
 - **Minusy:** różne głębokości fundamentów, trudniejsza konstrukcja
@@ -40,7 +40,7 @@ Piwnica pod fragmentem domu.
 
 ## C. Pełna
 
-Cała kondygnacja pod ziemią.
+Cała kondygnacja pod ziemią. Potrzebuje głębokiego wykopu, mocnych ścian, izolacji na całej powierzchni i wentylacji. Daje dużo miejsca, ale to najdroższe metry w całym domu.
 
 - **Plusy:** dużo miejsca
 - **Minusy:** droga hydroizolacja i wykop

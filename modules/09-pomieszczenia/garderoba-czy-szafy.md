@@ -18,7 +18,7 @@ W małej sypialni lepsza jest szafa na wymiar. Garderoba ma sens od ok. 4 m² z 
 
 ## A. Garderoba
 
-Osobne pomieszczenie z półkami.
+Osobne pomieszczenie z półkami. Widzisz wszystko naraz i możesz się tam ubrać, nie budząc nikogo. Półki mogą być proste i tanie, bo nie potrzebują frontów.
 
 - **Plusy:** porządek, tańsze wyposażenie
 - **Minusy:** zajmuje metry na przejście
@@ -26,7 +26,7 @@ Osobne pomieszczenie z półkami.
 
 ## B. Szafa na wymiar
 
-Zabudowa do sufitu.
+Zabudowa do sufitu. Wykorzystuje całą wysokość i wnękę, więc nie zbiera się na niej kurz. Pasuje tylko do tego miejsca, dlatego przy przeprowadzce zostaje.
 
 - **Plusy:** najlepsze wykorzystanie metrów
 - **Minusy:** koszt stolarza
@@ -34,7 +34,7 @@ Zabudowa do sufitu.
 
 ## C. Szafy wolnostojące
 
-Gotowe meble.
+Gotowe meble. Kupujesz je od razu i ustawiasz, jak chcesz. Nad nimi i obok zostaje pusta przestrzeń, a przy zmianie pokoju po prostu je przesuwasz.
 
 - **Plusy:** można zabrać i wymienić
 - **Minusy:** kurz, straty miejsca

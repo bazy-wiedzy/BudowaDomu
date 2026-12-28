@@ -20,7 +20,7 @@ Jak zostawić sobie furtkę na później: [dom gotowy na rozbudowę](../54-rozbu
 
 ## A. Całość od razu
 
-Cały dom budowany i wykańczany w jednym ciągu.
+Cały dom budowany i wykańczany w jednym ciągu. Ekipy wchodzą jedna po drugiej, bez długich przerw. Potrzebujesz pełnego finansowania od początku i podjętych decyzji o wykończeniu, zanim skończą się mury.
 
 - **Plusy:** jeden bałagan, jedne ekipy, niższy koszt jednostkowy
 - **Minusy:** największy wydatek na raz
@@ -28,7 +28,7 @@ Cały dom budowany i wykańczany w jednym ciągu.
 
 ## B. Cała bryła, wykończenie etapami
 
-Parter gotowy, poddasze zostaje surowe.
+Parter gotowy, poddasze zostaje surowe. Dach, okna, elewacja i instalacje są zrobione w całości, a brakuje tylko podłóg, drzwi i farby na górze. Dom z zewnątrz wygląda na skończony.
 
 - **Plusy:** szybka przeprowadzka, wydatki rozłożone
 - **Minusy:** kurz i hałas w zamieszkanym domu, trzeba załatwić odbiór częściowy
@@ -36,7 +36,7 @@ Parter gotowy, poddasze zostaje surowe.
 
 ## C. Mały dom z możliwością rozbudowy
 
-Projekt przewiduje późniejsze skrzydło.
+Projekt przewiduje późniejsze skrzydło. Konstrukcja, dach i instalacje już teraz przewidują miejsce, w którym dojdzie nowa część. Projektant rysuje od razu oba etapy, choć budujesz jeden.
 
 - **Plusy:** niski próg wejścia
 - **Minusy:** druga budowa, nowe formalności, łączenie starego z nowym

@@ -23,7 +23,7 @@ Kompromisem jest kuchnia półotwarta albo przesuwne przeszklenie. Przy częstym
 
 ## A. Otwarta
 
-Jedna przestrzeń z salonem.
+Jedna przestrzeń z salonem. Gotując, rozmawiasz z domownikami i widzisz dzieci. Zapachy, hałas zmywarki i bałagan na blacie też są wspólne.
 
 - **Plusy:** kontakt z rodziną, więcej światła
 - **Minusy:** zapachy, hałas, widoczny bałagan
@@ -31,7 +31,7 @@ Jedna przestrzeń z salonem.
 
 ## B. Półotwarta
 
-Częściowa ściana lub wyspa.
+Częściowa ściana lub wyspa. Ścianka, wysoka szafa lub wyspa zasłania zlew, ale nie odcina od rozmowy. Taki układ łatwo wprowadzić na etapie projektu.
 
 - **Plusy:** bałagan częściowo ukryty
 - **Minusy:** zapachy zostają
@@ -39,7 +39,7 @@ Częściowa ściana lub wyspa.
 
 ## C. Zamknięta
 
-Osobne pomieszczenie z drzwiami.
+Osobne pomieszczenie z drzwiami. Drzwi zatrzymują zapach i hałas, a na czterech ścianach mieści się więcej szafek. Osoba, która gotuje, jest jednak oddzielona od reszty.
 
 - **Plusy:** brak zapachów i hałasu
 - **Minusy:** mniej światła, izolacja gotującego
@@ -47,7 +47,7 @@ Osobne pomieszczenie z drzwiami.
 
 ## D. Z przesuwną ścianą
 
-Przeszklenie, które można zamknąć.
+Przeszklenie, które można zamknąć. Na co dzień kuchnia jest otwarta, a przy smażeniu zasuwasz szklane panele. Potrzebna jest prosta szyna i miejsce, w które skrzydła się schowają.
 
 - **Plusy:** elastyczność
 - **Minusy:** koszt i miejsce na skrzydła

@@ -18,7 +18,7 @@ Osobna pralnia blisko sypialni jest najwygodniejsza, bo tam powstaje pranie.
 
 ## A. Osobna pralnia
 
-Pomieszczenie z pralką, suszarką i blatem.
+Pomieszczenie z pralką, suszarką i blatem. Rozwieszone pranie, deska i kosze znikają z oczu za drzwiami. Wystarcza 4–6 m², o ile jest woda, odpływ i wentylacja.
 
 - **Plusy:** porządek, brak hałasu w łazience
 - **Minusy:** dodatkowe metry
@@ -26,7 +26,7 @@ Pomieszczenie z pralką, suszarką i blatem.
 
 ## B. W pomieszczeniu technicznym
 
-Pralka obok urządzeń.
+Pralka obok urządzeń. Woda i odpływ już tam są, więc oszczędzasz miejsce. Zostaw przejście do pompy, zasobnika i rozdzielnicy, bo serwisant musi do nich dojść.
 
 - **Plusy:** wykorzystane metry
 - **Minusy:** noszenie prania, ciasno
@@ -34,7 +34,7 @@ Pralka obok urządzeń.
 
 ## C. W łazience
 
-Sprzęt w zabudowie.
+Sprzęt w zabudowie. Nie potrzebujesz osobnego pokoju, a pralka chowa się za frontem. Hałas wirowania i kosz z brudami zostają jednak w łazience.
 
 - **Plusy:** taniej
 - **Minusy:** hałas, zajęte miejsce

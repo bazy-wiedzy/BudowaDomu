@@ -18,7 +18,7 @@ Najwięcej mówi obejrzana budowa i rozmowa z inwestorem sprzed dwóch lat.
 
 ## A. Polecenie
 
-Ekipa znajomych lub kierownika.
+Ekipa znajomych lub kierownika. Możesz obejrzeć efekt, zapytać o terminy i o to, jak poprawiano błędy. Dobre ekipy z polecenia mają jednak kolejkę liczoną w miesiącach.
 
 - **Plusy:** znana jakość
 - **Minusy:** długie terminy
@@ -26,7 +26,7 @@ Ekipa znajomych lub kierownika.
 
 ## B. Portal z ofertami
 
-Zapytanie do wielu firm.
+Zapytanie do wielu firm. Opisujesz zakres i dostajesz wiele odpowiedzi w kilka dni. Potraktuj je jako listę kandydatów i sprawdź każdego osobno, bo opinie bywają kupione.
 
 - **Plusy:** szybko kilka wycen
 - **Minusy:** opinie bywają niewiarygodne
@@ -34,7 +34,7 @@ Zapytanie do wielu firm.
 
 ## C. Lokalna firma budowlana
 
-Przedsiębiorstwo z biurem i historią.
+Przedsiębiorstwo z biurem i historią. Ma adres, sprzęt i pracowników, więc trudniej jej zniknąć w połowie prac. Bywa droższa, ale odpowiada też za dokumenty i gwarancję.
 
 - **Plusy:** łatwiej wyegzekwować poprawki
 - **Minusy:** wyższa cena

@@ -22,7 +22,7 @@ Zamknięty wiatrołap ogranicza chłód i błoto. Zaplanuj w nim szafę dla wszy
 
 ## A. Zamknięty wiatrołap
 
-Małe pomieszczenie z drugimi drzwiami.
+Małe pomieszczenie z drugimi drzwiami. Zatrzymuje zimno, błoto i hałas, zanim wejdą do domu. Musi pomieścić ławkę, szafę i dwie osoby zdejmujące buty jednocześnie.
 
 - **Plusy:** cieplej, czyściej, ciszej
 - **Minusy:** ciemny i ciasny przy złym projekcie
@@ -30,7 +30,7 @@ Małe pomieszczenie z drugimi drzwiami.
 
 ## B. Otwarty hol
 
-Wejście prosto w przestrzeń domu.
+Wejście prosto w przestrzeń domu. Wejście jest przestronne i jasne, ale zimą przy każdym otwarciu drzwi czuć chłód. Potrzebujesz pojemnej szafy, bo kurtki widać z salonu.
 
 - **Plusy:** wrażenie przestronności
 - **Minusy:** przeciągi i brud
@@ -38,7 +38,7 @@ Wejście prosto w przestrzeń domu.
 
 ## C. Wejście przez pomieszczenie gospodarcze
 
-Drugie wejście od garażu lub ogrodu.
+Drugie wejście od garażu lub ogrodu. Domownicy wchodzą przez miejsce z szafkami, zlewem i pralką, a główne drzwi zostają dla gości. To dobry układ dla rodziny z psem i ogrodem.
 
 - **Plusy:** brudne buty i zakupy osobno
 - **Minusy:** dodatkowe metry

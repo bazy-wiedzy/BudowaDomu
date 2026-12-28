@@ -18,7 +18,7 @@ Słowo użyte w umowie ma skutki. Kupujący z niepewnym kredytem powinien woleć
 
 ## A. Zaliczka
 
-Wpłata na poczet ceny.
+Wpłata na poczet ceny. Jeśli umowa nie dojdzie do skutku, pieniądze wracają do Ciebie. Druga strona ma więc mniejszą motywację, żeby się wywiązać.
 
 - **Plusy:** podlega zwrotowi, gdy umowa nie dojdzie do skutku
 - **Minusy:** słabo dyscyplinuje sprzedającego
@@ -26,7 +26,7 @@ Wpłata na poczet ceny.
 
 ## B. Zadatek
 
-Wpłata z sankcją.
+Wpłata z sankcją. Gdy wycofasz się bez powodu, sprzedający go zatrzymuje. Gdy wycofa się sprzedający, oddaje dwa razy tyle. W umowie musi paść słowo „zadatek”.
 
 - **Plusy:** gdy zawini sprzedający, można żądać dwukrotności
 - **Minusy:** gdy zawini kupujący, przepada
@@ -34,7 +34,7 @@ Wpłata z sankcją.
 
 ## C. Depozyt notarialny
 
-Pieniądze trzyma notariusz.
+Pieniądze trzyma notariusz. Sprzedający widzi, że pieniądze istnieją, ale dostaje je dopiero po spełnieniu warunków. Sposób wypłaty opisuje się w protokole u notariusza.
 
 - **Plusy:** bezpieczeństwo obu stron
 - **Minusy:** dodatkowy koszt

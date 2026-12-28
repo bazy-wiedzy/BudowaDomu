@@ -23,7 +23,7 @@ Połać skierowana na południe daje najwięcej energii rocznie, a wschód i zac
 
 ## A. Dach skośny
 
-Panele na uchwytach.
+Panele na uchwytach. Konstrukcja opiera się na haczykach przykręconych do krokwi, pod dachówką. Kąt dachu 30–40° zwykle sam ustawia panele korzystnie.
 
 - **Plusy:** tanio, bez zajmowania ogrodu
 - **Minusy:** przebicia pokrycia, kierunek narzucony
@@ -31,7 +31,7 @@ Panele na uchwytach.
 
 ## B. Dach płaski
 
-Balast lub kotwy.
+Balast lub kotwy. Panele stoją na lekkich trójkątach dociążonych betonem albo przymocowanych do dachu. Zostaw odstępy, żeby nie zacieniały się nawzajem i dało się przejść.
 
 - **Plusy:** dowolny kierunek
 - **Minusy:** obciążenie, wiatr
@@ -39,7 +39,7 @@ Balast lub kotwy.
 
 ## C. Grunt
 
-Konstrukcja w ogrodzie.
+Konstrukcja w ogrodzie. Ustawiasz je dokładnie w stronę słońca i łatwo umyjesz. Zajmują ogród, a kabel do domu trzeba zakopać.
 
 - **Plusy:** dobry kąt i chłodzenie
 - **Minusy:** zajmuje działkę, kabel
@@ -47,7 +47,7 @@ Konstrukcja w ogrodzie.
 
 ## D. Wiata lub pergola
 
-Panele zamiast zadaszenia.
+Panele zamiast zadaszenia. Jedna konstrukcja chroni auto i produkuje prąd. Musi unieść śnieg i wiatr, więc zwykła lekka wiata nie wystarczy.
 
 - **Plusy:** dwie funkcje
 - **Minusy:** konstrukcja i cena

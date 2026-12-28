@@ -22,7 +22,7 @@ Podtynkowe wyglądają lepiej, ale element w ścianie zostaje na lata. Kupuj mar
 
 ## A. Natynkowe
 
-Korpus na ścianie lub umywalce.
+Korpus na ścianie lub umywalce. Wymienisz je bez kucia, gdy się zepsują lub znudzą. Rury kończą się w ścianie dwoma punktami w typowym rozstawie.
 
 - **Plusy:** łatwa wymiana
 - **Minusy:** widoczne elementy
@@ -30,7 +30,7 @@ Korpus na ścianie lub umywalce.
 
 ## B. Podtynkowe
 
-Mechanizm w ścianie.
+Mechanizm w ścianie. Na płytkach widać tylko uchwyt i wylewkę, więc sprzątanie zajmuje chwilę. Wnętrze musi mieć dostępne części, bo zostaje w ścianie.
 
 - **Plusy:** czysty wygląd
 - **Minusy:** naprawa zależna od systemu
@@ -38,7 +38,7 @@ Mechanizm w ścianie.
 
 ## C. Termostatyczne
 
-Stała temperatura wody.
+Stała temperatura wody. Ustawiasz temperaturę raz, a bateria pilnuje jej, nawet gdy ktoś odkręci kuchnię. Blokada chroni dziecko przed poparzeniem.
 
 - **Plusy:** bezpieczne dla dzieci
 - **Minusy:** cena, kamień

@@ -18,7 +18,7 @@ Rozsądny cel to dom trochę lepszy od minimum: dobra szczelność, ciągłe oci
 
 ## A. Minimum z przepisów
 
-Dom spełniający obowiązkowe wymagania.
+Dom spełniający obowiązkowe wymagania. Obecne przepisy są dość wymagające, więc taki dom nie jest zimny. O rachunkach zdecyduje głównie staranność ekipy na łączeniach.
 
 - **Plusy:** najniższy koszt budowy
 - **Minusy:** wyższe rachunki, trudno poprawić później
@@ -26,7 +26,7 @@ Dom spełniający obowiązkowe wymagania.
 
 ## B. Energooszczędny
 
-Grubsze ocieplenie, szczelność, zwykle rekuperacja.
+Grubsze ocieplenie, szczelność, zwykle rekuperacja. Dokładasz kilka centymetrów izolacji, lepsze okna i próbę szczelności. Dopłata jest umiarkowana, a dom łatwo ogrzać małą pompą ciepła.
 
 - **Plusy:** niskie rachunki, komfort
 - **Minusy:** wymaga starannej ekipy
@@ -34,7 +34,7 @@ Grubsze ocieplenie, szczelność, zwykle rekuperacja.
 
 ## C. Pasywny
 
-Bardzo niskie zapotrzebowanie na ciepło.
+Bardzo niskie zapotrzebowanie na ciepło. Ciepło od ludzi, słońca i urządzeń prawie wystarcza. Wymaga prostej bryły, dobrego ustawienia i projektanta, który policzy każdy detal.
 
 - **Plusy:** minimalne ogrzewanie
 - **Minusy:** rygor projektu, okien i wykonania

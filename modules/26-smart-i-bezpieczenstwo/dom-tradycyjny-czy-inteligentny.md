@@ -18,7 +18,7 @@ Dla większości wystarczy tradycyjna instalacja z głębokimi puszkami i przewo
 
 ## A. Tradycyjna
 
-Zwykłe łączniki i termostaty.
+Zwykłe łączniki i termostaty. Każdy elektryk ją zrozumie i naprawi za dwadzieścia lat. Głębsza puszka i dodatkowy przewód zostawiają drogę do automatyki.
 
 - **Plusy:** prosta, każdy elektryk naprawi
 - **Minusy:** brak scen i zdalnej obsługi
@@ -26,7 +26,7 @@ Zwykłe łączniki i termostaty.
 
 ## B. Bezprzewodowa
 
-Moduły w puszkach i bramka.
+Moduły w puszkach i bramka. Mały moduł za zwykłym łącznikiem łączy się radiowo z centralką. Zaczynasz od kilku rolet lub świateł i dokładasz resztę, kiedy chcesz.
 
 - **Plusy:** stopniowa rozbudowa, bez nowych kabli
 - **Minusy:** baterie, zasięg, zależność od producenta
@@ -34,7 +34,7 @@ Moduły w puszkach i bramka.
 
 ## C. Przewodowa magistrala
 
-System z centralą lub KNX.
+System z centralą lub KNX. Wszystkie łączniki i urządzenia rozmawiają jednym kablem. Bardzo niezawodna, ale wymaga projektu przed tynkami, programowania i większego budżetu.
 
 - **Plusy:** stabilna, długowieczna
 - **Minusy:** projekt, cena, mniej serwisantów

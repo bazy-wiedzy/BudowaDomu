@@ -18,7 +18,7 @@ Im mniej fachowa ekipa, tym dokładniejszy projekt jest potrzebny. Oszczędnoś�
 
 ## A. Minimum wymagane przepisami
 
-Dokumentacja do pozwolenia i budowy.
+Dokumentacja do pozwolenia i budowy. Wystarcza do pozwolenia, ale wiele decyzji zostaje dla ekipy. Podczas budowy spodziewaj się częstych telefonów z pytaniem „a jak to zrobić?”.
 
 - **Plusy:** najtaniej
 - **Minusy:** ekipa zgaduje detale
@@ -26,7 +26,7 @@ Dokumentacja do pozwolenia i budowy.
 
 ## B. Projekt z detalami
 
-Rysunki okapu, progów, połączeń izolacji.
+Rysunki okapu, progów, połączeń izolacji. Trudne miejsca są narysowane w dużej skali, warstwa po warstwie. Wykonawca wycenia dokładniej, a Ty masz do czego porównać gotową robotę.
 
 - **Plusy:** mniej sporów i mostków cieplnych
 - **Minusy:** dodatkowy koszt
@@ -34,7 +34,7 @@ Rysunki okapu, progów, połączeń izolacji.
 
 ## C. Pełny projekt z wnętrzami
 
-Konstrukcja, instalacje i aranżacja razem.
+Konstrukcja, instalacje i aranżacja razem. Wiesz, gdzie stanie każda szafka i gniazdo, zanim powstanie ściana. Wymaga wielu godzin decyzji na początku, za to później prawie nic się nie zmienia.
 
 - **Plusy:** wszystko pasuje, dokładne oferty
 - **Minusy:** duży koszt na początku

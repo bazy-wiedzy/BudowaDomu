@@ -23,7 +23,7 @@ Cienka słaba warstwa to kłopot do rozwiązania. Kilka metrów torfu to powód,
 
 ## A. Przesunąć dom
 
-Ustawienie poza słabą strefą.
+Ustawienie poza słabą strefą. Działa, gdy słaby grunt zajmuje tylko część działki. Architekt przesuwa obrys domu na mapie, zanim powstanie projekt fundamentu.
 
 - **Plusy:** najtańsze rozwiązanie
 - **Minusy:** wymaga miejsca i zgodności z planem
@@ -31,7 +31,7 @@ Ustawienie poza słabą strefą.
 
 ## B. Wymiana gruntu
 
-Wykop i zagęszczone kruszywo.
+Wykop i zagęszczone kruszywo. Koparka wybiera torf lub nasyp do nośnej warstwy, a w to miejsce trafia kruszywo ubijane warstwami. Opłaca się przy płytkiej warstwie, zwykle do metra lub dwóch.
 
 - **Plusy:** proste i sprawdzone
 - **Minusy:** koszt transportu, trudne przy wysokiej wodzie
@@ -39,7 +39,7 @@ Wykop i zagęszczone kruszywo.
 
 ## C. Wzmocnienie podłoża
 
-Kolumny lub iniekcje wykonywane przez firmę geotechniczną.
+Kolumny lub iniekcje wykonywane przez firmę geotechniczną. Maszyna wierci otwory i wypełnia je kruszywem lub zaczynem cementowym. Dzięki temu grunt między nimi mniej się ugina, a fundament może być prosty.
 
 - **Plusy:** nie trzeba głębokich wykopów
 - **Minusy:** specjalistyczny projekt i sprzęt
@@ -47,7 +47,7 @@ Kolumny lub iniekcje wykonywane przez firmę geotechniczną.
 
 ## D. Pale lub mikropale
 
-Ciężar przenoszony na głębszą nośną warstwę.
+Ciężar przenoszony na głębszą nośną warstwę. Betonowe słupy schodzą przez miękkie warstwy do twardych i dopiero na nich stoi dom. To rozwiązanie projektowane przez konstruktora, gdy inne nie wystarczają.
 
 - **Plusy:** działa przy bardzo słabym gruncie
 - **Minusy:** najdroższe

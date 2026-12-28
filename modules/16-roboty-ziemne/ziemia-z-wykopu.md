@@ -18,7 +18,7 @@ Humus zostaw zawsze, a resztę tylko w ilości potrzebnej do ukształtowania ter
 
 ## A. Zostawić humus i część ziemi
 
-Osobne hałdy na działce.
+Osobne hałdy na działce. Ciemna, żyzna warstwa trafia na jedną hałdę, a piasek lub glina na drugą. Po budowie rozkładasz ją pod trawnik i rabaty.
 
 - **Plusy:** materiał na ogród za darmo
 - **Minusy:** zajmuje miejsce na placu
@@ -26,7 +26,7 @@ Osobne hałdy na działce.
 
 ## B. Wywieźć nadmiar
 
-Transport poza działkę.
+Transport poza działkę. Ziemia po wykopaniu zajmuje więcej miejsca niż w gruncie, więc ciężarówek jest więcej, niż się wydaje. Poproś o dokument, dokąd trafiła.
 
 - **Plusy:** porządek i miejsce
 - **Minusy:** koszt, trzeba wiedzieć, dokąd legalnie trafia
@@ -34,7 +34,7 @@ Transport poza działkę.
 
 ## C. Podnieść teren działki
 
-Rozłożenie ziemi wokół domu.
+Rozłożenie ziemi wokół domu. Oszczędzasz na wywozie i wyrównujesz dołki. Zmiana poziomu terenu nie może jednak kierować wody na sąsiednie działki.
 
 - **Plusy:** oszczędność na transporcie
 - **Minusy:** nie wolno kierować wody na sąsiada

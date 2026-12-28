@@ -22,7 +22,7 @@ Rób to, co przewiduje producent bloczka. Pierwsza warstwa zawsze na zaprawie i 
 
 ## A. Zaprawa zwykła
 
-Spoina ok. 1 cm.
+Spoina ok. 1 cm. Gruba warstwa wyrównuje drobne różnice między pustakami. Schnie dłużej, a szare linie spoin przepuszczają trochę więcej ciepła.
 
 - **Plusy:** wyrównuje niedokładności
 - **Minusy:** mostki w spoinach, więcej wilgoci
@@ -30,7 +30,7 @@ Spoina ok. 1 cm.
 
 ## B. Zaprawa klejowa
 
-Cienka spoina.
+Cienka spoina. Rozprowadza się ją pacą z ząbkami, jak klej do płytek. Wymaga równych bloczków, za to mur powstaje szybko i jest cieplejszy.
 
 - **Plusy:** równo, ciepło, szybko
 - **Minusy:** wymaga dokładnych bloczków
@@ -38,7 +38,7 @@ Cienka spoina.
 
 ## C. Piana murarska
 
-Klej poliuretanowy z pistoletu.
+Klej poliuretanowy z pistoletu. Nie trzeba mieszać zaprawy ani nosić wody. Wolno jej używać tylko do bloczków, dla których producent podaje takie rozwiązanie.
 
 - **Plusy:** sucho i szybko, także w chłodzie
 - **Minusy:** tylko w dopuszczonych systemach, zero tolerancji

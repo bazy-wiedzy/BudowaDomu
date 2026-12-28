@@ -18,7 +18,7 @@ Co najmniej inspektor na miejscu, z dziennikiem i projektem w ręku. Gdy budowa 
 
 ## A. Własne oględziny
 
-Lista z tej strony, zdjęcia, rozmowa z sąsiadem.
+Lista z tej strony, zdjęcia, rozmowa z sąsiadem. Pozwalają szybko odrzucić najgorsze oferty. Szukaj pęknięć, mokrych ścian, zardzewiałych prętów i braku dziennika budowy.
 
 - **Plusy:** za darmo
 - **Minusy:** nie zobaczysz wad konstrukcji
@@ -26,7 +26,7 @@ Lista z tej strony, zdjęcia, rozmowa z sąsiadem.
 
 ## B. Inspektor z doświadczeniem
 
-Kilka godzin na miejscu i notatka.
+Kilka godzin na miejscu i notatka. Zauważy to, czego Ty nie nazwiesz, i poda przybliżony koszt poprawek. Poproś o wizytę przed wpłatą zadatku.
 
 - **Plusy:** wykryje typowe błędy
 - **Minusy:** nie zbada tego, co zakryte
@@ -34,7 +34,7 @@ Kilka godzin na miejscu i notatka.
 
 ## C. Ekspertyza konstruktora
 
-Odkrywki, pomiary, badanie betonu i wnioski na piśmie.
+Odkrywki, pomiary, badanie betonu i wnioski na piśmie. Ktoś odsłania fundament i sprawdza, co naprawdę jest w środku. Potrzebna, gdy budynek stał lata bez dachu albo nie ma dokumentów.
 
 - **Plusy:** podstawa do negocjacji i dalszej budowy
 - **Minusy:** koszt i czas, potrzebna zgoda sprzedającego

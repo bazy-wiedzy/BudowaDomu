@@ -18,7 +18,7 @@ Stan deweloperski u jednego wykonawcy to dobry punkt podziału. Zakres opisz lis
 
 ## A. Stan surowy otwarty lub zamknięty
 
-Ściany, dach, ewentualnie okna.
+Ściany, dach, ewentualnie okna. Otwarty kończy się na dachu, zamknięty także na oknach i drzwiach. Dalej sam szukasz elektryka, hydraulika, tynkarza i pilnujesz ich kolejności.
 
 - **Plusy:** łatwo porównać oferty
 - **Minusy:** instalacje i wykończenie po Twojej stronie
@@ -26,7 +26,7 @@ Stan deweloperski u jednego wykonawcy to dobry punkt podziału. Zakres opisz lis
 
 ## B. Stan deweloperski
 
-Tynki, wylewki, instalacje, elewacja.
+Tynki, wylewki, instalacje, elewacja. Ściany i podłogi są gotowe na farbę, płytki i panele. Co dokładnie to znaczy, zapisz w umowie, bo każda firma rozumie to inaczej.
 
 - **Plusy:** jedna firma za najtrudniejsze połączenia
 - **Minusy:** trzeba dokładnie opisać zakres
@@ -34,7 +34,7 @@ Tynki, wylewki, instalacje, elewacja.
 
 ## C. Pod klucz
 
-Dom gotowy do wprowadzenia.
+Dom gotowy do wprowadzenia. Odbierasz klucze, wnosisz meble i mieszkasz. Płytki, drzwi i kolory wybierasz z góry, a każdą późniejszą zmianę firma wycenia osobno.
 
 - **Plusy:** najmniej pracy
 - **Minusy:** wysoka cena, mniejsza kontrola nad materiałami

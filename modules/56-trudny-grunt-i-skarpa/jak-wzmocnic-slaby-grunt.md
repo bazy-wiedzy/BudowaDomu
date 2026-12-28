@@ -26,7 +26,7 @@ Pale wyglądają tu tanio tylko dlatego, że to cena samych pali. Cały fundamen
 
 ## A. Wymiana gruntu
 
-Wywiezienie słabej ziemi i zagęszczenie piasku warstwami.
+Wywiezienie słabej ziemi i zagęszczenie piasku warstwami. Po wymianie masz przewidywalne podłoże i zwykły fundament. Przy wysokiej wodzie wykop się zalewa, więc metoda przestaje być tania.
 
 - **Plusy:** prosta, każda ekipa ma sprzęt
 - **Minusy:** przy wysokiej wodzie trudna, dużo wywrotek
@@ -34,7 +34,7 @@ Wywiezienie słabej ziemi i zagęszczenie piasku warstwami.
 
 ## B. Mocniejsza płyta fundamentowa
 
-Grubsza płyta z większym zbrojeniem, często na poduszce z kruszywa.
+Grubsza płyta z większym zbrojeniem, często na poduszce z kruszywa. Rozkłada ciężar domu jak narty na śniegu. Całość osiada równiej, ale konstruktor musi znać grubość słabych warstw.
 
 - **Plusy:** rozkłada ciężar, dom osiada równo
 - **Minusy:** nie pomoże na głębokim torfie
@@ -42,7 +42,7 @@ Grubsza płyta z większym zbrojeniem, często na poduszce z kruszywa.
 
 ## C. Pale lub mikropale
 
-Betonowe słupy w ziemi i ruszt lub płyta na górze.
+Betonowe słupy w ziemi i ruszt lub płyta na górze. Dom opiera się na twardej warstwie, a miękka przestaje mieć znaczenie. Potrzebna jest ciężka maszyna, więc sprawdź dojazd.
 
 - **Plusy:** pewne oparcie
 - **Minusy:** wycena indywidualna, ciężki sprzęt

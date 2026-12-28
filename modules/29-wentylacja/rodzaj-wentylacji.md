@@ -23,7 +23,7 @@ W nowym szczelnym domu najlepszym wyborem jest zwykle wentylacja z odzyskiem cie
 
 ## A. Grawitacyjna
 
-Kominy i nawiewniki.
+Kominy i nawiewniki. Ciepłe powietrze samo unosi się kominem i zasysa świeże przez nawiewniki. Działa dobrze zimą, a latem i przy bezwietrznej pogodzie prawie wcale.
 
 - **Plusy:** prosta, bez prądu
 - **Minusy:** zależy od pogody, duże straty ciepła
@@ -31,7 +31,7 @@ Kominy i nawiewniki.
 
 ## B. Mechaniczna wywiewna
 
-Cichy wentylator i nawiewniki.
+Cichy wentylator i nawiewniki. Wentylator ciągnie zużyte powietrze z łazienki i kuchni, a świeże wpada przez nawiewniki. Pracuje niezależnie od pogody, ale ciepło ucieka na zewnątrz.
 
 - **Plusy:** stały przepływ, tania
 - **Minusy:** brak odzysku ciepła
@@ -39,7 +39,7 @@ Cichy wentylator i nawiewniki.
 
 ## C. Nawiewno-wywiewna z odzyskiem
 
-Rekuperator i dwa układy kanałów.
+Rekuperator i dwa układy kanałów. Wywiewane powietrze ogrzewa nawiewane, choć się z nim nie miesza. Masz świeżość przy zamkniętych oknach, filtr i niższe rachunki.
 
 - **Plusy:** świeże filtrowane powietrze, małe straty
 - **Minusy:** kanały, filtry, prąd
@@ -47,7 +47,7 @@ Rekuperator i dwa układy kanałów.
 
 ## D. Rekuperatory ścienne
 
-Pojedyncze urządzenia w ścianie.
+Pojedyncze urządzenia w ścianie. Każde urządzenie obsługuje jeden pokój i na zmianę wywiewa oraz nawiewa. Nadają się do gotowego domu bez miejsca na kanały, ale trochę je słychać.
 
 - **Plusy:** bez kanałów
 - **Minusy:** hałas, nierówna wymiana

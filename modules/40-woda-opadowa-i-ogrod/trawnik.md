@@ -23,7 +23,7 @@ Siew jest tani, a dobrze przygotowana gleba ważniejsza od metody. Na mało uży
 
 ## A. Z siewu
 
-Nasiona na przygotowanej glebie.
+Nasiona na przygotowanej glebie. Po dwóch–trzech tygodniach robi się zielono, a po kilku miesiącach można na nim grać. Przez ten czas ziemia musi być stale wilgotna.
 
 - **Plusy:** tani
 - **Minusy:** kilka tygodni bez chodzenia
@@ -31,7 +31,7 @@ Nasiona na przygotowanej glebie.
 
 ## B. Z rolki
 
-Gotowa darń.
+Gotowa darń. Rozwijasz go jak dywan i ogród jest zielony tego samego dnia. Przez pierwsze tygodnie potrzebuje bardzo dużo wody, żeby korzenie wrosły.
 
 - **Plusy:** efekt od razu
 - **Minusy:** cena, intensywne podlewanie
@@ -39,7 +39,7 @@ Gotowa darń.
 
 ## C. Łąka kwietna
 
-Mieszanka koszona 1–2 razy w roku.
+Mieszanka koszona 1–2 razy w roku. Pszczoły mają co jeść, a Ty prawie nie używasz kosiarki. Pierwszy rok wygląda skromnie, a na boisko się nie nadaje.
 
 - **Plusy:** mało pracy i wody
 - **Minusy:** nie do zabawy w piłkę
@@ -47,7 +47,7 @@ Mieszanka koszona 1–2 razy w roku.
 
 ## D. Rośliny okrywowe
 
-Niskie byliny lub krzewinki.
+Niskie byliny lub krzewinki. Tworzą gęsty dywan w cieniu i na skarpie, gdzie trawa sobie nie radzi. Nie znoszą chodzenia, więc zaplanuj między nimi kamienie.
 
 - **Plusy:** brak koszenia
 - **Minusy:** koszt sadzonek, pielenie na początku

@@ -24,7 +24,7 @@ Instalacja 6 kWp bez magazynu kosztuje ok. 25–30 tys. zł z montażem. Magazyn
 
 ## A. Od razu
 
-Instalacja razem z budową.
+Instalacja razem z budową. Kable, uchwyty i rozdzielnica powstają razem z dachem i tynkami. Nie znasz jednak jeszcze swojego zużycia, więc łatwo kupić za dużo.
 
 - **Plusy:** jeden montaż, wspólne finansowanie
 - **Minusy:** zużycie jest jeszcze nieznane
@@ -32,7 +32,7 @@ Instalacja razem z budową.
 
 ## B. Przygotowanie na przyszłość
 
-Trasa, miejsce i dach bez przeszkód.
+Trasa, miejsce i dach bez przeszkód. Zostawiasz rurę z dachu do rozdzielnicy i wolną, niezacienioną połać. Po roku mieszkania dobierasz wielkość do prawdziwych rachunków.
 
 - **Plusy:** niski koszt, wolna decyzja
 - **Minusy:** rachunki bez zmian
@@ -40,7 +40,7 @@ Trasa, miejsce i dach bez przeszkód.
 
 ## C. Bez fotowoltaiki
 
-Prąd tylko z sieci.
+Prąd tylko z sieci. Nie wydajesz pieniędzy i niczego nie serwisujesz. Ma sens przy zacienionym dachu lub małym zużyciu prądu.
 
 - **Plusy:** brak serwisu
 - **Minusy:** pełne rachunki

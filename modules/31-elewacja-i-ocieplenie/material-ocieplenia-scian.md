@@ -27,7 +27,7 @@ Płyty PIR są cieńsze przy tej samej ochronie, ale ich ceny liczono dla mniejs
 
 ## A. Styropian biały
 
-Klasyczny EPS.
+Klasyczny EPS. Lekki, tani i łatwy do cięcia, więc znają go wszyscy. Do tego samego efektu potrzebujesz kilku centymetrów więcej niż z grafitowego.
 
 - **Plusy:** najtańszy, łatwy montaż
 - **Minusy:** grubsza warstwa, palny
@@ -35,7 +35,7 @@ Klasyczny EPS.
 
 ## B. Styropian grafitowy
 
-EPS z dodatkiem grafitu.
+EPS z dodatkiem grafitu. Drobinki grafitu odbijają ciepło, dlatego ściana może być cieńsza. Podczas montażu trzeba osłaniać go od słońca, bo się nagrzewa i odkształca.
 
 - **Plusy:** cieplejszy przy tej samej grubości
 - **Minusy:** nagrzewa się w słońcu podczas montażu
@@ -43,7 +43,7 @@ EPS z dodatkiem grafitu.
 
 ## C. Wełna mineralna
 
-Niepalne płyty z włókien.
+Niepalne płyty z włókien. Nie pali się, przepuszcza parę i tłumi hałas z ulicy. Jest cięższa i droższa, a układanie wymaga większej staranności.
 
 - **Plusy:** akustyka, ogień, paroprzepuszczalność
 - **Minusy:** ciężar, cena, ochrona przed deszczem
@@ -51,7 +51,7 @@ Niepalne płyty z włókien.
 
 ## D. Płyty PIR
 
-Sztywna pianka o niskiej lambdzie.
+Sztywna pianka o niskiej lambdzie. Bardzo cienka warstwa daje dużo ciepła, więc przydaje się przy balkonach i ościeżach. Na całą ścianę zwykle wychodzi za drogo.
 
 - **Plusy:** najcieńsza warstwa
 - **Minusy:** cena, trudniejszy montaż

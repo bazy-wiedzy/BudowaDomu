@@ -26,7 +26,7 @@ Dom z pełną piwnicą kosztuje zwykle o 20–30% więcej niż bez niej. Dolicz 
 
 ## A. Schowek i spiżarnia
 
-Nieogrzewana, prosta podłoga, wentylacja.
+Nieogrzewana, prosta podłoga, wentylacja. Stała, niska temperatura służy przetworom i warzywom. Wystarczą regały, światło i kratka, a drzwi do domu powinny być ciepłe.
 
 - **Plusy:** najprostsza, naturalny chłód
 - **Minusy:** strop nad nią trzeba ocieplić
@@ -34,7 +34,7 @@ Nieogrzewana, prosta podłoga, wentylacja.
 
 ## B. Technika i pralnia
 
-Pompa, zasobnik, pralka, warsztat.
+Pompa, zasobnik, pralka, warsztat. Hałas i kurz zostają pod ziemią. Zaplanuj odpływ, szerokie schody i drogę, którą kiedyś wyjedzie stary zasobnik.
 
 - **Plusy:** cisza na górze, wolny parter
 - **Minusy:** potrzebna kratka w podłodze i przepompownia, gdy kanalizacja jest wyżej
@@ -42,7 +42,7 @@ Pompa, zasobnik, pralka, warsztat.
 
 ## C. Pokoje, siłownia, kino
 
-Ocieplona, ogrzewana, z dużymi oknami od strony ogrodu.
+Ocieplona, ogrzewana, z dużymi oknami od strony ogrodu. Od strony doliny jest jak zwykły parter, z oknami i drzwiami na taras. Tylna, ciemna część przyda się na kino, saunę lub magazyn.
 
 - **Plusy:** pełnowartościowe metry
 - **Minusy:** najdroższa; bez okien i wysokości to nie jest pokój na stały pobyt

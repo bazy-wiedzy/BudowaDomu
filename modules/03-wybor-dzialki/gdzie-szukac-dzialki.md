@@ -18,7 +18,7 @@ Policz dojazdy na 10 lat, a nie tylko cenę metra. Tania działka daleko od prac
 
 ## A. Miasto
 
-Mała działka w zabudowie.
+Mała działka w zabudowie. Masz sieci, chodnik, szkołę i autobus, ale płacisz za metr najwięcej. Często obowiązuje szczegółowy plan: wysokość, dach, linia zabudowy.
 
 - **Plusy:** dojazdy, szkoły, komunikacja, media
 - **Minusy:** cena, sąsiedzi blisko, ścisłe zapisy planu
@@ -26,7 +26,7 @@ Mała działka w zabudowie.
 
 ## B. Przedmieścia
 
-Nowe osiedla pod miastem.
+Nowe osiedla pod miastem. Sąsiedzi budują się w tym samym czasie co Ty. Sprawdź, czy droga jest przejęta przez gminę i czy szkoła oraz kanalizacja nadążają za osiedlem.
 
 - **Plusy:** kompromis ceny i dojazdu
 - **Minusy:** korki, przeciążone drogi i szkoły, zabudowa w toku
@@ -34,7 +34,7 @@ Nowe osiedla pod miastem.
 
 ## C. Wieś
 
-Większa działka dalej od miasta.
+Większa działka dalej od miasta. Za cenę małej działki w mieście masz ogród i ciszę. W zamian dochodzą dojazdy, drugie auto i czasem własna woda oraz ścieki.
 
 - **Plusy:** przestrzeń, cisza, cena
 - **Minusy:** dwa samochody, brak sieci, zapachy z pól

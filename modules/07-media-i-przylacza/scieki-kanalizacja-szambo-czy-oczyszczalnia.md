@@ -33,7 +33,7 @@ Kanalizacja, gdy jest dostępna. W przeciwnym razie oczyszczalnia na dobrym grun
 
 ## A. Kanalizacja
 
-Przyłącze do sieci gminnej.
+Przyłącze do sieci gminnej. Ścieki spływają rurą do studzienki i dalej do sieci, a Ty płacisz za metr sześcienny. Tam, gdzie sieć jest dostępna, podłączenie bywa obowiązkowe.
 
 - **Plusy:** brak obsługi
 - **Minusy:** opłaty, czasem potrzebna przepompownia
@@ -41,7 +41,7 @@ Przyłącze do sieci gminnej.
 
 ## B. Zbiornik bezodpływowy
 
-Szczelne szambo opróżniane wozem.
+Szczelne szambo opróżniane wozem. Wóz przyjeżdża co kilka tygodni, zależnie od liczby domowników. Zbiornik musi być naprawdę szczelny, a rachunki za wywóz warto zachować do kontroli.
 
 - **Plusy:** tanie na start, mało miejsca
 - **Minusy:** wysoki koszt wywozu przez lata
@@ -49,7 +49,7 @@ Szczelne szambo opróżniane wozem.
 
 ## C. Oczyszczalnia z drenażem
 
-Osadnik i rozsączanie w gruncie.
+Osadnik i rozsączanie w gruncie. Bakterie w osadniku rozkładają zanieczyszczenia, a podczyszczona woda wsiąka przez rury w ziemi. Potrzebujesz przepuszczalnego gruntu i sporo miejsca bez drzew i podjazdu.
 
 - **Plusy:** niskie koszty, prosta
 - **Minusy:** potrzebuje miejsca i przepuszczalnego gruntu
@@ -57,7 +57,7 @@ Osadnik i rozsączanie w gruncie.
 
 ## D. Oczyszczalnia biologiczna
 
-Bakterie i napowietrzanie w zbiorniku.
+Bakterie i napowietrzanie w zbiorniku. Sprężarka wtłacza powietrze, więc bakterie pracują szybciej, a woda jest czystsza. Urządzenie potrzebuje prądu, serwisu i regularnego używania.
 
 - **Plusy:** mała, wyższy stopień oczyszczenia
 - **Minusy:** prąd, serwis, wrażliwa na chemię

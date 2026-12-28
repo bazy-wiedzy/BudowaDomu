@@ -29,7 +29,7 @@ Najważniejsze są ciągłość i taśmy na połączeniach. Rodzaj folii dobiera
 
 ## A. Folia PE
 
-Prawie nieprzepuszczalna.
+Prawie nieprzepuszczalna. Zatrzymuje parę z pokoju, zanim dotrze do wełny. Działa tylko wtedy, gdy każda dziura i każdy zakład są zaklejone.
 
 - **Plusy:** tania i skuteczna
 - **Minusy:** nie wypuszcza uwięzionej wilgoci
@@ -37,7 +37,7 @@ Prawie nieprzepuszczalna.
 
 ## B. Folia aktywna
 
-Zmienia przepuszczalność.
+Zmienia przepuszczalność. Zimą zatrzymuje parę, a latem pozwala wełnie wyschnąć do środka. Daje margines bezpieczeństwa przy dachach, które słabo oddychają od góry.
 
 - **Plusy:** dach może wysychać do środka
 - **Minusy:** cena
@@ -45,7 +45,7 @@ Zmienia przepuszczalność.
 
 ## C. Płyty OSB z klejonymi stykami
 
-Sztywna warstwa szczelna.
+Sztywna warstwa szczelna. Płyta usztywnia ścianę i jednocześnie zatrzymuje parę. Uszczelnia się tylko łączenia i przejścia kabli, a w ścianę można później wkręcać.
 
 - **Plusy:** można mocować ciężary
 - **Minusy:** taśmy i dokładność

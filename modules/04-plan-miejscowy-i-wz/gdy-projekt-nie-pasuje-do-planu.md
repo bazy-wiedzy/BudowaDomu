@@ -19,7 +19,7 @@ Zmień projekt. Zmiana planu trwa latami i nie zależy od Ciebie.
 
 ## A. Inny projekt
 
-Dom zgodny z zapisami od początku.
+Dom zgodny z zapisami od początku. Bierzesz wypis z planu i odrzucasz wszystko, co nie mieści się w kącie dachu, wysokości i szerokości. To najszybsza droga, jeśli nic jeszcze nie kupiłeś.
 
 - **Plusy:** szybko i pewnie
 - **Minusy:** rezygnacja z wymarzonej bryły
@@ -27,7 +27,7 @@ Dom zgodny z zapisami od początku.
 
 ## B. Przeróbka projektu
 
-Architekt dopasowuje bryłę.
+Architekt dopasowuje bryłę. Zmienia się na przykład kąt dachu albo szerokość domu. Konstrukcję trzeba wtedy przeliczyć, a autor projektu musi zgodzić się na zmiany.
 
 - **Plusy:** zachowany pomysł
 - **Minusy:** koszt, czasem lepiej projektować od nowa
@@ -35,7 +35,7 @@ Architekt dopasowuje bryłę.
 
 ## C. Odstępstwo lub zmiana planu
 
-Wniosek do urzędu.
+Wniosek do urzędu. Zmianę planu uchwala rada gminy i trwa to nawet kilka lat bez gwarancji sukcesu. Odstępstwo od przepisów technicznych to osobna, rzadka procedura.
 
 - **Plusy:** czasem jedyna droga
 - **Minusy:** niepewny wynik, długi czas
@@ -43,7 +43,7 @@ Wniosek do urzędu.
 
 ## D. Inna działka
 
-Rezygnacja z zakupu.
+Rezygnacja z zakupu. Ma sens przed podpisaniem umowy. Jeśli marzysz o konkretnym domu, łatwiej znaleźć do niego teren niż zmieniać przepisy.
 
 - **Plusy:** brak kompromisu w projekcie
 - **Minusy:** dalsze szukanie

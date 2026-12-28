@@ -19,7 +19,7 @@ Przygotuj wydzielone obwody awaryjne: lodówka, światło, internet, sterowanie 
 
 ## A. Brak
 
-Latarki i cierpliwość.
+Latarki i cierpliwość. Wystarcza tam, gdzie prąd znika rzadko i na krótko. Zimą dom z dobrym ociepleniem stygnie powoli, więc kilka godzin nie jest problemem.
 
 - **Plusy:** bez kosztów
 - **Minusy:** dom elektryczny stygnie
@@ -27,7 +27,7 @@ Latarki i cierpliwość.
 
 ## B. Agregat z przełącznikiem
 
-Gniazdo i bezpieczne przełączanie.
+Gniazdo i bezpieczne przełączanie. Przełącznik najpierw odcina dom od sieci, a dopiero potem podłącza generator. Urządzenie stoi wyłącznie na zewnątrz i potrzebuje zapasu paliwa.
 
 - **Plusy:** tania moc na wiele godzin
 - **Minusy:** hałas, paliwo, spaliny
@@ -35,7 +35,7 @@ Gniazdo i bezpieczne przełączanie.
 
 ## C. Magazyn energii z funkcją awaryjną
 
-Akumulator i odpowiedni falownik.
+Akumulator i odpowiedni falownik. Po zaniku prądu przełącza wybrane obwody na baterię, często w ułamku sekundy. Zapytaj wprost o tę funkcję, bo nie każdy magazyn ją ma.
 
 - **Plusy:** cisza i automatyka
 - **Minusy:** cena, ograniczona pojemność
@@ -43,7 +43,7 @@ Akumulator i odpowiedni falownik.
 
 ## D. UPS dla wybranych urządzeń
 
-Mały zasilacz.
+Mały zasilacz. Podtrzymuje router, komputer lub sterownik pieca od kilkunastu minut do paru godzin. Kosztuje najmniej i podłączasz go sam do gniazdka.
 
 - **Plusy:** podtrzymuje router i sterowanie
 - **Minusy:** minuty lub godziny

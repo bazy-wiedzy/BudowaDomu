@@ -23,7 +23,7 @@ Do podłogi gres o dobrej antypoślizgowości. Format 60×60 jest najłatwiejszy
 
 ## A. Glazura ścienna
 
-Lekka ceramika.
+Lekka ceramika. Lekka, łatwa do cięcia i tania, ale tylko na ściany. Na podłodze szybko by się starła lub pękła.
 
 - **Plusy:** tania, łatwa w cięciu
 - **Minusy:** nie na podłogę
@@ -31,7 +31,7 @@ Lekka ceramika.
 
 ## B. Gres średniego formatu
 
-Twarde płytki, np. 60×60.
+Twarde płytki, np. 60×60. Pasuje do większości łazienek i nie wymaga specjalnych narzędzi. Fug jest mało, a docinki łatwo rozplanować.
 
 - **Plusy:** uniwersalny, na podłogówkę
 - **Minusy:** średnia liczba fug
@@ -39,7 +39,7 @@ Twarde płytki, np. 60×60.
 
 ## C. Wielki format
 
-Płyty powyżej metra.
+Płyty powyżej metra. Prawie nie widać łączeń, więc ściana wygląda jak kamienna. Ściany muszą być idealnie równe, a do przenoszenia potrzeba dwóch osób i przyssawek.
 
 - **Plusy:** mało fug
 - **Minusy:** idealne podłoże, droga robocizna, odpady
@@ -47,7 +47,7 @@ Płyty powyżej metra.
 
 ## D. Mozaika
 
-Drobne elementy.
+Drobne elementy. Dopasuje się do spadku i zaokrągleń, a liczne fugi zmniejszają poślizg. Tych samych fug jest też najwięcej do czyszczenia.
 
 - **Plusy:** dopasowanie do spadków, antypoślizg
 - **Minusy:** mnóstwo fug

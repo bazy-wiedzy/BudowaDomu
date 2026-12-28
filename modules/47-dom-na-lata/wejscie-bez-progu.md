@@ -18,7 +18,7 @@ Podprowadź teren łagodnym spadkiem do jednego wejścia. Wygląda naturalnie i 
 
 ## A. Teren podniesiony do wejścia
 
-Chodnik łagodnie rośnie do progu.
+Chodnik łagodnie rośnie do progu. Nikt nie zauważa, że to podjazd, bo wygląda jak zwykła ścieżka. Przy drzwiach konieczne jest korytko, które złapie deszcz.
 
 - **Plusy:** wygodne dla każdego, ładne
 - **Minusy:** wymaga dobrego odwodnienia i izolacji przy progu
@@ -26,7 +26,7 @@ Chodnik łagodnie rośnie do progu.
 
 ## B. Pochylnia
 
-Osobny podjazd z poręczą.
+Osobny podjazd z poręczą. Przy różnicy poziomów 30 cm potrzebuje kilku metrów długości. Musi mieć szorstką nawierzchnię, krawędź i poręcz.
 
 - **Plusy:** działa przy większej różnicy
 - **Minusy:** zajmuje dużo miejsca: im wyżej, tym dłuższa
@@ -34,7 +34,7 @@ Osobny podjazd z poręczą.
 
 ## C. Schody i miejsce na przyszłą pochylnię
 
-Zostawiasz wolny pas przy wejściu.
+Zostawiasz wolny pas przy wejściu. Dziś korzystasz z dwóch stopni, a obok rośnie trawa. Kiedy będzie trzeba, pochylnia stanie tam bez przerabiania wejścia.
 
 - **Plusy:** nic dziś nie kosztuje
 - **Minusy:** kiedyś trzeba ją dobudować

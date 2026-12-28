@@ -18,7 +18,7 @@ Zacznij od wykończenia: malowanie, panele, ogród. Błąd tam kosztuje farbę, 
 
 ## A. Wykończenie i otoczenie
 
-Malowanie, podłogi pływające, listwy, meble, ogrodzenie, ogród.
+Malowanie, podłogi pływające, listwy, meble, ogrodzenie, ogród. Błąd widać od razu i poprawisz go tanio. Nie ryzykujesz konstrukcji ani gwarancji, a budżet odczuje różnicę.
 
 - **Plusy:** bezpiecznie, w swoim tempie, już w suchym domu
 - **Minusy:** oszczędność średnia
@@ -26,7 +26,7 @@ Malowanie, podłogi pływające, listwy, meble, ogrodzenie, ogród.
 
 ## B. Wykończenie i pomoc ekipom
 
-Dodatkowo noszenie, cięcie, porządki, bruzdy, układanie ocieplenia pod okiem fachowca.
+Dodatkowo noszenie, cięcie, porządki, bruzdy, układanie ocieplenia pod okiem fachowca. Oszczędzasz godziny pomocników i uczysz się domu od środka. Ustal z ekipą, za co odpowiadasz, żeby po usterce nie było sporu.
 
 - **Plusy:** uczysz się i widzisz każdą warstwę
 - **Minusy:** trzeba dogadać się z ekipą, łatwo o spór, kto zawinił
@@ -34,7 +34,7 @@ Dodatkowo noszenie, cięcie, porządki, bruzdy, układanie ocieplenia pod okiem 
 
 ## C. Prawie wszystko
 
-Mury, dach i instalacje z pomocą znajomych fachowców.
+Mury, dach i instalacje z pomocą znajomych fachowców. Największa oszczędność i największe zmęczenie. Prąd, gaz i konstrukcja wymagają osób z uprawnieniami, bez względu na umiejętności rodziny.
 
 - **Plusy:** największa oszczędność na robociźnie
 - **Minusy:** często kilka lat, ryzyko błędów i wypadków, brak rękojmi na własną pracę

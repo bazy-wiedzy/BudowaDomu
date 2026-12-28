@@ -23,7 +23,7 @@ W domu z dwiema łazienkami: jedna z wanną, druga z prysznicem.
 
 ## A. Tylko prysznic
 
-Kabina lub ścianka.
+Kabina lub ścianka. Zajmuje najmniej miejsca i wody, a bez progu służy w każdym wieku. Kąpiel małego dziecka jest jednak mniej wygodna.
 
 - **Plusy:** miejsce, mniej wody
 - **Minusy:** brak kąpieli dla małych dzieci
@@ -31,7 +31,7 @@ Kabina lub ścianka.
 
 ## B. Tylko wanna
 
-Wanna z baterią i parawanem.
+Wanna z baterią i parawanem. Dzieci mają się gdzie bawić, a Ty odpocząć. Wejście przez wysoką krawędź z czasem staje się trudne i niebezpieczne.
 
 - **Plusy:** kąpiele
 - **Minusy:** wysoki próg
@@ -39,7 +39,7 @@ Wanna z baterią i parawanem.
 
 ## C. Wanna i prysznic
 
-Osobne strefy.
+Osobne strefy. Każdy wybiera to, co lubi, o ile łazienka ma około 7–8 m² lub więcej. Dochodzą dwa odpływy i dwie baterie.
 
 - **Plusy:** pełna wygoda
 - **Minusy:** metry i koszt
@@ -47,7 +47,7 @@ Osobne strefy.
 
 ## D. Wanna wolnostojąca
 
-Mebel na środku.
+Mebel na środku. Wygląda jak w hotelu i można do niej podejść z każdej strony. Bateria i odpływ muszą być dokładnie w podłodze, a sprzątania jest więcej.
 
 - **Plusy:** efekt
 - **Minusy:** sprzątanie, podejścia w podłodze

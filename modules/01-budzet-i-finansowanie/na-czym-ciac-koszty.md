@@ -19,7 +19,7 @@ Tnij w tej kolejności: metraż, skomplikowanie bryły, wykończenie. Nigdy kons
 
 ## A. Mniejszy metraż
 
-Rezygnacja z pokoi używanych parę razy w roku.
+Rezygnacja z pokoi używanych parę razy w roku. Chodzi o drugi salon, pokój gościnny używany na święta albo szeroki korytarz. Oszczędzasz od razu na fundamencie, dachu, podłodze i późniejszym ogrzewaniu.
 
 - **Plusy:** oszczędza na wszystkim, także na ogrzewaniu
 - **Minusy:** mniej miejsca
@@ -27,7 +27,7 @@ Rezygnacja z pokoi używanych parę razy w roku.
 
 ## B. Prostsza bryła
 
-Prostokąt i dach dwuspadowy.
+Prostokąt i dach dwuspadowy. Znikają wykusze, lukarny i kosze dachowe, czyli miejsca pracochłonne i podatne na przecieki. Dom można ożywić kolorem, okiennicami lub jednym lepszym materiałem.
 
 - **Plusy:** mniej robocizny i mostków cieplnych
 - **Minusy:** skromniejszy wygląd
@@ -35,7 +35,7 @@ Prostokąt i dach dwuspadowy.
 
 ## C. Tańsze wykończenie na start
 
-Panele zamiast deski, prostsze drzwi.
+Panele zamiast deski, prostsze drzwi. Wybierasz rzeczy, które za kilka lat wymienisz bez kucia. Nie dotyczy to łazienek i instalacji, bo tam wymiana oznacza pełny remont.
 
 - **Plusy:** łatwo wymienić po latach
 - **Minusy:** drugi remont w przyszłości
@@ -43,7 +43,7 @@ Panele zamiast deski, prostsze drzwi.
 
 ## D. Praca własna
 
-Malowanie, sprzątanie, ogród, proste zabudowy.
+Malowanie, sprzątanie, ogród, proste zabudowy. Najbezpieczniejsze są prace, których błąd widać i łatwo poprawić. Konstrukcję, dach, prąd i izolacje zostaw fachowcom, bo tam pomyłka jest droga lub groźna.
 
 - **Plusy:** realna oszczędność
 - **Minusy:** czas i ryzyko opóźnień

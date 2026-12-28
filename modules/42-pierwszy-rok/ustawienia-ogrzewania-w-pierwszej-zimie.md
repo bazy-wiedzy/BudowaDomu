@@ -22,7 +22,7 @@ Uruchomienie zostaw instalatorowi, a potem przez kilka tygodni koryguj po trochu
 
 ## A. Ustawienia fabryczne
 
-Bez regulacji.
+Bez regulacji. Producent ustawia je tak, żeby nikt nie zmarzł, zwykle zbyt ciepło. Dom będzie ogrzany, ale zapłacisz więcej, niż trzeba.
 
 - **Plusy:** brak pracy
 - **Minusy:** często za wysoka temperatura i rachunek
@@ -30,7 +30,7 @@ Bez regulacji.
 
 ## B. Regulacja z instalatorem
 
-Przepływy i krzywa po uruchomieniu.
+Przepływy i krzywa po uruchomieniu. Fachowiec sprawdza przepływ w każdej pętli i dobiera temperaturę wody do domu. Umów drugą wizytę po kilku tygodniach mieszkania.
 
 - **Plusy:** dobry punkt startu
 - **Minusy:** potrzebna druga wizyta
@@ -38,7 +38,7 @@ Przepływy i krzywa po uruchomieniu.
 
 ## C. Samodzielne strojenie
 
-Małe zmiany co kilka dni.
+Małe zmiany co kilka dni. Zmieniasz jedną liczbę, czekasz i zapisujesz wynik. Zacznij dopiero po regulacji przepływów i nie dotykaj ustawień serwisowych.
 
 - **Plusy:** najlepsze dopasowanie
 - **Minusy:** cierpliwość

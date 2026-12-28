@@ -18,7 +18,7 @@ Kup to, czego użyjesz przez cały czas: wkrętarkę, poziomicę, laser, ochron�
 
 ## A. Wypożyczenie
 
-Zagęszczarka, rusztowanie, przecinarka, osuszacz.
+Zagęszczarka, rusztowanie, przecinarka, osuszacz. Płacisz za dzień i nie martwisz się naprawą. Przygotuj robotę wcześniej, żeby sprzęt nie stał bezczynnie na Twój koszt.
 
 - **Plusy:** sprawny sprzęt bez magazynu
 - **Minusy:** trzeba dobrze zaplanować dni, kaucja
@@ -26,7 +26,7 @@ Zagęszczarka, rusztowanie, przecinarka, osuszacz.
 
 ## B. Zakup i odsprzedaż
 
-Betoniarka, rusztowanie warszawskie, drabiny.
+Betoniarka, rusztowanie warszawskie, drabiny. Rzeczy potrzebne przez miesiące zwykle taniej kupić używane i później sprzedać. Zapisz numery i trzymaj je pod zamkiem.
 
 - **Plusy:** zawsze pod ręką, część pieniędzy wraca
 - **Minusy:** kradzież, serwis, zniszczenie
@@ -34,7 +34,7 @@ Betoniarka, rusztowanie warszawskie, drabiny.
 
 ## C. Usługa ze sprzętem
 
-Koparka z operatorem, pompa do betonu, tynk maszynowy.
+Koparka z operatorem, pompa do betonu, tynk maszynowy. Operator zna swoją maszynę i kończy w kilka godzin to, co Tobie zajęłoby tydzień. Przy ciężkim sprzęcie to także bezpieczniejszy wybór.
 
 - **Plusy:** szybko i równo
 - **Minusy:** wyższa cena za dzień

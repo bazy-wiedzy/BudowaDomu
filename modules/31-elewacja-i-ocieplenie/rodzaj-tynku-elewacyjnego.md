@@ -19,7 +19,7 @@ Silikonowy najlepiej łączy odporność na brud z trwałością. Kup cały syst
 
 ## A. Akrylowy
 
-Elastyczny, bogate kolory.
+Elastyczny, bogate kolory. Nie pęka łatwo i ma żywe barwy, ale przyciąga kurz. Słabo przepuszcza parę, więc nie pasuje na wełnę.
 
 - **Plusy:** odporny na uderzenia
 - **Minusy:** łapie brud, mało przepuszcza parę, nie na wełnę
@@ -27,7 +27,7 @@ Elastyczny, bogate kolory.
 
 ## B. Silikonowy
 
-Odpycha wodę.
+Odpycha wodę. Krople spływają i zabierają brud, dlatego ściana dłużej wygląda czysto. Przepuszcza też parę, więc nadaje się na większość ociepleń.
 
 - **Plusy:** czysty dłużej, przepuszcza parę
 - **Minusy:** cena
@@ -35,7 +35,7 @@ Odpycha wodę.
 
 ## C. Silikatowy
 
-Mineralne spoiwo.
+Mineralne spoiwo. Tworzy z podłożem trwałe wiązanie i nie lubią go glony. Trzeba go nakładać przy odpowiedniej pogodzie, a wybór kolorów jest mniejszy.
 
 - **Plusy:** odporny na glony, paroprzepuszczalny
 - **Minusy:** wymagająca aplikacja, mniej kolorów
@@ -43,7 +43,7 @@ Mineralne spoiwo.
 
 ## D. Mineralny
 
-Sucha mieszanka malowana farbą.
+Sucha mieszanka malowana farbą. Tani i trwały, o ile zabezpieczysz go farbą. Po latach wystarczy malowanie, żeby ściana znowu była świeża.
 
 - **Plusy:** tani, paroprzepuszczalny
 - **Minusy:** wymaga malowania

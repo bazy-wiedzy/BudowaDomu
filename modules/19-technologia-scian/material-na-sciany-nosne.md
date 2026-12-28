@@ -38,7 +38,7 @@ Trzy popularne materiały kosztują prawie tyle samo. Wybieraj według ciszy, ci
 
 ## A. Ceramika poryzowana
 
-Pustaki z otworami.
+Pustaki z otworami. Lekko chłodzi latem i dobrze trzyma ciepło, a bloczki łączą się na pióro i wpust. Jest krucha, więc bruzdy i kołki wymagają delikatności.
 
 - **Plusy:** lekka, szybka w murowaniu
 - **Minusy:** krucha przy wierceniu, wymaga dobrych kołków
@@ -46,7 +46,7 @@ Pustaki z otworami.
 
 ## B. Beton komórkowy
 
-Lekkie, gładkie bloczki.
+Lekkie, gładkie bloczki. Tniesz go ręczną piłą, a cienka spoina ułatwia równą ścianę. Lekki, ciepły i cichy w obróbce, ale gorzej tłumi dźwięki.
 
 - **Plusy:** łatwy w obróbce, ciepły, równy
 - **Minusy:** słabsza akustyka i mocowanie ciężkich rzeczy
@@ -54,7 +54,7 @@ Lekkie, gładkie bloczki.
 
 ## C. Silikat
 
-Ciężkie bloczki z piasku i wapna.
+Ciężkie bloczki z piasku i wapna. Dobrze tłumi hałas, przenosi duże ciężary i stabilizuje temperaturę. Sam jest zimny, dlatego potrzebuje grubszego ocieplenia.
 
 - **Plusy:** świetna akustyka i nośność, magazynuje ciepło
 - **Minusy:** ciężki, zimny bez ocieplenia
@@ -62,7 +62,7 @@ Ciężkie bloczki z piasku i wapna.
 
 ## D. Keramzytobeton
 
-Pustaki z lekkim kruszywem.
+Pustaki z lekkim kruszywem. Kulki z wypalanej gliny sprawiają, że jest lżejszy i cieplejszy od zwykłego betonu. Mniej popularny, więc sprawdź dostępność i ekipę.
 
 - **Plusy:** dobra akustyka, odporny na wilgoć
 - **Minusy:** mniejsza dostępność

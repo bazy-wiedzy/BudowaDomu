@@ -18,7 +18,7 @@ Daj realny kosztorys z rezerwą. Zaniżony bank odrzuci albo skończą się pien
 
 ## A. Minimalny
 
-Kwoty blisko dolnej granicy przyjmowanej przez bank.
+Kwoty blisko dolnej granicy przyjmowanej przez bank. Rata wygląda dobrze, lecz przy pierwszej podwyżce cen brakuje na dokończenie. Zwiększenie kredytu w trakcie wymaga nowej oceny.
 
 - **Plusy:** mniejszy kredyt
 - **Minusy:** brak miejsca na błąd
@@ -26,7 +26,7 @@ Kwoty blisko dolnej granicy przyjmowanej przez bank.
 
 ## B. Realny z rezerwą
 
-Kwoty z ofert i 10–15% zapasu.
+Kwoty z ofert i 10–15% zapasu. Bank widzi, że liczby mają źródło, a Ty śpisz spokojniej. Niewykorzystanej części często nie trzeba brać, ale sprawdź to w umowie.
 
 - **Plusy:** spokojniejsza budowa
 - **Minusy:** wyższa kwota do wykazania
@@ -34,7 +34,7 @@ Kwoty z ofert i 10–15% zapasu.
 
 ## C. Zawyżony
 
-Kwoty większe od prawdziwych.
+Kwoty większe od prawdziwych. Bank porówna kwoty ze swoimi tabelami i może zadać pytania. Podawanie nieprawdziwych danych jest ryzykowne i może skończyć się odmową.
 
 - **Plusy:** brak
 - **Minusy:** musisz rozliczyć pracę, której nie było

@@ -56,7 +56,7 @@ Cena jest praktycznie taka sama. O wyborze decyduje miejsce: gipsowy jest gładk
 
 ## A. Gipsowy maszynowy
 
-Gładka szara lub biała warstwa.
+Gładka szara lub biała warstwa. Maszyna podaje masę, a ekipa wyrównuje ją długą łatą. Ściana jest gładka i ciepła w dotyku, ale nie lubi stałej wilgoci.
 
 - **Plusy:** szybki, prawie gotowy do malowania
 - **Minusy:** miękki, nie lubi stałej wilgoci
@@ -64,7 +64,7 @@ Gładka szara lub biała warstwa.
 
 ## B. Cementowo-wapienny
 
-Twardszy tynk zacierany.
+Twardszy tynk zacierany. Lepiej znosi wodę, uderzenia i sól z butów. Powierzchnia jest lekko szorstka, więc pod gładką farbę potrzebuje gładzi.
 
 - **Plusy:** odporny na wilgoć i uderzenia
 - **Minusy:** szorstki, schnie wolniej, zwykle potrzebuje gładzi
@@ -72,7 +72,7 @@ Twardszy tynk zacierany.
 
 ## C. Suchy tynk z płyt
 
-Płyty klejone do ściany.
+Płyty klejone do ściany. Nie wnosi do domu wody, więc od razu można malować. Ściana brzmi pusto po zapukaniu, a ciężkie szafki wymagają odpowiednich kołków.
 
 - **Plusy:** bez wody i czekania
 - **Minusy:** głuchy odgłos, trudniej o szczelność
@@ -80,7 +80,7 @@ Płyty klejone do ściany.
 
 ## D. Gliniany
 
-Naturalna glina.
+Naturalna glina. Pochłania nadmiar pary i oddaje ją, gdy jest sucho. Potrzebuje doświadczonego wykonawcy i nie nadaje się pod prysznic.
 
 - **Plusy:** reguluje wilgotność, wygląd
 - **Minusy:** cena, wrażliwość na wodę

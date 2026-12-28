@@ -22,7 +22,7 @@ Najlepsza jest droga publiczna. Przy prywatnej domagaj się zapisu w księdze wi
 
 ## A. Droga publiczna
 
-Działka przylega do drogi gminnej lub innej publicznej.
+Działka przylega do drogi gminnej lub innej publicznej. Nikt nie może zabronić Ci przejazdu, a gmina odpowiada za utrzymanie. Do budowy zjazdu z drogi na działkę potrzebna jest zgoda jej zarządcy.
 
 - **Plusy:** brak sporów, utrzymanie po stronie zarządcy
 - **Minusy:** ruch i hałas
@@ -30,7 +30,7 @@ Działka przylega do drogi gminnej lub innej publicznej.
 
 ## B. Udział w drodze prywatnej
 
-Jesteś współwłaścicielem drogi.
+Jesteś współwłaścicielem drogi. Udział jest wpisany do księgi wieczystej i sprzedaje się go razem z działką. Koszty odśnieżania i napraw dzielicie między sobą, najlepiej według spisanych zasad.
 
 - **Plusy:** mocny tytuł prawny
 - **Minusy:** wspólne koszty i zgody na prace
@@ -38,7 +38,7 @@ Jesteś współwłaścicielem drogi.
 
 ## C. Służebność przejazdu
 
-Prawo przejazdu przez cudzą działkę.
+Prawo przejazdu przez cudzą działkę. Działka nie dotyka drogi, więc przejeżdżasz przez grunt sąsiada. Prawo musi być wpisane do księgi wieczystej i obejmować także prowadzenie rur i kabli.
 
 - **Plusy:** tańsza działka
 - **Minusy:** spory o utrzymanie i media w drodze

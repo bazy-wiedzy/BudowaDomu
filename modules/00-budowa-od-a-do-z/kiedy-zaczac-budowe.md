@@ -20,7 +20,7 @@ Jeśli budowa ma przeczekać mrozy: [Zima i przerwa w budowie](../46-zima-i-prze
 
 ## A. Start wiosną
 
-Fundamenty po przymrozkach, dach jesienią.
+Fundamenty po przymrozkach, dach jesienią. Masz przed sobą najdłuższy okres dobrej pogody, więc drobne opóźnienia nie są groźne. To też czas największego ruchu, dlatego ekipy rezerwuje się jesienią.
 
 - **Plusy:** długi sezon, zapas na opóźnienia
 - **Minusy:** największy popyt na ekipy
@@ -28,7 +28,7 @@ Fundamenty po przymrozkach, dach jesienią.
 
 ## B. Start latem lub jesienią
 
-Stan zero przed zimą, mury wiosną.
+Stan zero przed zimą, mury wiosną. Fundament zimuje przykryty i zasypany, a na wiosnę murarze wchodzą od razu. Trzeba dobrze zabezpieczyć izolacje i rury wystające z podłogi.
 
 - **Plusy:** łatwiej o termin
 - **Minusy:** fundament trzeba zabezpieczyć na zimę, mało zapasu
@@ -36,7 +36,7 @@ Stan zero przed zimą, mury wiosną.
 
 ## C. Budowa przez zimę
 
-Prace przy niskich temperaturach z dodatkami i osłonami.
+Prace przy niskich temperaturach z dodatkami i osłonami. Beton i zaprawy potrzebują ciepła, więc dochodzą maty, nagrzewnice i dodatki. Najlepiej znoszą to technologie suche, składane z gotowych elementów.
 
 - **Plusy:** krótszy czas całości
 - **Minusy:** ryzyko błędów w betonie i murowaniu

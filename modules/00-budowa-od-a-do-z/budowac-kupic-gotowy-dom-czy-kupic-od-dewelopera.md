@@ -20,7 +20,7 @@ Są też dwie drogi pośrednie: [przejęcie rozpoczętej budowy](../58-przejecie
 
 ## A. Budowa własna
 
-Działka, projekt i budowa pod siebie.
+Działka, projekt i budowa pod siebie. Prowadzisz ją sam, z architektem i kierownikiem albo przez generalnego wykonawcę. Od zakupu działki do przeprowadzki mija zwykle od dwóch do trzech lat.
 
 - **Plusy:** dom dopasowany do potrzeb, kontrola nad jakością, koszty rozłożone w czasie
 - **Minusy:** zwykle 1,5–3 lata, stres, ryzyko przekroczenia budżetu
@@ -28,7 +28,7 @@ Działka, projekt i budowa pod siebie.
 
 ## B. Dom z rynku wtórnego
 
-Istniejący dom, często z ogrodem i mediami.
+Istniejący dom, często z ogrodem i mediami. Oglądasz to, co kupujesz, razem z sąsiadami i ruchem ulicznym. Przed umową zabierz inspektora, bo dach, instalacje i wilgoć decydują, ile naprawdę kosztuje ten dom.
 
 - **Plusy:** widać, co się kupuje, można zamieszkać szybko
 - **Minusy:** ukryte wady, starsza izolacja i instalacje, remont
@@ -36,7 +36,7 @@ Istniejący dom, często z ogrodem i mediami.
 
 ## C. Dom od dewelopera
 
-Nowy dom, zwykle w stanie deweloperskim.
+Nowy dom, zwykle w stanie deweloperskim. Dostajesz ściany, tynki, wylewki i podejścia instalacji, a resztę wykańczasz sam. Układ i ustawienie na działce są już ustalone, więc wpływ na projekt masz niewielki.
 
 - **Plusy:** mało formalności, jedna strona umowy, rękojmia
 - **Minusy:** mała działka, narzucony układ, wykończenie po Twojej stronie

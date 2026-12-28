@@ -18,7 +18,7 @@ Najlepiej na parterze, przy ścianie zewnętrznej, blisko łazienki i kuchni, al
 
 ## A. Parter, przy garażu lub wiatrołapie
 
-Osobne drzwi, blisko wjazdu.
+Osobne drzwi, blisko wjazdu. Rury od przyłączy są krótkie, a serwisant nie chodzi po domu. Hałas pracuje obok auta, a nie obok sypialni.
 
 - **Plusy:** łatwy serwis, hałas daleko od pokoi, krótkie przyłącza
 - **Minusy:** zajmuje metry na parterze
@@ -26,7 +26,7 @@ Osobne drzwi, blisko wjazdu.
 
 ## B. Razem z pralnią
 
-Pralka, suszarka i urządzenia w jednym miejscu.
+Pralka, suszarka i urządzenia w jednym miejscu. Woda i odpływ są wspólne, więc oszczędzasz osobne pomieszczenie. Trzeba tylko zostawić wolne dojście do każdego urządzenia i dobrą wentylację.
 
 - **Plusy:** jeden odpływ i jedna wentylacja, oszczędność miejsca
 - **Minusy:** ciepło, wilgoć i kurz; mniej miejsca na serwis
@@ -34,7 +34,7 @@ Pralka, suszarka i urządzenia w jednym miejscu.
 
 ## C. Poddasze
 
-Urządzenia pod skosami.
+Urządzenia pod skosami. Parter zostaje dla ludzi, ale każdy przeciek leci w dół. Strop musi unieść pełny zasobnik, a jego wniesienie warto zaplanować przed schodami.
 
 - **Plusy:** parter zostaje wolny
 - **Minusy:** ciężki zasobnik nad pokojami, ryzyko zalania, drgania, trudne wniesienie sprzętu

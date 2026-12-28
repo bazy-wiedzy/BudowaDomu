@@ -19,7 +19,7 @@ Najpierw to, czego nie da się wymienić: ocieplenie i szczelność. Urządzenia
 
 ## A. Ocieplenie i szczelność
 
-Grubsza izolacja, dobre połączenia.
+Grubsza izolacja, dobre połączenia. Działa przez kilkadziesiąt lat, nie zużywa prądu i się nie psuje. Później poprawienie tego oznacza rozbiórkę elewacji, podłogi lub dachu.
 
 - **Plusy:** działa bezobsługowo przez dekady
 - **Minusy:** później prawie niemożliwe do poprawy
@@ -27,7 +27,7 @@ Grubsza izolacja, dobre połączenia.
 
 ## B. Lepsze okna i osłony
 
-Trzy szyby, ciepły montaż, żaluzje.
+Trzy szyby, ciepły montaż, żaluzje. Zimą przy szybie nie wieje chłodem, a latem żaluzja zatrzymuje słońce na zewnątrz. Komfort czuć od pierwszego dnia.
 
 - **Plusy:** komfort przy oknie, mniej upału
 - **Minusy:** wysoki koszt
@@ -35,7 +35,7 @@ Trzy szyby, ciepły montaż, żaluzje.
 
 ## C. Rekuperacja
 
-Odzysk ciepła z powietrza.
+Odzysk ciepła z powietrza. Świeże powietrze płynie przy zamkniętych oknach, a ciepło z wywiewu zostaje w domu. Kanały trzeba ułożyć przed tynkami i sufitami.
 
 - **Plusy:** świeże powietrze, niższe straty
 - **Minusy:** kanały i serwis
@@ -43,7 +43,7 @@ Odzysk ciepła z powietrza.
 
 ## D. Fotowoltaika
 
-Produkcja własnego prądu.
+Produkcja własnego prądu. Obniża rachunki, ale nie sprawia, że dom potrzebuje mniej ciepła. Panele łatwo dołożyć później, jeśli dziś przygotujesz trasę kabli.
 
 - **Plusy:** niższe rachunki
 - **Minusy:** zależna od zasad rozliczeń

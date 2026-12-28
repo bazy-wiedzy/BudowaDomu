@@ -66,7 +66,7 @@ Dwa podjazdy z tej samej kostki. Pod pierwszym jest 30 cm zagęszczonego kruszyw
 
 ## A. Kostka betonowa
 
-Elementy na podsypce.
+Elementy na podsypce. Małe kostki rozkładają ciężar auta, a pojedynczą da się wymienić. Trzyma się tak dobrze, jak dobrze ubito kruszywo pod spodem.
 
 - **Plusy:** trwała, naprawialna
 - **Minusy:** chwasty, plamy
@@ -74,7 +74,7 @@ Elementy na podsypce.
 
 ## B. Płyty wielkoformatowe
 
-Duże betonowe płyty.
+Duże betonowe płyty. Wyglądają nowocześnie i mają mało fug. Pod kołami łatwiej pękają, dlatego grubość i podbudowę dobiera się do samochodu.
 
 - **Plusy:** nowoczesny wygląd
 - **Minusy:** grubość i podbudowa, pękanie
@@ -82,7 +82,7 @@ Duże betonowe płyty.
 
 ## C. Żwir w kratce
 
-Kruszywo stabilizowane.
+Kruszywo stabilizowane. Plastikowe komórki nie pozwalają kamykom się rozjeżdżać. Deszcz wsiąka na miejscu, ale odśnieżanie łopatą jest trudniejsze.
 
 - **Plusy:** tani, przepuszcza wodę
 - **Minusy:** przemieszczanie, trudne odśnieżanie
@@ -90,7 +90,7 @@ Kruszywo stabilizowane.
 
 ## D. Płyty ażurowe z trawą
 
-Beton z otworami.
+Beton z otworami. Trawa rośnie w otworach, a auto stoi na betonie. Sprawdza się przy rzadko używanych miejscach, bo pod stale stojącym autem zieleń ginie.
 
 - **Plusy:** zielony i przepuszczalny
 - **Minusy:** nierówny do chodzenia
@@ -98,7 +98,7 @@ Beton z otworami.
 
 ## E. Beton lany
 
-Płyta zacierana lub szczotkowana.
+Płyta zacierana lub szczotkowana. Powstaje jedna gładka płyta, którą łatwo zamieść. Nacięcia kontrolują pęknięcia, a dostęp do rur pod spodem wymaga kucia.
 
 - **Plusy:** jednolity
 - **Minusy:** rysy, dylatacje, brak wsiąkania

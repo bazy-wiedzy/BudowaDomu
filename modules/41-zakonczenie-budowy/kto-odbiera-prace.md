@@ -18,7 +18,7 @@ Do odbioru stanu deweloperskiego wynajmij niezależną osobę z przyrządami. Ko
 
 ## A. Samodzielnie
 
-Lista kontrolna i poziomica.
+Lista kontrolna i poziomica. Sprawdzasz to, co widać: równość ścian, działanie okien, spadki i wodę. Wystarcza przy drobnych pracach, nie przy konstrukcji.
 
 - **Plusy:** bez kosztu
 - **Minusy:** łatwo pominąć ukryte wady
@@ -26,7 +26,7 @@ Lista kontrolna i poziomica.
 
 ## B. Kierownik budowy
 
-Zna przebieg prac.
+Zna przebieg prac. Wie, co schowano pod tynkiem, bo widział to wcześniej. Pamiętaj, że może oceniać także własną wcześniejszą pracę.
 
 - **Plusy:** wiedza o konstrukcji
 - **Minusy:** może oceniać własny nadzór
@@ -34,7 +34,7 @@ Zna przebieg prac.
 
 ## C. Niezależny inspektor
 
-Pomiary, kamera termowizyjna, protokół.
+Pomiary, kamera termowizyjna, protokół. Przywozi laser, wilgotnościomierz i kamerę, która pokazuje zimne miejsca. Nie zna ekipy, więc pisze to, co widzi.
 
 - **Plusy:** mocny argument w sporze
 - **Minusy:** koszt

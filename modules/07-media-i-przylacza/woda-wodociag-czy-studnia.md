@@ -24,7 +24,7 @@ Wodociąg, jeśli jest w rozsądnej odległości. Studnia świetnie sprawdza si�
 
 ## A. Wodociąg
 
-Przyłącze do sieci.
+Przyłącze do sieci. Masz stałe ciśnienie i wodę badaną przez dostawcę. Na działkę wchodzi rura do studzienki lub kotłowni, a tam stoi wodomierz.
 
 - **Plusy:** stała jakość i ciśnienie, zero obsługi
 - **Minusy:** opłaty, koszt przyłącza rośnie z odległością
@@ -32,7 +32,7 @@ Przyłącze do sieci.
 
 ## B. Studnia głębinowa
 
-Odwiert z pompą i hydroforem.
+Odwiert z pompą i hydroforem. Wiertnica schodzi do warstwy wodonośnej, a pompa tłoczy wodę do zbiornika w domu. Jakość sprawdzasz sam w laboratorium i często potrzebujesz filtrów.
 
 - **Plusy:** niezależność, tania woda
 - **Minusy:** nie działa bez prądu, badania i uzdatnianie
@@ -40,7 +40,7 @@ Odwiert z pompą i hydroforem.
 
 ## C. Wodociąg i studnia do ogrodu
 
-Dwa rozdzielone obiegi.
+Dwa rozdzielone obiegi. Dom pije z sieci, a trawnik z płytkiej, tańszej studni. Rury obu obiegów nie mogą się nigdzie łączyć.
 
 - **Plusy:** podlewanie bez wysokich rachunków
 - **Minusy:** dwa koszty

@@ -22,7 +22,7 @@ Okna dachowe dają najwięcej światła za najmniejsze pieniądze. Od południa 
 
 ## A. Okna dachowe
 
-Okna w połaci.
+Okna w połaci. Światło wpada z góry i sięga głęboko w pokój. Otwór trzeba dobrze ocieplić i uszczelnić, bo to przerwa w całym dachu.
 
 - **Plusy:** dużo światła, niski koszt
 - **Minusy:** przegrzewanie, odgłos deszczu
@@ -30,7 +30,7 @@ Okna w połaci.
 
 ## B. Lukarny
 
-Pionowe okno z własnym daszkiem.
+Pionowe okno z własnym daszkiem. Pod daszkiem masz pełną wysokość i zwykły parapet. Każda lukarna to jednak mały dach z dodatkowymi obróbkami, ścianami i kosztami.
 
 - **Plusy:** więcej wysokości, widok
 - **Minusy:** obróbki, mostki, koszt
@@ -38,7 +38,7 @@ Pionowe okno z własnym daszkiem.
 
 ## C. Okna w ścianach szczytowych
 
-Zwykłe okna pionowe.
+Zwykłe okna pionowe. Są najprostsze i najtańsze, bo nie naruszają dachu. Dają światło tylko pokojom na końcach domu, środek pozostaje ciemny.
 
 - **Plusy:** proste, łatwo osłonić
 - **Minusy:** tylko pokoje przy szczytach

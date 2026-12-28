@@ -24,7 +24,7 @@ Na gruncie liczy się ciepło i twardość, na piętrze tłumienie kroków. To d
 
 ## A. Twardy styropian podłogowy
 
-EPS o podanej wytrzymałości.
+EPS o podanej wytrzymałości. Musi unieść wylewkę, meble i ludzi bez uginania się. Układa się go w dwóch warstwach na mijankę, żeby nie było szczelin.
 
 - **Plusy:** tani, pod podłogówkę
 - **Minusy:** słabo tłumi kroki
@@ -32,7 +32,7 @@ EPS o podanej wytrzymałości.
 
 ## B. Styropian akustyczny lub wełna podłogowa
 
-Sprężysta warstwa pod wylewką.
+Sprężysta warstwa pod wylewką. Ugina się pod krokami i nie przekazuje ich stropowi. Wylewka musi być od ścian oddzielona taśmą, inaczej cały efekt przepada.
 
 - **Plusy:** cichsze piętro
 - **Minusy:** dokładny montaż, bez mostków przy ścianach
@@ -40,7 +40,7 @@ Sprężysta warstwa pod wylewką.
 
 ## C. Płyty PIR
 
-Bardzo ciepła cienka izolacja.
+Bardzo ciepła cienka izolacja. Przydają się tam, gdzie brakuje wysokości, na przykład przy progu tarasu. Hałasu nie tłumią, więc na piętrze same nie wystarczą.
 
 - **Plusy:** oszczędza wysokość
 - **Minusy:** cena, słaba akustyka

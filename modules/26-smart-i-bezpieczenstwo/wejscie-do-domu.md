@@ -18,7 +18,7 @@ Zamek elektroniczny jest wygodny, o ile zostaje zwykły klucz na awarię.
 
 ## A. Klucz
 
-Wkładka mechaniczna.
+Wkładka mechaniczna. Działa zawsze, także bez prądu i zasięgu. Zgubiony klucz oznacza wymianę wkładki, więc wybierz taką z kartą do dorabiania.
 
 - **Plusy:** niezawodny
 - **Minusy:** zgubienie, dorabianie
@@ -26,7 +26,7 @@ Wkładka mechaniczna.
 
 ## B. Klawiatura lub czytnik
 
-Kod, karta albo odcisk palca.
+Kod, karta albo odcisk palca. Dziecko nie zgubi palca ani kodu, a opiekunce nadasz osobny. Czytnik trzeba osłonić przed deszczem i mieć klucz na awarię.
 
 - **Plusy:** dzieci bez kluczy
 - **Minusy:** zasilanie, serwis
@@ -34,7 +34,7 @@ Kod, karta albo odcisk palca.
 
 ## C. Zamek sterowany telefonem
 
-Nakładka lub zamek elektroniczny.
+Nakładka lub zamek elektroniczny. Otwierasz drzwi kurierowi, będąc w pracy, i widzisz, kto kiedy wszedł. Wymaga ładowania baterii i aktualizacji aplikacji.
 
 - **Plusy:** zdalne wpuszczanie
 - **Minusy:** bateria, bezpieczeństwo aplikacji

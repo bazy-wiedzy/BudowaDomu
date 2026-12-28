@@ -24,7 +24,7 @@ Do nastroju i awaryjnego grzania wystarczy szczelna koza z dopływem powietrza z
 
 ## A. Bez kominka
 
-Rezygnacja.
+Rezygnacja. Zyskujesz ścianę w salonie i pieniądze, a tracisz zapas ciepła na czas awarii. Jeśli prąd często znika, pomyśl o innym zabezpieczeniu.
 
 - **Plusy:** więcej miejsca, czystość
 - **Minusy:** brak ognia i zapasowego ciepła
@@ -32,7 +32,7 @@ Rezygnacja.
 
 ## B. Wolnostojący piecyk
 
-Koza na drewno lub pellet.
+Koza na drewno lub pellet. Mała, stoi na podłodze i nagrzewa pokój w pół godziny. Łatwo ją wymienić, a z rurą doprowadzającą powietrze pasuje do szczelnego domu.
 
 - **Plusy:** prosty montaż, działa bez prądu w wersji na drewno
 - **Minusy:** miejsce, popiół
@@ -40,7 +40,7 @@ Koza na drewno lub pellet.
 
 ## C. Kominek w zabudowie
 
-Wkład z obudową.
+Wkład z obudową. Szyba jest częścią ściany, więc wygląda najbardziej efektownie. Obudowa musi być niepalna i mieć kratki, przez które wyjdzie gorące powietrze.
 
 - **Plusy:** wygląd
 - **Minusy:** przegrzewa ciepły dom
@@ -48,7 +48,7 @@ Wkład z obudową.
 
 ## D. Piec akumulacyjny
 
-Ciężka masa oddająca ciepło przez godziny.
+Ciężka masa oddająca ciepło przez godziny. Palisz raz lub dwa razy dziennie, a kamienna lub ceramiczna masa grzeje łagodnie do wieczora. Waży dużo, więc potrzebuje fundamentu w projekcie.
 
 - **Plusy:** łagodne ciepło
 - **Minusy:** ciężar, cena, zdun
@@ -56,7 +56,7 @@ Ciężka masa oddająca ciepło przez godziny.
 
 ## E. Biokominek
 
-Płomień na etanolu.
+Płomień na etanolu. Nie potrzebuje komina, ale daje mało ciepła i zużywa tlen z pokoju. Paliwa nigdy nie dolewaj do gorącego palnika, bo może wybuchnąć płomieniem.
 
 - **Plusy:** bez komina
 - **Minusy:** zużywa tlen, ryzyko pożaru, prawie nie grzeje

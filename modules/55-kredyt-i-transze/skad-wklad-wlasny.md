@@ -18,7 +18,7 @@ Najwygodniejszym wkładem jest opłacona działka. Zostaw jednak gotówkę na st
 
 ## A. Działka
 
-Rzeczoznawca wycenia działkę, a bank zalicza jej wartość.
+Rzeczoznawca wycenia działkę, a bank zalicza jej wartość. Jeśli jest spłacona, jej wartość często wystarcza za sporą część wkładu. Wycenę robi osoba wskazana lub akceptowana przez bank.
 
 - **Plusy:** nie zamraża gotówki
 - **Minusy:** bank może wycenić ją niżej, niż zapłaciłeś
@@ -26,7 +26,7 @@ Rzeczoznawca wycenia działkę, a bank zalicza jej wartość.
 
 ## B. Gotówka
 
-Własne pieniądze wydajesz zwykle przed pierwszą transzą.
+Własne pieniądze wydajesz zwykle przed pierwszą transzą. Bank zwykle chce zobaczyć, że zaczynasz za swoje. Zostaw osobno poduszkę na opóźnioną wypłatę.
 
 - **Plusy:** proste do wykazania
 - **Minusy:** może zabraknąć na niespodzianki
@@ -34,7 +34,7 @@ Własne pieniądze wydajesz zwykle przed pierwszą transzą.
 
 ## C. Wykonane już prace
 
-Bank zalicza wartość tego, co stoi, po wycenie i fakturach.
+Bank zalicza wartość tego, co stoi, po wycenie i fakturach. Fundament i ściany podnoszą wartość zabezpieczenia. Zbieraj faktury na swoje nazwisko, zdjęcia i wpisy w dzienniku budowy.
 
 - **Plusy:** mniejszy kredyt, widać postęp
 - **Minusy:** nie każdy bank to przyjmie, liczą się dokumenty

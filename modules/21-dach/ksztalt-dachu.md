@@ -24,7 +24,7 @@ Najtańszy i najmniej kłopotliwy jest dwuspadowy bez lukarn. Najpierw sprawdź,
 
 ## A. Dwuspadowy
 
-Dwie połacie i szczyty.
+Dwie połacie i szczyty. Woda i śnieg spływają na dwie strony bez zatrzymywania. Jest prosty, tani i dobrze przyjmuje panele, a pod spodem mieści się poddasze.
 
 - **Plusy:** prosty, dobry pod fotowoltaikę
 - **Minusy:** wysokie ściany szczytowe
@@ -32,7 +32,7 @@ Dwie połacie i szczyty.
 
 ## B. Czterospadowy
 
-Cztery połacie.
+Cztery połacie. Ze wszystkich stron jest okap, który osłania ściany. Zużywa więcej materiału na docinki, a miejsca na panele i poddasze zostaje mniej.
 
 - **Plusy:** osłania ściany, niska bryła
 - **Minusy:** więcej naroży i odpadów, mniejsze poddasze
@@ -40,7 +40,7 @@ Cztery połacie.
 
 ## C. Wielospadowy z koszami
 
-Wiele połaci i załamań.
+Wiele połaci i załamań. Tam, gdzie spotykają się dwie połacie, powstaje kosz zbierający wodę i liście. To najdroższa wersja i najczęstsze miejsce przecieków.
 
 - **Plusy:** urozmaicony wygląd
 - **Minusy:** kosze są miejscem przecieków, trudno o panele
@@ -48,7 +48,7 @@ Wiele połaci i załamań.
 
 ## D. Płaski
 
-Minimalny spadek i warstwy izolacji.
+Minimalny spadek i warstwy izolacji. Wbrew nazwie ma lekki spadek do wpustów lub rynny. Dom wygląda nowocześnie i wykorzystuje całą wysokość, ale wymaga przeglądów dwa razy w roku.
 
 - **Plusy:** pełna kondygnacja, nowoczesny wygląd
 - **Minusy:** wymaga starannej hydroizolacji i przeglądów
@@ -56,7 +56,7 @@ Minimalny spadek i warstwy izolacji.
 
 ## E. Jednospadowy
 
-Jedna połać.
+Jedna połać. Prosta konstrukcja, jedna rynna i możliwość wysokich okien po wyższej stronie. Skierowany na południe świetnie nadaje się pod panele.
 
 - **Plusy:** prosty, wysoka strona może doświetlać
 - **Minusy:** nierówne wysokości ścian

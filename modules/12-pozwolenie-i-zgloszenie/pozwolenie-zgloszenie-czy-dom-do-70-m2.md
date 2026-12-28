@@ -18,7 +18,7 @@ Pozwolenie daje największą pewność prawną. Uproszczona procedura do 70 m² 
 
 ## A. Pozwolenie na budowę
 
-Decyzja administracyjna.
+Decyzja administracyjna. Urząd sprawdza projekt i wydaje dokument, na który można się powołać w banku i przy sprzedaży. Budować wolno, gdy decyzja stanie się ostateczna.
 
 - **Plusy:** pewna podstawa, dopuszcza oddziaływanie na sąsiednie działki
 - **Minusy:** dłużej, sąsiad może być stroną
@@ -26,7 +26,7 @@ Decyzja administracyjna.
 
 ## B. Zgłoszenie z projektem
 
-Brak sprzeciwu urzędu zamiast decyzji.
+Brak sprzeciwu urzędu zamiast decyzji. Składasz ten sam rodzaj projektu, ale zamiast decyzji czekasz, czy urząd nie zgłosi sprzeciwu. Warunkiem jest, żeby dom nie wpływał na sąsiednie działki.
 
 - **Plusy:** szybciej
 - **Minusy:** obszar oddziaływania musi mieścić się na działce
@@ -34,7 +34,7 @@ Brak sprzeciwu urzędu zamiast decyzji.
 
 ## C. Dom do 70 m² na własne potrzeby
 
-Uproszczone zgłoszenie, do dwóch kondygnacji.
+Uproszczone zgłoszenie, do dwóch kondygnacji. Oświadczasz, że budujesz dla siebie, i możesz zacząć szybciej. W wersji bez kierownika budowy odpowiedzialność za bezpieczeństwo spada na Ciebie.
 
 - **Plusy:** można zacząć od razu, bez obowiązkowego kierownika
 - **Minusy:** odpowiedzialność za budowę po stronie inwestora

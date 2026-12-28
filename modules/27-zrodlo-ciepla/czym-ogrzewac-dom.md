@@ -42,7 +42,7 @@ Do gazu dolicz przyłącze, komin i stałe opłaty. Od 1 stycznia 2030 r. nowe p
 
 ## A. Pompa ciepła
 
-Przenosi ciepło z powietrza lub gruntu.
+Przenosi ciepło z powietrza lub gruntu. Z jednej jednostki prądu robi zwykle trzy lub cztery jednostki ciepła. Najlepiej współpracuje z podłogówką i dobrze ocieplonym domem.
 
 - **Plusy:** niski koszt pracy, może chłodzić, bez komina
 - **Minusy:** wyższy koszt zakupu, wymaga dobrego doboru
@@ -50,7 +50,7 @@ Przenosi ciepło z powietrza lub gruntu.
 
 ## B. Kocioł gazowy kondensacyjny
 
-Spala gaz z sieci.
+Spala gaz z sieci. Mały, wiszący na ścianie i sprawny także przy grzejnikach. Zależysz jednak od cen gazu i przepisów, a do domu trzeba doprowadzić przyłącze.
 
 - **Plusy:** tańszy zakup, wysoka moc
 - **Minusy:** opłaty stałe, przeglądy, niepewność przepisów
@@ -58,7 +58,7 @@ Spala gaz z sieci.
 
 ## C. Kocioł na pellet
 
-Automatyczne podawanie paliwa z drewna.
+Automatyczne podawanie paliwa z drewna. Podajnik sam dosypuje paliwo, ale zasobnik, popiół i czyszczenie to Twoja robota. Potrzebujesz komina, składu i suchego dojścia.
 
 - **Plusy:** niezależny od gazu
 - **Minusy:** magazyn, popiół, obsługa, komin
@@ -66,7 +66,7 @@ Automatyczne podawanie paliwa z drewna.
 
 ## D. Ogrzewanie elektryczne bezpośrednie
 
-Maty, folie lub grzejniki.
+Maty, folie lub grzejniki. Instalacja jest najtańsza i prawie się nie psuje. Rachunki są za to najwyższe, więc pasuje do bardzo ciepłego albo małego domu.
 
 - **Plusy:** tani i prosty montaż
 - **Minusy:** najdroższa kilowatogodzina ciepła

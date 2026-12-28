@@ -18,7 +18,7 @@ Czteroosobowej rodzinie zwykle wystarcza 110–140 m² dobrze zaplanowanej powie
 
 ## A. Do 100 m²
 
-Kompaktowy dom.
+Kompaktowy dom. Mieści salon z kuchnią, dwie lub trzy sypialnie i łazienkę, jeśli korytarze są krótkie. Wymaga przemyślanych szaf, bo nie ma zbędnych pokoi.
 
 - **Plusy:** tani w budowie i utrzymaniu
 - **Minusy:** mało miejsca do przechowywania
@@ -26,7 +26,7 @@ Kompaktowy dom.
 
 ## B. 110–140 m²
 
-Salon, trzy sypialnie, gabinet, technika.
+Salon, trzy sypialnie, gabinet, technika. To najczęstszy wybór rodziny z dwójką dzieci. Zostaje miejsce na drugą łazienkę i pomieszczenie techniczne, a sprzątanie nie zajmuje całej soboty.
 
 - **Plusy:** dobry kompromis
 - **Minusy:** wymaga sprawnego układu
@@ -34,7 +34,7 @@ Salon, trzy sypialnie, gabinet, technika.
 
 ## C. Ponad 160 m²
 
-Dom z dużym zapasem.
+Dom z dużym zapasem. Każdy ma własny pokój, a goście nocują bez rozkładania kanapy. Rosną jednak nie tylko koszty budowy, ale też podatek, ogrzewanie i późniejsze remonty.
 
 - **Plusy:** przestrzeń, pokój gościnny
 - **Minusy:** sprzątanie, ogrzewanie, wykończenie

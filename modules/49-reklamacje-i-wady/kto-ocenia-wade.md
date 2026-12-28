@@ -18,7 +18,7 @@ Drobne rzeczy wystarczy pokazać inspektorowi, który znał budowę. Przy pękni
 
 ## A. Inspektor lub kierownik z budowy
 
-Osoba, która zna projekt i zdjęcia.
+Osoba, która zna projekt i zdjęcia. Szybko powie, czy to usterka i jak ją naprawić. Jeśli sam odpowiadał za te prace, potrzebujesz jeszcze kogoś z zewnątrz.
 
 - **Plusy:** szybko i tanio
 - **Minusy:** kierownik opłacany przez wykonawcę nie jest bezstronny
@@ -26,7 +26,7 @@ Osoba, która zna projekt i zdjęcia.
 
 ## B. Niezależny rzeczoznawca
 
-Opinia ze zdjęciami, pomiarami i sposobem naprawy.
+Opinia ze zdjęciami, pomiarami i sposobem naprawy. Dostajesz dokument, który możesz dołączyć do reklamacji. Zapytaj o uprawnienia i o to, czy opinia wskaże przyczynę, a nie tylko opisze pęknięcie.
 
 - **Plusy:** mocny argument w rozmowie i mediacji
 - **Minusy:** kosztuje; dla sądu to opinia prywatna
@@ -34,7 +34,7 @@ Opinia ze zdjęciami, pomiarami i sposobem naprawy.
 
 ## C. Biegły powołany przez sąd
 
-Można wnioskować o zabezpieczenie dowodu jeszcze przed procesem.
+Można wnioskować o zabezpieczenie dowodu jeszcze przed procesem. Jego opinia ma w procesie największą wagę. Trwa to długo, więc wcześniej zabezpiecz zdjęcia i nie naprawiaj wszystkiego przed oględzinami.
 
 - **Plusy:** największa waga w sporze
 - **Minusy:** trwa, wymaga wniosku i zaliczki

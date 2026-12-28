@@ -22,7 +22,7 @@ Montaż z taśmami to dobry standard. Wysunięcie w warstwę ocieplenia wybierz 
 
 ## A. W murze na pianę
 
-Kotwy i piana.
+Kotwy i piana. Pianka wypełnia szczelinę i trzyma ciepło, ale bez osłony nasiąka i kruszeje. Tak montowało się okna kiedyś, dziś to zwykle za mało.
 
 - **Plusy:** tanio
 - **Minusy:** piana bez osłony chłonie wilgoć i traci szczelność
@@ -30,7 +30,7 @@ Kotwy i piana.
 
 ## B. W murze z taśmami
 
-Szczelnie od środka, paroprzepuszczalnie od zewnątrz.
+Szczelnie od środka, paroprzepuszczalnie od zewnątrz. Od środka taśma nie wpuszcza pary, a od zewnątrz pozwala jej wyjść i zatrzymuje deszcz. Pianka w środku pozostaje dzięki temu sucha.
 
 - **Plusy:** trwała szczelność
 - **Minusy:** dopłata, dokładność
@@ -38,7 +38,7 @@ Szczelnie od środka, paroprzepuszczalnie od zewnątrz.
 
 ## C. W warstwie ocieplenia
 
-Okno na konsolach lub systemowych profilach.
+Okno na konsolach lub systemowych profilach. Okno wysuwa się przed mur, tam gdzie biegnie ocieplenie. Znika zimny pas wokół ramy, ale potrzebne są specjalne wsporniki i wprawna ekipa.
 
 - **Plusy:** najmniejszy mostek cieplny
 - **Minusy:** koszt, wytrzymałość mocowań

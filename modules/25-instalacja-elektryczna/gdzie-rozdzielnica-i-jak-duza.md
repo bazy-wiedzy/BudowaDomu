@@ -18,7 +18,7 @@ Zostaw 20–30% wolnego miejsca. W domu piętrowym rozważ drugą rozdzielnicę.
 
 ## A. Jedna centralna
 
-Wszystkie obwody w jednym miejscu.
+Wszystkie obwody w jednym miejscu. Stoi zwykle w holu lub pomieszczeniu technicznym, blisko wejścia kabla do domu. Przy jednej kondygnacji wszystkie trasy są krótkie.
 
 - **Plusy:** przejrzystość
 - **Minusy:** długie przewody z piętra
@@ -26,7 +26,7 @@ Wszystkie obwody w jednym miejscu.
 
 ## B. Główna i piętrowa
 
-Podział na kondygnacje.
+Podział na kondygnacje. Na górze jest mniejsza skrzynka z zabezpieczeniami piętra. Zamiast kilkunastu długich kabli prowadzisz między nimi jeden gruby.
 
 - **Plusy:** krótsze trasy
 - **Minusy:** dodatkowa skrzynka i linia zasilająca
@@ -34,7 +34,7 @@ Podział na kondygnacje.
 
 ## C. Duża z miejscem na automatykę
 
-Szafa przygotowana pod sterowniki.
+Szafa przygotowana pod sterowniki. Obok zabezpieczeń zostaje osobne pole na sterowniki, zasilacze i sieć. Potrzebuje więcej głębokości, wentylacji i spokojnego miejsca z dala od sypialni.
 
 - **Plusy:** gotowość na rozbudowę
 - **Minusy:** miejsce i koszt

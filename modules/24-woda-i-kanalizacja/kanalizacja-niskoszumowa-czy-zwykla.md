@@ -18,7 +18,7 @@ Dopłać tylko tam, gdzie pion przechodzi obok salonu lub sypialni.
 
 ## A. Zwykłe PVC
 
-Lekkie rury.
+Lekkie rury. Tanie i dostępne wszędzie, dobre tam, gdzie nikt nie śpi. Cienka ścianka przenosi dźwięk spływającej wody.
 
 - **Plusy:** tanie
 - **Minusy:** słychać spływ
@@ -26,7 +26,7 @@ Lekkie rury.
 
 ## B. Rury niskoszumowe
 
-Cięższe tworzywo i obejmy z gumą.
+Cięższe tworzywo i obejmy z gumą. Ciężar rury i gumowe podkładki zatrzymują szum, zanim dotrze do ściany. Dopłacasz tylko za kilka metrów pionu przy sypialni lub salonie.
 
 - **Plusy:** wyraźnie ciszej
 - **Minusy:** cena
@@ -34,7 +34,7 @@ Cięższe tworzywo i obejmy z gumą.
 
 ## C. Zwykłe rury w izolowanej zabudowie
 
-Otulina i obudowa.
+Otulina i obudowa. Rurę owija się matą, a potem zasłania dwiema warstwami płyt z wełną w środku. Skuteczne, jeśli zabudowa nie dotyka rury.
 
 - **Plusy:** tanie wyciszenie
 - **Minusy:** wymaga miejsca

@@ -25,7 +25,7 @@ Każdy system będzie szczelny przy dobrym wykonaniu i spadku. Wybierz firmę, k
 
 ## A. Papa modyfikowana dwuwarstwowa
 
-Zgrzewane warstwy bitumiczne.
+Zgrzewane warstwy bitumiczne. Dwa pasy na mijankę zakrywają się nawzajem, więc jeden błąd nie oznacza od razu przecieku. Naprawi ją prawie każdy dekarz.
 
 - **Plusy:** łatwa naprawa, dostępne ekipy
 - **Minusy:** ciemna, nagrzewa się
@@ -33,7 +33,7 @@ Zgrzewane warstwy bitumiczne.
 
 ## B. Membrana PVC lub TPO
 
-Zgrzewane arkusze.
+Zgrzewane arkusze. Lekka folia łączona gorącym powietrzem tworzy jedną powierzchnię. Szew sprawdza się specjalnym haczykiem, a prace powinna robić firma ze szkoleniem.
 
 - **Plusy:** lekka, jasna, szybka
 - **Minusy:** wrażliwa na przebicie
@@ -41,7 +41,7 @@ Zgrzewane arkusze.
 
 ## C. Membrana EPDM
 
-Guma w dużych płatach.
+Guma w dużych płatach. Na małym dachu często mieści się w jednym kawałku, bez łączeń na środku. Jest elastyczna i trwała, ale boi się ostrych przedmiotów.
 
 - **Plusy:** mało łączeń, elastyczna
 - **Minusy:** mniej wykonawców
@@ -49,7 +49,7 @@ Guma w dużych płatach.
 
 ## D. Dach zielony
 
-Roślinność nad hydroizolacją.
+Roślinność nad hydroizolacją. Rozchodniki chronią izolację przed słońcem i zatrzymują część deszczu. Dach musi unieść ciężar mokrej ziemi, a pod spodem jest warstwa odporna na korzenie.
 
 - **Plusy:** chłodzi, zatrzymuje wodę, chroni izolację
 - **Minusy:** ciężar i pielęgnacja

@@ -22,7 +22,7 @@ Dopłata do kilku centymetrów jest mała, bo robocizna pozostaje prawie taka sa
 
 ## A. Ok. 15 cm
 
-Okolice wymagań przy dobrym materiale.
+Okolice wymagań przy dobrym materiale. Wystarcza, gdy materiał jest dobry, a mur też trochę izoluje. Projektant musi potwierdzić to obliczeniem dla całej ściany.
 
 - **Plusy:** cieńsza ściana
 - **Minusy:** mały zapas
@@ -30,7 +30,7 @@ Okolice wymagań przy dobrym materiale.
 
 ## B. Ok. 20 cm
 
-Częsty wybór w nowych domach.
+Częsty wybór w nowych domach. Daje zapas względem przepisów bez dużej dopłaty. Parapety i okap trzeba dopasować do tej grubości, najlepiej już w projekcie.
 
 - **Plusy:** dobry stosunek kosztu do efektu
 - **Minusy:** głębsze ościeża
@@ -38,7 +38,7 @@ Częsty wybór w nowych domach.
 
 ## C. 25 cm i więcej
 
-Poziom pasywny.
+Poziom pasywny. Ma sens razem z bardzo dobrymi oknami i szczelnością. Okna wydają się głębiej osadzone, dlatego często wysuwa się je w stronę ocieplenia.
 
 - **Plusy:** minimalne straty
 - **Minusy:** dłuższe kołki, głębokie okna

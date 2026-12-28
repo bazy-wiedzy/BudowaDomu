@@ -22,7 +22,7 @@ W nowym domu standardem są trzy szyby. Od południa sprawdź też, ile słońca
 
 ## A. Dwie szyby
 
-Lżejszy pakiet.
+Lżejszy pakiet. Kosztuje mniej i jest lżejszy, ale zimą przy oknie czuć chłód. Dziś zostaje raczej dla garaży i budynków gospodarczych.
 
 - **Plusy:** tani, więcej światła
 - **Minusy:** zwykle nie spełni wymagań dla ogrzewanego domu
@@ -30,7 +30,7 @@ Lżejszy pakiet.
 
 ## B. Trzy szyby
 
-Standardowy ciepły pakiet.
+Standardowy ciepły pakiet. Między taflami jest gaz, który spowalnia ucieczkę ciepła. Wewnętrzna szyba jest cieplejsza, więc rzadziej paruje i można przy niej wygodnie siedzieć.
 
 - **Plusy:** ciepło przy oknie
 - **Minusy:** cięższe skrzydła
@@ -38,7 +38,7 @@ Standardowy ciepły pakiet.
 
 ## C. Trzy szyby z powłoką przeciwsłoneczną
 
-Ograniczony dopływ ciepła słonecznego.
+Ograniczony dopływ ciepła słonecznego. Cienka, prawie niewidoczna warstwa odbija część promieni. Pokój mniej się nagrzewa latem, ale także zimą dostaje mniej darmowego ciepła.
 
 - **Plusy:** mniej upału
 - **Minusy:** ciemniej, mniej darmowego ciepła zimą

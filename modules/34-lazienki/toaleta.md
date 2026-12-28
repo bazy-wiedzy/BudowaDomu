@@ -22,7 +22,7 @@ Podwieszana ze stelażem ułatwia sprzątanie i jest dziś standardem.
 
 ## A. Podwieszana
 
-Miska na stelażu w zabudowie.
+Miska na stelażu w zabudowie. Podłoga pod miską jest wolna, więc wystarczy jeden ruch mopem. Zbiornik i rury chowają się za płytkami, a serwis odbywa się przez przycisk.
 
 - **Plusy:** czysta podłoga, regulowana wysokość
 - **Minusy:** dostęp do spłuczki przez przycisk
@@ -30,7 +30,7 @@ Miska na stelażu w zabudowie.
 
 ## B. Stojąca kompaktowa
 
-Miska ze zbiornikiem.
+Miska ze zbiornikiem. Przykręcasz ją do podłogi i podłączasz jednym wężykiem. Najtańsza w naprawie, choć trudniej umyć miejsce za nią.
 
 - **Plusy:** tania, łatwa naprawa
 - **Minusy:** trudniejsze mycie
@@ -38,7 +38,7 @@ Miska ze zbiornikiem.
 
 ## C. Myjąca
 
-Miska z funkcją bidetu.
+Miska z funkcją bidetu. Ciepła woda i suszenie zastępują papier, a czasem ułatwiają samodzielność osobie chorej. Potrzebuje gniazdka i doprowadzenia wody.
 
 - **Plusy:** higiena, komfort
 - **Minusy:** cena, prąd przy misce

@@ -24,7 +24,7 @@ Najpierw zbiornik na podlewanie, a nadmiar do rozsączania. Rozwiązanie zależy
 
 ## A. Zbiornik naziemny
 
-Beczka lub zbiornik przy rurze spustowej.
+Beczka lub zbiornik przy rurze spustowej. Podstawiasz go pod rurę i masz wodę do konewki. Szybko się zapełnia, więc nadmiar musi mieć gdzie odpłynąć, a na zimę trzeba go opróżnić.
 
 - **Plusy:** tani, od ręki
 - **Minusy:** mała pojemność, opróżnianie na zimę
@@ -32,7 +32,7 @@ Beczka lub zbiornik przy rurze spustowej.
 
 ## B. Zbiornik podziemny
 
-Kilka metrów sześciennych pod ziemią.
+Kilka metrów sześciennych pod ziemią. Mieści zapas na kilka tygodni bez deszczu i nie zajmuje trawnika. Potrzebuje filtra, pompy i przelewu, a najłatwiej zakopać go razem z innymi robotami.
 
 - **Plusy:** duży zapas, niewidoczny
 - **Minusy:** wykop, pompa
@@ -40,7 +40,7 @@ Kilka metrów sześciennych pod ziemią.
 
 ## C. Skrzynki lub studnia chłonna
 
-Woda wsiąka w grunt.
+Woda wsiąka w grunt. Podziemna komora przyjmuje ulewę i powoli oddaje ją ziemi. Działa w piasku i żwirze, a w glinie woda będzie w niej stała.
 
 - **Plusy:** bez obsługi, pod trawnikiem
 - **Minusy:** nie działa w glinie i przy wysokiej wodzie
@@ -48,7 +48,7 @@ Woda wsiąka w grunt.
 
 ## D. Ogród deszczowy
 
-Zagłębienie z roślinami.
+Zagłębienie z roślinami. Zbiera wodę po ulewie i oddaje ją w ciągu dnia lub dwóch. Wygląda jak rabata, pod warunkiem że posadzisz rośliny znoszące i suszę, i zalanie.
 
 - **Plusy:** tani, ładny
 - **Minusy:** miejsce i dobór roślin
@@ -56,7 +56,7 @@ Zagłębienie z roślinami.
 
 ## E. Kanalizacja deszczowa
 
-Odpływ do sieci.
+Odpływ do sieci. Rura odprowadza deszcz do gminnej sieci. Potrzebujesz zgody i zwykle płacisz, a ogród traci darmową wodę.
 
 - **Plusy:** mało miejsca
 - **Minusy:** opłaty, wymagana zgoda

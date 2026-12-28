@@ -18,7 +18,7 @@ Szukaj obiema drogami. Dokumenty i tak sprawdź samodzielnie, niezależnie od za
 
 ## A. Samodzielnie
 
-Ogłoszenia, objazd okolicy, rozmowy z mieszkańcami.
+Ogłoszenia, objazd okolicy, rozmowy z mieszkańcami. Rozmawiasz wprost z właścicielem i nie płacisz prowizji. Musisz za to sam sprawdzić księgę wieczystą, plan, drogę i media.
 
 - **Plusy:** bez prowizji, oferty spoza portali
 - **Minusy:** czas, sprawdzanie na własnej głowie
@@ -26,7 +26,7 @@ Ogłoszenia, objazd okolicy, rozmowy z mieszkańcami.
 
 ## B. Pośrednik
 
-Agent szuka i umawia oględziny.
+Agent szuka i umawia oględziny. Oszczędza czas i zna ceny w okolicy. Ustal, czyje interesy reprezentuje, bo często płaci mu sprzedający, a wtedy nie szuka dla Ciebie wad.
 
 - **Plusy:** oszczędność czasu, baza ofert
 - **Minusy:** prowizja, często zlecenie od sprzedającego
@@ -34,7 +34,7 @@ Agent szuka i umawia oględziny.
 
 ## C. Przetarg gminny
 
-Zakup od gminy lub instytucji.
+Zakup od gminy lub instytucji. Ogłoszenia wiszą na stronie gminy razem z ceną wywoławczą i wadium. Kupujesz to, co widać, więc grunt i dokumenty sprawdź przed terminem przetargu.
 
 - **Plusy:** jasny stan prawny, czasem dobra cena
 - **Minusy:** wadium, terminy, mało czasu na decyzję

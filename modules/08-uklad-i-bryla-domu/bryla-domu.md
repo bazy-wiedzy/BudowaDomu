@@ -22,7 +22,7 @@ Efekt uzyskuj materiałem i proporcjami, a nie załamaniami ścian i dachu.
 
 ## A. Prostokąt
 
-Cztery naroża, prosty dach.
+Cztery naroża, prosty dach. Ma najmniej ścian i dachu na każdy metr podłogi, więc jest najtańszy w budowie i ogrzewaniu. Nudny bywa projekt, a nie sam prostokąt.
 
 - **Plusy:** najtańszy, najcieplejszy
 - **Minusy:** wymaga dobrej elewacji, by nie był nudny
@@ -30,7 +30,7 @@ Cztery naroża, prosty dach.
 
 ## B. Litera L
 
-Dwa skrzydła osłaniające taras.
+Dwa skrzydła osłaniające taras. Skrzydła tworzą zaciszny zakątek, zasłonięty przed wiatrem i sąsiadem. Dochodzą dwa narożniki i kosz na dachu, w którym zbiera się woda i śnieg.
 
 - **Plusy:** prywatność, dobre doświetlenie
 - **Minusy:** więcej ścian i kosz w dachu
@@ -38,7 +38,7 @@ Dwa skrzydła osłaniające taras.
 
 ## C. Bryła rozczłonkowana
 
-Wykusze, lukarny, podcienia.
+Wykusze, lukarny, podcienia. Każdy występ to dodatkowe narożniki, obróbki blacharskie i miejsca, którymi ucieka ciepło. Wymaga dobrej ekipy i dokładnych rysunków detali.
 
 - **Plusy:** charakter
 - **Minusy:** mostki cieplne, przecieki, wysoki koszt

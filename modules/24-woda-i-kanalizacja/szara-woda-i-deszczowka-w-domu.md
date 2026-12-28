@@ -18,7 +18,7 @@ W domu jednorodzinnym deszczówka do ogrodu opłaca się najłatwiej. Osobna ins
 
 ## A. Bez odzysku
 
-Cała woda z sieci.
+Cała woda z sieci. Instalacja jest prosta, a rachunek zależy tylko od zużycia. Deszcz z dachu nadal trzeba gdzieś odprowadzić na własnej działce.
 
 - **Plusy:** prosto
 - **Minusy:** wyższe zużycie
@@ -26,7 +26,7 @@ Cała woda z sieci.
 
 ## B. Deszczówka do ogrodu
 
-Zbiornik i pompa.
+Zbiornik i pompa. Woda z dachu przechodzi przez filtr do zbiornika, a stamtąd do kranu ogrodowego. Rośliny lubią ją bardziej niż twardą wodę z sieci.
 
 - **Plusy:** proste i skuteczne
 - **Minusy:** wysycha w suszę
@@ -34,7 +34,7 @@ Zbiornik i pompa.
 
 ## C. Deszczówka do toalet i pralki
 
-Druga instalacja i filtr.
+Druga instalacja i filtr. W domu biegną dwa niezależne zestawy rur, oznaczone różnymi kolorami. Gdy zbiornik jest pusty, system sam przełącza się na wodociąg, bez łączenia obu wód.
 
 - **Plusy:** mniejszy pobór wody
 - **Minusy:** koszt, pełne oddzielenie obiegów

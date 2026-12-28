@@ -18,7 +18,7 @@ Umów z kierownikiem konkretną listę wizyt i odbiorów przed zakryciem. Gdy sa
 
 ## A. Kierownik w podstawowym zakresie
 
-Kilka wizyt i wpisy w dzienniku.
+Kilka wizyt i wpisy w dzienniku. Wystarcza doświadczonym, którzy sami wiedzą, kiedy zadzwonić. Początkujący łatwo przeoczy moment, w którym trzeba było coś pokazać.
 
 - **Plusy:** najtaniej
 - **Minusy:** może nie zobaczyć tego, co zniknęło pod tynkiem
@@ -26,7 +26,7 @@ Kilka wizyt i wpisy w dzienniku.
 
 ## B. Kierownik z listą odbiorów
 
-W umowie spisane wizyty: zbrojenie, izolacje, strop, więźba, próby instalacji.
+W umowie spisane wizyty: zbrojenie, izolacje, strop, więźba, próby instalacji. Wiesz z góry, kiedy budowa czeka na jego podpis. Po każdej wizycie dostajesz listę poprawek, a następny etap rusza po ich wykonaniu.
 
 - **Plusy:** jasne, kiedy zatrzymać prace
 - **Minusy:** trzeba umawiać terminy z wyprzedzeniem
@@ -34,7 +34,7 @@ W umowie spisane wizyty: zbrojenie, izolacje, strop, więźba, próby instalacji
 
 ## C. Kierownik i inspektor nadzoru
 
-Druga osoba patrzy tylko w Twoim interesie.
+Druga osoba patrzy tylko w Twoim interesie. Dwie niezależne pary oczu wyłapią więcej przy stropie, dachu i izolacjach. Opłaca się, gdy większość prac robią osoby bez doświadczenia.
 
 - **Plusy:** dwie pary oczu
 - **Minusy:** dodatkowy koszt

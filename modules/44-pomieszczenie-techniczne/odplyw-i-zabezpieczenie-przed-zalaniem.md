@@ -18,7 +18,7 @@ Kratka w podłodze kosztuje niewiele, gdy powstaje razem z kanalizacją. Czujnik
 
 ## A. Kratka w podłodze
 
-Podłoga z lekkim spadkiem do odpływu.
+Podłoga z lekkim spadkiem do odpływu. Woda z pękniętego węża sama znajduje drogę do kanalizacji. Syfon trzeba co jakiś czas zalać wodą, bo wyschnięty wypuszcza zapach.
 
 - **Plusy:** działa bez prądu, przyda się przy serwisie
 - **Minusy:** syfon wysycha, trzeba dolewać wody lub wybrać model suchy
@@ -26,7 +26,7 @@ Podłoga z lekkim spadkiem do odpływu.
 
 ## B. Czujnik i zawór odcinający
 
-Czujnik wykrywa wodę i zamyka dopływ.
+Czujnik wykrywa wodę i zamyka dopływ. Działa także wtedy, gdy Cię nie ma, a na telefon przychodzi wiadomość. Potrzebuje prądu i sprawdzenia dwa razy w roku.
 
 - **Plusy:** zatrzymuje wyciek w całym domu
 - **Minusy:** elektronika i baterie, nie usunie wody, która już wyciekła
@@ -34,7 +34,7 @@ Czujnik wykrywa wodę i zamyka dopływ.
 
 ## C. Taca lub brodzik pod urządzeniem
 
-Niska taca z odpływem lub czujnikiem.
+Niska taca z odpływem lub czujnikiem. Zbiera małe wycieki spod pralki lub zasobnika, zanim dotrą do podłogi. Przy pękniętej rurze przepełni się po kilku minutach, więc sama nie wystarczy.
 
 - **Plusy:** ratuje sytuację w gotowym domu
 - **Minusy:** mała pojemność

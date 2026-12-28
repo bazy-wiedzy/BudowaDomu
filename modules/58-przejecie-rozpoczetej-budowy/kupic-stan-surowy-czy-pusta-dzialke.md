@@ -18,7 +18,7 @@ Dokończ cudzy dom tylko wtedy, gdy pasuje Ci układ i konstrukcja jest zdrowa. 
 
 ## A. Dokończenie bez zmian
 
-Kupujesz i budujesz dalej.
+Kupujesz i budujesz dalej. Oszczędzasz czas, bo mury już stoją. Ma sens tylko z kompletem dokumentów i dobrą oceną fachowca.
 
 - **Plusy:** oszczędzasz rok lub więcej
 - **Minusy:** cudze decyzje w ścianach i fundamencie
@@ -26,7 +26,7 @@ Kupujesz i budujesz dalej.
 
 ## B. Dokończenie z poprawkami
 
-Część się wzmacnia lub rozbiera.
+Część się wzmacnia lub rozbiera. Cena musi zostawić miejsce na naprawy i niespodzianki. Zanim kupisz, poproś o wycenę poprawek na piśmie.
 
 - **Plusy:** niższa cena zakupu
 - **Minusy:** nowe ekipy niechętnie biorą odpowiedzialność za starą robotę
@@ -34,7 +34,7 @@ Część się wzmacnia lub rozbiera.
 
 ## C. Pusta działka
 
-Szukasz dalej.
+Szukasz dalej. Zaczynasz od zera, ale wiesz o każdej warstwie. Często wychodzi podobnie, bo nie płacisz za cudze błędy.
 
 - **Plusy:** wszystko po Twojemu
 - **Minusy:** dłużej i więcej formalności

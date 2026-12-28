@@ -22,7 +22,7 @@ Najpopularniejszy jest układ rozdzielaczowy z małymi rurami. Unikaj długich o
 
 ## A. Rozdzielacz i rury tworzywowe
 
-Osobna rura do każdego anemostatu.
+Osobna rura do każdego anemostatu. Elastyczne rury rozchodzą się jak ramiona ośmiornicy, w wylewce lub na stropie. Nie mają odgałęzień, więc dźwięk nie przechodzi z sypialni do sypialni.
 
 - **Plusy:** mało łączeń, cicho między pokojami
 - **Minusy:** wiele równoległych rur
@@ -30,7 +30,7 @@ Osobna rura do każdego anemostatu.
 
 ## B. Stalowe kanały spiro
 
-Sztywne okrągłe kanały.
+Sztywne okrągłe kanały. Gładka blacha stawia mały opór i łatwo ją wyczyścić. Potrzebuje jednak wysokości, dlatego najlepiej leży na strychu.
 
 - **Plusy:** małe opory, łatwe czyszczenie
 - **Minusy:** miejsce, tłumiki
@@ -38,7 +38,7 @@ Sztywne okrągłe kanały.
 
 ## C. Kanały płaskie
 
-Niskie przekroje.
+Niskie przekroje. Mieszczą się tam, gdzie okrągła rura by nie weszła. Mają większy opór, więc nie rób z nich całej instalacji bez obliczeń.
 
 - **Plusy:** mieszczą się w podłodze
 - **Minusy:** większe opory

@@ -27,7 +27,7 @@ Między krokwiami i druga warstwa pod nimi to rozsądny standard. Ocieplenie nak
 
 ## A. Tylko między krokwiami
 
-Wełna na wysokość krokwi.
+Wełna na wysokość krokwi. Drewno między wełną pozostaje zimniejsze, więc ciepło ucieka paskami co kilkadziesiąt centymetrów. Dziś zwykle nie wystarcza do spełnienia wymagań.
 
 - **Plusy:** tanio
 - **Minusy:** krokwie są mostkami cieplnymi
@@ -35,7 +35,7 @@ Wełna na wysokość krokwi.
 
 ## B. Między i pod krokwiami
 
-Dwie krzyżujące się warstwy.
+Dwie krzyżujące się warstwy. Druga warstwa biegnie w poprzek i przykrywa krokwie od środka. To najczęstsze rozwiązanie, choć obniża pokój o kilka centymetrów.
 
 - **Plusy:** dobry efekt za rozsądną cenę
 - **Minusy:** trochę niższe wnętrze
@@ -43,7 +43,7 @@ Dwie krzyżujące się warstwy.
 
 ## C. Nad krokwiami
 
-Ciągła warstwa płyt.
+Ciągła warstwa płyt. Dom dostaje równą czapkę bez przerw, a krokwie mogą zostać widoczne w pokoju. Kosztuje więcej i wymaga dłuższych wkrętów oraz dobrej ekipy.
 
 - **Plusy:** brak mostków, widoczna więźba
 - **Minusy:** cena i detale okapu
@@ -51,7 +51,7 @@ Ciągła warstwa płyt.
 
 ## D. Na stropie nad parterem
 
-Gruba warstwa na suficie.
+Gruba warstwa na suficie. Ogrzewasz tylko parter, a strych zostaje zimny i przewiewny. Najtańszy i najprostszy sposób, gdy na górze nikt nie będzie mieszkał.
 
 - **Plusy:** najtaniej i najprościej
 - **Minusy:** zimny strych

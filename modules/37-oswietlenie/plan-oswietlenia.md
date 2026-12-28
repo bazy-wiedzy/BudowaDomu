@@ -22,7 +22,7 @@ W każdym pokoju przewidź światło ogólne, do pracy i nastrojowe. Osobne obwo
 
 ## A. Jeden punkt na środku
 
-Lampa sufitowa.
+Lampa sufitowa. Światło jest wszędzie takie samo, a przy blacie i lustrze stoisz we własnym cieniu. Wystarcza w spiżarni, garderobie i kotłowni.
 
 - **Plusy:** tanio
 - **Minusy:** cienie i płaskie światło
@@ -30,7 +30,7 @@ Lampa sufitowa.
 
 ## B. Kilka warstw
 
-Sufit, ściany, blaty, lampy stojące.
+Sufit, ściany, blaty, lampy stojące. Inaczej oświetlasz sprzątanie, gotowanie i film. Każda grupa lamp ma własny łącznik, dlatego decyzja zapada przed kablami.
 
 - **Plusy:** wygoda i nastrój
 - **Minusy:** więcej przewodów i decyzji
@@ -38,7 +38,7 @@ Sufit, ściany, blaty, lampy stojące.
 
 ## C. Projekt oświetlenia
 
-Dobór mocy, kątów i scen.
+Dobór mocy, kątów i scen. Projektant dobiera lampy do mebli i wysokości, a elektryk dostaje gotowy rysunek. Przydaje się przy wysokich wnętrzach i sufitach podwieszanych.
 
 - **Plusy:** przemyślany efekt
 - **Minusy:** koszt projektanta

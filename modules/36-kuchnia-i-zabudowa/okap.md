@@ -22,7 +22,7 @@ Przy rekuperacji zwykle stosuje się pochłaniacz z filtrem węglowym. Wyciąg w
 
 ## A. Pochłaniacz
 
-Filtruje i oddaje powietrze.
+Filtruje i oddaje powietrze. Filtr metalowy zbiera tłuszcz, a węglowy zapach, po czym powietrze wraca do kuchni. Pary nie usuwa, więc wentylacja nadal jest potrzebna.
 
 - **Plusy:** nie wychładza, brak kanału
 - **Minusy:** wymiana filtrów, wilgoć zostaje w pokoju
@@ -30,7 +30,7 @@ Filtruje i oddaje powietrze.
 
 ## B. Wyciąg na zewnątrz
 
-Usuwa parę i zapachy.
+Usuwa parę i zapachy. Najskuteczniejszy, bo wyrzuca zapach i wilgoć z domu. Tyle samo powietrza musi jednak wejść przez okno lub nawiewnik.
 
 - **Plusy:** najskuteczniejszy
 - **Minusy:** zaburza bilans powietrza, zimny kanał
@@ -38,7 +38,7 @@ Usuwa parę i zapachy.
 
 ## C. Okap w płycie
 
-Wyciąg w płycie indukcyjnej.
+Wyciąg w płycie indukcyjnej. Szczelina obok garnków zasysa parę w dół, a nad głową nic nie wisi. Zajmuje część szafki i słabiej radzi sobie z wysokim garnkiem.
 
 - **Plusy:** brak okapu nad głową
 - **Minusy:** cena, zajęta szafka

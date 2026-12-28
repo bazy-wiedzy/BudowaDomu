@@ -22,7 +22,7 @@ Najłatwiej o dobry układ, gdy wjazd jest od północy lub wschodu, bo ogród i
 
 ## A. Wjazd od północy
 
-Front i garaż po chłodnej stronie.
+Front i garaż po chłodnej stronie. Garaż, wejście i pokoje techniczne stają od ulicy, a salon z tarasem od ogrodu, w słońcu. Dlatego to najczęściej poszukiwany układ.
 
 - **Plusy:** ogród od południa, prywatny taras
 - **Minusy:** dom często odsuwa się w stronę drogi
@@ -30,7 +30,7 @@ Front i garaż po chłodnej stronie.
 
 ## B. Wjazd od południa
 
-Droga po słonecznej stronie.
+Droga po słonecznej stronie. Słoneczna strona należy do podjazdu, a ogród za domem jest w cieniu budynku. Pomaga odsunięcie domu w głąb i taras z boku albo od frontu, osłonięty zielenią.
 
 - **Plusy:** bywa tańszy
 - **Minusy:** taras od ulicy albo w cieniu, trudniejszy projekt
@@ -38,7 +38,7 @@ Droga po słonecznej stronie.
 
 ## C. Wjazd od wschodu lub zachodu
 
-Droga z boku.
+Droga z boku. Dom ustawia się bokiem do ulicy i salon nadal może patrzeć na południe. Potrzebna jest do tego odpowiednia szerokość działki.
 
 - **Plusy:** elastyczny układ
 - **Minusy:** potrzebna szersza działka

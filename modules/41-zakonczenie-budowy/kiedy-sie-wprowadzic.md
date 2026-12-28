@@ -18,7 +18,7 @@ Wprowadź się po zakończeniu formalności, choćby dla części domu. Użytkow
 
 ## A. Po odbiorze całości
 
-Wszystko gotowe i zgłoszone.
+Wszystko gotowe i zgłoszone. Geodeta wszystko zmierzył, protokoły są podpisane, a nadzór nie zgłosił sprzeciwu. Ubezpieczenie i adres załatwiasz bez wyjaśnień.
 
 - **Plusy:** spokój i czystość
 - **Minusy:** dłuższe czekanie
@@ -26,7 +26,7 @@ Wszystko gotowe i zgłoszone.
 
 ## B. Po odbiorze częściowym
 
-Mieszkasz np. na parterze.
+Mieszkasz np. na parterze. Nadzór dopuszcza do zamieszkania skończoną, bezpieczną część domu. Reszta musi być od niej oddzielona, a prace można prowadzić dalej.
 
 - **Plusy:** szybciej, niższe koszty najmu
 - **Minusy:** prace w domu, dodatkowa procedura
@@ -34,7 +34,7 @@ Mieszkasz np. na parterze.
 
 ## C. Przed formalnościami
 
-Mieszkanie bez zakończenia budowy.
+Mieszkanie bez zakończenia budowy. Meble już stoją, ale w świetle prawa to nadal budowa. Grozi za to kara, a ubezpieczyciel może odmówić wypłaty po szkodzie.
 
 - **Plusy:** pozorna oszczędność
 - **Minusy:** ryzyko kary i odmowy wypłaty z polisy

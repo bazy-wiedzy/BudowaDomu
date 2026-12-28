@@ -23,7 +23,7 @@ Wybierz firmę, a dopiero potem materiał. Ciężkie ściany są cichsze i wolni
 
 ## A. Panele drewniane
 
-Gotowe ściany szkieletowe z ociepleniem.
+Gotowe ściany szkieletowe z ociepleniem. Lekkie, ciepłe i szybkie w montażu, pasują do większości działek. Sprawdź, jak firma chroni je przed deszczem podczas transportu i składania.
 
 - **Plusy:** lekkie, szybkie, mało wilgoci na budowie
 - **Minusy:** wrażliwe na wodę w transporcie i montażu
@@ -31,7 +31,7 @@ Gotowe ściany szkieletowe z ociepleniem.
 
 ## B. Płyty betonowe lub keramzytobetonowe
 
-Ciężkie ściany, ocieplane z zewnątrz jak mur.
+Ciężkie ściany, ocieplane z zewnątrz jak mur. Masywne ściany dobrze trzymają temperaturę i tłumią hałas. Potrzebują dużego dźwigu, szerokiej drogi i jeszcze ocieplenia na miejscu.
 
 - **Plusy:** cisza, trwałość, znane wykończenie
 - **Minusy:** duży dźwig, dobry dojazd, trudne zmiany
@@ -39,7 +39,7 @@ Ciężkie ściany, ocieplane z zewnątrz jak mur.
 
 ## C. Moduły, czyli gotowe pokoje
 
-Przyjeżdżają całe segmenty z łazienką i instalacją.
+Przyjeżdżają całe segmenty z łazienką i instalacją. Większość prac kończy się w hali, a na działce tylko się je łączy. Szerokość pokoi ogranicza droga, którą da się przewieźć moduł.
 
 - **Plusy:** najkrótszy czas na działce
 - **Minusy:** ograniczona szerokość pomieszczeń, transport, wąskie drogi

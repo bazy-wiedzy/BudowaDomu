@@ -18,7 +18,7 @@ Konstrukcję i chemię najczęściej lepiej zostawić wykonawcy, a wybierać sam
 
 ## A. Wykonawca
 
-Materiał w cenie usługi.
+Materiał w cenie usługi. Firma zamawia, odbiera i liczy braki, a Ty płacisz jedną fakturę. Poproś o listę z nazwami i klasami, żeby wiedzieć, za co płacisz.
 
 - **Plusy:** jedna odpowiedzialność, często korzystniejszy VAT
 - **Minusy:** mniejsza kontrola marki i ceny
@@ -26,7 +26,7 @@ Materiał w cenie usługi.
 
 ## B. Inwestor
 
-Samodzielne zamówienia.
+Samodzielne zamówienia. Sam porównujesz ceny, umawiasz dostawy i sprawdzasz każdą paletę. Potrzebujesz czasu w dni robocze i suchego miejsca na placu.
 
 - **Plusy:** kontrola i negocjacje
 - **Minusy:** braki, zwroty, spór o winę
@@ -34,7 +34,7 @@ Samodzielne zamówienia.
 
 ## C. Podział
 
-Materiały budowlane wykonawca, wykończenie inwestor.
+Materiały budowlane wykonawca, wykończenie inwestor. Beton, bloczki i stal bierze na siebie ekipa, bo to ona wie, kiedy będą potrzebne. Ty wybierasz płytki, drzwi, lampy i podłogi.
 
 - **Plusy:** rozsądny kompromis
 - **Minusy:** wymaga listy, kto co dostarcza

@@ -18,7 +18,7 @@ Najwygodniej zlecić to architektowi, bo i tak poprawia projekt po uwagach urzę
 
 ## A. Samodzielnie
 
-Składasz wnioski osobiście lub online.
+Składasz wnioski osobiście lub online. Oszczędzasz pieniądze i wiesz, na jakim etapie jest sprawa. Przygotuj się na kilka wizyt lub logowań i pilnowanie terminów odpowiedzi.
 
 - **Plusy:** oszczędność, wiedza o sprawie
 - **Minusy:** czas, łatwo o braki
@@ -26,7 +26,7 @@ Składasz wnioski osobiście lub online.
 
 ## B. Architekt
 
-Pełnomocnictwo dla projektanta.
+Pełnomocnictwo dla projektanta. Zna dokumenty, bo sam je tworzy, i odpowie na uwagi urzędu bez Twojego udziału. Zakres pełnomocnictwa zapiszcie w umowie.
 
 - **Plusy:** sprawna obsługa uwag
 - **Minusy:** dopłata
@@ -34,7 +34,7 @@ Pełnomocnictwo dla projektanta.
 
 ## C. Zewnętrzny pełnomocnik
 
-Firma lub osoba od formalności.
+Firma lub osoba od formalności. Przydaje się, gdy mieszkasz daleko lub sprawa jest skomplikowana, na przykład z drogą i melioracją. Płacisz osobno, więc ustal listę spraw i terminy.
 
 - **Plusy:** odciążenie
 - **Minusy:** kolejna osoba w łańcuchu

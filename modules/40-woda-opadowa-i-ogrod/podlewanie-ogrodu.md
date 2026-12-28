@@ -22,7 +22,7 @@ Rury i zawór ogrodowy połóż przed założeniem trawnika. System możesz rozb
 
 ## A. Wąż
 
-Ręczne podlewanie.
+Ręczne podlewanie. Wystarczą dwa krany po dwóch stronach domu i pół godziny wieczorem. Przy dużym trawniku latem robi się z tego codzienny obowiązek.
 
 - **Plusy:** tanio
 - **Minusy:** czas
@@ -30,7 +30,7 @@ Ręczne podlewanie.
 
 ## B. Automatyczne zraszacze
 
-Sekcje sterowane programatorem.
+Sekcje sterowane programatorem. Dysze wysuwają się z ziemi o świcie i chowają, zanim wstaniesz. Rury i sterownik trzeba opróżnić z wody przed mrozem.
 
 - **Plusy:** wygoda, praca nocą
 - **Minusy:** wykopy, zużycie wody
@@ -38,7 +38,7 @@ Sekcje sterowane programatorem.
 
 ## C. Linia kroplująca
 
-Woda przy korzeniach.
+Woda przy korzeniach. Cienki wąż z otworami leży przy roślinach i powoli sączy wodę. Zużywa najmniej, a liście pozostają suche, więc mniej chorują.
 
 - **Plusy:** oszczędna
 - **Minusy:** nie do trawnika na wierzchu

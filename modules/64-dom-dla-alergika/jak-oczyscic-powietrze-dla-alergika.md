@@ -18,7 +18,7 @@ W nowym domu wybierz rekuperację z filtrem dokładnym na nawiewie. Oczyszczacz 
 
 ## A. Rekuperacja z filtrem dokładnym
 
-Powietrze przechodzi przez filtr klasy F7, zanim trafi do pokoi.
+Powietrze przechodzi przez filtr klasy F7, zanim trafi do pokoi. Zatrzymuje dużą część pyłków i drobnego kurzu, zanim wejdą do sypialni. Filtr trzeba wymieniać według wskazań, a centrala musi być na niego dobrana.
 
 - **Plusy:** działa cały czas, przy zamkniętych oknach
 - **Minusy:** filtry trzeba wymieniać, a centrala musi mieć na nie zapas mocy
@@ -26,7 +26,7 @@ Powietrze przechodzi przez filtr klasy F7, zanim trafi do pokoi.
 
 ## B. Oczyszczacz w sypialni
 
-Urządzenie z filtrem, które krąży powietrzem w pokoju.
+Urządzenie z filtrem, które krąży powietrzem w pokoju. Ustawiasz go przy łóżku, z dala od ściany i zasłon. Wydajność dobierz do kubatury, tak żeby wystarczył cichy, nocny bieg.
 
 - **Plusy:** od razu, można przenieść
 - **Minusy:** jeden pokój, szum, nie daje świeżego powietrza
@@ -34,7 +34,7 @@ Urządzenie z filtrem, które krąży powietrzem w pokoju.
 
 ## C. Okna i nawiewniki
 
-Wietrzenie w godzinach, gdy pyłków jest mniej, siatki przeciwpyłkowe.
+Wietrzenie w godzinach, gdy pyłków jest mniej, siatki przeciwpyłkowe. Po deszczu i późnym wieczorem w powietrzu bywa mniej pyłków, ale zależy to od rośliny i okolicy. Siatka zatrzyma część, choć ograniczy przewiew.
 
 - **Plusy:** tanio
 - **Minusy:** pyłki i smog wchodzą razem z powietrzem

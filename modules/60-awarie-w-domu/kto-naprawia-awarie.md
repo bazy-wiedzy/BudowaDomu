@@ -18,7 +18,7 @@ Najpierw służby, gdy zagrożone są życie, gaz lub sieć. Potem ubezpieczycie
 
 ## A. Pogotowie sieci
 
-Numery 991, 992 i 994 albo telefon z umowy.
+Numery 991, 992 i 994 albo telefon z umowy. Naprawia sieć i zabezpiecza zagrożenie, na przykład wyciek gazu. Usterkę w Twojej instalacji usuwa już ktoś inny.
 
 - **Plusy:** całą dobę
 - **Minusy:** nie naprawia instalacji w domu
@@ -26,7 +26,7 @@ Numery 991, 992 i 994 albo telefon z umowy.
 
 ## B. Pomoc z polisy
 
-Ubezpieczyciel wysyła hydraulika lub elektryka.
+Ubezpieczyciel wysyła hydraulika lub elektryka. Dzwonisz pod jeden numer i ktoś przyjeżdża, także w nocy. Limit kwoty i liczby wizyt sprawdź, zanim będzie potrzebna.
 
 - **Plusy:** sprawdzona cena i firma
 - **Minusy:** limity i wyłączenia
@@ -34,7 +34,7 @@ Ubezpieczyciel wysyła hydraulika lub elektryka.
 
 ## C. Własny fachowiec
 
-Instalator, który robił dom.
+Instalator, który robił dom. Zna układ rur i wie, gdzie są zawory. Miej numer do zastępcy, bo dobry fachowiec bywa akurat na urlopie.
 
 - **Plusy:** zna Twoje instalacje
 - **Minusy:** bywa niedostępny w nocy

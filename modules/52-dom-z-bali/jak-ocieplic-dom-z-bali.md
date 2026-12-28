@@ -18,7 +18,7 @@ Zdecyduj, z której strony chcesz widzieć drewno. Druga strona dostaje ocieplen
 
 ## A. Od środka
 
-Ruszt, wełna, szczelna warstwa i okładzina od strony pokoi.
+Ruszt, wełna, szczelna warstwa i okładzina od strony pokoi. Z ulicy nadal widać piękne bale. Bal jest wtedy zimniejszy, więc folia i jej łączenia muszą być wykonane bez błędów.
 
 - **Plusy:** dom z zewnątrz wygląda jak z bali
 - **Minusy:** łatwo o wilgoć w ścianie, wnętrze bez bali, trochę mniej miejsca
@@ -26,7 +26,7 @@ Ruszt, wełna, szczelna warstwa i okładzina od strony pokoi.
 
 ## B. Od zewnątrz
 
-Ocieplenie i deska elewacyjna na ruszcie z możliwością przesuwu.
+Ocieplenie i deska elewacyjna na ruszcie z możliwością przesuwu. Drewno zostaje ciepłe i widoczne w pokojach, a ściana jest bezpieczniejsza dla wilgoci. Z zewnątrz zobaczysz jednak deski, a nie bale.
 
 - **Plusy:** bezpieczniej dla drewna, ciepłe bale w środku
 - **Minusy:** z ulicy widać deskę, a nie bal
@@ -34,7 +34,7 @@ Ocieplenie i deska elewacyjna na ruszcie z możliwością przesuwu.
 
 ## C. Podwójna ściana z ociepleniem w środku
 
-Dwie cieńsze ściany z bali, a między nimi ocieplenie.
+Dwie cieńsze ściany z bali, a między nimi ocieplenie. Drewno widać z obu stron, a środek trzyma ciepło. Zużywasz dwa razy więcej bali, więc to rozwiązanie najdroższe i najgrubsze.
 
 - **Plusy:** drewno wszędzie
 - **Minusy:** najdroższa, gruba, wymaga dokładnego projektu

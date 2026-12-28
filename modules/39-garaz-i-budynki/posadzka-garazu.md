@@ -23,7 +23,7 @@ Beton zacierany z impregnatem jest tani i trwały. Zadbaj o spadek i odpływ wod
 
 ## A. Beton zacierany
 
-Utwardzona powierzchnia.
+Utwardzona powierzchnia. Świeży beton posypuje się twardym kruszywem i wygładza maszyną. Impregnat ogranicza kurz i plamy z oleju.
 
 - **Plusy:** mocny
 - **Minusy:** plamy z oleju bez impregnatu
@@ -31,7 +31,7 @@ Utwardzona powierzchnia.
 
 ## B. Farba lub żywica epoksydowa
 
-Powłoka na betonie.
+Powłoka na betonie. Tworzy gładką, kolorową warstwę, którą łatwo umyć. Beton musi być suchy i zeszlifowany, a do środka dodaje się piasek przeciw poślizgowi.
 
 - **Plusy:** łatwe mycie
 - **Minusy:** odspajanie na wilgotnym betonie
@@ -39,7 +39,7 @@ Powłoka na betonie.
 
 ## C. Gres techniczny
 
-Twarde płytki.
+Twarde płytki. Twardszy niż zwykłe płytki i odporny na sól. Musi być przyklejony całą powierzchnią, bo pod kołem pęknie w miejscu pustki.
 
 - **Plusy:** trwały, zmywalny
 - **Minusy:** śliski mokry, pękanie na pustkach
@@ -47,7 +47,7 @@ Twarde płytki.
 
 ## D. Płytki PVC na zatrzask
 
-Luźna podłoga.
+Luźna podłoga. Kładziesz je na stary beton bez kleju, w jeden dzień. Pod spodem może zbierać się woda, więc raz na jakiś czas podnieś kilka sztuk.
 
 - **Plusy:** wymiana sztuki, izolacja
 - **Minusy:** woda pod spodem

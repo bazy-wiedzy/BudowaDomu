@@ -18,7 +18,7 @@ Krótkie wietrzenie na przestrzał i działające kratki to podstawa. Osuszacz j
 
 ## A. Nawyki i wietrzenie
 
-Kilka minut na przestrzał, pokrywka, okap, zamknięte drzwi łazienki.
+Kilka minut na przestrzał, pokrywka, okap, zamknięte drzwi łazienki. Szeroko otwarte okna na pięć minut wymieniają powietrze, a ściany nie zdążą ostygnąć. Uchylone przez cały dzień działa gorzej i drożej.
 
 - **Plusy:** za darmo
 - **Minusy:** trzeba pamiętać, a w bezwietrzne dni działa słabiej
@@ -26,7 +26,7 @@ Kilka minut na przestrzał, pokrywka, okap, zamknięte drzwi łazienki.
 
 ## B. Poprawa wentylacji
 
-Nawiewniki, wentylatory z czujnikiem wilgoci albo regulacja rekuperacji.
+Nawiewniki, wentylatory z czujnikiem wilgoci albo regulacja rekuperacji. Świeże powietrze płynie, choć nikt o tym nie pamięta. Zacznij od sprawdzenia, czy kratki nie są zaklejone, a filtry zapchane.
 
 - **Plusy:** działa samo
 - **Minusy:** w istniejącym domu nie wszystko da się zmienić
@@ -34,7 +34,7 @@ Nawiewniki, wentylatory z czujnikiem wilgoci albo regulacja rekuperacji.
 
 ## C. Osuszacz powietrza
 
-Urządzenie zbiera wodę do zbiornika.
+Urządzenie zbiera wodę do zbiornika. Zbiera kilka lub kilkanaście litrów na dobę, zależnie od modelu. Gdy po wyłączeniu wilgoć szybko wraca, szukaj źródła, a nie większego urządzenia.
 
 - **Plusy:** szybki efekt
 - **Minusy:** prąd, hałas, nie usuwa przyczyny

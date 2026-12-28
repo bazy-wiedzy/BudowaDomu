@@ -18,7 +18,7 @@ O rodzaju decyduje woda w gruncie, a nie przyzwyczajenie ekipy.
 
 ## A. Przeciwwilgociowa
 
-Cienka powłoka lub papa.
+Cienka powłoka lub papa. Zatrzymuje wilgoć z ziemi, ale nie wodę, która naciska na ścianę. Pasuje do piasku i domu bez piwnicy.
 
 - **Plusy:** tania
 - **Minusy:** nie zatrzyma wody pod ciśnieniem
@@ -26,7 +26,7 @@ Cienka powłoka lub papa.
 
 ## B. Średnia
 
-Grubsza masa lub kilka warstw.
+Grubsza masa lub kilka warstw. Radzi sobie z wodą, która po deszczu spływa po ścianie, lecz jej nie zalewa. Wymaga dokładnych narożników i przejść rur.
 
 - **Plusy:** chroni przed wodą okresową
 - **Minusy:** staranność na połączeniach
@@ -34,7 +34,7 @@ Grubsza masa lub kilka warstw.
 
 ## C. Przeciwwodna
 
-System na stałe parcie wody.
+System na stałe parcie wody. Woda może stać przy ścianie miesiącami, a w środku ma być sucho. Projektuje się ją jako całość: materiał, łączenia, osłonę i odbiór.
 
 - **Plusy:** umożliwia piwnicę w mokrym gruncie
 - **Minusy:** koszt, specjalistyczna ekipa

@@ -18,7 +18,7 @@ Kalkulator nadaje się do odrzucenia zbyt drogich pomysłów. Decyzję opieraj n
 
 ## A. Wskaźnik za metr
 
-Metraż razy średnia cena.
+Metraż razy średnia cena. Zajmuje pięć minut i wystarcza, żeby sprawdzić, czy marzenie mieści się w budżecie. Wynik może różnić się od rzeczywistości nawet o jedną czwartą.
 
 - **Plusy:** wynik w minutę
 - **Minusy:** błąd rzędu dziesiątek procent, nie widzi bryły ani gruntu
@@ -26,7 +26,7 @@ Metraż razy średnia cena.
 
 ## B. Kosztorys inwestorski
 
-Spis robót i materiałów z cenami.
+Spis robót i materiałów z cenami. Powstaje z projektu: ktoś liczy metry ścian, kubiki betonu i mnoży przez ceny. Bank używa go do ustalenia transz, a Ty do sprawdzania ofert.
 
 - **Plusy:** widać, co kosztuje, wymagany często przez bank
 - **Minusy:** wymaga projektu i kosztorysanta
@@ -34,7 +34,7 @@ Spis robót i materiałów z cenami.
 
 ## C. Oferty wykonawców
 
-Wyceny na ten sam zakres.
+Wyceny na ten sam zakres. To jedyna kwota, za którą ktoś naprawdę chce zbudować Twój dom. Każda firma musi dostać ten sam projekt i tę samą listę robót, inaczej nie porównasz cen.
 
 - **Plusy:** rzeczywiste ceny z okolicy
 - **Minusy:** różne zakresy, trzeba je wyrównać

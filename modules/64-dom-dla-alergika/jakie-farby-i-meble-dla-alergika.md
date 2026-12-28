@@ -18,7 +18,7 @@ Wybieraj produkty o niskiej emisji, potwierdzonej oznaczeniem, i daj im wywietrz
 
 ## A. Zwykłe, dobrze wywietrzone
 
-Standardowe farby wodne i kilka tygodni wietrzenia.
+Standardowe farby wodne i kilka tygodni wietrzenia. Zapach znika szybciej w ciepłym, przewiewnym pokoju. Zaplanuj szafy i malowanie co najmniej kilka tygodni przed pierwszą nocą.
 
 - **Plusy:** tanio
 - **Minusy:** meble z płyty pachną dłużej
@@ -26,7 +26,7 @@ Standardowe farby wodne i kilka tygodni wietrzenia.
 
 ## B. Niskoemisyjne z oznaczeniem
 
-Farby, kleje i płyty z potwierdzoną niską emisją.
+Farby, kleje i płyty z potwierdzoną niską emisją. Szukaj deklaracji emisji i oznaczeń od niezależnych instytucji, a nie samego zielonego listka. Dotyczy to też kleju, gruntu i lakieru.
 
 - **Plusy:** mniejszy zapach, krótsze wietrzenie
 - **Minusy:** trzeba czytać karty produktów
@@ -34,7 +34,7 @@ Farby, kleje i płyty z potwierdzoną niską emisją.
 
 ## C. Naturalne
 
-Gliny, wapno, oleje, woski.
+Gliny, wapno, oleje, woski. Regulują wilgoć i ładnie wyglądają, ale każdy reaguje inaczej. Pomaluj kawałek płyty i potrzymaj go kilka dni w swoim pokoju.
 
 - **Plusy:** przyjemne wnętrze
 - **Minusy:** olejki i żywice roślinne też mogą uczulać

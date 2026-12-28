@@ -17,7 +17,7 @@ Na konstrukcję zawsze z wytwórni, z dokumentem dostawy. Betoniarka na placu na
 
 ## A. Beton z wytwórni
 
-Gotowa mieszanka określonej klasy.
+Gotowa mieszanka określonej klasy. Komputer odmierza składniki, a kierowca przekazuje dokument z klasą i godziną. Beton trzeba rozładować i zagęścić, zanim zacznie wiązać.
 
 - **Plusy:** stała jakość, szybkie zalanie, dokumenty
 - **Minusy:** dojazd ciężkiego auta
@@ -25,7 +25,7 @@ Gotowa mieszanka określonej klasy.
 
 ## B. Mieszany na budowie
 
-Cement, kruszywo i woda w betoniarce.
+Cement, kruszywo i woda w betoniarce. Ktoś odmierza łopatą, więc każda porcja jest trochę inna. Do osadzenia słupka wystarczy, do elementów, na których stoi dom, już nie.
 
 - **Plusy:** mała ilość na już
 - **Minusy:** nierówna wytrzymałość

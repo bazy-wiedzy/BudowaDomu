@@ -18,7 +18,7 @@ Zaplanuj przerwę z gotowym dachem i osłoniętymi otworami. Jeśli do zimy nie 
 
 ## A. Stan zero
 
-Fundament zaizolowany, ocieplony, zasypany i przykryty.
+Fundament zaizolowany, ocieplony, zasypany i przykryty. Woda nie stoi w wykopie, a mróz nie sięga pod ławy. Wystające rury i pręty zabezpiecza się korkami, folią lub farbą.
 
 - **Plusy:** grunt osiada, wiosną ruszasz z murami
 - **Minusy:** trzeba go naprawdę zabezpieczyć
@@ -26,7 +26,7 @@ Fundament zaizolowany, ocieplony, zasypany i przykryty.
 
 ## B. Stan surowy otwarty z dachem
 
-Dach szczelny, okna i drzwi zasłonięte.
+Dach szczelny, okna i drzwi zasłonięte. Mury są osłonięte od góry, więc śnieg ich nie nasącza. Wiatr swobodnie przewiewa dom i pomaga mu wyschnąć.
 
 - **Plusy:** konstrukcja chroniona, mury schną
 - **Minusy:** trzeba pilnować osłon i odpływu wody
@@ -34,7 +34,7 @@ Dach szczelny, okna i drzwi zasłonięte.
 
 ## C. Stan surowy zamknięty
 
-Okna i drzwi na miejscu.
+Okna i drzwi na miejscu. W środku można dalej prowadzić suche prace i trzymać materiały. Dom wymaga wietrzenia, pilnowania i polisy obejmującej okna.
 
 - **Plusy:** można robić część instalacji, trudniej o kradzież
 - **Minusy:** wilgoć zostaje w środku, konieczne wietrzenie

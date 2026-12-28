@@ -18,7 +18,7 @@ Ułóż etapy tak, żeby każdy kończył się czymś widocznym i żeby przelew 
 
 ## A. Dwie lub trzy duże
 
-Kilka dużych wypłat.
+Kilka dużych wypłat. Mniej kontroli i dokumentów, więcej swobody w zamówieniach. Odsetki płacisz od większych kwot, a na następną wypłatę czekasz dłużej.
 
 - **Plusy:** mało kontroli i papierów
 - **Minusy:** większe odsetki wcześniej, trzeba umieć pilnować pieniędzy
@@ -26,7 +26,7 @@ Kilka dużych wypłat.
 
 ## B. Cztery lub pięć zgodnych z etapami
 
-Stan zero, surowy otwarty, zamknięty, instalacje i tynki, wykończenie.
+Stan zero, surowy otwarty, zamknięty, instalacje i tynki, wykończenie. Każda część kończy się czymś, co widać na zdjęciu. Bank łatwo to sprawdza, a Ty wiesz, na co masz pieniądze.
 
 - **Plusy:** łatwo rozliczyć i porównać z planem
 - **Minusy:** między transzami potrzebna jest własna gotówka
@@ -34,7 +34,7 @@ Stan zero, surowy otwarty, zamknięty, instalacje i tynki, wykończenie.
 
 ## C. Wiele małych
 
-Wypłata po każdym większym zakresie.
+Wypłata po każdym większym zakresie. Płacisz odsetki od małych kwot, ale ciągle zbierasz faktury i zdjęcia. Jedno opóźnienie banku zatrzymuje ekipę.
 
 - **Plusy:** najmniejsze odsetki
 - **Minusy:** dużo kontroli, każda może kosztować

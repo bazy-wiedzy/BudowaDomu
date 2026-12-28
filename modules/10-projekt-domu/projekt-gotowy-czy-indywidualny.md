@@ -19,7 +19,7 @@ Gotowy, jeśli pasuje w 90%. Przy trudnej działce lub długiej liście przerób
 
 ## A. Gotowy z adaptacją
 
-Projekt z katalogu dostosowany do działki.
+Projekt z katalogu dostosowany do działki. Wybierasz z setek domów, a lokalny projektant dopasowuje go do gruntu, granic i przyłączy. Dostajesz sprawdzony układ w kilka tygodni.
 
 - **Plusy:** tani, szybki, można obejrzeć realizacje
 - **Minusy:** kompromisy, nie zna Twojej działki
@@ -27,7 +27,7 @@ Projekt z katalogu dostosowany do działki.
 
 ## B. Gotowy ze zmianami
 
-Przeróbki układu, okien lub dachu.
+Przeróbki układu, okien lub dachu. Przesunięcie ścianki lub okna jest proste. Zmiana dachu, stropu albo ścian nośnych wymaga ponownych obliczeń i szybko podnosi cenę.
 
 - **Plusy:** większe dopasowanie
 - **Minusy:** koszt rośnie z każdą zmianą konstrukcji
@@ -35,7 +35,7 @@ Przeróbki układu, okien lub dachu.
 
 ## C. Indywidualny
 
-Dom projektowany od zera.
+Dom projektowany od zera. Architekt zaczyna od Waszych zwyczajów i działki, a nie od katalogu. Trwa to dłużej, ale na trudnym terenie często oszczędza pieniądze na budowie.
 
 - **Plusy:** pełne dopasowanie do działki i stylu życia
 - **Minusy:** cena, kilka miesięcy pracy
@@ -43,7 +43,7 @@ Dom projektowany od zera.
 
 ## D. Darmowe projekty rządowe do 70 m²
 
-Zestaw bezpłatnych projektów małych domów.
+Zestaw bezpłatnych projektów małych domów. Projekty pobiera się z rządowej strony bez opłat. Nadal potrzebujesz projektu zagospodarowania działki i sprawdzenia, czy dom pasuje do planu.
 
 - **Plusy:** brak kosztu zakupu
 - **Minusy:** mały wybór, nadal potrzebne dostosowanie

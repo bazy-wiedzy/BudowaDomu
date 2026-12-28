@@ -32,7 +32,7 @@ Tynk na większości i trwalszy materiał przy wejściu oraz cokole dają dobry 
 
 ## A. Tynk cienkowarstwowy
 
-Cienka warstwa na siatce.
+Cienka warstwa na siatce. Pod spodem jest ocieplenie, klej i siatka, a na wierzchu 1–2 mm masy. Dostępny w każdym kolorze, a poprawki po latach są proste.
 
 - **Plusy:** tani, dowolny kolor
 - **Minusy:** zabrudzenia, glony, uszkodzenia
@@ -40,7 +40,7 @@ Cienka warstwa na siatce.
 
 ## B. Klinkier lub płytki
 
-Ceramika.
+Ceramika. Wypalona glina nie blaknie i nie wymaga malowania. Kosztuje więcej w materiale i robociźnie, za to starcza na pokolenia.
 
 - **Plusy:** trwałość dziesięcioleci
 - **Minusy:** cena, ciężar, czas
@@ -48,7 +48,7 @@ Ceramika.
 
 ## C. Drewno
 
-Deski na ruszcie wentylowanym.
+Deski na ruszcie wentylowanym. Za deskami krąży powietrze i osusza je po deszczu. Pogodzisz się z szarzeniem albo co kilka lat sięgniesz po olej.
 
 - **Plusy:** ciepły wygląd
 - **Minusy:** olejowanie lub zgoda na szarzenie
@@ -56,7 +56,7 @@ Deski na ruszcie wentylowanym.
 
 ## D. Włóknocement lub blacha
 
-Płyty na podkonstrukcji.
+Płyty na podkonstrukcji. Lekkie, trwałe okładziny montuje się na sucho, nawet zimą. Wygląd zależy od precyzji podziału, więc potrzebny jest rysunek każdej ściany.
 
 - **Plusy:** nowoczesne, mało obsługi
 - **Minusy:** precyzja i cena
@@ -64,7 +64,7 @@ Płyty na podkonstrukcji.
 
 ## E. Imitacje drewna
 
-Tynk, kompozyt lub płyta z wzorem.
+Tynk, kompozyt lub płyta z wzorem. Dają ciepły wygląd bez olejowania. Z bliska widać różnicę, dlatego obejrzyj próbkę na słońcu, a nie tylko w katalogu.
 
 - **Plusy:** brak malowania
 - **Minusy:** widać różnicę z bliska

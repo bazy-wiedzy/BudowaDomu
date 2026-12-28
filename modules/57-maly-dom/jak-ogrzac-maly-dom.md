@@ -18,7 +18,7 @@ Dobrze ocieplony mały dom potrzebuje mało ciepła, więc prosta instalacja cz�
 
 ## A. Klimatyzacja z grzaniem i maty elektryczne
 
-Jedna lub dwie jednostki i maty w łazience.
+Jedna lub dwie jednostki i maty w łazience. Jedno urządzenie zimą grzeje, a latem chłodzi. Drzwi do sypialni zostają uchylone, żeby ciepło mogło tam dotrzeć.
 
 - **Plusy:** tani montaż, chłodzenie latem
 - **Minusy:** wyższe rachunki, zależność od prądu, w pokojach zamkniętych bywa chłodniej
@@ -26,7 +26,7 @@ Jedna lub dwie jednostki i maty w łazience.
 
 ## B. Mała pompa ciepła powietrze–woda
 
-Pompa o małej mocy z zasobnikiem.
+Pompa o małej mocy z zasobnikiem. Ciepła podłoga i ciepła woda z jednego źródła. Mały dom potrzebuje niewiele, więc wybierz model, który potrafi pracować bardzo słabo.
 
 - **Plusy:** niskie rachunki, równy komfort
 - **Minusy:** łatwo kupić za dużą, zajmuje miejsce
@@ -34,7 +34,7 @@ Pompa o małej mocy z zasobnikiem.
 
 ## C. Kocioł gazowy lub na pellet
 
-Kocioł, komin i zasobnik.
+Kocioł, komin i zasobnik. Sprawdzone rozwiązanie, lecz zajmuje miejsce i wymaga komina. W 70 m² te metry są szczególnie cenne.
 
 - **Plusy:** sprawdzona technika
 - **Minusy:** przyłącze lub skład, przeglądy, miejsce

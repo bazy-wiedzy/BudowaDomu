@@ -18,7 +18,7 @@ Na 12 m najlepiej zostawić auto przed domem, ewentualnie pod wiatą. Garaż w b
 
 ## A. Miejsce lub wiata przed domem
 
-Utwardzone miejsce z gniazdem do ładowania.
+Utwardzone miejsce z gniazdem do ładowania. Parter zostaje w całości dla ludzi, a front jest prosty i tani. Dobrze ułożone płyty i zieleń sprawią, że nie będzie wyglądać jak parking.
 
 - **Plusy:** nie zabiera pokoi
 - **Minusy:** widok z okna na samochód, mróz i słońce
@@ -26,7 +26,7 @@ Utwardzone miejsce z gniazdem do ładowania.
 
 ## B. Garaż w bryle od frontu
 
-Brama w elewacji, pokoje nad garażem.
+Brama w elewacji, pokoje nad garażem. Wchodzisz do domu suchą nogą. Brama i wejście zabierają jednak prawie całą szerokość, więc kuchnia lub salon traci okno od ulicy.
 
 - **Plusy:** suche wejście do domu
 - **Minusy:** ciemny parter, zostaje wąskie wejście
@@ -34,7 +34,7 @@ Brama w elewacji, pokoje nad garażem.
 
 ## C. Garaż w głębi działki
 
-Osobny mały garaż, często na granicy.
+Osobny mały garaż, często na granicy. Front pozostaje mieszkalny, a hałas trafia na tył. Podjazd wzdłuż domu zajmuje pas około trzech metrów, którego na wąskiej działce brakuje.
 
 - **Plusy:** wolny front, warsztat w ogrodzie
 - **Minusy:** dojazd zabiera ćwierć szerokości działki

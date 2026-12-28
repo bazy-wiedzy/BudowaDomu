@@ -27,7 +27,7 @@ Wełna w dwóch warstwach jest sprawdzona i naprawialna. Piana przyspiesza prac�
 
 ## A. Wełna mineralna
 
-Maty między i pod krokwiami.
+Maty między i pod krokwiami. Docina się ją z małym zapasem, żeby sama trzymała się między krokwiami. Druga warstwa pod spodem zakrywa drewno i szczeliny.
 
 - **Plusy:** niepalna, tania, możliwa kontrola
 - **Minusy:** dokładne docinanie, pylenie
@@ -35,7 +35,7 @@ Maty między i pod krokwiami.
 
 ## B. Piana otwartokomórkowa
 
-Natrysk wypełniający szczeliny.
+Natrysk wypełniający szczeliny. Rośnie po natrysku i dociera w każdy zakamarek. Nie zdejmiesz jej, żeby sprawdzić przeciek, dlatego drewno musi być suche, a firma doświadczona.
 
 - **Plusy:** szybko, szczelnie dla wiatru
 - **Minusy:** palna, trudna do usunięcia, zależna od wykonawcy
@@ -43,7 +43,7 @@ Natrysk wypełniający szczeliny.
 
 ## C. Celuloza
 
-Włókna wdmuchiwane.
+Włókna wdmuchiwane. Rozdrobniony papier z dodatkami przeciw ogniowi wdmuchuje się wężem. Szybko i bez odpadów wypełnia płaskie stropy oraz zamknięte przestrzenie.
 
 - **Plusy:** bez szczelin, dobra w upał
 - **Minusy:** wymaga komory i firmy
@@ -51,7 +51,7 @@ Włókna wdmuchiwane.
 
 ## D. Płyty drzewne
 
-Twarde lub elastyczne włókno drzewne.
+Twarde lub elastyczne włókno drzewne. Są ciężkie, więc latem ciepło przechodzi przez nie wolniej. Pokój pod skosem jest dzięki temu chłodniejszy, ale materiał kosztuje więcej.
 
 - **Plusy:** ochrona przed upałem i hałasem
 - **Minusy:** cena, grubość

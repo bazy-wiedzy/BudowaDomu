@@ -18,7 +18,7 @@ Indukcja jest dziś domyślnym wyborem: szybka, sprawna i nie wymaga gazu.
 
 ## A. Indukcja
 
-Grzeje dno garnka.
+Grzeje dno garnka. Ciepło powstaje w samym dnie, więc szyba stygnie szybko i łatwiej ją umyć. Potrzebuje garnków, do których przyczepia się magnes.
 
 - **Plusy:** szybka, łatwe mycie, bez spalin
 - **Minusy:** właściwe garnki, zasilanie dużej mocy
@@ -26,7 +26,7 @@ Grzeje dno garnka.
 
 ## B. Gazowa
 
-Palniki.
+Palniki. Widzisz ogień i używasz każdego garnka, nawet bez prądu. Spaliny zostają w kuchni, dlatego wentylacja musi działać zawsze.
 
 - **Plusy:** działa z każdym garnkiem
 - **Minusy:** spaliny w domu, przyłącze i przeglądy
@@ -34,7 +34,7 @@ Palniki.
 
 ## C. Ceramiczna
 
-Grzałki pod szkłem.
+Grzałki pod szkłem. Szkło nagrzewa się powoli i długo pozostaje gorące. Tańsza od indukcji, ale zużywa więcej prądu i łatwo przypalić na niej rozlane mleko.
 
 - **Plusy:** dowolne garnki
 - **Minusy:** wolniejsza i mniej oszczędna

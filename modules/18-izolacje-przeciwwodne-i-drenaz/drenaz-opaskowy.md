@@ -22,7 +22,7 @@ Bez miejsca, do którego woda odpłynie, drenaż nie działa. Decyzję opieraj n
 
 ## A. Bez drenażu
 
-Polegasz na izolacji i spadkach terenu.
+Polegasz na izolacji i spadkach terenu. Przy piasku woda sama wsiąka i nie zatrzymuje się przy ścianie. Wystarcza izolacja oraz teren opadający od domu.
 
 - **Plusy:** prosto, brak konserwacji
 - **Minusy:** nie obniży wody gruntowej
@@ -30,7 +30,7 @@ Polegasz na izolacji i spadkach terenu.
 
 ## B. Drenaż z odpływem
 
-Perforowane rury w żwirze i filtrze.
+Perforowane rury w żwirze i filtrze. Rura z dziurkami leży wokół ław, zbiera wodę i prowadzi ją niżej, na przykład do rowu. Geowłóknina nie pozwala jej się zamulić.
 
 - **Plusy:** odprowadza wodę opadową od ścian
 - **Minusy:** wymaga odbiornika i czyszczenia
@@ -38,7 +38,7 @@ Perforowane rury w żwirze i filtrze.
 
 ## C. Drenaż z przepompownią
 
-Woda zbierana i pompowana.
+Woda zbierana i pompowana. Gdy nie ma dokąd spłynąć, woda trafia do studzienki, a pompa wypycha ją wyżej. Trzeba ją serwisować i pomyśleć o braku prądu podczas burzy.
 
 - **Plusy:** działa bez naturalnego spadku
 - **Minusy:** zależny od prądu

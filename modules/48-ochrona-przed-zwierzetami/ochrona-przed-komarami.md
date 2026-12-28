@@ -18,7 +18,7 @@ Do sypialni wystarczą tanie ramki. Przy dużym wyjściu na taras zaplanuj moski
 
 ## A. Ramkowe
 
-Zdejmowana ramka z siatką.
+Zdejmowana ramka z siatką. Zakładasz je wiosną i chowasz jesienią. Tanie i trwałe, ale przy otwieraniu okna na zewnątrz lub myciu trzeba je zdjąć.
 
 - **Plusy:** tania, można dodać później
 - **Minusy:** trzeba ją gdzieś trzymać zimą
@@ -26,7 +26,7 @@ Zdejmowana ramka z siatką.
 
 ## B. Rolowane w kasecie rolety
 
-Siatka chowa się w skrzynce.
+Siatka chowa się w skrzynce. Wysuwasz siatkę, kiedy jej potrzebujesz, i nie szukasz miejsca w garażu. Trzeba ją zamówić razem z roletą.
 
 - **Plusy:** niewidoczna, wygodna
 - **Minusy:** decyzja przed zamówieniem rolet
@@ -34,7 +34,7 @@ Siatka chowa się w skrzynce.
 
 ## C. Przesuwne lub plisowane
 
-Drzwi z siatki w prowadnicy.
+Drzwi z siatki w prowadnicy. Przechodzisz na taras jednym ruchem ręki. Próg prowadnicy powinien być niski, a siatka mocna, jeśli w domu jest pies.
 
 - **Plusy:** wygodne przy dużym oknie
 - **Minusy:** dolna szyna, cena

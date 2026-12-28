@@ -31,7 +31,7 @@ Dwuwarstwowa to najlepszy wybór dla większości: mur niesie, ocieplenie grzeje
 
 ## A. Jednowarstwowa
 
-Gruby mur bez ocieplenia.
+Gruby mur bez ocieplenia. Ciepło zatrzymuje sam mur, zwykle grubszy niż 40 cm. Murowanie musi być bardzo dokładne, bo żadna dodatkowa warstwa nie zakryje błędów.
 
 - **Plusy:** mniej etapów
 - **Minusy:** wymaga perfekcyjnej ekipy, trudniej o niskie U
@@ -39,7 +39,7 @@ Gruby mur bez ocieplenia.
 
 ## B. Dwuwarstwowa
 
-Mur i ocieplenie z tynkiem.
+Mur i ocieplenie z tynkiem. Mur trzyma dom, a styropian lub wełna trzyma ciepło. Najłatwiej w niej osiągnąć dobrą izolację i dlatego spotkasz ją najczęściej.
 
 - **Plusy:** ciepła, wybacza błędy muru
 - **Minusy:** tynk na ociepleniu jest mniej odporny na uderzenia
@@ -47,7 +47,7 @@ Mur i ocieplenie z tynkiem.
 
 ## C. Trójwarstwowa
 
-Mur, ocieplenie i osłona z cegły.
+Mur, ocieplenie i osłona z cegły. Zewnętrzna cegła chroni ocieplenie przed deszczem i uderzeniami przez dziesiątki lat. Potrzebuje szerszego fundamentu, kotew i szczeliny na wilgoć.
 
 - **Plusy:** bardzo trwała elewacja
 - **Minusy:** koszt, grubość, trudny montaż

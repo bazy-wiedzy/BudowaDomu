@@ -18,7 +18,7 @@ Porównuj oferty na identyczne okucia i blaty, bo to one robią różnicę w cen
 
 ## A. Stolarz
 
-Zabudowa na wymiar.
+Zabudowa na wymiar. Wykorzysta skos, słup i każdy centymetr wnęki. Obejrzyj jego wcześniejsze kuchnie, bo jakość zależy od jednej osoby.
 
 - **Plusy:** elastyczność, często dobra cena
 - **Minusy:** terminy, jakość zależna od osoby
@@ -26,7 +26,7 @@ Zabudowa na wymiar.
 
 ## B. Studio kuchenne
 
-Projekt, montaż i gwarancja.
+Projekt, montaż i gwarancja. Ktoś mierzy, rysuje, zamawia sprzęt i pilnuje montażu. Płacisz za wygodę, więc poproś o cenę z rozbiciem na meble, blat i urządzenia.
 
 - **Plusy:** kompleksowa obsługa
 - **Minusy:** cena
@@ -34,7 +34,7 @@ Projekt, montaż i gwarancja.
 
 ## C. Meble modułowe
 
-Gotowe szafki z marketu.
+Gotowe szafki z marketu. Składasz kuchnię z typowych szerokości, a puste miejsca zakrywasz listwami. Szafki wymienisz lub dokupisz nawet po kilku latach.
 
 - **Plusy:** tanio, szybko, wymienne części
 - **Minusy:** blendy, mniejsze dopasowanie

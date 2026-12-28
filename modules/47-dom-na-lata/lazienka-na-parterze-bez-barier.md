@@ -18,7 +18,7 @@ Na parterze daj prysznic bez brodzika i wzmocnij ściany płytą, zanim położy
 
 ## A. Mała toaleta
 
-Miska i umywalka.
+Miska i umywalka. Wystarcza gościom i mieszkańcom, którzy bez trudu wchodzą na górę. Zostaw podejście wody i odpływu na przyszły prysznic.
 
 - **Plusy:** mało miejsca
 - **Minusy:** nie wystarczy przy chorobie lub złamaniu
@@ -26,7 +26,7 @@ Miska i umywalka.
 
 ## B. Łazienka z prysznicem bez brodzika
 
-Płaska podłoga, szerokie drzwi.
+Płaska podłoga, szerokie drzwi. Wchodzisz bez podnoszenia nogi, a podłoga ma lekki spadek. Służy też dzieciom, psu i komuś z nogą w gipsie.
 
 - **Plusy:** działa dla gości, dzieci i seniora
 - **Minusy:** odpływ i spadek trzeba zaplanować przed wylewką
@@ -34,7 +34,7 @@ Płaska podłoga, szerokie drzwi.
 
 ## C. Łazienka dostępna dla wózka
 
-Wolne koło 150 cm, drzwi 90 cm, uchwyty.
+Wolne koło 150 cm, drzwi 90 cm, uchwyty. Wózek może się tu obrócić, a obok miski jest miejsce na przesiadanie się. Ściany mają wzmocnienia, do których przykręcisz uchwyty.
 
 - **Plusy:** pełna samodzielność
 - **Minusy:** większa powierzchnia

@@ -18,7 +18,7 @@ Kilka wizyt w kluczowych momentach daje większość korzyści za ułamek ceny s
 
 ## A. Bez inspektora
 
-Wystarcza kierownik.
+Wystarcza kierownik. Kierownik pilnuje budowy, a Ty ufasz, że przyjeżdża i sprawdza. Ma to sens, gdy zatrudniasz go sam i nie jest związany z ekipą.
 
 - **Plusy:** oszczędność
 - **Minusy:** brak drugiej pary oczu
@@ -26,7 +26,7 @@ Wystarcza kierownik.
 
 ## B. Wizyty przy kluczowych etapach
 
-Zbrojenie, izolacje, dach, okna, instalacje.
+Zbrojenie, izolacje, dach, okna, instalacje. Niezależny inżynier przyjeżdża tuż przed zakryciem ważnych rzeczy i zostawia notatkę ze zdjęciami. Zwykle wystarcza od pięciu do ośmiu wizyt.
 
 - **Plusy:** duży efekt za rozsądną cenę
 - **Minusy:** trzeba pilnować terminów
@@ -34,7 +34,7 @@ Zbrojenie, izolacje, dach, okna, instalacje.
 
 ## C. Stały nadzór
 
-Regularne kontrole i odbiory.
+Regularne kontrole i odbiory. Inspektor bywa na budowie co tydzień, sprawdza faktury i jakość. Opłaca się przy dużym domu, trudnej technologii albo gdy mieszkasz daleko.
 
 - **Plusy:** najlepsza kontrola
 - **Minusy:** koszt

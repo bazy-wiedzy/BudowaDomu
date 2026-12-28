@@ -48,7 +48,7 @@ Ceny stropów bardzo się różnią między źródłami. Inne zestawienie tego s
 
 ## A. Monolityczny żelbetowy
 
-Płyta zbrojona i lana na miejscu.
+Płyta zbrojona i lana na miejscu. Można nadać mu dowolny kształt i oprzeć go na wielu ścianach. Wymaga pełnego szalunku, dużo stali i podpór przez kilka tygodni.
 
 - **Plusy:** dowolny kształt, sztywność, dobra akustyka
 - **Minusy:** szalunki, stemple, dłuższy czas
@@ -56,7 +56,7 @@ Płyta zbrojona i lana na miejscu.
 
 ## B. Gęstożebrowy
 
-Belki, pustaki i beton.
+Belki, pustaki i beton. Między belkami układa się pustaki i zalewa całość betonem. Da się go zrobić bez dźwigu, ale słabiej tłumi hałas i może rysować tynk wzdłuż belek.
 
 - **Plusy:** bez dźwigu, mniej szalunków
 - **Minusy:** możliwe klawiszowanie i rysy, dużo ręcznej pracy
@@ -64,7 +64,7 @@ Belki, pustaki i beton.
 
 ## C. Płyty prefabrykowane
 
-Gotowe płyty kanałowe lub sprężone.
+Gotowe płyty kanałowe lub sprężone. Dźwig układa je w jeden dzień i niemal od razu można po nich chodzić. Dom musi mieć regularny układ ścian, a ciężarówka dobry dojazd.
 
 - **Plusy:** montaż w dzień, duże rozpiętości
 - **Minusy:** dźwig, ograniczone otwory
@@ -72,7 +72,7 @@ Gotowe płyty kanałowe lub sprężone.
 
 ## D. Płyty typu filigran
 
-Cienki prefabrykat i nadbeton.
+Cienki prefabrykat i nadbeton. Cienka płyta z fabryki jest jednocześnie szalunkiem i dolną warstwą zbrojenia. Spód wychodzi gładki, a resztę betonu wylewa się na miejscu.
 
 - **Plusy:** gładki spód, szybkość i ciągłość
 - **Minusy:** dźwig i podpory
@@ -80,7 +80,7 @@ Cienki prefabrykat i nadbeton.
 
 ## E. Drewniany
 
-Belki lub kratownice z poszyciem.
+Belki lub kratownice z poszyciem. Jest lekki i suchy, więc nie obciąża starych murów ani szkieletu. Kroki słychać mocniej, dlatego potrzebuje dodatkowych warstw tłumiących.
 
 - **Plusy:** lekki, suchy
 - **Minusy:** słabsza akustyka, drgania

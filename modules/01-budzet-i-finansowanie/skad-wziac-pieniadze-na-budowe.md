@@ -19,7 +19,7 @@ Kredyt daje tempo, gotówka daje spokój. Najgorszy wariant to start bez policzo
 
 ## A. Kredyt w transzach
 
-Bank wypłaca pieniądze po kolejnych etapach.
+Bank wypłaca pieniądze po kolejnych etapach. Przed każdą wypłatą sprawdza postęp na podstawie zdjęć, dziennika lub wizyty. Odsetki płacisz od wypłaconej części, a pełna rata zaczyna się po zakończeniu budowy.
 
 - **Plusy:** szybka budowa, przeprowadzka wcześniej
 - **Minusy:** odsetki, terminy, kontrole, wymagany wkład
@@ -29,7 +29,7 @@ Szczegóły: [kredyt i transze krok po kroku](../55-kredyt-i-transze/README.md).
 
 ## B. Oszczędności etapami
 
-Budowa w tempie odkładania.
+Budowa w tempie odkładania. Nie masz długu ani kontroli banku, ale ceny w tym czasie rosną, a niedokończony dom wymaga zabezpieczenia na każdą zimę.
 
 - **Plusy:** brak długu
 - **Minusy:** kilka lat budowy, rosnące ceny, zimowanie konstrukcji
@@ -37,7 +37,7 @@ Budowa w tempie odkładania.
 
 ## C. Gotówka do stanu surowego, potem kredyt
 
-Własne środki na początek, bank na wykończenie.
+Własne środki na początek, bank na wykończenie. Z zamkniętym domem łatwiej rozmawiać z bankiem, bo zabezpieczenie już stoi. Zapytaj wcześniej, czy dany bank w ogóle finansuje rozpoczętą budowę.
 
 - **Plusy:** mniejszy kredyt, wkład widoczny w murach
 - **Minusy:** zdolność kredytowa może się zmienić po drodze
@@ -45,7 +45,7 @@ Własne środki na początek, bank na wykończenie.
 
 ## D. Sprzedaż mieszkania
 
-Dom finansowany z obecnego lokum.
+Dom finansowany z obecnego lokum. Dostajesz całą kwotę naraz, ale musisz gdzieś mieszkać przez czas budowy. Dolicz wynajem na co najmniej kilka miesięcy dłużej, niż zakłada plan.
 
 - **Plusy:** mały lub żaden kredyt
 - **Minusy:** trzeba gdzieś mieszkać w trakcie

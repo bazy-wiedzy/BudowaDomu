@@ -31,7 +31,7 @@ Producent zwykle podaje cenę stanu surowego otwartego, a to najmniejsza częś�
 
 ## A. Okrągłe
 
-Okorowane pnie, układane ręcznie albo frezowane na jeden wymiar.
+Okorowane pnie, układane ręcznie albo frezowane na jeden wymiar. Wyglądają jak góralska chata i każda ściana jest inna. Mocniej osiadają i pękają, a szczeliny trzeba uszczelniać i kontrolować.
 
 - **Plusy:** mocny charakter, tradycja
 - **Minusy:** najwięcej szczelin i osiadania, trudne ocieplenie
@@ -39,7 +39,7 @@ Okorowane pnie, układane ręcznie albo frezowane na jeden wymiar.
 
 ## B. Lite prostokątne
 
-Kantówka z wpustami, zwykle suszona.
+Kantówka z wpustami, zwykle suszona. Równe ściany ułatwiają ustawienie mebli i montaż okien. Suszone drewno pracuje mniej, ale luzy nad oknami nadal są potrzebne.
 
 - **Plusy:** łatwe wykończenie i ocieplenie
 - **Minusy:** osiada i pęka wzdłuż, to normalne
@@ -47,7 +47,7 @@ Kantówka z wpustami, zwykle suszona.
 
 ## C. Klejone warstwowo
 
-Bal sklejony z suszonych desek.
+Bal sklejony z suszonych desek. Najmniej się kurczą i skręcają, dlatego pasują do dużych okien. Są najdroższe, a o trwałości decyduje jakość klejenia.
 
 - **Plusy:** stabilny, równy, mniej regulacji po budowie
 - **Minusy:** wyższa cena, mniej surowy wygląd

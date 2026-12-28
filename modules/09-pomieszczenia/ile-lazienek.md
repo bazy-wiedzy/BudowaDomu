@@ -18,7 +18,7 @@ Dla rodziny: jedna pełna łazienka i druga z prysznicem na parterze. Każda kol
 
 ## A. Jedna
 
-Wspólna dla wszystkich.
+Wspólna dla wszystkich. Rury i wyposażenie kosztują najmniej, a sprzątasz jedno pomieszczenie. Pomaga osobna toaleta, żeby kąpiel jednej osoby nie blokowała wszystkich.
 
 - **Plusy:** najtaniej
 - **Minusy:** poranne kolejki
@@ -26,7 +26,7 @@ Wspólna dla wszystkich.
 
 ## B. Pełna i mała z prysznicem
 
-Jedna przy sypialniach, druga przy wejściu.
+Jedna przy sypialniach, druga przy wejściu. Rano dwie osoby szykują się jednocześnie, a goście nie zaglądają do domowej łazienki. Prysznic na parterze przydaje się też po pracy w ogrodzie i w chorobie.
 
 - **Plusy:** wygoda i zapas na chorobę lub starość
 - **Minusy:** druga instalacja
@@ -34,7 +34,7 @@ Jedna przy sypialniach, druga przy wejściu.
 
 ## C. Dodatkowa przy sypialni
 
-Prywatna łazienka rodziców.
+Prywatna łazienka rodziców. Wchodzisz prosto z sypialni, bez spotykania dzieci i gości. Dobrze ją wyciszyć i wentylować, bo słychać w niej każdy ruch.
 
 - **Plusy:** komfort
 - **Minusy:** koszt, hałas nocą

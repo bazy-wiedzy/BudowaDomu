@@ -18,7 +18,7 @@ Najlepszą ochroną jest szeroki okap i wysoki cokół. Do tego lazura w średni
 
 ## A. Olej z pigmentem
 
-Wnika w drewno, nie tworzy grubej powłoki.
+Wnika w drewno, nie tworzy grubej powłoki. Kolorowy pigment chroni przed słońcem, a nową warstwę nakładasz bez szlifowania. Od południa odświeżasz go częściej niż od północy.
 
 - **Plusy:** odświeżasz bez szlifowania
 - **Minusy:** trzeba powtarzać często, zwłaszcza od południa
@@ -26,7 +26,7 @@ Wnika w drewno, nie tworzy grubej powłoki.
 
 ## B. Lazura
 
-Cienka, półprzejrzysta powłoka z ochroną przed słońcem.
+Cienka, półprzejrzysta powłoka z ochroną przed słońcem. Podkreśla słoje i trzyma się dłużej niż olej. Gdy zacznie się łuszczyć, trzeba ją zeszlifować, więc nie czekaj zbyt długo.
 
 - **Plusy:** trwalsza, duży wybór kolorów
 - **Minusy:** gdy się złuszczy, trzeba szlifować
@@ -34,7 +34,7 @@ Cienka, półprzejrzysta powłoka z ochroną przed słońcem.
 
 ## C. Naturalne szarzenie
 
-Bez powłoki dekoracyjnej, po zabezpieczeniu technicznym drewna.
+Bez powłoki dekoracyjnej, po zabezpieczeniu technicznym drewna. Drewno srebrzeje i wtapia się w otoczenie. Nadal wymaga szerokiego okapu, suchego dołu i kontroli pęknięć, w których stoi woda.
 
 - **Plusy:** brak malowania
 - **Minusy:** nierówny kolor, wymaga twardego i suchego drewna

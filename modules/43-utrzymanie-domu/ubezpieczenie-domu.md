@@ -18,7 +18,7 @@ Sprawdź sumę odbudowy, zalanie, przepięcia i OC w życiu prywatnym. Najtańsz
 
 ## A. Tylko mury
 
-Pożar i żywioły.
+Pożar i żywioły. Zwykle spełnia wymagania banku i kosztuje najmniej. Nie obejmuje mebli, a czasem także zalania i paneli na dachu.
 
 - **Plusy:** spełnia wymagania banku
 - **Minusy:** nie obejmuje wyposażenia
@@ -26,7 +26,7 @@ Pożar i żywioły.
 
 ## B. Mury, stałe elementy i wyposażenie
 
-Szerszy zakres szkód.
+Szerszy zakres szkód. Dochodzą podłogi, kuchnia, drzwi, sprzęt i rzeczy osobiste. Sprawdź limity dla elektroniki, rowerów i kradzieży z garażu.
 
 - **Plusy:** realna ochrona
 - **Minusy:** wyższa składka
@@ -34,7 +34,7 @@ Szerszy zakres szkód.
 
 ## C. Pełne z OC i assistance
 
-Także szkody u innych i pomoc fachowca.
+Także szkody u innych i pomoc fachowca. Płaci, gdy dziecko wybije szybę sąsiadowi albo pęknie rura w niedzielę. Assistance przysyła ślusarza, hydraulika lub elektryka w ustalonym limicie.
 
 - **Plusy:** wygoda
 - **Minusy:** czytanie wyłączeń

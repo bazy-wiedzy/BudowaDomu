@@ -19,7 +19,7 @@ Jeśli budujesz, połóż przewody. System można kupić po przeprowadzce.
 
 ## A. Przewodowy
 
-Czujki połączone z centralą.
+Czujki połączone z centralą. Kable kładzie się przed tynkami, a baterii w czujkach nie ma wcale. System jest odporny na zakłócenia i działa przez wiele lat.
 
 - **Plusy:** niezawodny, bez baterii
 - **Minusy:** kable przed tynkami
@@ -27,7 +27,7 @@ Czujki połączone z centralą.
 
 ## B. Bezprzewodowy
 
-Czujki radiowe.
+Czujki radiowe. Montaż zajmuje dzień i nie wymaga kucia. Trzeba pamiętać o wymianie baterii i wybrać system z szyfrowaną łącznością.
 
 - **Plusy:** montaż po wykończeniu
 - **Minusy:** wymiana baterii
@@ -35,7 +35,7 @@ Czujki radiowe.
 
 ## C. Tylko kamery
 
-Podgląd i nagrania.
+Podgląd i nagrania. Widzisz, co się stało, ale nikt nie zawyje i nie wezwie pomocy. Dobre jako dodatek do alarmu, słabe jako jedyna ochrona.
 
 - **Plusy:** widać, co się dzieje
 - **Minusy:** nie zatrzyma włamania
@@ -43,7 +43,7 @@ Podgląd i nagrania.
 
 ## D. Zabezpieczenia mechaniczne
 
-Lepsze okucia, szyby, zamki.
+Lepsze okucia, szyby, zamki. Wydłużają włamanie, a większość złodziei rezygnuje po paru minutach. Działają bez prądu i bez abonamentu.
 
 - **Plusy:** działają bez prądu
 - **Minusy:** brak powiadomienia

@@ -23,7 +23,7 @@ Zacznij od taniego basenu sezonowego i sprawdź, jak często ktoś z niego korzy
 
 ## A. Rozporowy lub stelażowy
 
-Sezonowy zbiornik.
+Sezonowy zbiornik. Rozstawiasz go w czerwcu, a we wrześniu chowasz do garażu. Podłoże musi być równe i miękkie, a kąpiel dzieci zawsze pod okiem dorosłego.
 
 - **Plusy:** tani, bez wykopów
 - **Minusy:** wygląd, składanie
@@ -31,7 +31,7 @@ Sezonowy zbiornik.
 
 ## B. Wkopany z tworzywa lub kompozytu
 
-Gotowa niecka.
+Gotowa niecka. Dźwig opuszcza jeden element do wykopu, więc montaż trwa krótko. Potrzebujesz dojazdu dla ciężarówki oraz miejsca na filtr i pompę.
 
 - **Plusy:** szybki montaż, trwały
 - **Minusy:** wykop, technika, pielęgnacja
@@ -39,7 +39,7 @@ Gotowa niecka.
 
 ## C. Betonowy
 
-Niecka na wymiar.
+Niecka na wymiar. Kształt i głębokość wymyślasz sam, a konstruktor liczy ściany. Uszczelnienie i płytki to osobne, drogie etapy.
 
 - **Plusy:** dowolny kształt
 - **Minusy:** najdroższy, długi czas
@@ -47,7 +47,7 @@ Niecka na wymiar.
 
 ## D. Staw kąpielowy
 
-Woda filtrowana roślinami.
+Woda filtrowana roślinami. Obok części do pływania jest strefa z roślinami, które oczyszczają wodę. Nie używasz chloru, ale zajmuje dużo miejsca i wymaga cierpliwości.
 
 - **Plusy:** naturalny wygląd
 - **Minusy:** duża powierzchnia, wiedza

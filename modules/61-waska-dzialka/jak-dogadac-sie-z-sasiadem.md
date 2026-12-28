@@ -18,7 +18,7 @@ Idź do sąsiada z rysunkiem, zanim zrobi to listonosz z urzędu. Ważne ustalen
 
 ## A. Rozmowa z rysunkiem
 
-Pokazujesz ustawienie domu, termin i miejsce rusztowania.
+Pokazujesz ustawienie domu, termin i miejsce rusztowania. Prosty szkic uspokaja bardziej niż obietnica. Zapytaj, co mu przeszkadza, i zanotuj to przy nim.
 
 - **Plusy:** buduje zaufanie, często wystarcza
 - **Minusy:** słowa łatwo zapomnieć
@@ -26,7 +26,7 @@ Pokazujesz ustawienie domu, termin i miejsce rusztowania.
 
 ## B. Pisemne porozumienie
 
-Daty, zakres, zdjęcia przed pracami, naprawa szkód.
+Daty, zakres, zdjęcia przed pracami, naprawa szkód. Jedna strona tekstu wystarcza na wejście na działkę i naprawę trawnika. Prawa na stałe, na przykład przejazd, wymagają już notariusza i księgi wieczystej.
 
 - **Plusy:** jasne zasady dla obu stron
 - **Minusy:** ktoś musi je napisać; stałe prawa wymagają notariusza
@@ -34,7 +34,7 @@ Daty, zakres, zdjęcia przed pracami, naprawa szkód.
 
 ## C. Droga urzędowa lub sąd
 
-Decyzja o wejściu na teren, mediacja albo sprawa cywilna.
+Decyzja o wejściu na teren, mediacja albo sprawa cywilna. Urząd może pozwolić na wejście, gdy prac nie da się wykonać inaczej. Potrzebujesz wniosku, dowodu odmowy i sporo cierpliwości.
 
 - **Plusy:** pozwala skończyć roboty
 - **Minusy:** czas, nerwy i sąsiad na całe życie

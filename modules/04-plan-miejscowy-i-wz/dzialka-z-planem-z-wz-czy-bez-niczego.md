@@ -18,7 +18,7 @@ Najpewniejszy jest obowiązujący plan miejscowy. Działkę bez planu i bez WZ t
 
 ## A. Z planem miejscowym
 
-Zasady zabudowy uchwalone przez gminę.
+Zasady zabudowy uchwalone przez gminę. Wypis i wyrys z gminy pokazują, co wolno na Twojej działce i co może powstać obok. To najpewniejsza podstawa do wyboru projektu.
 
 - **Plusy:** wiadomo, co wolno Tobie i sąsiadom
 - **Minusy:** sztywne wymagania, np. kąt dachu
@@ -26,7 +26,7 @@ Zasady zabudowy uchwalone przez gminę.
 
 ## B. Z prawomocną WZ
 
-Decyzja dla konkretnego zamierzenia.
+Decyzja dla konkretnego zamierzenia. Gmina określiła warunki dla jednej inwestycji, na przykład domu z dachem o danym kącie. Decyzję można przenieść na nowego właściciela, ale trzeba o to wystąpić.
 
 - **Plusy:** można składać wniosek o pozwolenie
 - **Minusy:** bywa ograniczona czasowo, sąsiedztwo nieprzewidywalne
@@ -34,7 +34,7 @@ Decyzja dla konkretnego zamierzenia.
 
 ## C. Bez planu i WZ
 
-Możliwość zabudowy nieznana.
+Możliwość zabudowy nieznana. Nikt nie obiecał, że da się tu budować. Najpierw zapytaj gminę o plan ogólny i szanse na decyzję, a umowę uzależnij od wyniku.
 
 - **Plusy:** niska cena
 - **Minusy:** nowa WZ wymaga obowiązującego planu ogólnego, a wynik jest niepewny

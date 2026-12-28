@@ -18,7 +18,7 @@ Połącz dwa sposoby: duże okna od ogrodu i ulicy oraz jedno źródło światł
 
 ## A. Wcięcie lub patio
 
-Kawałek ogrodu wsunięty w bryłę.
+Kawałek ogrodu wsunięty w bryłę. Okna wychodzą na własny dziedziniec, więc nie ogranicza ich granica. Dodaje ścian i naroży, ale daje światło w samym środku domu.
 
 - **Plusy:** światło i powietrze w środku, prywatny taras
 - **Minusy:** więcej ścian i mostków cieplnych, szyba zwrócona do granicy nadal musi mieć 4 m
@@ -26,7 +26,7 @@ Kawałek ogrodu wsunięty w bryłę.
 
 ## B. Okna dachowe i świetliki
 
-Światło nad schodami, łazienką lub korytarzem.
+Światło nad schodami, łazienką lub korytarzem. Światło z góry jest mocne, nawet gdy obok stoi wyższy dom. Pomyśl od razu o rolecie i o tym, jak je umyć.
 
 - **Plusy:** dużo światła z małej szyby
 - **Minusy:** okno w połaci zwróconej do granicy też potrzebuje 4 m, latem trzeba je zasłonić
@@ -34,7 +34,7 @@ Kawałek ogrodu wsunięty w bryłę.
 
 ## C. Otwarty plan i szyby w środku
 
-Salon z kuchnią na przestrzał, szklane drzwi, jasne ściany.
+Salon z kuchnią na przestrzał, szklane drzwi, jasne ściany. Najtańszy sposób, bo nie dokładasz niczego do bryły. Drzwi z szybą i jasny sufit przenoszą dzień o kilka metrów dalej.
 
 - **Plusy:** najtaniej, działa od razu
 - **Minusy:** hałas i zapachy, mniej ścian na szafki

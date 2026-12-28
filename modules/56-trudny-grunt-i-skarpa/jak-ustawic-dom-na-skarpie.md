@@ -18,7 +18,7 @@ Projekt dopasuj do stoku, a nie stok do projektu. Przy wyraźnym spadku najlepie
 
 ## A. Dom wcięty w stok
 
-Dolna kondygnacja z jednej strony jest w ziemi, z drugiej ma wyjście na ogród.
+Dolna kondygnacja z jednej strony jest w ziemi, z drugiej ma wyjście na ogród. Z ulicy widzisz jeden poziom, a od ogrodu dwa. Ściana w ziemi potrzebuje izolacji i musi wytrzymać jej napór.
 
 - **Plusy:** dodatkowe pomieszczenia, widok, mało nasypów
 - **Minusy:** ściana oporowa, drenaż i mocna izolacja
@@ -26,7 +26,7 @@ Dolna kondygnacja z jednej strony jest w ziemi, z drugiej ma wyjście na ogród.
 
 ## B. Dom wyniesiony lub na schodkach fundamentu
 
-Fundament schodkowy, poziom parteru dopasowany do terenu.
+Fundament schodkowy, poziom parteru dopasowany do terenu. Stok pozostaje prawie bez zmian, a wody nie trzeba zatrzymywać. Do domu mogą prowadzić schody, więc pomyśl o wózku i zakupach.
 
 - **Plusy:** mniej ziemi do wywiezienia
 - **Minusy:** schody lub taras na różnych wysokościach
@@ -34,7 +34,7 @@ Fundament schodkowy, poziom parteru dopasowany do terenu.
 
 ## C. Wyrównanie terenu
 
-Część stoku się ścina, część podsypuje.
+Część stoku się ścina, część podsypuje. Powstaje płaskie miejsce pod typowy projekt. Nasyp osiada, dlatego dom powinien stać na gruncie rodzimym albo na podłożu zaprojektowanym przez geotechnika.
 
 - **Plusy:** zwykły projekt i płaski ogród
 - **Minusy:** mury oporowe, nasyp osiada, nie stawiaj na nim domu bez projektu

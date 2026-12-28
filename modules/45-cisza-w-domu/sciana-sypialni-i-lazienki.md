@@ -18,7 +18,7 @@ Między pokojami daj cięższy materiał, a rury prowadź po drugiej stronie, w 
 
 ## A. Ciężki mur, np. silikat
 
-Im cięższa ściana, tym gorzej drga i lepiej tłumi.
+Im cięższa ściana, tym gorzej drga i lepiej tłumi. Silikat 18 lub 24 cm wycisza rozmowy i szum wody lepiej niż lekki bloczek tej samej grubości. Strop musi przenieść ten ciężar.
 
 - **Plusy:** prosta, trwała, dobra akustyka
 - **Minusy:** obciąża strop, trudniej kuć bruzdy
@@ -26,7 +26,7 @@ Im cięższa ściana, tym gorzej drga i lepiej tłumi.
 
 ## B. Lekka ściana z podwójnymi płytami i wełną
 
-Dwie warstwy płyt na stelażu, w środku wełna.
+Dwie warstwy płyt na stelażu, w środku wełna. Płyty nie mogą stykać się sztywno z drugą stroną, bo dźwięk przejdzie przez stelaż. Podwójny stelaż działa najlepiej, ale zabiera miejsce.
 
 - **Plusy:** lekka, można schować rury
 - **Minusy:** efekt zależy od staranności: szczeliny psują wszystko
@@ -34,7 +34,7 @@ Dwie warstwy płyt na stelażu, w środku wełna.
 
 ## C. Zwykła lekka ściana i szafa
 
-Zabudowa na całej ścianie działa jak bufor.
+Zabudowa na całej ścianie działa jak bufor. Ubrania i powietrze w szafie tłumią część dźwięków. To najtańsza pomoc w gotowym domu, choć nie zastąpi porządnej ściany.
 
 - **Plusy:** tanio, dodatkowe miejsce
 - **Minusy:** słabsze tłumienie niskich dźwięków

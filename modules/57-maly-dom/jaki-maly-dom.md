@@ -26,7 +26,7 @@ Metr małego domu jest zwykle droższy niż metr dużego, bo kuchnia, łazienka,
 
 ## A. Sam parter
 
-Salon z kuchnią, jedna lub dwie sypialnie, łazienka.
+Salon z kuchnią, jedna lub dwie sypialnie, łazienka. Wszystko jest pod ręką i nie tracisz metrów na schody. Każdy korytarz skracaj, a schowki rób do sufitu.
 
 - **Plusy:** wygodny na lata, prosta budowa
 - **Minusy:** mało miejsca, droższy metr
@@ -34,7 +34,7 @@ Salon z kuchnią, jedna lub dwie sypialnie, łazienka.
 
 ## B. Parter z poddaszem
 
-Na dole część dzienna, na górze pokoje.
+Na dole część dzienna, na górze pokoje. Podwajasz miejsce bez większego fundamentu. Skosy i schody zabierają jednak kilka metrów, więc licz powierzchnię, na której da się stanąć.
 
 - **Plusy:** dużo miejsca na małym fundamencie
 - **Minusy:** schody zabierają kilka metrów, skosy
@@ -42,7 +42,7 @@ Na dole część dzienna, na górze pokoje.
 
 ## C. Parter z antresolą
 
-Otwarty poziom nad częścią domu.
+Otwarty poziom nad częścią domu. Salon wydaje się dużo większy, a na górze mieści się łóżko lub biurko. Hałas i ciepło swobodnie wędrują do góry.
 
 - **Plusy:** przestrzeń i światło
 - **Minusy:** hałas i ciepło idą do góry, mało prywatności

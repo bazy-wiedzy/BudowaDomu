@@ -18,7 +18,7 @@ Garaż oddziel od domu ociepleniem i zostaw chłodny. Ogrzewanie ma sens tylko d
 
 ## A. Nieogrzewany
 
-Ocieplona ściana i strop od strony domu.
+Ocieplona ściana i strop od strony domu. W środku bywa kilka stopni więcej niż na dworze, bo dom oddaje trochę ciepła. Rury z wodą trzeba prowadzić inną drogą lub zabezpieczyć.
 
 - **Plusy:** brak kosztów
 - **Minusy:** mróz, uwaga na rury
@@ -26,7 +26,7 @@ Ocieplona ściana i strop od strony domu.
 
 ## B. Temperowany
 
-Utrzymanie kilku stopni.
+Utrzymanie kilku stopni. Mały grzejnik włącza się dopiero, gdy temperatura spada do około pięciu stopni. Rury i zapasy są bezpieczne, a rachunek umiarkowany.
 
 - **Plusy:** wygoda, brak zamarzania
 - **Minusy:** straty przez bramę
@@ -34,7 +34,7 @@ Utrzymanie kilku stopni.
 
 ## C. W pełni ogrzewany
 
-Część ciepłej bryły.
+Część ciepłej bryły. Podłoga, ściany i sufit mają takie samo ocieplenie jak pokoje, a brama jest najcieplejsza z dostępnych. Pracujesz tam zimą bez kurtki.
 
 - **Plusy:** praca przez cały rok
 - **Minusy:** ocieplenie, brama, rachunki

@@ -18,7 +18,7 @@ Najpierw znajdź źródło wody. Rynna, spadek terenu i drenaż często dają wi
 
 ## A. Odprowadzenie wody i wietrzenie
 
-Naprawa rynien, spadek od domu, odsłonięcie cokołu.
+Naprawa rynien, spadek od domu, odsłonięcie cokołu. Najtańsze kroki często wystarczają, bo winna jest dziurawa rynna. Odczekaj jeden sezon i zmierz ściany ponownie.
 
 - **Plusy:** tanie, od razu widać efekt
 - **Minusy:** nie zatrzyma wody ciągnącej z gruntu
@@ -26,7 +26,7 @@ Naprawa rynien, spadek od domu, odsłonięcie cokołu.
 
 ## B. Izolacja pionowa i drenaż
 
-Odkopanie odcinkami, uszczelnienie, ocieplenie.
+Odkopanie odcinkami, uszczelnienie, ocieplenie. Odsłania się krótkie fragmenty, żeby nie osłabić ścian. Woda z boku przestaje wnikać, ale nie zatrzyma to wilgoci idącej od dołu.
 
 - **Plusy:** trwałe
 - **Minusy:** prace ziemne, ryzyko dla płytkich fundamentów
@@ -34,7 +34,7 @@ Odkopanie odcinkami, uszczelnienie, ocieplenie.
 
 ## C. Przepona pozioma w murze
 
-Podcięcie z wkładką albo iniekcja.
+Podcięcie z wkładką albo iniekcja. Tworzy barierę, której stary dom nigdy nie miał. Cięcie wymaga równej spoiny i konstruktora, a zastrzyki dokładnego dobrania środka.
 
 - **Plusy:** odcina kapilary
 - **Minusy:** wymaga dobrej diagnozy i firmy, mur schnie potem miesiącami

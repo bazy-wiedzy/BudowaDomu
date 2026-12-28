@@ -18,7 +18,7 @@ Przyjmij co najmniej 10–15%, a przy trudnym gruncie lub budowie systemem gospo
 
 ## A. Rezerwa ok. 10%
 
-Zapas na drobne zmiany.
+Zapas na drobne zmiany. Wystarcza, gdy niewiadomych jest mało: grunt zbadany, projekt szczegółowy, a umowa ma stałą cenę. Przy domu za 800 tys. zł to 80 tys. zł.
 
 - **Plusy:** mniej zamrożonych pieniędzy
 - **Minusy:** jedna duża niespodzianka go zjada
@@ -26,7 +26,7 @@ Zapas na drobne zmiany.
 
 ## B. Rezerwa 15–20%
 
-Zapas na wzrost cen i błędy.
+Zapas na wzrost cen i błędy. To bezpieczny poziom dla osoby, która buduje pierwszy raz. Pokrywa wzrost cen, zmianę zdania i jedną większą niespodziankę, na przykład wymianę gruntu.
 
 - **Plusy:** spokojniejsze decyzje
 - **Minusy:** trzeba zmniejszyć dom lub standard
@@ -34,7 +34,7 @@ Zapas na wzrost cen i błędy.
 
 ## C. Bez rezerwy
 
-Cały budżet rozpisany co do złotówki.
+Cały budżet rozpisany co do złotówki. Każda dodatkowa praca oznacza wtedy rezygnację z czegoś innego albo pożyczkę. Budowy przerwane w połowie zaczynają się najczęściej właśnie tak.
 
 - **Plusy:** większy dom na papierze
 - **Minusy:** ryzyko zatrzymania budowy

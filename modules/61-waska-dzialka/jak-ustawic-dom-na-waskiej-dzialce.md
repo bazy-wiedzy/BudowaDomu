@@ -19,7 +19,7 @@ Zwykle najlepiej działa jedna ściana bez okien 1,5 m od granicy i szersze prze
 
 ## A. Na środku, po 3 m z obu stron
 
-Obie boczne ściany bez okien, przejście po obu stronach.
+Obie boczne ściany bez okien, przejście po obu stronach. Najprostsze formalnie, ale przy 12 m na dom zostaje tylko około 6 m. Przejścia po bokach są za wąskie, by sensownie ich używać.
 
 - **Plusy:** najmniej sporów, łatwa budowa i naprawy
 - **Minusy:** na 12 m zostaje dom szeroki na 6 m
@@ -27,7 +27,7 @@ Obie boczne ściany bez okien, przejście po obu stronach.
 
 ## B. Bliżej jednej granicy, 1,5 m
 
-Ściana bez okien 1,5 m od granicy, z drugiej strony 3 lub 4 m.
+Ściana bez okien 1,5 m od granicy, z drugiej strony 3 lub 4 m. Zyskujesz półtora metra szerokości domu lub wygodniejsze przejście z drugiej strony. Trzeba sprawdzić, czy przepisy i plan na to pozwalają.
 
 - **Plusy:** dom 6,5–7,5 m na działce 12 m, jest jak podejść do ściany
 - **Minusy:** wąski pas trudny do użycia, sąsiad staje się stroną sprawy
@@ -35,7 +35,7 @@ Obie boczne ściany bez okien, przejście po obu stronach.
 
 ## C. Na granicy
 
-Ściana bez okien, zatrzymująca ogień, dokładnie w granicy.
+Ściana bez okien, zatrzymująca ogień, dokładnie w granicy. Dom wykorzystuje najwięcej działki. Ściana wymaga odporności ogniowej, a do jej ocieplenia i napraw potrzebujesz wejścia na teren sąsiada.
 
 - **Plusy:** najszerszy dom, do 8 m z oknami po drugiej stronie
 - **Minusy:** trudny fundament, izolacja i każda późniejsza naprawa
@@ -43,7 +43,7 @@ Obie boczne ściany bez okien, przejście po obu stronach.
 
 ## D. Bliźniak z sąsiadem
 
-Dwa domy sklejone ścianami.
+Dwa domy sklejone ścianami. Każdy oszczędza jedną ścianę i traci tylko jeden boczny pas. Wymaga zgodnych projektów, wspólnego terminu i dobrej umowy.
 
 - **Plusy:** mniej ścian do ocieplenia, szersze ogrody
 - **Minusy:** trzeba zgodzić się na projekt i termin, plan musi na to pozwalać

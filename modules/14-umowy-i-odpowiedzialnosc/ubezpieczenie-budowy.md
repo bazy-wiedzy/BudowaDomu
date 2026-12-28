@@ -18,7 +18,7 @@ Polisa domu w budowie obejmująca ogień, żywioły i kradzież materiałów to 
 
 ## A. Bez ubezpieczenia
 
-Ryzyko po Twojej stronie.
+Ryzyko po Twojej stronie. Pożar, wichura lub kradzież okien obciąża Twój portfel. Przy kredycie bank zwykle i tak wymaga polisy.
 
 - **Plusy:** brak składki
 - **Minusy:** pożar lub wichura mogą zakończyć budowę
@@ -26,7 +26,7 @@ Ryzyko po Twojej stronie.
 
 ## B. Polisa na mury i żywioły
 
-Ogień, wiatr, zalanie.
+Ogień, wiatr, zalanie. Ubezpieczyciel płaci za zniszczenie tego, co już stoi, do ustalonej sumy. Sumę trzeba podnosić, w miarę jak dom rośnie.
 
 - **Plusy:** tania, akceptowana przez banki
 - **Minusy:** zwykle bez kradzieży luźnych materiałów
@@ -34,7 +34,7 @@ Ogień, wiatr, zalanie.
 
 ## C. Rozszerzona z kradzieżą i OC
 
-Także materiały, sprzęt i szkody u innych.
+Także materiały, sprzęt i szkody u innych. Obejmuje także rzeczy, które leżą na placu, i szkody wyrządzone sąsiadowi lub przechodniowi. Przeczytaj, jakich zabezpieczeń wymaga ubezpieczyciel.
 
 - **Plusy:** szeroka ochrona
 - **Minusy:** wymagania co do zabezpieczenia placu

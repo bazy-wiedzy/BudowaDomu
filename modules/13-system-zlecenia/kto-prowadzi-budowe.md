@@ -19,7 +19,7 @@ Im mniej masz czasu i wiedzy, tym bardziej opłaca się jedna firma. Osobne ekip
 
 ## A. Generalny wykonawca
 
-Jedna firma od fundamentu po uzgodniony stan.
+Jedna firma od fundamentu po uzgodniony stan. Firma sama umawia podwykonawców, pilnuje kolejności i odpowiada za całość. Ty rozmawiasz z jedną osobą i odbierasz etapy.
 
 - **Plusy:** jedna odpowiedzialność i umowa
 - **Minusy:** wyższa cena, zależność od jednej firmy
@@ -27,7 +27,7 @@ Jedna firma od fundamentu po uzgodniony stan.
 
 ## B. Osobne ekipy
 
-Inwestor zatrudnia kolejnych fachowców.
+Inwestor zatrudnia kolejnych fachowców. Szukasz osobno murarza, dekarza, instalatorów i wykończeniowców. Płacisz mniej, ale to Ty odpowiadasz za terminy i styki między nimi.
 
 - **Plusy:** niższa cena, wybór najlepszych
 - **Minusy:** koordynacja, spory na styku ekip
@@ -35,7 +35,7 @@ Inwestor zatrudnia kolejnych fachowców.
 
 ## C. System gospodarczy
 
-Dużo pracy własnej i rodziny.
+Dużo pracy własnej i rodziny. Robisz część rzeczy własnymi rękami, a fachowców bierzesz do reszty. Budowa trwa zwykle dłużej, bo dzieje się po pracy i w weekendy.
 
 - **Plusy:** najniższy koszt
 - **Minusy:** lata pracy, ryzyko błędów
@@ -45,7 +45,7 @@ Szczegóły, podatek VAT i lista bezpieczeństwa: [budowa systemem gospodarczym]
 
 ## D. Zastępstwo inwestycyjne
 
-Osoba lub firma prowadzi budowę w Twoim imieniu.
+Osoba lub firma prowadzi budowę w Twoim imieniu. Zastępca wybiera wykonawców, pilnuje kosztów i przysyła raporty, a umowy podpisujesz Ty. Przydaje się osobom mieszkającym daleko.
 
 - **Plusy:** profesjonalna koordynacja, ekipy osobno
 - **Minusy:** koszt prowadzenia

@@ -23,7 +23,7 @@ Zacznij od drogi lodówka–zlew–płyta. Wyspa potrzebuje przejść szerokośc
 
 ## A. Jednorzędowa
 
-Wszystko na jednej ścianie.
+Wszystko na jednej ścianie. Mieści się nawet w wąskim pokoju i w aneksie. Blatu jest mało, więc planuj wysokie szafki i zostaw miejsce obok płyty.
 
 - **Plusy:** tania, małe wnętrza
 - **Minusy:** mało blatu
@@ -31,7 +31,7 @@ Wszystko na jednej ścianie.
 
 ## B. W kształcie L
 
-Dwie sąsiednie ściany.
+Dwie sąsiednie ściany. Zostaje wolny środek na stół, a droga między sprzętami jest krótka. Narożnik wymaga szuflad lub kosza obrotowego, żeby się nie marnował.
 
 - **Plusy:** wygodna, miejsce na stół
 - **Minusy:** trudny narożnik
@@ -39,7 +39,7 @@ Dwie sąsiednie ściany.
 
 ## C. W kształcie U
 
-Trzy boki.
+Trzy boki. Wszystko masz w zasięgu ręki, a blatu jest najwięcej. Między ramionami zostaw co najmniej 120 cm, żeby otworzyć zmywarkę i przejść.
 
 - **Plusy:** najwięcej blatu
 - **Minusy:** dwa narożniki, potrzebna szerokość
@@ -47,7 +47,7 @@ Trzy boki.
 
 ## D. Z wyspą
 
-Dodatkowy blok na środku.
+Dodatkowy blok na środku. Gotujesz przodem do ludzi, a wyspa staje się miejscem spotkań. Prąd, woda i odpływ muszą dojść do niej w podłodze przed wylewką.
 
 - **Plusy:** wspólne gotowanie, blat
 - **Minusy:** instalacje w podłodze, metraż

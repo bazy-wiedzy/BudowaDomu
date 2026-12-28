@@ -22,7 +22,7 @@ Płaska jest najtańsza w budowie. Spadek wybierz dla widoku lub piwnicy z wyjś
 
 ## A. Płaska
 
-Różnice poziomów niewielkie.
+Różnice poziomów niewielkie. Pasuje do niej niemal każdy projekt gotowy, a fundament jest najprostszy. Pilnuj tylko, żeby nie leżała niżej niż okolica, bo wtedy zbiera wodę.
 
 - **Plusy:** prosty fundament, dowolny projekt
 - **Minusy:** trudniej odprowadzić deszczówkę
@@ -30,7 +30,7 @@ Różnice poziomów niewielkie.
 
 ## B. Lekki spadek
 
-Spadek odczuwalny, ale łagodny.
+Spadek odczuwalny, ale łagodny. Pół metra różnicy na długości domu projektant wyrówna cokołem i terenem. Woda sama spływa z działki, o ile skierujesz ją obok domu.
 
 - **Plusy:** naturalny odpływ wody
 - **Minusy:** trochę robót ziemnych, stopień na tarasie
@@ -38,7 +38,7 @@ Spadek odczuwalny, ale łagodny.
 
 ## C. Duży spadek
 
-Skarpa.
+Skarpa. Jedna strona domu może mieć wyjście na ogród z niższego poziomu. Dochodzą jednak wyższe ściany fundamentowe, mury oporowe i trudniejszy wjazd zimą.
 
 - **Plusy:** widok, dolna kondygnacja z ogrodem
 - **Minusy:** mury oporowe, projekt indywidualny, droższy transport

@@ -22,7 +22,7 @@ Dla domu parterowego z ogrodem wygodne jest zwykle 1000 m² i więcej. Dla pięt
 
 ## A. Do ok. 600 m²
 
-Działka miejska.
+Działka miejska. Zmieści się dom piętrowy z niewielkim ogrodem i miejscem na auto. Liczy się każdy metr odległości od granicy, dlatego sprawdzaj szerokość.
 
 - **Plusy:** mało koszenia, niższy koszt
 - **Minusy:** ograniczony wybór domu, blisko sąsiada
@@ -30,7 +30,7 @@ Działka miejska.
 
 ## B. Ok. 800–1200 m²
 
-Typowa działka pod dom.
+Typowa działka pod dom. Wystarcza na dom parterowy, podjazd dla dwóch aut, taras i trawnik do zabawy. To rozmiar, do którego powstaje większość projektów gotowych.
 
 - **Plusy:** swoboda ustawienia, miejsce na garaż i taras
 - **Minusy:** więcej pracy w ogrodzie
@@ -38,7 +38,7 @@ Typowa działka pod dom.
 
 ## C. Ponad 1500 m²
 
-Duży teren.
+Duży teren. Jest miejsce na sad, warsztat i dom daleko od ulicy. Dłuższe są jednak przyłącza, podjazd i ogrodzenie, a zieleń wymaga kilku godzin tygodniowo.
 
 - **Plusy:** prywatność, sad, budynki gospodarcze
 - **Minusy:** ogrodzenie, utrzymanie, dłuższe przyłącza

@@ -19,7 +19,7 @@ Płać za odebrane etapy i zatrzymaj część kwoty do usunięcia usterek.
 
 ## A. Duża zaliczka
 
-Znaczna część z góry.
+Znaczna część z góry. Płacisz, zanim cokolwiek powstanie, więc całe ryzyko jest po Twojej stronie. Uzasadniona bywa tylko przy oknach lub schodach robionych na zamówienie.
 
 - **Plusy:** czasem rabat lub rezerwacja materiału
 - **Minusy:** przy zniknięciu firmy pieniądze przepadają
@@ -27,7 +27,7 @@ Znaczna część z góry.
 
 ## B. Płatność za etapy
 
-Przelew po protokole.
+Przelew po protokole. Umowa dzieli prace na kawałki, a każdy ma swoją cenę i opis odbioru. Pieniądze wychodzą dopiero wtedy, gdy robota jest sprawdzona.
 
 - **Plusy:** zachowany wpływ na jakość
 - **Minusy:** trzeba dobrze opisać etapy
@@ -35,7 +35,7 @@ Przelew po protokole.
 
 ## C. Etapy i kaucja gwarancyjna
 
-Kilka procent zatrzymane na poprawki.
+Kilka procent zatrzymane na poprawki. Działa jak zwykła płatność za etapy, ale mała część każdej faktury czeka na usunięcie usterek. Umowa określa, ile to jest i kiedy oddajesz resztę.
 
 - **Plusy:** motywuje do usunięcia usterek
 - **Minusy:** nie każda firma się zgodzi
@@ -43,7 +43,7 @@ Kilka procent zatrzymane na poprawki.
 
 ## D. Rachunek powierniczy
 
-Bank wypłaca po spełnieniu warunków.
+Bank wypłaca po spełnieniu warunków. Wpłacasz pieniądze na specjalne konto, a bank uwalnia je po odbiorze. Chroni obie strony, choć kosztuje i nie każdy bank to oferuje.
 
 - **Plusy:** bezpieczeństwo stron
 - **Minusy:** koszt i formalności

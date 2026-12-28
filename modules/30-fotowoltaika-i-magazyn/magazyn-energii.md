@@ -52,7 +52,7 @@ Sam magazyn 10 kWh kosztuje ok. 6–18 tys. zł, a z montażem 20–30 tys. zł.
 
 ## A. Bez magazynu
 
-Nadwyżki trafiają do sieci.
+Nadwyżki trafiają do sieci. Oddajesz prąd w południe po niższej cenie, a kupujesz wieczorem po wyższej. Warto wtedy przesunąć pranie i zmywanie na słoneczne godziny.
 
 - **Plusy:** prosto
 - **Minusy:** sprzedajesz tanio, kupujesz drożej
@@ -60,7 +60,7 @@ Nadwyżki trafiają do sieci.
 
 ## B. Magazyn domowy
 
-Akumulator na wieczór.
+Akumulator na wieczór. W dzień ładuje się ze słońca, a wieczorem zasila dom. Potrzebuje miejsca o umiarkowanej temperaturze i odpowiedniego falownika.
 
 - **Plusy:** większe wykorzystanie własnej energii
 - **Minusy:** cena, starzenie, wymagania pożarowe
@@ -68,7 +68,7 @@ Akumulator na wieczór.
 
 ## C. Magazynowanie w cieple
 
-Grzanie wody w południe.
+Grzanie wody w południe. Zasobnik wody lub podłoga przechowują energię bez drogiej baterii. Wystarczy sterownik, który włączy grzanie, gdy świeci słońce.
 
 - **Plusy:** prawie bez kosztów
 - **Minusy:** tylko na cele grzewcze

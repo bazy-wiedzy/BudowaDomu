@@ -18,7 +18,7 @@ Sprawdź współczynnik U całych drzwi i próg. Od strony deszczu dodaj zadasze
 
 ## A. Stalowe
 
-Blacha z ociepleniem.
+Blacha z ociepleniem. Metal chroni przed włamaniem, a pianka w środku przed zimnem. Duży wybór w rozsądnej cenie, choć wgnieceń nie da się naprawić.
 
 - **Plusy:** cena, odporność
 - **Minusy:** wgniecenia, uboższy wygląd
@@ -26,7 +26,7 @@ Blacha z ociepleniem.
 
 ## B. Drewniane
 
-Ramiak z wypełnieniem.
+Ramiak z wypełnieniem. Przyjemne w dotyku i łatwe do odnowienia. Potrzebują daszku i malowania co kilka lat, bo deszcz i słońce niszczą powłokę.
 
 - **Plusy:** wygląd, naprawialność
 - **Minusy:** konserwacja, paczenie na słońcu
@@ -34,7 +34,7 @@ Ramiak z wypełnieniem.
 
 ## C. Aluminiowe
 
-Ciepły profil i panel.
+Ciepły profil i panel. Nie wypaczają się, mogą być wysokie i mieć duże przeszklenia. Kosztują najwięcej, za to prawie nie wymagają pielęgnacji.
 
 - **Plusy:** sztywne, trwałe, duże formaty
 - **Minusy:** cena

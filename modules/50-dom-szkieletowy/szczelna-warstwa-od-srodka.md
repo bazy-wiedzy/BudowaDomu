@@ -29,7 +29,7 @@ Dowolna z trzech zadziała, jeśli jest ciągła i sklejona systemową taśmą. 
 
 ## A. Folia paroizolacyjna
 
-Folia na całej ścianie, zakłady sklejone.
+Folia na całej ścianie, zakłady sklejone. Najtańsza i dobrze znana, ale jedna dziura po gwoździu wystarczy, by para weszła w ścianę. Kable prowadź przed nią, w osobnej warstwie.
 
 - **Plusy:** tania, znana ekipom
 - **Minusy:** łatwo ją przedziurawić, nie wybacza wody w ścianie
@@ -37,7 +37,7 @@ Folia na całej ścianie, zakłady sklejone.
 
 ## B. Membrana inteligentna
 
-Zimą zatrzymuje parę, latem pozwala ścianie wyschnąć do środka.
+Zimą zatrzymuje parę, latem pozwala ścianie wyschnąć do środka. Wybacza drobną wilgoć, która dostała się do ściany w czasie budowy. Kosztuje więcej niż folia, a taśmy muszą być z tego samego systemu.
 
 - **Plusy:** ściana łatwiej schnie
 - **Minusy:** droższa, wymaga taśm z tego samego systemu
@@ -45,7 +45,7 @@ Zimą zatrzymuje parę, latem pozwala ścianie wyschnąć do środka.
 
 ## C. Płyta OSB ze sklejonymi łączeniami
 
-Płyta usztywnia i jednocześnie uszczelnia.
+Płyta usztywnia i jednocześnie uszczelnia. Trudno ją przypadkiem przebić, a taśma trzyma się gładkiej powierzchni. Potrzebujesz płyt o właściwej grubości, z zaklejonymi wszystkimi stykami.
 
 - **Plusy:** twarda, trudno ją uszkodzić
 - **Minusy:** nie każda płyta jest szczelna, wszystko zależy od taśm

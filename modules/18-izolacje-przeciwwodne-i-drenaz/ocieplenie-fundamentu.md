@@ -22,7 +22,7 @@ Ocieplenie powinno łączyć się z ociepleniem ściany. Pod ziemię stosuj mate
 
 ## A. XPS
 
-Twardy polistyren ekstrudowany.
+Twardy polistyren ekstrudowany. Prawie nie chłonie wody i wytrzymuje nacisk ziemi, dlatego dobrze czuje się pod gruntem. Rozpoznasz go po gładkiej, kolorowej płycie.
 
 - **Plusy:** prawie nie chłonie wody, mocny
 - **Minusy:** cena
@@ -30,7 +30,7 @@ Twardy polistyren ekstrudowany.
 
 ## B. Styropian o obniżonej nasiąkliwości
 
-EPS do fundamentów.
+EPS do fundamentów. Tańszy od XPS, a chłonie mniej wody niż zwykły styropian. Wystarcza w suchym, przepuszczalnym gruncie, jeśli tak przewiduje projekt.
 
 - **Plusy:** dobry stosunek ceny do parametrów
 - **Minusy:** słabszy przy stałej wodzie
@@ -38,7 +38,7 @@ EPS do fundamentów.
 
 ## C. Bez ocieplenia
 
-Goły cokół.
+Goły cokół. Zimno wchodzi przez beton do podłogi i narożników. Dopuszczalne w budynku nieogrzewanym, w domu mści się rachunkami i wilgocią.
 
 - **Plusy:** oszczędność na starcie
 - **Minusy:** chłodna podłoga przy ścianach i mostek cieplny

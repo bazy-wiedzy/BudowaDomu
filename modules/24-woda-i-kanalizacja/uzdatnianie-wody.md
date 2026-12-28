@@ -19,7 +19,7 @@ Zacznij od wyniku badania wody. Miejsce, prąd i odpływ na zmiękczacz przygotu
 
 ## A. Filtr mechaniczny
 
-Zatrzymuje piasek i rdzę.
+Zatrzymuje piasek i rdzę. Stoi zaraz za wodomierzem i chroni baterie, pralkę oraz zawory. Wkład płucze się lub wymienia co kilka miesięcy.
 
 - **Plusy:** chroni baterie
 - **Minusy:** nie usuwa kamienia
@@ -27,7 +27,7 @@ Zatrzymuje piasek i rdzę.
 
 ## B. Zmiękczacz
 
-Wymienia wapń i magnez.
+Wymienia wapń i magnez. Kamień przestaje osiadać na baterii, szybie i grzałce. Urządzenie potrzebuje soli w tabletkach, odpływu i gniazdka.
 
 - **Plusy:** brak osadu, dłuższa żywotność sprzętów
 - **Minusy:** sól, serwis, zużycie wody
@@ -35,7 +35,7 @@ Wymienia wapń i magnez.
 
 ## C. Stacja do studni
 
-Odżelazianie, odmanganianie, dezynfekcja.
+Odżelazianie, odmanganianie, dezynfekcja. Skład dobiera się do wyniku badania, bo każda studnia jest inna. Zajmuje kawałek kotłowni i regularnie płucze się wodą.
 
 - **Plusy:** umożliwia korzystanie ze studni
 - **Minusy:** miejsce i obsługa
@@ -43,7 +43,7 @@ Odżelazianie, odmanganianie, dezynfekcja.
 
 ## D. Odwrócona osmoza pod zlewem
 
-Filtr do wody pitnej.
+Filtr do wody pitnej. Zatrzymuje prawie wszystko, także minerały, więc woda smakuje bardzo delikatnie. Część wody odpływa do kanalizacji, a filtry trzeba wymieniać.
 
 - **Plusy:** bardzo czysta woda
 - **Minusy:** odrzut wody, wymiana filtrów

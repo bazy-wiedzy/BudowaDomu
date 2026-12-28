@@ -41,7 +41,7 @@ Murowany jest najbezpieczniejszy pod względem dostępności ekip. Szkielet i pr
 
 ## A. Murowany
 
-Ściany z pustaków lub bloczków.
+Ściany z pustaków lub bloczków. Ściany są ciężkie, trwałe i dobrze znane ekipom oraz bankom. Mokre prace wymagają czasu na wyschnięcie, zanim położysz podłogi.
 
 - **Plusy:** akustyka, trwałość, powszechne ekipy
 - **Minusy:** mokre prace, długi czas
@@ -49,7 +49,7 @@ Murowany jest najbezpieczniejszy pod względem dostępności ekip. Szkielet i pr
 
 ## B. Szkielet drewniany
 
-Konstrukcja wypełniona ociepleniem.
+Konstrukcja wypełniona ociepleniem. Wełna mieści się w grubości ściany, więc ta jest cieńsza przy tym samym cieple. Najważniejsza jest szczelna folia od środka i suche drewno.
 
 - **Plusy:** szybki, ciepły przy cienkiej ścianie
 - **Minusy:** wrażliwy na błędy i wilgoć, słabsza akumulacja
@@ -57,7 +57,7 @@ Konstrukcja wypełniona ociepleniem.
 
 ## C. Prefabrykat drewniany
 
-Ściany z fabryki.
+Ściany z fabryki. W hali powstają całe ściany z oknami, a na działce dom składa się w kilka dni. Decyzje o gniazdkach i oknach podejmujesz przed produkcją.
 
 - **Plusy:** montaż w kilka dni, kontrola jakości
 - **Minusy:** zmiany niemożliwe, dźwig i dojazd
@@ -65,7 +65,7 @@ Konstrukcja wypełniona ociepleniem.
 
 ## D. Prefabrykat betonowy lub keramzytowy
 
-Gotowe ciężkie ściany.
+Gotowe ciężkie ściany. Dźwig ustawia ściany, które mają już otwory i peszle na kable. Budynek jest ciężki i cichy, ale trzeba zapewnić dojazd dużego transportu.
 
 - **Plusy:** szybko i masywnie
 - **Minusy:** logistyka, wczesne decyzje o gniazdach
@@ -73,7 +73,7 @@ Gotowe ciężkie ściany.
 
 ## E. Bale
 
-Ściany z litego drewna.
+Ściany z litego drewna. Drewno zostaje widoczne i jest konstrukcją, a czasem też izolacją. Ściany osiadają przez pierwsze lata, więc okna i schody montuje się z luzem.
 
 - **Plusy:** klimat i wygląd
 - **Minusy:** osiadanie, konserwacja, trudniej o wymagania cieplne

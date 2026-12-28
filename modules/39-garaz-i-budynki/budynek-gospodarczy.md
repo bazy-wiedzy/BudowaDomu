@@ -19,7 +19,7 @@ Miejsce na rowery, kosiarkę i meble ogrodowe jest potrzebne od pierwszego lata.
 
 ## A. Schowek przy garażu
 
-Dodatkowe kilka metrów w bryle.
+Dodatkowe kilka metrów w bryle. Wydłużasz garaż o dwa lub trzy metry i dodajesz osobne drzwi. Fundament i dach i tak powstają, więc to tanie metry.
 
 - **Plusy:** jeden dach, dostęp
 - **Minusy:** drogie metry
@@ -27,7 +27,7 @@ Dodatkowe kilka metrów w bryle.
 
 ## B. Drewniany domek
 
-Gotowa konstrukcja.
+Gotowa konstrukcja. Przyjeżdża w paczkach i składa się go w weekend. Potrzebuje równego podłoża ponad ziemią i malowania co kilka lat.
 
 - **Plusy:** szybki, można dodać później
 - **Minusy:** konserwacja
@@ -35,7 +35,7 @@ Gotowa konstrukcja.
 
 ## C. Blaszak
 
-Lekka konstrukcja z blachy.
+Lekka konstrukcja z blachy. Jest najtańszy i można go później sprzedać. Pod blachą skrapla się woda, więc nie trzymaj tam papieru, tkanin ani elektroniki.
 
 - **Plusy:** najtańszy
 - **Minusy:** wygląd, skraplanie wody
@@ -43,7 +43,7 @@ Lekka konstrukcja z blachy.
 
 ## D. Murowany
 
-Trwały budynek.
+Trwały budynek. Wytrzyma tyle co dom i może mieć prąd, wodę oraz ogrzewanie. Potrzebuje fundamentu, projektu i sprawdzenia, jakie formalności obowiązują.
 
 - **Plusy:** warsztat, ogrzewanie
 - **Minusy:** koszt fundamentu

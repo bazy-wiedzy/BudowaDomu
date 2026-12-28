@@ -23,7 +23,7 @@ Do typowych okien gotowe belki. Do szerokich przeszkleń rozwiązanie konstrukto
 
 ## A. Belki prefabrykowane
 
-Gotowe elementy żelbetowe lub systemowe.
+Gotowe elementy żelbetowe lub systemowe. Kładziesz je na murze i od razu możesz murować dalej. Dostępne w typowych długościach, najlepsze nad zwykłymi oknami i drzwiami.
 
 - **Plusy:** szybkie i pewne
 - **Minusy:** ograniczona rozpiętość
@@ -31,7 +31,7 @@ Gotowe elementy żelbetowe lub systemowe.
 
 ## B. Kształtki U zalane betonem
 
-Element systemu ze zbrojeniem w środku.
+Element systemu ze zbrojeniem w środku. Bloczki w kształcie rynny są jednocześnie formą, w którą wkłada się pręty i wlewa beton. Ściana z zewnątrz pozostaje z jednego materiału.
 
 - **Plusy:** jednolite podłoże pod tynk
 - **Minusy:** podparcie i czas wiązania
@@ -39,7 +39,7 @@ Element systemu ze zbrojeniem w środku.
 
 ## C. Żelbet lany
 
-Belka w szalunku.
+Belka w szalunku. Zbrojenie wiąże się na miejscu według rysunku konstruktora. Sprawdza się nad szerokim oknem, ale wymaga podpór przez kilka tygodni.
 
 - **Plusy:** dowolny kształt i nośność
 - **Minusy:** praca z deskowaniem
@@ -47,7 +47,7 @@ Belka w szalunku.
 
 ## D. Belka stalowa
 
-Profil stalowy.
+Profil stalowy. Niska, a mocna, więc oszczędza cenne centymetry nad przeszkleniem. Trzeba ją zabezpieczyć przed rdzą, ogniem i dobrze ocieplić, bo stal szybko przewodzi zimno.
 
 - **Plusy:** mała wysokość przy dużej rozpiętości
 - **Minusy:** mostek cieplny, ochrona ppoż. i antykorozyjna

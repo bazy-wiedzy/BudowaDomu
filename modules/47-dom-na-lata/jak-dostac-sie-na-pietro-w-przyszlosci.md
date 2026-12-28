@@ -18,7 +18,7 @@ Najprościej urządzić parter tak, żeby dało się na nim mieszkać. Jeśli ch
 
 ## A. Pełne życie na parterze
 
-Piętro staje się dodatkiem.
+Piętro staje się dodatkiem. Sypialnia i łazienka na dole wystarczą na co dzień. Górę odwiedzają dzieci, wnuki i goście, a Ty nie musisz.
 
 - **Plusy:** działa od razu, bez urządzeń
 - **Minusy:** potrzebny większy parter
@@ -26,7 +26,7 @@ Piętro staje się dodatkiem.
 
 ## B. Proste schody z miejscem na krzesełko
 
-Bieg bez zakrętów, szerszy niż minimum.
+Bieg bez zakrętów, szerszy niż minimum. Szyna krzesełka mieści się przy ścianie, a domownicy nadal mogą mijać ją pieszo. W ścianie zostaw gniazdo i mocne podłoże pod mocowanie.
 
 - **Plusy:** montaż bez przebudowy
 - **Minusy:** urządzenie zwęża schody
@@ -34,7 +34,7 @@ Bieg bez zakrętów, szerszy niż minimum.
 
 ## C. Przygotowane miejsce na windę
 
-Szafy jedna nad drugą, a w stropie zaplanowany otwór.
+Szafy jedna nad drugą, a w stropie zaplanowany otwór. Dziś są to dwie zwykłe szafy, a kiedyś szyb małej windy. Konstruktor rysuje otwór w stropie, tak żeby później nie ciąć zbrojenia.
 
 - **Plusy:** kiedyś wstawisz windę bez kucia konstrukcji
 - **Minusy:** zajmuje miejsce na obu piętrach

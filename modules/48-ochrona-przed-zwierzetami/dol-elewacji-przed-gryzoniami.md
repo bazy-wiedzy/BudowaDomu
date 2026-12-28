@@ -18,7 +18,7 @@ Zamknij dolną krawędź ocieplenia siatką z klejem ze wszystkich stron. Listwa
 
 ## A. Siatka z klejem zawinięta pod płytę
 
-Dolna krawędź jest zatopiona jak cała elewacja.
+Dolna krawędź jest zatopiona jak cała elewacja. Mysz nie trafia na miękki styropian, tylko na twardą zaprawę. Trzeba o tym powiedzieć ekipie przed pierwszą płytą.
 
 - **Plusy:** brak gołego styropianu
 - **Minusy:** wymaga staranności na spodzie, którego nie widać
@@ -26,7 +26,7 @@ Dolna krawędź jest zatopiona jak cała elewacja.
 
 ## B. Metalowa listwa startowa
 
-Profil osłania krawędź.
+Profil osłania krawędź. Równa krawędź ułatwia montaż i odprowadza krople. Połączenia i narożniki muszą być zamknięte, bo to tam gryzonie szukają wejścia.
 
 - **Plusy:** równy start, twarda krawędź
 - **Minusy:** szczeliny na łączeniach i mostek cieplny
@@ -34,7 +34,7 @@ Profil osłania krawędź.
 
 ## C. Cokół z twardego materiału
 
-Płytki klinkierowe, kamień lub tynk mozaikowy.
+Płytki klinkierowe, kamień lub tynk mozaikowy. Zniesie zęby, łopatę i kosiarkę. Ważne, żeby pod okładziną także nie było szczeliny prowadzącej do ocieplenia.
 
 - **Plusy:** odporny na zęby, kosiarkę i wodę
 - **Minusy:** droższy, musi być dobrze przyklejony

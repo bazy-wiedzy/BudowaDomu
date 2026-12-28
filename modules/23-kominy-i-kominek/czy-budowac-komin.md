@@ -22,7 +22,7 @@ Przy pompie ciepła, rekuperacji i braku kominka komin jest zbędny. Oszczędzas
 
 ## A. Bez komina
 
-Brak przewodów dymowych i wentylacyjnych.
+Brak przewodów dymowych i wentylacyjnych. W dachu jest o jedną dziurę mniej, a w środku domu nie ma słupa z pustaków. Świeże powietrze zapewnia wtedy rekuperacja.
 
 - **Plusy:** oszczędność, szczelność
 - **Minusy:** brak drogi do pieca w przyszłości
@@ -30,7 +30,7 @@ Brak przewodów dymowych i wentylacyjnych.
 
 ## B. Jeden komin systemowy
 
-Przewód dymowy lub spalinowy.
+Przewód dymowy lub spalinowy. Gotowe elementy ustawia się jeden na drugim: w środku rura ceramiczna, dookoła izolacja i pustak. Potrzebuje własnego fundamentu i miejsca na każdym piętrze.
 
 - **Plusy:** możliwość kominka lub kotła
 - **Minusy:** koszt, obróbka dachu
@@ -38,7 +38,7 @@ Przewód dymowy lub spalinowy.
 
 ## C. Komin zewnętrzny stalowy
 
-Izolowana rura po elewacji.
+Izolowana rura po elewacji. Montuje się go w kilka dni, nawet w gotowym domu. Rura ma dwie ścianki z izolacją, a przejście przez ścianę musi być niepalne.
 
 - **Plusy:** można dodać później
 - **Minusy:** wygląd, konserwacja
