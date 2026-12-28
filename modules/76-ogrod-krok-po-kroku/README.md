@@ -15,6 +15,14 @@ Po budowie zostaje ubita ziemia, gruz i błoto. Dobry ogród zaczyna się od wod
 | [Jaki ogród dla domowników](jaki-ogrod-dla-domownikow.md) | Rodzinny / Prawie bez obsługi / Naturalny z warzywami | Podziel działkę na strefy. Mały równy trawnik przy tarasie, reszta z krzewów, łąki i drzew, które radzą sobie same. | przed wyznaczeniem ścieżek |
 | [Jakie drzewa i gdzie](jakie-drzewa-i-gdzie.md) | Małe drzewa / Duże drzewo / Na razie pnącza i duże krzewy | Posadź jedno większe drzewo od południowego zachodu, daleko od domu i rur, a bliżej dwa lub trzy małe. Cień za dziesięć lat jest wart więcej niż klimatyzator na tarasie. | zanim położysz rury i ścieżki |
 
+## Na zdjęciach
+
+![Układanie trawy z rolki na przygotowanej, równej ziemi. Na skarpie rolki kładzie się w poprzek spadku, żeby woda ich nie podmyła.](../../assets/foto/trawnik-z-rolki-ukladanie.jpg)
+*Układanie trawy z rolki na przygotowanej, równej ziemi. Na skarpie rolki kładzie się w poprzek spadku, żeby woda ich nie podmyła.*
+
+![Drzewo ogrodzone na czas budowy. Płot trzyma sprzęt i palety z dala od korzeni.](../../assets/foto/drzewo-ogrodzone-budowa.jpg)
+*Drzewo ogrodzone na czas budowy. Płot trzyma sprzęt i palety z dala od korzeni.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Kalendarz pierwszego roku

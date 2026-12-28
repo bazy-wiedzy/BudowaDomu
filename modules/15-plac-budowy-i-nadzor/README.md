@@ -17,6 +17,11 @@ Kierownik, inspektor, geodeta i ogrodzony plac. Kto pilnuje jakości, gdy Ciebie
 | [Ogrodzenie placu](ogrodzenie-placu.md) | Siatka lub panele tymczasowe / Docelowe z boków i z tyłu / Panele z wynajmu | Zacznij od tymczasowego. Docelowe zrób po ciężkim sprzęcie, ewentualnie wcześniej tylko z boków i z tyłu. | przed rozpoczęciem robót |
 | [Zaplecze i ochrona budowy](zaplecze-i-ochrona-budowy.md) | Blaszak / Kontener / Kamera z kartą SIM | Zamykany schowek i toaleta to minimum. Cenne rzeczy zamawiaj z dostawą w dniu montażu. | przed pierwszą dostawą |
 
+## Na zdjęciach
+
+![Drzewo ogrodzone na czas budowy. Płot trzyma sprzęt i palety z dala od korzeni.](../../assets/foto/drzewo-ogrodzone-budowa.jpg)
+*Drzewo ogrodzone na czas budowy. Płot trzyma sprzęt i palety z dala od korzeni.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Kierownik budowy

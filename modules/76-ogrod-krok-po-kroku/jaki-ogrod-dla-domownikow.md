@@ -40,6 +40,11 @@ Rodzime gatunki, drzewa owocowe, kompostownik, zbiornik na deszczówkę. Ogród 
 - **Minusy:** najwięcej regularnej pracy
 - **Wybierz, gdy:** lubisz pracę w ziemi
 
+## Na zdjęciach
+
+![Łąka kwietna obok ścieżki. Kosi się ją raz lub dwa razy w roku, a nie co tydzień.](../../assets/foto/laka-kwietna-ogrod.jpg)
+*Łąka kwietna obok ścieżki. Kosi się ją raz lub dwa razy w roku, a nie co tydzień.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

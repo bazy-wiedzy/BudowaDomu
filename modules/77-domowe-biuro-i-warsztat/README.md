@@ -15,6 +15,11 @@ Miejsce do pracy w domu potrzebuje trzech rzeczy: ciszy, światła z boku i drzw
 | [Gdzie urządzić warsztat](gdzie-urzadzic-warsztat.md) | W garażu / Osobny budynek / W piwnicy | Dla majsterkowania wystarczy garaż dłuższy o 1,5–2 metry. Osobny budynek wybierz do drewna, spawania i wszystkiego, co głośne. | przed projektem garażu |
 | [Prąd do warsztatu](prad-do-warsztatu.md) | Kilka gniazd na osobnym obwodzie / Podrozdzielnica w warsztacie / Gniazdo trójfazowe 400 V | Poprowadź do garażu przewód trójfazowy, nawet jeśli dziś masz tylko wkrętarkę. Różnica w cenie jest mała, a późniejsze kucie duże. | przed rozpoczęciem elektryki |
 
+## Na zdjęciach
+
+![Domowy warsztat w garażu: światło pod sufitem w kilku rzędach, blat przy ścianie i narzędzia pod ręką.](../../assets/foto/warsztat-wnetrze.jpg)
+*Domowy warsztat w garażu: światło pod sufitem w kilku rzędach, blat przy ścianie i narzędzia pod ręką.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Lista do projektu biura

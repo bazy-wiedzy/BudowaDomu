@@ -40,6 +40,11 @@ Stała temperatura i brak hałasu na zewnątrz. Bez spawania, gazu w butlach i l
 - **Minusy:** wnoszenie materiału, wentylacja, wilgoć
 - **Wybierz, gdy:** zajmujesz się elektroniką, modelami lub drobnymi naprawami
 
+## Na zdjęciach
+
+![Domowy warsztat w garażu: światło pod sufitem w kilku rzędach, blat przy ścianie i narzędzia pod ręką.](../../assets/foto/warsztat-wnetrze.jpg)
+*Domowy warsztat w garażu: światło pod sufitem w kilku rzędach, blat przy ścianie i narzędzia pod ręką.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

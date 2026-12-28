@@ -61,6 +61,11 @@ Niskie byliny lub krzewinki. Tworzą gęsty dywan w cieniu i na skarpie, gdzie t
 - **Minusy:** koszt sadzonek, pielenie na początku
 - **Wybierz, gdy:** teren jest zacieniony lub stromy
 
+## Na zdjęciach
+
+![Układanie trawy z rolki na przygotowanej, równej ziemi. Na skarpie rolki kładzie się w poprzek spadku, żeby woda ich nie podmyła.](../../assets/foto/trawnik-z-rolki-ukladanie.jpg)
+*Układanie trawy z rolki na przygotowanej, równej ziemi. Na skarpie rolki kładzie się w poprzek spadku, żeby woda ich nie podmyła.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

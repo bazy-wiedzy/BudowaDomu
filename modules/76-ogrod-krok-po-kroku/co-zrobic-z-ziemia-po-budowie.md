@@ -40,6 +40,11 @@ Dobra ziemia trafia do skrzyń, a reszta działki może poczekać. Wygodna wysok
 - **Minusy:** trzeba częściej podlewać, tylko na małą powierzchnię
 - **Wybierz, gdy:** chcesz warzyw, a grunt jest słaby
 
+## Na zdjęciach
+
+![Glebogryzarka rozluźnia wierzchnią warstwę ziemi. Możesz ją wypożyczyć na weekend.](../../assets/foto/glebogryzarka.jpg)
+*Glebogryzarka rozluźnia wierzchnią warstwę ziemi. Możesz ją wypożyczyć na weekend.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

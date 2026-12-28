@@ -44,6 +44,11 @@ Woda przy korzeniach. Cienki wąż z otworami leży przy roślinach i powoli są
 - **Minusy:** nie do trawnika na wierzchu
 - **Wybierz, gdy:** podlewasz żywopłot i rabaty
 
+## Na zdjęciach
+
+![Zraszacz przy pracy. Ustaw go tak, żeby woda nie leciała na elewację, taras ani drogę.](../../assets/foto/zraszacz.jpg)
+*Zraszacz przy pracy. Ustaw go tak, żeby woda nie leciała na elewację, taras ani drogę.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

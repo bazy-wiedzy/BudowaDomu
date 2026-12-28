@@ -40,6 +40,14 @@ Pergola z pnączem osłoni taras po dwóch, trzech sezonach. Drzewa dosadzisz, g
 - **Minusy:** wymaga cięcia i podpory
 - **Wybierz, gdy:** nie znasz jeszcze planu ogrodu
 
+## Na zdjęciach
+
+![Deski wokół pnia chronią drzewo przed uderzeniem maszyny. Korzenie potrzebują jeszcze większej, ogrodzonej strefy.](../../assets/foto/ochrona-drzewa.jpg)
+*Deski wokół pnia chronią drzewo przed uderzeniem maszyny. Korzenie potrzebują jeszcze większej, ogrodzonej strefy.*
+
+![Drzewo ogrodzone na czas budowy. Płot trzyma sprzęt i palety z dala od korzeni.](../../assets/foto/drzewo-ogrodzone-budowa.jpg)
+*Drzewo ogrodzone na czas budowy. Płot trzyma sprzęt i palety z dala od korzeni.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |
