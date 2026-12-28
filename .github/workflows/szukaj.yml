@@ -1,0 +1,16 @@
+name: szukaj
+on:
+  push:
+    branches: [szukaj-zdjec]
+    paths: ["szukaj/szukaj.py"]
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: rm -rf szukaj/m; python3 szukaj/szukaj.py
+      - run: |
+          git add -A szukaj; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "wyniki"; git push
