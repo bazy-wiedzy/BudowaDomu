@@ -25,6 +25,11 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Kto sprawdza dokumenty](modules/05-stan-prawny-i-zakup/kto-sprawdza-dokumenty.md) | przed podpisaniem umowy | Stan prawny i zakup działki |
 | [Kiedy zrobić badania gruntu](modules/06-grunt-i-woda/kiedy-zrobic-badania-gruntu.md) | przed zakupem działki | Grunt i woda: badania geotechniczne |
 | [Co zrobić ze słabym gruntem](modules/06-grunt-i-woda/co-zrobic-ze-slabym-gruntem.md) | przed zakupem działki | Grunt i woda: badania geotechniczne |
+| [Skąd wziąć wkład własny](modules/55-kredyt-i-transze/skad-wklad-wlasny.md) | przed zakupem działki | Kredyt i transze krok po kroku |
+| [Kto oceni cudzą budowę](modules/58-przejecie-rozpoczetej-budowy/kto-oceni-cudza-budowe.md) | przed umową przedwstępną | Przejęcie rozpoczętej budowy |
+| [Jak uporządkować pozwolenie](modules/58-przejecie-rozpoczetej-budowy/jak-przejac-pozwolenie.md) | przed aktem notarialnym | Przejęcie rozpoczętej budowy |
+| [Stan surowy czy pusta działka](modules/58-przejecie-rozpoczetej-budowy/kupic-stan-surowy-czy-pusta-dzialke.md) | przed zakupem | Przejęcie rozpoczętej budowy |
+| [Remontować czy rozebrać](modules/59-stary-dom-do-remontu/remont-czy-rozbiorka.md) | przed zakupem | Stary dom zamiast nowego |
 
 ## Zanim wybierzesz projekt
 
@@ -61,6 +66,10 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jaki prefabrykat wybrać](modules/51-dom-prefabrykowany/jaki-prefabrykat.md) | przed projektem | Dom prefabrykowany krok po kroku |
 | [Jakie bale wybrać](modules/52-dom-z-bali/rodzaj-bali.md) | przed projektem | Dom z bali krok po kroku |
 | [W którą stronę dom ma kiedyś urosnąć](modules/54-rozbudowa-w-przyszlosci/kierunek-przyszlej-rozbudowy.md) | przed projektem | Dom gotowy na rozbudowę |
+| [Co zrobić ze słabym gruntem](modules/56-trudny-grunt-i-skarpa/jak-wzmocnic-slaby-grunt.md) | przed projektem fundamentu | Trudny grunt i skarpa |
+| [Jak ustawić dom na skarpie](modules/56-trudny-grunt-i-skarpa/jak-ustawic-dom-na-skarpie.md) | przed wyborem projektu | Trudny grunt i skarpa |
+| [Jaki układ małego domu](modules/57-maly-dom/jaki-maly-dom.md) | przed wyborem projektu | Mały dom do 70 m² |
+| [Uproszczona procedura czy zwykła](modules/57-maly-dom/prosta-procedura-czy-zwykla.md) | przed zleceniem projektu | Mały dom do 70 m² |
 
 ## W trakcie projektowania
 
@@ -126,6 +135,9 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak ocieplić dom z bali](modules/52-dom-z-bali/jak-ocieplic-dom-z-bali.md) | w trakcie projektowania | Dom z bali krok po kroku |
 | [Co przygotować już dziś](modules/54-rozbudowa-w-przyszlosci/co-przygotowac-pod-rozbudowe.md) | przed projektem konstrukcji | Dom gotowy na rozbudowę |
 | [Jak połączyć dobudowę z domem](modules/54-rozbudowa-w-przyszlosci/jak-polaczyc-dobudowe-z-domem.md) | w projekcie rozbudowy | Dom gotowy na rozbudowę |
+| [Jak zatrzymać ziemię](modules/56-trudny-grunt-i-skarpa/jak-zatrzymac-ziemie.md) | w projekcie zagospodarowania | Trudny grunt i skarpa |
+| [Jak ogrzać mały dom](modules/57-maly-dom/jak-ogrzac-maly-dom.md) | w trakcie projektowania | Mały dom do 70 m² |
+| [Co, gdy długo nie ma prądu](modules/60-awarie-w-domu/co-gdy-dlugo-nie-ma-pradu.md) | w trakcie projektu elektryki | Awarie w domu krok po kroku |
 
 ## Przed startem budowy
 
@@ -156,6 +168,9 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Co robić własnymi rękami](modules/53-budowa-systemem-gospodarczym/co-robic-samemu.md) | przy układaniu budżetu | Budowa systemem gospodarczym |
 | [Kto pilnuje jakości, gdy budujesz sam](modules/53-budowa-systemem-gospodarczym/kto-pilnuje-jakosci-gdy-budujesz-sam.md) | przed startem budowy | Budowa systemem gospodarczym |
 | [Skąd wziąć narzędzia](modules/53-budowa-systemem-gospodarczym/skad-wziac-narzedzia.md) | przed każdym etapem | Budowa systemem gospodarczym |
+| [Jak ułożyć transze](modules/55-kredyt-i-transze/jak-ulozyc-transze.md) | przed złożeniem wniosku | Kredyt i transze krok po kroku |
+| [Jaki kosztorys dać bankowi](modules/55-kredyt-i-transze/ktory-kosztorys-dla-banku.md) | przed złożeniem wniosku | Kredyt i transze krok po kroku |
+| [W jakiej kolejności remontować](modules/59-stary-dom-do-remontu/kolejnosc-remontu.md) | przed pierwszą ekipą | Stary dom zamiast nowego |
 
 ## Przy stanie zero
 
@@ -235,6 +250,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Ogrzewać garaż](modules/39-garaz-i-budynki/ogrzewac-garaz.md) | przed ociepleniem i instalacjami | Garaż, budynki gospodarcze i basen |
 | [Jak wyciszyć strop](modules/45-cisza-w-domu/wyciszenie-stropu.md) | przed wylewką na piętrze | Cisza w domu |
 | [Ciche rury i urządzenia](modules/45-cisza-w-domu/ciche-rury-i-urzadzenia.md) | przed instalacjami | Cisza w domu |
+| [Co zrobić z wilgocią w murach](modules/59-stary-dom-do-remontu/wilgoc-w-starych-murach.md) | przed tynkami | Stary dom zamiast nowego |
 
 ## Przy wykończeniu i elewacji
 
@@ -256,6 +272,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Kiedy wykańczać poddasze i zabudowy](modules/42-pierwszy-rok/kiedy-wykanczac-poddasze-i-zabudowy.md) | przed przeprowadzką | Przeprowadzka i pierwszy rok |
 | [Dół elewacji i cokół przed gryzoniami](modules/48-ochrona-przed-zwierzetami/dol-elewacji-przed-gryzoniami.md) | przed ociepleniem ścian | Kuny, myszy i owady |
 | [Moskitiery](modules/48-ochrona-przed-zwierzetami/ochrona-przed-komarami.md) | przed ociepleniem i roletami | Kuny, myszy i owady |
+| [Jak wykryć awarię wcześniej](modules/60-awarie-w-domu/jak-wykryc-awarie-wczesniej.md) | przed przeprowadzką | Awarie w domu krok po kroku |
 
 ## Na zewnątrz domu
 
@@ -279,3 +296,4 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Rękojmia, gwarancja czy ubezpieczenie](modules/49-reklamacje-i-wady/rekojmia-czy-gwarancja.md) | zaraz po zauważeniu wady | Reklamacje i wady po budowie |
 | [Kto ma ocenić wadę](modules/49-reklamacje-i-wady/kto-ocenia-wade.md) | przed naprawą | Reklamacje i wady po budowie |
 | [Co zrobić, gdy wykonawca nie naprawia](modules/49-reklamacje-i-wady/co-gdy-wykonawca-nie-naprawia.md) | gdy minie termin z pisma | Reklamacje i wady po budowie |
+| [Kogo wezwać do awarii](modules/60-awarie-w-domu/kto-naprawia-awarie.md) | zanim coś się zepsuje | Awarie w domu krok po kroku |

@@ -6,6 +6,11 @@ R0='/home/claude/budowadomu/'
 f=lambda v:f"{v:,}".replace(","," ")
 M='https://muratordom.pl/'
 S={
+'sg1':('PlansPlace: koszt słabego gruntu 2026','https://plansplace.pl/blog/slaby-grunt-koszt-fundamentow-2026'),
+'sg2':('Grunt to Fundament: wymiana gruntu','https://grunttofundament.pl/poradnik/wymiana-gruntu-pod-fundamenty/'),
+'sg3':('Cenniki Budowlane: fundamenty 2026','https://cennikibudowlane.com.pl/blog/ile-kosztuja-fundamenty/'),
+'m1':('Metcon: budowa domu 70 m²','https://metcon.com.pl/ile-kosztuje-budowa-domu-70m2/'),
+'m2':('Dobrze Mieszkaj: dom 70 m² w 2026','https://www.dobrzemieszkaj.pl/najlepsze_domy/domy/331/dom_70_m_tyle_kosztuje_budowa_w_2026_roku,320908.html'),
 'al':('tryX: cennik okien 2026','https://tryx.pl/wymiana-okien-cennik'),
 'pi1':('Wilda Corner: izolacja termiczna 2026','https://wilda-corner.pl/izolacja-termiczna-cena-za-m2'),
 'pi2':('Doradca Budowlany: ocieplenie domu 2026','https://doradca-budowlany.pl/ile-kosztuje-ocieplenie-domu-w-2026/'),
@@ -89,6 +94,12 @@ D=[
 ('bale','52-dom-z-bali/rodzaj-bali','Dom z bali','zł/m²','zależnie od firmy, grubości bala i standardu',
  [('Stan surowy otwarty',1900,3200),('Stan surowy zamknięty',2800,5500),('Pod klucz',4500,9000)],
  'Producent zwykle podaje cenę stanu surowego otwartego, a to najmniejsza część wydatku. Dolicz fundament, dach, okna, ocieplenie i instalacje. Część cenników jest netto, więc zapytaj o VAT.',['ba1','ba2','ba3']),
+('grunt','56-trudny-grunt-i-skarpa/jak-wzmocnic-slaby-grunt','Słaby grunt, dom ok. 100 m² rzutu','tys. zł','dopłata do zwykłego fundamentu; przy palach dochodzi ruszt lub płyta',
+ [('Wymiana gruntu do 1 m',14,28),('Mocniejsza płyta',15,30),('Pale, same',10,30)],
+ 'Pale wyglądają tu tanio tylko dlatego, że to cena samych pali. Cały fundament na palach jedno ze źródeł wycenia na 60–120 tys. zł. Ostateczna kwota zależy od głębokości słabej warstwy, dlatego najpierw zamów badania.',['sg1','sg2','sg3']),
+('dom70','57-maly-dom/jaki-maly-dom','Mały dom 70 m²','tys. zł','sam budynek, bez działki, przyłączy i ogrodzenia',
+ [('Stan surowy zamknięty',250,310),('Stan deweloperski',350,520),('Pod klucz',420,680)],
+ 'Metr małego domu jest zwykle droższy niż metr dużego, bo kuchnia, łazienka, przyłącza i źródło ciepła kosztują podobnie. Oferty za połowę tej kwoty najczęściej nie obejmują części prac.',['m1','m2']),
 ('podlogi','35-podlogi-drzwi-malowanie/podloga-w-pokojach','Podłoga','zł/m²','materiał i ułożenie, bez podkładu i listew',
  [('Panele laminowane',110,180),('Panele winylowe',165,290),('Płytki gresowe',160,350),('Drewno',200,350)],
  'Kwoty to suma ceny materiału i osobno podanego montażu; dla winylu przyjęto stawkę jak za panele. Przy 80 m² pokoi drewno zamiast laminatu to średnio ok. 10 tys. zł więcej.',['po1','po2','po3','po4']),
@@ -111,7 +122,7 @@ OG='''**Rachunek na 10 lat** dla domu 150 m²: urządzenie plus ogrzewanie, bez 
 
 Do gazu dolicz przyłącze, komin i stałe opłaty. Od 1 stycznia 2030 r. nowe przepisy nie pozwalają na kotły gazowe w nowych domach. Inne modele podają wyższe rachunki, na przykład GLOBEnergia od 4 256 zł rocznie dla domu według norm z 2017 r., razem z ciepłą wodą, więc patrz na różnice między opcjami, a nie na same kwoty.'''
 NOWE={'wylewka','ogrodzenie','podlogowka','prefabrykat'}
-def dz(n): return 28 if n in ('okna','ocieplenie','bale') else 27 if n in NOWE else 26
+def dz(n): return 28 if n in ('okna','ocieplenie','bale','grunt','dom70') else 27 if n in NOWE else 26
 def num(v): return (f"{v:.1f}".rstrip('0').rstrip('.').replace('.',',') if isinstance(v,float) else f(v))
 def rys(n,_p,t,j,z,w,*r):
     mx=max(x[2] for x in w); st=next(s for s in (1,2,5,10,20,50,100,200,300,500,1000,2000,5000) if mx/s<=6); X0,W=24,540; k=W/(mx*1.12)

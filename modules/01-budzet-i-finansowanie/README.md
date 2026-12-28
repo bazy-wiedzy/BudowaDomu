@@ -47,7 +47,7 @@ To spis robót z ilościami i cenami. Ilości, zwane przedmiarem, bierze się z 
 
 *Czego bank wymaga, żeby wypłacić kolejną część pieniędzy?*
 
-Bank dzieli kredyt na części i wypłaca kolejną po wykonaniu poprzedniego etapu, często po zdjęciach lub wizycie rzeczoznawcy. Zaplanuj zapas gotówki na okres między zapłatą ekipie a przelewem. Harmonogram dla banku ułóż ostrożnie, bo jego zmiana wymaga formalności.
+Bank dzieli kredyt na części i wypłaca kolejną po wykonaniu poprzedniego etapu, często po zdjęciach lub wizycie rzeczoznawcy. Cała droga krok po kroku: [kredyt i transze](../55-kredyt-i-transze/README.md). Zaplanuj zapas gotówki na okres między zapłatą ekipie a przelewem. Harmonogram dla banku ułóż ostrożnie, bo jego zmiana wymaga formalności.
 
 ### Rezerwa i kontrola wydatków
 

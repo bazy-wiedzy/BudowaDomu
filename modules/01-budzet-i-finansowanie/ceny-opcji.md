@@ -51,6 +51,14 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 
 ![Dom z bali, zł/m²: Stan surowy otwarty 1 900–3 200, Stan surowy zamknięty 2 800–5 500, Pod klucz 4 500–9 000](../../assets/schematy/cena-bale.svg)
 
+### [Mały dom 70 m²](../57-maly-dom/jaki-maly-dom.md)
+
+![Mały dom 70 m², tys. zł: Stan surowy zamknięty 250–310, Stan deweloperski 350–520, Pod klucz 420–680](../../assets/schematy/cena-dom70.svg)
+
+### [Słaby grunt](../56-trudny-grunt-i-skarpa/jak-wzmocnic-slaby-grunt.md)
+
+![Słaby grunt, dom ok. 100 m² rzutu, tys. zł: Wymiana gruntu do 1 m 14–28, Mocniejsza płyta 15–30, Pale, same 10–30](../../assets/schematy/cena-grunt.svg)
+
 ## Ciepły dom
 
 ### [Okna](../22-okna-drzwi-brama/material-okien.md)

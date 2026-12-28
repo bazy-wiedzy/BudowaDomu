@@ -18,6 +18,8 @@ Trudna działka nie musi być zła. Musi być tylko **odpowiednio tańsza** i po
 | **Daleko od sieci** | najbliższy słup za kilkaset metrów | prąd, woda, ścieki | [plan bez sieci](gdy-nie-ma-sieci.md) |
 | **Przy ruchliwej drodze lub torach** | posłuchaj w dzień powszedni i nocą | okna, ściany, wentylacja | sypialnie z drugiej strony |
 
+Miękka ziemia i stok mają osobny dział z rysunkami i cenami: [trudny grunt i skarpa](../modules/56-trudny-grunt-i-skarpa/README.md).
+
 ## Jak policzyć, czy warto
 
 1. Wypisz wszystkie dodatkowe koszty z tabeli.

@@ -8,6 +8,8 @@
 
 Buduj, jeśli zależy Ci na konkretnym układzie i miejscu i masz czas na setki decyzji. Jeśli liczy się szybka przeprowadzka, przejrzyj najpierw rynek wtórny i oferty deweloperów.
 
+Są też dwie drogi pośrednie: [przejęcie rozpoczętej budowy](../58-przejecie-rozpoczetej-budowy/README.md) i [stary dom do remontu](../59-stary-dom-do-remontu/README.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

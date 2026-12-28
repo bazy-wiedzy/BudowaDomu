@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-225 wyborów i 749 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+243 wybory i 803 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -531,3 +531,51 @@
 | [W którą stronę dom ma kiedyś urosnąć](modules/54-rozbudowa-w-przyszlosci/kierunek-przyszlej-rozbudowy.md) | Do środka / W bok / W górę | przed projektem |
 | [Co przygotować już dziś](modules/54-rozbudowa-w-przyszlosci/co-przygotowac-pod-rozbudowe.md) | Tylko miejsce na działce / Miejsce i drobiazgi w konstrukcji / Pełna konstrukcja pod piętro lub skrzydło | przed projektem konstrukcji |
 | [Jak połączyć dobudowę z domem](modules/54-rozbudowa-w-przyszlosci/jak-polaczyc-dobudowe-z-domem.md) | Dylatacja / Lekki łącznik / Sztywne połączenie | w projekcie rozbudowy |
+
+### Kredyt i transze krok po kroku
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Skąd wziąć wkład własny](modules/55-kredyt-i-transze/skad-wklad-wlasny.md) | Działka / Gotówka / Wykonane już prace | przed zakupem działki |
+| [Jak ułożyć transze](modules/55-kredyt-i-transze/jak-ulozyc-transze.md) | Dwie lub trzy duże / Cztery lub pięć zgodnych z etapami / Wiele małych | przed złożeniem wniosku |
+| [Jaki kosztorys dać bankowi](modules/55-kredyt-i-transze/ktory-kosztorys-dla-banku.md) | Minimalny / Realny z rezerwą / Zawyżony | przed złożeniem wniosku |
+
+### Trudny grunt i skarpa
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Co zrobić ze słabym gruntem](modules/56-trudny-grunt-i-skarpa/jak-wzmocnic-slaby-grunt.md) | Wymiana gruntu / Mocniejsza płyta fundamentowa / Pale lub mikropale | przed projektem fundamentu |
+| [Jak ustawić dom na skarpie](modules/56-trudny-grunt-i-skarpa/jak-ustawic-dom-na-skarpie.md) | Dom wcięty w stok / Dom wyniesiony lub na schodkach fundamentu / Wyrównanie terenu | przed wyborem projektu |
+| [Jak zatrzymać ziemię](modules/56-trudny-grunt-i-skarpa/jak-zatrzymac-ziemie.md) | Łagodna skarpa z roślinami / Gabiony lub bloczki systemowe / Mur żelbetowy | w projekcie zagospodarowania |
+
+### Mały dom do 70 m²
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jaki układ małego domu](modules/57-maly-dom/jaki-maly-dom.md) | Sam parter / Parter z poddaszem / Parter z antresolą | przed wyborem projektu |
+| [Uproszczona procedura czy zwykła](modules/57-maly-dom/prosta-procedura-czy-zwykla.md) | Uproszczona, bez kierownika / Uproszczona, z kierownikiem / Zwykłe zgłoszenie lub pozwolenie | przed zleceniem projektu |
+| [Jak ogrzać mały dom](modules/57-maly-dom/jak-ogrzac-maly-dom.md) | Klimatyzacja z grzaniem i maty elektryczne / Mała pompa ciepła powietrze–woda / Kocioł gazowy lub na pellet | w trakcie projektowania |
+
+### Przejęcie rozpoczętej budowy
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kto oceni cudzą budowę](modules/58-przejecie-rozpoczetej-budowy/kto-oceni-cudza-budowe.md) | Własne oględziny / Inspektor z doświadczeniem / Ekspertyza konstruktora | przed umową przedwstępną |
+| [Jak uporządkować pozwolenie](modules/58-przejecie-rozpoczetej-budowy/jak-przejac-pozwolenie.md) | Przeniesienie pozwolenia / Przeniesienie i zmiana projektu / Nowa procedura | przed aktem notarialnym |
+| [Stan surowy czy pusta działka](modules/58-przejecie-rozpoczetej-budowy/kupic-stan-surowy-czy-pusta-dzialke.md) | Dokończenie bez zmian / Dokończenie z poprawkami / Pusta działka | przed zakupem |
+
+### Stary dom zamiast nowego
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Remontować czy rozebrać](modules/59-stary-dom-do-remontu/remont-czy-rozbiorka.md) | Remont z wymianą instalacji / Generalna przebudowa / Rozbiórka i nowy dom | przed zakupem |
+| [W jakiej kolejności remontować](modules/59-stary-dom-do-remontu/kolejnosc-remontu.md) | Najpierw suchy i bezpieczny dom / Najpierw jedna część do mieszkania / Wszystko naraz | przed pierwszą ekipą |
+| [Co zrobić z wilgocią w murach](modules/59-stary-dom-do-remontu/wilgoc-w-starych-murach.md) | Odprowadzenie wody i wietrzenie / Izolacja pionowa i drenaż / Przepona pozioma w murze | przed tynkami |
+
+### Awarie w domu krok po kroku
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak wykryć awarię wcześniej](modules/60-awarie-w-domu/jak-wykryc-awarie-wczesniej.md) | Kontrola własna / Czujniki z alarmem / Automatyczne zamknięcie wody | przed przeprowadzką |
+| [Co, gdy długo nie ma prądu](modules/60-awarie-w-domu/co-gdy-dlugo-nie-ma-pradu.md) | Zapas podstawowy / Agregat / Magazyn energii z zasilaniem awaryjnym | w trakcie projektu elektryki |
+| [Kogo wezwać do awarii](modules/60-awarie-w-domu/kto-naprawia-awarie.md) | Pogotowie sieci / Pomoc z polisy / Własny fachowiec | zanim coś się zepsuje |

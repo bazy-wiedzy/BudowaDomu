@@ -57,6 +57,7 @@ Dno wykopu, warstwy gruntu na skarpie, każda warstwa podsypki z miarką.
 ## Wybory związane z tym etapem
 
 - **[Roboty ziemne](../modules/16-roboty-ziemne/README.md):** [ziemia z wykopu](../modules/16-roboty-ziemne/ziemia-z-wykopu.md), [materiał na podsypkę i zasypkę](../modules/16-roboty-ziemne/material-na-podsypke-i-zasypke.md), [poziom podłogi parteru](../modules/16-roboty-ziemne/poziom-podlogi-parteru.md)
+- **[Trudny grunt i skarpa](../modules/56-trudny-grunt-i-skarpa/README.md):** wymiana gruntu, pale, mury oporowe
 
 ---
 

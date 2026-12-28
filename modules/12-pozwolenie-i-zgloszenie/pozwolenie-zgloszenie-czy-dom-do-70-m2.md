@@ -40,6 +40,8 @@ Uproszczone zgłoszenie, do dwóch kondygnacji.
 - **Minusy:** odpowiedzialność za budowę po stronie inwestora
 - **Wybierz, gdy:** budujesz mały dom dla siebie
 
+Więcej o układzie, kosztach i warunkach: [mały dom do 70 m²](../57-maly-dom/README.md).
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

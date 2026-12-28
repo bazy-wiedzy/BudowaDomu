@@ -61,4 +61,4 @@ Dodatkowe 40 m² zmienia zapotrzebowanie na ciepło i powietrze. Nie kupuj dziś
 
 ---
 
-[← Budowa systemem gospodarczym](../53-budowa-systemem-gospodarczym/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Budowa systemem gospodarczym](../53-budowa-systemem-gospodarczym/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Kredyt i transze krok po kroku →](../55-kredyt-i-transze/README.md)

@@ -25,6 +25,8 @@ Bank wypłaca pieniądze po kolejnych etapach.
 - **Minusy:** odsetki, terminy, kontrole, wymagany wkład
 - **Wybierz, gdy:** dziś płacisz za wynajem albo zależy Ci na czasie
 
+Szczegóły: [kredyt i transze krok po kroku](../55-kredyt-i-transze/README.md).
+
 ## B. Oszczędności etapami
 
 Budowa w tempie odkładania.

@@ -1,0 +1,55 @@
+# Uproszczona procedura czy zwykła
+
+**Bez kierownika, z kierownikiem czy pozwolenie?**
+
+> **Dział:** [Mały dom do 70 m²](README.md) · **Zdecyduj najpóźniej:** przed zleceniem projektu
+
+## Co zwykle warto
+
+Skorzystaj z prostszej drogi, ale kierownika zatrudnij i tak. Bez niego sam odpowiadasz za kierowanie budową.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Uproszczona, bez kierownika** | niski | sam znasz się na budowaniu |
+| **B. Uproszczona, z kierownikiem** | niski | budujesz pierwszy raz |
+| **C. Zwykłe zgłoszenie lub pozwolenie** | średni | bierzesz kredyt albo dom wpływa na sąsiada |
+
+## A. Uproszczona, bez kierownika
+
+Zgłoszenie z projektem i start po jego doręczeniu urzędowi.
+
+- **Plusy:** najszybciej i najtaniej
+- **Minusy:** pełna odpowiedzialność, brak dziennika, bank może odmówić
+- **Wybierz, gdy:** sam znasz się na budowaniu
+
+## B. Uproszczona, z kierownikiem
+
+Ta sama droga, ale z fachowcem na budowie.
+
+- **Plusy:** szybki start i nadzór
+- **Minusy:** koszt kierownika
+- **Wybierz, gdy:** budujesz pierwszy raz
+
+## C. Zwykłe zgłoszenie lub pozwolenie
+
+Standardowa procedura.
+
+- **Plusy:** jasna dla banku i kupującego
+- **Minusy:** trwa dłużej
+- **Wybierz, gdy:** bierzesz kredyt albo dom wpływa na sąsiada
+
+## O co zapytać
+
+1. Czy mój bank przyjmie uproszczone zgłoszenie?
+2. Czy oddziaływanie domu mieści się na działce?
+3. Czy na działce są już podobne domy z tej procedury?
+
+## Najczęstsza pomyłka
+
+Oświadczenie, że budujesz dla siebie, gdy dom ma być na sprzedaż lub wynajem. Składa się je pod odpowiedzialnością karną.
+
+---
+
+[← Jaki układ małego domu](jaki-maly-dom.md) · [wszystkie wybory w dziale](README.md) · [Jak ogrzać mały dom →](jak-ogrzac-maly-dom.md)

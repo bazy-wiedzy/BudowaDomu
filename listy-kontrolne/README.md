@@ -14,6 +14,9 @@ Do wydrukowania albo otwarcia w telefonie na miejscu.
 | [Sprawdzenie projektu](../architekt/sprawdzenie-projektu.md) | przed złożeniem wniosku | [architekt](../architekt/README.md) |
 | [Przegląd domu co kwartał](../modules/43-utrzymanie-domu/przeglady-rok-po-roku.md#kwadrans-raz-na-kwartał) | po przeprowadzce | [43](../modules/43-utrzymanie-domu/README.md) |
 | [Dzień montażu domu z fabryki](../modules/51-dom-prefabrykowany/README.md#dzień-montażu) | przed przyjazdem dźwigu | [51](../modules/51-dom-prefabrykowany/README.md) |
+| [Kartka na awarie](../modules/60-awarie-w-domu/README.md#kartka-na-drzwi-rozdzielnicy) | w dniu przeprowadzki | [60](../modules/60-awarie-w-domu/README.md) |
+| [Oględziny rozpoczętej budowy](../modules/58-przejecie-rozpoczetej-budowy/README.md#oględziny-w-godzinę) | przed zakupem | [58](../modules/58-przejecie-rozpoczetej-budowy/README.md) |
+| [Oględziny starego domu](../modules/59-stary-dom-do-remontu/README.md#oględziny-przed-zakupem) | przed zakupem | [59](../modules/59-stary-dom-do-remontu/README.md) |
 
 ## Do druku
 

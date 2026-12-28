@@ -36,6 +36,7 @@ Dom schnie, osiada i jest regulowany.
 - **[Utrzymanie domu](../modules/43-utrzymanie-domu/README.md):** [kto dba o przeglądy](../modules/43-utrzymanie-domu/kto-dba-o-przeglady.md), [ubezpieczenie domu](../modules/43-utrzymanie-domu/ubezpieczenie-domu.md)
 - **[Reklamacje i wady](../modules/49-reklamacje-i-wady/README.md):** terminy i [wzór pisma](../modules/49-reklamacje-i-wady/wzor-reklamacji.md)
 - **[Przeglądy rok po roku](../modules/43-utrzymanie-domu/przeglady-rok-po-roku.md):** plan na pierwsze dziesięć lat
+- **[Awarie w domu](../modules/60-awarie-w-domu/README.md):** co robić, gdy leci woda, czuć gaz lub nie ma prądu
 
 ---
 

@@ -12,7 +12,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 |-------|-----------------------------|
 | [**Proces budowy**](proces/README.md) | Co się dzieje po kolei? 30 etapów z przebiegiem prac, kontrolą i typowymi błędami |
 | [**Działka od zera**](dzialka-od-zera/README.md) | Pusta działka bez planu, drogi i mediów: co, gdzie, kiedy i za ile załatwić? |
-| [**Wybory**](DECYZJE.md) | A, B czy C? 225 wyborów i 749 opisanych opcji: czym są, plusy, minusy, kiedy warto |
+| [**Wybory**](DECYZJE.md) | A, B czy C? 243 wybory i 803 opisane opcje: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
 | [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty |
@@ -162,6 +162,12 @@ Działy z wyborami, w kolejności budowy. Każdy zawiera też krótkie wyjaśnie
 | 52 | [Dom z bali krok po kroku](modules/52-dom-z-bali/README.md) | 3 | jakie bale wybrać; jak ocieplić dom z bali; czym zabezpieczyć bale z zewnątrz |
 | 53 | [Budowa systemem gospodarczym](modules/53-budowa-systemem-gospodarczym/README.md) | 3 | co robić własnymi rękami; kto pilnuje jakości, gdy budujesz sam; skąd wziąć narzędzia |
 | 54 | [Dom gotowy na rozbudowę](modules/54-rozbudowa-w-przyszlosci/README.md) | 3 | w którą stronę dom ma kiedyś urosnąć; co przygotować już dziś; jak połączyć dobudowę z domem |
+| 55 | [Kredyt i transze krok po kroku](modules/55-kredyt-i-transze/README.md) | 3 | skąd wziąć wkład własny; jak ułożyć transze; jaki kosztorys dać bankowi |
+| 56 | [Trudny grunt i skarpa](modules/56-trudny-grunt-i-skarpa/README.md) | 3 | co zrobić ze słabym gruntem; jak ustawić dom na skarpie; jak zatrzymać ziemię |
+| 57 | [Mały dom do 70 m²](modules/57-maly-dom/README.md) | 3 | jaki układ małego domu; uproszczona procedura czy zwykła; jak ogrzać mały dom |
+| 58 | [Przejęcie rozpoczętej budowy](modules/58-przejecie-rozpoczetej-budowy/README.md) | 3 | kto oceni cudzą budowę; jak uporządkować pozwolenie; stan surowy czy pusta działka |
+| 59 | [Stary dom zamiast nowego](modules/59-stary-dom-do-remontu/README.md) | 3 | remontować czy rozebrać; w jakiej kolejności remontować; co zrobić z wilgocią w murach |
+| 60 | [Awarie w domu krok po kroku](modules/60-awarie-w-domu/README.md) | 3 | jak wykryć awarię wcześniej; co, gdy długo nie ma prądu; kogo wezwać do awarii |
 
 <!-- mapa:end -->
 

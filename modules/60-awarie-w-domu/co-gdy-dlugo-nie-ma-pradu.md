@@ -1,0 +1,55 @@
+# Co, gdy długo nie ma prądu
+
+**Zapas, agregat czy magazyn energii?**
+
+> **Dział:** [Awarie w domu krok po kroku](README.md) · **Zdecyduj najpóźniej:** w trakcie projektu elektryki
+
+## Co zwykle warto
+
+Większości domów wystarcza latarka, powerbank, woda i sposób na przetrwanie kilku godzin. Agregat lub magazyn wybierz, gdy przerwy są częste albo ktoś zależy od sprzętu medycznego.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Zapas podstawowy** | niski | przerwy trwają kilka godzin |
+| **B. Agregat** | średni | przerwy bywają długie |
+| **C. Magazyn energii z zasilaniem awaryjnym** | wysoki | masz fotowoltaikę |
+
+## A. Zapas podstawowy
+
+Latarki, powerbank, woda, koce, jedzenie bez gotowania.
+
+- **Plusy:** tanio, dla każdego
+- **Minusy:** dom bez ogrzewania i pompy
+- **Wybierz, gdy:** przerwy trwają kilka godzin
+
+## B. Agregat
+
+Silnik na paliwo na zewnątrz domu i przełącznik wykonany przez elektryka.
+
+- **Plusy:** działa, dopóki jest paliwo
+- **Minusy:** hałas, spaliny, nigdy w domu ani garażu
+- **Wybierz, gdy:** przerwy bywają długie
+
+## C. Magazyn energii z zasilaniem awaryjnym
+
+Bateria zasila wybrane obwody.
+
+- **Plusy:** cicho i samoczynnie
+- **Minusy:** cena, trzeba sprawdzić, czy zestaw naprawdę działa bez sieci
+- **Wybierz, gdy:** masz fotowoltaikę
+
+## O co zapytać
+
+1. Które obwody mają działać: pompa, lodówka, internet, brama?
+2. Kto wykona bezpieczne przełączenie, żeby nie podać prądu do sieci?
+3. Jak długo dom utrzyma ciepło bez ogrzewania?
+
+## Najczęstsza pomyłka
+
+Podłączenie agregatu przewodem do gniazdka. To śmiertelne zagrożenie dla domowników i ludzi naprawiających sieć.
+
+---
+
+[← Jak wykryć awarię wcześniej](jak-wykryc-awarie-wczesniej.md) · [wszystkie wybory w dziale](README.md) · [Kogo wezwać do awarii →](kto-naprawia-awarie.md)

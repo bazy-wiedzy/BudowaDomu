@@ -41,6 +41,7 @@ Tutaj zapada większość decyzji, które później kosztują najwięcej: bryła
 - **[Technologia ścian](../modules/19-technologia-scian/README.md):** [technologia budowy domu](../modules/19-technologia-scian/technologia-budowy-domu.md), [materiał na ściany nośne](../modules/19-technologia-scian/material-na-sciany-nosne.md), [ile warstw ma mieć ściana](../modules/19-technologia-scian/ile-warstw-ma-miec-sciana.md), [grubość muru nośnego](../modules/19-technologia-scian/grubosc-muru-nosnego.md), [czym murować](../modules/19-technologia-scian/czym-murowac.md), [nadproża](../modules/19-technologia-scian/nadproza.md)
 - **Inna technologia niż mur:** [dom szkieletowy](../modules/50-dom-szkieletowy/README.md), [dom prefabrykowany](../modules/51-dom-prefabrykowany/README.md)
 - **Na przyszłość i w drewnie:** [dom gotowy na rozbudowę](../modules/54-rozbudowa-w-przyszlosci/README.md), [dom z bali](../modules/52-dom-z-bali/README.md)
+- **[Mały dom do 70 m²](../modules/57-maly-dom/README.md):** układ, prostsza procedura, ogrzewanie
 
 ---
 

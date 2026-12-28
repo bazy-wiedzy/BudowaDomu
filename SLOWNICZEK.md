@@ -23,6 +23,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Inwestor** | Osoba, która buduje dom, czyli Ty | [00](modules/00-budowa-od-a-do-z/README.md) |
 | **Jętka** | Pozioma belka spinająca parę krokwi | [21](modules/21-dach/README.md) |
 | **Kalenica** | Najwyższa, pozioma krawędź dachu | [21](modules/21-dach/README.md) |
+| **Karencja** | Okres, w którym spłacasz same odsetki, bez kapitału | [55](modules/55-kredyt-i-transze/README.md) |
 | **Kierownik budowy** | Osoba z uprawnieniami, która prowadzi budowę i odpowiada za nią | [15](modules/15-plac-budowy-i-nadzor/README.md) |
 | **Klasa betonu** | Wytrzymałość betonu. W C20/25 większa liczba to wynik badania kostki w MPa | [17](modules/17-fundamenty/README.md) |
 | **Krokiew** | Ukośna belka niosąca połać dachu | [21](modules/21-dach/README.md) |
@@ -32,11 +33,14 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Mapa do celów projektowych** | Aktualna mapa działki od geodety, na której rysuje się projekt | [10](modules/10-projekt-domu/README.md), [15](modules/15-plac-budowy-i-nadzor/README.md) |
 | **Mostek cieplny** | Miejsce, przez które ciepło ucieka szybciej niż obok | [02](modules/02-fizyka-domu/README.md) |
 | **MPZP** | Miejscowy plan zagospodarowania przestrzennego: co i jak wolno budować | [04](modules/04-plan-miejscowy-i-wz/README.md) |
+| **Mur oporowy** | Ściana, która podtrzymuje ziemię na różnych poziomach | [56](modules/56-trudny-grunt-i-skarpa/README.md) |
 | **Murłata** | Belka na szczycie ściany, na której opiera się dach | [21](modules/21-dach/README.md) |
 | **Nadproże** | Belka nad oknem lub drzwiami | [19](modules/19-technologia-scian/README.md) |
 | **Obszar oddziaływania** | Teren, na którym dom ogranicza możliwości zabudowy. Decyduje, kto jest stroną | [12](modules/12-pozwolenie-i-zgloszenie/README.md) |
+| **Odkrywka** | Odkopanie lub skucie małego fragmentu, żeby zobaczyć, co jest pod spodem | [58](modules/58-przejecie-rozpoczetej-budowy/README.md) |
 | **Ościeże** | Boczna powierzchnia otworu na okno lub drzwi | [22](modules/22-okna-drzwi-brama/README.md) |
 | **Otulina** | Warstwa betonu osłaniająca pręty przed rdzą | [17](modules/17-fundamenty/README.md) |
+| **Pale** | Słupy w ziemi, które przenoszą ciężar domu na głębszą, mocną warstwę | [56](modules/56-trudny-grunt-i-skarpa/README.md) |
 | **Paroizolacja** | Folia od strony wnętrza, która nie wpuszcza pary do ocieplenia | [02](modules/02-fizyka-domu/README.md), [32](modules/32-poddasze-i-sufity/README.md) |
 | **Plan ogólny** | Dokument całej gminy, od którego zależy między innymi możliwość wydania WZ | [04](modules/04-plan-miejscowy-i-wz/README.md) |
 | **Podciąg** | Belka, która zastępuje ścianę pod stropem | [20](modules/20-stropy-i-schody/README.md) |
@@ -57,6 +61,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Strop** | Konstrukcja między piętrami | [20](modules/20-stropy-i-schody/README.md) |
 | **System gospodarczy** | Budowa, którą prowadzi sam inwestor, z częścią prac własnych | [53](modules/53-budowa-systemem-gospodarczym/README.md) |
 | **Szalunek** | Forma, w którą wlewa się beton | [17](modules/17-fundamenty/README.md), [20](modules/20-stropy-i-schody/README.md) |
+| **Transza** | Część kredytu wypłacana po ukończeniu etapu budowy | [55](modules/55-kredyt-i-transze/README.md) |
 | **Trzpień** | Żelbetowy słupek w murze | [19](modules/19-technologia-scian/README.md) |
 | **U (współczynnik przenikania ciepła)** | Ile ciepła ucieka przez 1 m² przegrody. Im mniej, tym cieplej | [02](modules/02-fizyka-domu/README.md) |
 | **Wieniec** | Żelbetowa obręcz na ścianach, która spina dom | [19](modules/19-technologia-scian/README.md) |
