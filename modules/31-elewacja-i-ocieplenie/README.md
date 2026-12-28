@@ -24,6 +24,14 @@ Kurtka domu. Grubość to połowa sukcesu, druga połowa to klej, kołki i brak 
 
 Podłoże, grunt, klej, płyty, ewentualne kołki, warstwa kleju z siatką, grunt i tynk. Elementy powinny należeć do jednego przebadanego systemu. Kontroluj po przyklejeniu, po siatce i przed zdjęciem rusztowania. Styki przy oknach wymagają listew lub taśm.
 
+## Źródła
+
+Prace prowadzi się od 5 do 25°C. Klej idzie po obwodzie płyty i plackami w środku, na co najmniej 40% powierzchni (część zaleceń mówi o 60%), a pasy siatki zachodzą na siebie 10 cm.
+
+- [Murator: odbiór ocieplenia](https://muratordom.pl/budowa/elewacja/odbior-robot-ociepleniowych-odbior-systemu-etics-aa-s2xi-YoC3-SsdR.html)
+- [Inżynier Budownictwa: nadzór i odbiór elewacji](https://inzynierbudownictwa.pl/nadzor-i-odbior-elewacji-wykonanej-w-technologii-bso-cz-ii/)
+- [Budujemy Dom: pogoda a błędy przy ocieplaniu](https://budujemydom.pl/stan-surowy/termoizolacja/a/120776-ocieplanie-domu-upal-deszcz-bledy-etics)
+- [Murator: ocieplenie krok po kroku 2026](https://muratordom.pl/budowa/elewacja/ocieplenie-scian-zewnetrznych-domu-krok-po-kroku-2026-ile-cm-koszty-i-najczestsze-bledy-aa-ANHB-Kr85-dEb4.html)
 
 ---
 

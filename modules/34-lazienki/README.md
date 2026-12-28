@@ -54,6 +54,14 @@ Opukaj płytki, sprawdź łatą równość, wylej wodę w prysznicu, spuść wod
 
 - [Strefy w łazience](https://bazy-wiedzy.github.io/elektryka/modules/17-pomieszczenia-szczegolne/)
 
+## Źródła
+
+Folię w płynie nakłada się w dwóch warstwach, z taśmami w narożnikach i kołnierzami przy rurach. Na niej potrzebny jest elastyczny klej klasy co najmniej C2. Silikon nie zastępuje izolacji.
+
+- [Budujemy Dom: hydroizolacja łazienki krok po kroku](https://budujemydom.pl/wykanczanie/chemia-budowlana/a/99445-hydroizolacja-remontowanej-lazienki-krok-po-kroku)
+- [Budujemy Dom: folia w płynie i klej](https://budujemydom.pl/irbj/porady/120410-folia-w-plynie-w-lazience-niewidzialna-tarcza-pod-plytki-jak-ja-klasc-zeby-nie-zalowac)
+- [Budujemy Dom: prysznic z odpływem w podłodze](https://budujemydom.pl/budowlane-abc/budowa-krok-po-kroku/a/25024-prysznic-z-odplywem-w-podlodze-montaz-krok-po-kroku)
+
 ---
 
 [← Tynki i wylewki](../33-tynki-i-wylewki/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Podłogi, drzwi wewnętrzne i malowanie →](../35-podlogi-drzwi-malowanie/README.md)

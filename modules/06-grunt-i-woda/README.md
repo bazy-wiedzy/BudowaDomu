@@ -52,6 +52,14 @@ Szukaj czterech rzeczy: rodzaj i stan gruntu pod fundamentem, poziom wody, ocena
 
 - [Przed zakupem działki](../../listy-kontrolne/przed-zakupem-dzialki.md)
 
+## Źródła
+
+Strefy przemarzania: ok. 0,8 m na zachodzie, 1–1,2 m w środku kraju, 1,4 m w okolicach Suwałk.
+
+- [Budujemy Dom: fundament krok po kroku](https://budujemydom.pl/stan-surowy/fundamenty-i-piwnice/a/20097-jak-prawidlowo-wykonac-fundament)
+- [Inżynier Budownictwa: płyta a wysadziny mrozowe](https://inzynierbudownictwa.pl/ciepla-plyta-fundamentowa-wybrane-sposoby-zabezpieczenia-przed-wysadzinami-mrozowymi/)
+- [Murator: badania gruntu przed wyborem fundamentu](https://muratordom.pl/przed-budowa/dzialka/badania-gruntu-przed-wyborem-rodzaju-fundamentow-aa-ghSn-CFi4-tFNL.html)
+
 ---
 
 [← Stan prawny i zakup działki](../05-stan-prawny-i-zakup/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Media i przyłącza →](../07-media-i-przylacza/README.md)

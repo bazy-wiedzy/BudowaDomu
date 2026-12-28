@@ -50,6 +50,13 @@ Dekarz przed startem musi dostać listę: okna, komin, odpowietrzenie kanalizacj
 
 Obejrzyj linie z daleka, a detale na zdjęciach lub z rusztowania. Od środka szukaj światła i śladów wody. Sprawdź kalenicę, okap, kosze, komin, rynny, zabezpieczenia śniegowe i dostęp dla kominiarza. Zrób drugi przegląd po pierwszej ulewie z wiatrem.
 
+## Źródła
+
+Norma dopuszcza dla dachu płaskiego 1% spadku, a fachowcy zalecają 2–3%, dwa wpusty lub wpust z przelewem awaryjnym i przegląd dwa razy w roku.
+
+- [Budujemy Dom: 1% czy 3% spadku](https://budujemydom.pl/irbj/porady/116251-dach-plaski-pod-lupa-norma-pozwala-na-1-eksperci-rekomenduja-3-kto-ma-racje)
+- [Budujemy Dom: projekt i wykonanie dachu płaskiego](https://budujemydom.pl/stan-surowy/dachy-i-rynny/a/16849-jak-poprawnie-zaprojektowac-i-wykonac-dach-plaski)
+- [Murator: odwodnienie dachu płaskiego](https://muratordom.pl/budowa/dach/suchy-stropodach-odwodnienie-dachu-plaskiego-aa-eYmA-yHWU-njmh.html)
 
 ---
 

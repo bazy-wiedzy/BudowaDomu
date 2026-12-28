@@ -41,6 +41,13 @@ Pozioma leży pod ścianą i nie pozwala wodzie wędrować w górę. Pionowa os�
 
 Na ściany w ziemi wybiera się materiał mało nasiąkliwy, a pod podłogę odporny na ściskanie. Płyty układa się w dwóch warstwach na mijankę lub z zamkami. Styk ściany, podłogi i cokołu powinien być narysowany jako osobny detal.
 
+## Źródła
+
+Lekka izolacja wystarcza, gdy woda swobodnie wsiąka. Na glinie i przy wysokiej wodzie potrzebna jest przeciwwodna, a o drenażu decyduje grunt.
+
+- [Inżynier Budownictwa: hydroizolacje w gruncie](https://inzynierbudownictwa.pl/hydroizolacje-w-gruncie-cz-i/)
+- [Budujemy Dom: izolacja fundamentów i drenaż](https://budujemydom.pl/stan-surowy/fundamenty-i-piwnice/a/105092-izolacja-przeciwwilgociowa-fundamentow-poradnik-krok-po-kroku)
+- [Murator: trzy rodzaje izolacji](https://muratordom.pl/budowa/fundamenty/izolacja-fundamentow-jak-wykonac-izolacje-przeciwwilgociowa-przeciwwodna-i-cieplna-aa-TMCM-Wj1R-bWsP.html)
 
 ---
 

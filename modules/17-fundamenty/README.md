@@ -68,6 +68,15 @@ Sprawdź wymiary, przekątne, poziom, ciągłość izolacji, położenie rur i d
 
 - [Przed betonowaniem fundamentów](../../listy-kontrolne/przed-betonowaniem-fundamentow.md)
 
+## Źródła
+
+Beton układa się co najmniej przy ok. 5°C i utrzymuje w wilgoci zwykle przez 7 dni, a przy cemencie hutniczym do 14 dni.
+
+- [Inżynier Budownictwa: pielęgnacja betonu](https://inzynierbudownictwa.pl/pielegnacja-betonu-niedoceniany-problem/)
+- [Murator: betonowanie zimą](https://muratordom.pl/budowa/fundamenty/wiazanie-betonu-w-niskich-temperaturach-czy-mozliwe-jest-betonowanie-zima-aa-7F8k-fT8X-AP1Y.html)
+- [Murator: układanie betonu i otulina prętów](https://muratordom.pl/budowa/stropy-balkony-schody/betonowanie-ukladanie-mieszanki-betonowej-zgodnie-z-zasadami-aa-1Gv5-546T-d2iv.html)
+- [Budujemy Dom: wykonywanie fundamentów](https://budujemydom.pl/budowlane-abc/budowa-krok-po-kroku/a/324-wykonywanie-fundamentow-krok-po-kroku)
+
 ---
 
 [← Roboty ziemne](../16-roboty-ziemne/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Hydroizolacja, ocieplenie fundamentów i drenaż →](../18-izolacje-przeciwwodne-i-drenaz/README.md)

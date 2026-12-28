@@ -32,6 +32,12 @@ Rozdzielacz dzieli wodę na pętle. Rozstaw rur decyduje o oddawaniu ciepła, a 
 
 Zaczyna się po czasie wymaganym dla danej wylewki i podnosi temperaturę małymi krokami, potem powoli obniża. Przebieg zapisuje się w protokole, którego może żądać producent podłogi. Wygrzewanie nie zwalnia z pomiaru wilgotności.
 
+## Źródła
+
+Podłogówka pracuje zwykle z wodą o temperaturze ok. 30–35°C, co jest korzystne dla pompy ciepła.
+
+- [Murator: pompa ciepła a temperatura zasilania](https://muratordom.pl/instalacje/ogrzewanie-domu/pompa-ciepla-na-polskie-warunki-spojrz-na-te-parametry-a-bedziesz-wiedzial-jaka-kupic-aa-azaB-BJcR-hjgH.html)
+- [Murator: ważne pytania o pompy ciepła](https://muratordom.pl/instalacje/pompy-ciepla/wazne-pytania-o-pompe-ciepla-jak-wybrac-jak-dobrac-moc-pompy-jak-ja-zainstalowac-aa-MG9y-qtWh-zEUf.html)
 
 ---
 

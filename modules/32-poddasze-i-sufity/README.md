@@ -40,6 +40,13 @@ Rysy powstają, gdy konstrukcja pracuje, stelaż jest rzadki albo łączenia nie
 
 Zwykle zabierają od kilku do kilkunastu centymetrów, a przy kanałach i klimatyzacji więcej. Oprawy potrzebują miejsca na chłodzenie. Zostaw rewizję przy każdym urządzeniu, zaworze i zasilaczu. Sprawdź wysokość po dodaniu wszystkich warstw.
 
+## Źródła
+
+Wełnę układa się w dwóch warstwach, bez ściskania i szczelin, a pasy paroizolacji skleja. Przy pełnym deskowaniu z papą zostawia się szczelinę wentylacyjną 3–4 cm.
+
+- [Izolacje: 7 błędów przy ocieplaniu poddasza](https://www.izolacje.com.pl/artykul/produkty-technologie/299679,ocieplenie-poddasza-welna-mineralna-7-bledow-przez-ktore-dom-traci-cieplo)
+- [Murator: ocieplenie poddasza, folie i wentylacja 2026](https://muratordom.pl/budowa/dach/ocieplasz-poddasze-welna-fachowcy-licza-nawet-100-zl-za-m2-sprawdz-stawki-na-2026-rok-aa-wn1g-o3GH-ij9B.html)
+- [Budujemy Dom: 8 błędów przy docieplaniu](https://budujemydom.pl/stan-surowy/dachy-i-rynny/a/24702-8-bledow-popelnianych-podczas-docieplania-poddasza)
 
 ---
 

@@ -35,6 +35,14 @@ Stosuje się zasadę: dwa razy wysokość plus szerokość stopnia daje około 6
 
 Potrzebują spadku, paroizolacji, ocieplenia, pewnej hydroizolacji i odwodnienia, a całość musi zmieścić się pod progiem drzwi. Najtrudniejsze są próg i krawędź. Poproś o rysunek tych dwóch miejsc oraz próbę wodną przed ułożeniem nawierzchni.
 
+## Źródła
+
+Podpory stropu usuwa się zwykle po 28 dniach i tylko za zgodą kierownika. Schody: dwie wysokości plus szerokość stopnia to 60–65 cm.
+
+- [Murator: stropy w domach jednorodzinnych](https://muratordom.pl/budowa/stropy-balkony-schody/stropy-w-domach-jednorodzinnych-rodzaje-budowa-jaki-wybrac-aa-KpNP-1h1q-4PNt.html)
+- [Murator: szalunki stropowe](https://muratordom.pl/budowa/stropy-balkony-schody/szalunki-stropowe-szalowanie-deskowanie-stropu-aa-jh1d-Zda6-VSiz.html)
+- [Murator: wzór na wygodne schody](https://muratordom.pl/budowa/stropy-balkony-schody/wzor-na-schody-kalkulator-schodow-jak-zaprojektowac-schody-i-obliczyc-ich-koszt-aa-RC4P-3aZT-rhVV.html)
+- [Budujemy Dom: różnica wysokości stopni](https://budujemydom.pl/wykanczanie/schody/a/22237-w-jaki-sposob-zlikwidowac-roznice-w-wysokosci-stopni-schodow)
 
 ---
 

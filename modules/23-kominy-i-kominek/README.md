@@ -21,6 +21,14 @@ Komin kosztuje i przebija dach, więc warto wiedzieć, czy w ogóle jest potrzeb
 
 Uchwała antysmogowa województwa i przepisy gminy mogą ograniczać rodzaj paliwa i urządzenia. Kominek zwykle musi spełniać wymagania ekoprojektu. Przed użyciem potrzebna jest opinia kominiarza, a przewody kontroluje się co najmniej raz w roku.
 
+## Źródła
+
+Przy kominie murowanym drewno trzyma się co najmniej 16 cm od wewnętrznej ścianki. Przy stalowym odległość podaje oznaczenie, na przykład C50 to 50 mm. Meble stawia się co najmniej 80 cm od kominka.
+
+- [Murator: komin do kominka](https://muratordom.pl/instalacje/kominki/komin-do-kominka-szczegoly-techniczne-budowy-aa-tUYi-9iYh-Q1J6.html)
+- [Murator: kominy ze stali i oznaczenia](https://muratordom.pl/budowa/kominy/kominy-ze-stali-aa-3ZjS-KmsT-5k7b.html)
+- [Murator: doprowadzenie powietrza do kominka](https://muratordom.pl/instalacje/kominki/doprowadzenie-powietrza-do-kominka-krok-po-kroku-aa-kam3-Dg7g-G7Rq.html)
+- [Budujemy Dom: wymagania dla kominka](https://budujemydom.pl/instalacje/kominki-i-kominy/a/349-jakie-wymagania-musi-spelniac-kominek)
 
 ---
 

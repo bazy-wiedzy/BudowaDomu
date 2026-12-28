@@ -48,6 +48,13 @@ Moc akustyczna opisuje urządzenie, a ciśnienie akustyczne to, co słychać w d
 
 Dodaj urządzenie, montaż, przyłącze, komin, serwis, paliwo i przewidywaną wymianę. Policz okres 15 lat w kilku scenariuszach cen. Nie porównuj samej ceny kotła z całą instalacją pompy. W małym, bardzo ciepłym domu różnica rachunków może nie spłacić drogiego systemu.
 
+## Źródła
+
+Moc dobiera się na podstawie obliczeń strat ciepła (OZC), a nie metrażu. Za duża pompa często się włącza, zużywa szybciej i podnosi rachunki.
+
+- [Murator: pompa ciepła na polskie warunki](https://muratordom.pl/instalacje/ogrzewanie-domu/pompa-ciepla-na-polskie-warunki-spojrz-na-te-parametry-a-bedziesz-wiedzial-jaka-kupic-aa-azaB-BJcR-hjgH.html)
+- [Budujemy Dom: za mocna pompa ciepła](https://budujemydom.pl/instalacje/pompy-ciepla/a/118262-za-mocna-pompa-ciepla-wysokie-rachunki-za-prad-przyczyny-i-poprawa-instalacji)
+- [KB.pl: przyczyny taktowania](https://kb.pl/aktualnosci/ogrzewanie/taktowanie-pompy-ciepla-przyczyny/)
 
 ---
 

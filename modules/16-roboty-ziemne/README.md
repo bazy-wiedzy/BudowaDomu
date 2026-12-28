@@ -34,6 +34,13 @@ Maszyna ubija tylko ograniczoną grubość, dlatego układa się cienkie warstwy
 
 Trzeba ją zebrać i odprowadzić bez rozmywania dna. Rozmoczoną warstwę usuwa się i zastępuje materiałem wskazanym przez geotechnika. Nie betonuje się w wodzie „bo beton wyprze”. Przy ciągłym napływie potrzebny jest plan odwodnienia.
 
+## Źródła
+
+Piasek i pospółkę zagęszcza się warstwami, zwykle po 20–30 cm, a pod podłogą nawet po 10–15 cm. Pod podłogą na gruncie wymaga się wskaźnika co najmniej 0,95.
+
+- [KB.pl: zagęszczanie gruntu pod fundamentami](https://kb.pl/aktualnosci/budowa-domu/wykonawca-fundamentow-tego-nie-powie-kosztowny-blad/)
+- [Murator: podłoga na gruncie właściwie wykonana](https://muratordom.pl/budowa/fundamenty/podloga-na-gruncie-wlasciwie-wykonana-aa-7Pjk-t3oS-UDnh.html)
+- [Murator: dom na nasypie](https://muratordom.pl/przed-budowa/z-doswiadczen-budujacych/budowa-domu-na-gruncie-nasypowym-aa-nEUh-Pm2i-h6jt.html)
 
 ---
 

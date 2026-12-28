@@ -45,6 +45,13 @@ Szacunkowo wylewka cementowa schnie około tygodnia na każdy centymetr pierwszy
 
 Mierz łatą 2 m, poziomicą, kątownikiem i laserem. Dopuszczalne odchyłki zależą od rodzaju materiału, normy i umowy, dlatego wpisz je przed pracą. Tabela wartości jest w dziale [Kontrola inwestora](../../inwestor/tolerancje.md).
 
+## Źródła
+
+Dopuszczalna wilgotność przed podłogą: cementowa 2%, z ogrzewaniem 1,8%; anhydrytowa 0,5%, z ogrzewaniem 0,3%. Wygrzewanie zaczyna się zwykle po 21 dniach (cementowa) lub 7 dniach (anhydrytowa).
+
+- [Budujemy Dom: podłoga, jastrych i wilgotność](https://budujemydom.pl/wykanczanie/podlogi-i-posadzki/a/105344-jak-zaizolowac-podloge-ocieplenie-hydroizolacja-i-jastrych-krok-po-kroku)
+- [Murator: ogrzewanie podłogowe bez błędów](https://muratordom.pl/instalacje/ogrzewanie-podlogowe/kiedy-idziesz-spac-one-wciaz-pracuja-zadbaj-o-rury-pod-podloga-bo-ich-remont-moze-cie-zrujnowac-aa-ebXr-ouci-1vqp.html)
+- [Murator: podkład cementowy czy anhydrytowy](https://muratordom.pl/budowa/inne-technologie-budowlane/podklad-cementowy-czy-anhydrytowy-ktory-podklad-podlogowy-jest-lepszy-aa-dAPb-TcPF-5ksr.html)
 
 ---
 

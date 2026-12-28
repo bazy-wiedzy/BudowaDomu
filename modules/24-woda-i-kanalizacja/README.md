@@ -47,6 +47,13 @@ Spadek jest potrzebny, by woda zabrała zanieczyszczenia. Pion musi mieć dopły
 
 Instalację napełnia się i utrzymuje ciśnienie przez czas określony przez producenta. Sprawdza się manometr, złącza i spisuje protokół. Odpływy testuje się większą ilością wody. Zrób to przed tynkami i jeszcze raz po zamontowaniu baterii.
 
+## Źródła
+
+Podejścia kanalizacyjne mają spadek co najmniej 2%, toaleta rurę 110 mm i stoi blisko pionu, a pion kończy się wywiewką nad dachem.
+
+- [Budujemy Dom: 28 błędów instalacji kanalizacyjnej](https://budujemydom.pl/instalacje/woda-i-kanalizacja/a/11682-28-bledow-instalacji-kanalizacyjnej-sprawdz-zanim-zasypiesz-wykop)
+- [Murator: kanalizacja w domu bez podstawowych błędów](https://muratordom.pl/instalacje/instalacja-kanalizacyjna/budowa-instalacji-kanalizacyjnej-montaz-aa-nrtE-khKF-T3Zx.html)
+- [Budujemy Dom: zasady montażu](https://budujemydom.pl/instalacje/woda-i-kanalizacja/a/10300-zasady-montazu-instalacji-kanalizacyjnej)
 
 ---
 

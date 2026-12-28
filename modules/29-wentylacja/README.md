@@ -52,6 +52,14 @@ Szum oznacza zwykle za małe kanały, brak tłumika lub złą regulację. Filtry
 
 Najlepiej zrobić ją dwa razy: gdy paroizolacja i okna są gotowe, ale widoczne, oraz po zakończeniu. Wentylator w drzwiach wytwarza różnicę ciśnień, a dym lub kamera pokazują przecieki. Pierwszy test pozwala je zakleić za grosze.
 
+## Źródła
+
+Po montażu instalację mierzy się przy każdej kratce i ustawia zgodnie z projektem, a na koniec dostajesz protokół.
+
+- [Budujemy Dom: regulacja i protokół](https://budujemydom.pl/instalacje/wentylacja-i-klimatyzacja/porady/112476-rekuperacja-dlaczego-potrzebna-jest-regulacja-instalacji-jakie-sa-najczestsze-bledy-podczas-montazu)
+- [Budujemy Dom: ile powietrza w którym pomieszczeniu](https://budujemydom.pl/irbj/porady/118467-rekuperacja-w-domu-dlaczego-20-m-h-to-absolutne-minimum)
+- [Rynek Instalacyjny: prawidłowy montaż](https://www.rynekinstalacyjny.pl/artykul/instalacje-wentylacyjne-klimatyzacyjne/158762,prawidlowy-montaz-systemow-rekuperacji-w-domach-jednorodzinnych)
+- [KB.pl: siedem błędów](https://kb.pl/ogrzewanie/rekuperacja/rekuperacja-w-domu-jednorodzinnym-7-bledow-ktore-moga-drogo-kosztowac-_wp26/)
 
 ---
 

@@ -31,6 +31,11 @@ Efekt zależy głównie od podłoża: szlif, odkurzenie, właściwy grunt. Boczn
 
 Łazienki i płytki, gładzie, szlifowanie, sprzątanie, pierwsze malowanie, podłogi, drzwi, kuchnia, listwy, końcowe malowanie, lampy i osprzęt. Kurz zawsze przed czystymi pracami. Podłogę po ułożeniu osłoń oddychającą tekturą lub matą.
 
+## Źródła
+
+Panele i drewno kładzie się dopiero po pomiarze wilgotności wylewki, a przy podłogówce także po jej wygrzaniu.
+
+- [Budujemy Dom: układanie paneli krok po kroku](https://budujemydom.pl/budowlane-abc/budowa-krok-po-kroku/a/122391-samodzielne-ukladanie-paneli-podlogowych-w-14-krokach)
 
 ---
 

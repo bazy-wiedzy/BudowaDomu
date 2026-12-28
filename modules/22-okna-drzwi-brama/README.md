@@ -44,6 +44,13 @@ Sprawdź Ud całych drzwi, próg, uszczelnienie i zamki. Przy bramie zapytaj o U
 
 Porównaj kierunki, kolory, szyby i liczbę okuć z zamówieniem. Sprawdź pion, poziom, płynność, uszczelki i rysy. Obejrzyj podpory oraz taśmy przed zakryciem. Zapisz termin regulacji po pierwszym sezonie grzewczym.
 
+## Źródła
+
+Taśma paroszczelna idzie od środka, paroprzepuszczalna od zewnątrz. Zamiana lub brak tej pierwszej to najczęstszy błąd.
+
+- [KB.pl: montaż okien krok po kroku](https://kb.pl/okna-i-drzwi/montaz-i-regulacja-okien/montaz-okien-krok-po-kroku/)
+- [Inżynier Budownictwa: montaż okien bez błędów](https://inzynierbudownictwa.pl/montaz-okien-bez-bledow/)
+- [Budujemy Dom: 15 błędów przy montażu](https://budujemydom.pl/stan-surowy/okna-i-drzwi/a/23928-15-bledow-popelnianych-przy-montazu-okien-drzwi-i-bramy-garazowej)
 
 ---
 
