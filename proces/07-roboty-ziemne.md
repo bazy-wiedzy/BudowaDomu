@@ -44,12 +44,6 @@ Wynik ma być na papierze. Odcisk buta albo słowo operatora to nie pomiar.
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Błędy posadowienia, wskaźnik 0,97 — Politechnika Warszawska](https://www.kgradkowski.il.pw.edu.pl/pliki/Bledy-w-ocenie.pdf).
 
-## Dobrze czy źle
-
-![Zagęszczanie podsypki. Dobrze: Piasek układany warstwami po ok. 20–30 cm, każda ubita osobno. Źle: Cały piasek wsypany naraz. Zagęszczarka ubija tylko wierzch.](../assets/schematy/p-zageszczanie.svg)
-
-![Dno wykopu pod fundament. Dobrze: Kopanie do poziomu z projektu. Na dno od razu trafia chudy beton. Źle: Wykop za głęboki i zasypany luźną ziemią. Dom stoi na gąbce.](../assets/schematy/p-dno-wykopu.svg)
-
 ## Kiedy warto tam być
 
 Najważniejsza jest godzina po wykopaniu. Zejdź z kierownikiem na brzeg wykopu i obejrzyjcie dno: kolor, wilgoć, miękkie miejsca. Dopiero potem koparka może odjechać.
@@ -60,6 +54,12 @@ Najważniejsza jest godzina po wykopaniu. Zejdź z kierownikiem na brzeg wykopu 
 2. Kto zdecyduje, jeśli trafimy na coś innego?
 3. Ile ziemi zostaje, a ile wywozimy?
 4. Co zrobimy, jeśli w nocy spadnie deszcz?
+
+## Dobrze czy źle
+
+![Zagęszczanie podsypki. Dobrze: Piasek układany warstwami po ok. 20–30 cm, każda ubita osobno. Źle: Cały piasek wsypany naraz. Zagęszczarka ubija tylko wierzch.](../assets/schematy/p-zageszczanie.svg)
+
+![Dno wykopu pod fundament. Dobrze: Kopanie do poziomu z projektu. Na dno od razu trafia chudy beton. Źle: Wykop za głęboki i zasypany luźną ziemią. Dom stoi na gąbce.](../assets/schematy/p-dno-wykopu.svg)
 
 ## Typowe błędy
 

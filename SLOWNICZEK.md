@@ -44,6 +44,8 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Mur oporowy** | Ściana, która podtrzymuje ziemię na różnych poziomach | [56](modules/56-trudny-grunt-i-skarpa/README.md) |
 | **Murłata** | Belka na szczycie ściany, na której opiera się dach | [21](modules/21-dach/README.md) |
 | **Nadproże** | Belka nad oknem lub drzwiami | [19](modules/19-technologia-scian/README.md) |
+| **Najem okazjonalny** | Umowa z oświadczeniem najemcy u notariusza, którą trzeba zgłosić do urzędu skarbowego | [74](modules/74-dom-na-wynajem/README.md) |
+| **Niecka basenowa** | Gotowa skorupa basenu wkładana do wykopu | [75](modules/75-basen-i-sauna/README.md) |
 | **Obszar oddziaływania** | Teren, na którym dom ogranicza możliwości zabudowy. Decyduje, kto jest stroną | [12](modules/12-pozwolenie-i-zgloszenie/README.md) |
 | **Odkrywka** | Odkopanie lub skucie małego fragmentu, żeby zobaczyć, co jest pod spodem | [58](modules/58-przejecie-rozpoczetej-budowy/README.md) |
 | **Ościeże** | Boczna powierzchnia otworu na okno lub drzwi | [22](modules/22-okna-drzwi-brama/README.md) |

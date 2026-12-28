@@ -92,4 +92,4 @@ Domownicy boją się dotknąć łącznika. Po powrocie z pracy najpierw naprawia
 
 ---
 
-[← Energia pod kontrolą](../72-energia-pod-kontrola/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Energia pod kontrolą](../72-energia-pod-kontrola/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Dom na wynajem →](../74-dom-na-wynajem/README.md)

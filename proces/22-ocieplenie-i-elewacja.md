@@ -44,6 +44,17 @@ Zewnętrzna kurtka domu. Prawie każdy błąd przykryje tynk, więc liczą się 
 | Naroża okien mają ukośne wzmocnienie | sprawdź przed drugą warstwą | kawałek siatki po skosie w każdym rogu |
 | Parapety mają spadek i zapas | poziomica i miarka | woda spada przed ścianę |
 
+## Kiedy warto tam być
+
+Najważniejsza wizyta wypada po przyklejeniu płyt, a przed siatką. Stań przy ścianie i spójrz wzdłuż niej. Widać wtedy szczeliny, schodki i brak ocieplenia przy oknach.
+
+## O co zapytać
+
+1. Czy to jeden system z jedną gwarancją?
+2. Ile ocieplenia jest w ościeżach?
+3. Co robisz, gdy zapowiadają deszcz?
+4. Gdzie są wzmocnienia pod lampy i markizę?
+
 ## Dobrze czy źle
 
 ![Klej na płycie styropianu. Dobrze: Ramka na brzegu i placki w środku. Źle: Same placki. Powietrze krąży za płytą, a rogi odstają.](../assets/schematy/p-klej-styropian.svg)
@@ -57,17 +68,6 @@ Zewnętrzna kurtka domu. Prawie każdy błąd przykryje tynk, więc liczą się 
 ![Styropian i siatka przy oknie. Dobrze: Płyty wycięte w kształt L, a w rogach ukośne paski siatki. Źle: Styki płyt wychodzą z rogów okna. Tynk pęka na skos.](../assets/schematy/p-okno-elewacja.svg)
 
 ![Ocieplenie przy ziemi. Dobrze: Ocieplenie schodzi ze ściany pod ziemię bez przerwy. Źle: Ocieplenie kończy się nad ziemią. Dolny pas ściany jest zimny.](../assets/schematy/p-cokol-ocieplenie.svg)
-
-## Kiedy warto tam być
-
-Najważniejsza wizyta wypada po przyklejeniu płyt, a przed siatką. Stań przy ścianie i spójrz wzdłuż niej. Widać wtedy szczeliny, schodki i brak ocieplenia przy oknach.
-
-## O co zapytać
-
-1. Czy to jeden system z jedną gwarancją?
-2. Ile ocieplenia jest w ościeżach?
-3. Co robisz, gdy zapowiadają deszcz?
-4. Gdzie są wzmocnienia pod lampy i markizę?
 
 ## Typowe błędy
 

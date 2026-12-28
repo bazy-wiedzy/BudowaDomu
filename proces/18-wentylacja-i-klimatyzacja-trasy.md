@@ -55,12 +55,6 @@ Poproś o tabelę: pomieszczenie, wartość z projektu, wartość zmierzona. Sam
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [GLOBEnergia: dobór rekuperacji](https://globenergia.pl/jak-dobrac-rekuperacje/), [Inżynier Budownictwa: rekuperacja w domach](https://inzynierbudownictwa.pl/?p=48145).
 
-## Dobrze czy źle
-
-![Miękki kanał wentylacyjny. Dobrze: Napięty, krótki i dobrze podwieszony. Źle: Zgnieciony i powyginany. Szumi i słabo wieje.](../assets/schematy/p-kanal-wentylacja.svg)
-
-![Kanał w nieogrzewanym miejscu. Dobrze: Kanał owinięty grubą warstwą ocieplenia. Źle: Goły kanał. Para skrapla się w środku i cieknie z sufitu.](../assets/schematy/p-kanal-zimno.svg)
-
 ## Kiedy warto tam być
 
 Przyjedź, zanim kanały znikną w podłodze lub suficie. Idź ręką wzdłuż każdego i szukaj zgnieceń. Policz końcówki i porównaj z rzutem.
@@ -71,6 +65,12 @@ Przyjedź, zanim kanały znikną w podłodze lub suficie. Idź ręką wzdłuż k
 2. Jak wymienię filtr bez drabiny?
 3. Kiedy zrobisz pomiar przepływu?
 4. Którędy pójdą rury klimatyzacji?
+
+## Dobrze czy źle
+
+![Miękki kanał wentylacyjny. Dobrze: Napięty, krótki i dobrze podwieszony. Źle: Zgnieciony i powyginany. Szumi i słabo wieje.](../assets/schematy/p-kanal-wentylacja.svg)
+
+![Kanał w nieogrzewanym miejscu. Dobrze: Kanał owinięty grubą warstwą ocieplenia. Źle: Goły kanał. Para skrapla się w środku i cieknie z sufitu.](../assets/schematy/p-kanal-zimno.svg)
 
 ## Typowe błędy
 

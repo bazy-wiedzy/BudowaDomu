@@ -14,6 +14,8 @@ Rodzice na dole, młodzi na górze albo mała część na wynajem. Zgodę w taki
 | [Wspólne czy osobne instalacje](wspolne-czy-osobne-instalacje.md) | Wszystko wspólne / Podliczniki / Pełny podział | Rodzinie zwykle wystarczą wspólne przyłącza i podliczniki. Jeśli mieszkanie ma być kiedyś sprzedane lub wynajęte, od razu zaplanuj osobne liczniki. | w trakcie projektowania |
 | [Jak uregulować własność](jak-uregulowac-wlasnosc-domu-z-rodzina.md) | Jeden właściciel / Współwłasność / Dwa odrębne lokale | Zanim włożysz pieniądze w dom na cudzej działce, idźcie razem do notariusza. To kosztuje mniej niż spór po latach. | przed zainwestowaniem pieniędzy |
 
+Chcesz wynająć drugą część? Podatek, umowa i standard: [dom na wynajem](../74-dom-na-wynajem/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Ile mieszkań może mieć dom

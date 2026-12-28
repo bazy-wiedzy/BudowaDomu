@@ -14,7 +14,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 |-------|-----------------------------|
 | [**Proces budowy**](proces/README.md) | Co się dzieje po kolei? 30 etapów z przebiegiem prac, kontrolą i typowymi błędami |
 | [**Działka od zera**](dzialka-od-zera/README.md) | Pusta działka bez planu, drogi i mediów: co, gdzie, kiedy i za ile załatwić? |
-| [**Wybory**](DECYZJE.md) | A, B czy C? 285 wyborów i 934 opisane opcje: czym są, plusy, minusy, kiedy warto |
+| [**Wybory**](DECYZJE.md) | A, B czy C? 292 wybory i 955 opisanych opcji: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
 | [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty |
@@ -183,6 +183,8 @@ Działy z wyborami, w kolejności budowy. Każdy zawiera też krótkie wyjaśnie
 | 71 | [Światło, rolety, ciepło i woda na automacie](modules/71-swiatlo-rolety-cieplo/README.md) | 4 | jak sterować światłem; jak zautomatyzować rolety i żaluzje; jaki czujnik do pokoju; jak połączyć ogrzewanie z resztą domu |
 | 72 | [Energia pod kontrolą](modules/72-energia-pod-kontrola/README.md) | 3 | jak mierzyć zużycie prądu; czym zarządzać energią; jaka taryfa do automatyki |
 | 73 | [Automatyka dla hobbysty](modules/73-automatyka-dla-hobbysty/README.md) | 3 | na czym postawić domowy serwer; jak robić własne urządzenia; jak łączyć się z domem z zewnątrz |
+| 74 | [Dom na wynajem](modules/74-dom-na-wynajem/README.md) | 4 | komu wynająć; co zbudować pod wynajem; jaki standard wykończenia; jaka umowa najmu |
+| 75 | [Basen i sauna](modules/75-basen-i-sauna/README.md) | 3 | jaki basen; gdzie umieścić basen; jaka sauna |
 
 <!-- mapa:end -->
 

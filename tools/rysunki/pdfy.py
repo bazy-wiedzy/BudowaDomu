@@ -28,10 +28,11 @@ def pdf(naz,tyt,body):
     p=f'/tmp/{naz}.html'; open(p,'w').write(f'<!DOCTYPE html><html lang=pl><meta charset=utf-8><title>{tyt}</title><style>{CSS}</style>{body}')
     subprocess.run(['google-chrome','--headless','--no-sandbox','--disable-gpu','--no-pdf-header-footer','--allow-file-access-from-files',f'--print-to-pdf={R}pdf/{naz}.pdf','file://'+p],capture_output=True,timeout=100)
 HD='<div class=d><div>Data:</div><div>Miejsce:</div><div>Kto był:</div></div>'; NT="<h3>Notatki</h3>"+"<div class=n></div>"*7
-for f in ("dzialka-od-zera","ogledziny-dzialki","przed-zakupem-dzialki","przed-betonowaniem-fundamentow"):
+for f in ("dzialka-od-zera","ogledziny-dzialki","przed-zakupem-dzialki","przed-betonowaniem-fundamentow","kable-przed-tynkami"):
     b=html(open(R+f'listy-kontrolne/{f}.md').read()); b=b.replace("</h1>","</h1>"+HD,1)
     if "betonow" in f: b+='<div class="g e">'+"".join(f'<img src="file://{R}assets/schematy/p-{n}.svg">' for n in("otulina","naroze-zbrojenia","wibrowanie","pielegnacja","dno-wykopu","przejscie-rury"))+"</div>"
-    pdf(f,f,b+(NT[:NT.index("<div")]+"<div class=n></div>"*2 if f=="dzialka-od-zera" else NT))
+    if "kable" in f: b+='<div class="g">'+"".join(f'<img src="file://{R}assets/schematy/a-{n}.svg">' for n in("puszka","gdzie-co"))+"</div>"
+    pdf(f,f,b+(NT[:NT.index("<div")]+"<div class=n></div>"*2 if f in ("dzialka-od-zera","kable-przed-tynkami") else NT))
 from wstaw_pary import E
 md=open(R+'listy-kontrolne/odbiory-etapow.md').read(); cz=re.split(r"\n(?=## \d\d)",md)
 b="<h1>Odbiory etapów budowy</h1><p>Każdy etap ma osobną kartkę. Wydrukuj tę, której potrzebujesz, i podpisz ją z wykonawcą. Rysunki pokazują zasadę, a wymiary podaje projekt.</p>"

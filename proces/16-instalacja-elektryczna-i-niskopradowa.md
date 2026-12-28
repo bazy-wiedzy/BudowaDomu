@@ -29,6 +29,8 @@ Kable zniknią pod tynkiem, więc plan musi być skończony wcześniej.
 
 ## Co sprawdzić jako inwestor
 
+Do druku: [kable przed tynkami](../listy-kontrolne/kable-przed-tynkami.md).
+
 | Co | Jak | Dobrze, gdy |
 |----|-----|-------------|
 | Każdy punkt z planu istnieje | odhacz na rzucie | brak „dorobimy później” |
@@ -55,12 +57,6 @@ Ustal położenie wanny i kabiny przed kablami. Przesunięcie prysznica o 30 cm 
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: ile obwodów w domu](https://muratordom.pl/instalacje/instalacja-elektryczna/obwody-elektryczne-dom-jednorodzinny-aa-TkqF-2sJ9-YDQ6.html), [KB.pl: błędy w instalacji elektrycznej](https://kb.pl/aktualnosci/budowa-domu/bledy-przy-planowaniu-instalacji-domowej-_z/), [Inżynier Budownictwa: pralka i strefy w łazience](https://inzynierbudownictwa.pl/czy-pralka-moze-stac-obok-prysznica/), [Budujemy Dom: osprzęt w łazience](https://m.budujemydom.pl/files/kjx/modernizacja_inst11_04.pdf).
 
-## Dobrze czy źle
-
-![Kable w ścianie. Dobrze: Biegną pionowo i poziomo. Łatwo zgadnąć, gdzie są. Źle: Biegną na skos. Wiercenie pod półkę trafia w kabel.](../assets/schematy/p-przewody.svg)
-
-![Wycinanie rowków w ścianie nośnej. Dobrze: Wąski rowek pionowy, płytki i zgodny z projektem. Źle: Długi i głęboki rowek poziomy. Osłabia całą ścianę.](../assets/schematy/p-bruzdy.svg)
-
 ## Kiedy warto tam być
 
 Zarezerwuj pół dnia przed bruzdami. Idź z elektrykiem i narysujcie na ścianach każde gniazdo oraz łącznik. Drugi raz przyjedź tuż przed tynkami, zrób zdjęcie każdej ściany.
@@ -71,6 +67,12 @@ Zarezerwuj pół dnia przed bruzdami. Idź z elektrykiem i narysujcie na ściana
 2. Gdzie są puste rury na przyszłość?
 3. Czy każdy pokój ma internet z kabla?
 4. Kto podpisze pomiary?
+
+## Dobrze czy źle
+
+![Kable w ścianie. Dobrze: Biegną pionowo i poziomo. Łatwo zgadnąć, gdzie są. Źle: Biegną na skos. Wiercenie pod półkę trafia w kabel.](../assets/schematy/p-przewody.svg)
+
+![Wycinanie rowków w ścianie nośnej. Dobrze: Wąski rowek pionowy, płytki i zgodny z projektem. Źle: Długi i głęboki rowek poziomy. Osłabia całą ścianę.](../assets/schematy/p-bruzdy.svg)
 
 ## Typowe błędy
 

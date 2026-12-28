@@ -39,14 +39,6 @@ Podłoga dostaje równą warstwę. Potem najtrudniejszym zadaniem jest cierpliwo
 | Nie ma pustek | opukaj | jednolity dźwięk |
 | Jest sucha | wynik CM na piśmie | cementowa ogrzewana ok. 1,8%, anhydrytowa ok. 0,3% lub wartość producenta podłogi |
 
-## Dobrze czy źle
-
-![Przerwa w wylewce w drzwiach (z góry). Dobrze: W progu jest przerwa z elastyczną wkładką. Źle: Brak przerwy. Wylewka pęka tam, gdzie sama chce.](../assets/schematy/p-dylatacja.svg)
-
-![Wylewka przy ścianie. Dobrze: Miękka taśma na całym obwodzie. Podłoga ma gdzie się rozszerzyć. Źle: Wylewka dotyka ściany. Pęka i przenosi hałas kroków.](../assets/schematy/p-tasma-brzegowa.svg)
-
-![Podłoga na wylewce. Dobrze: Najpierw pomiar wilgotności, potem podłoga. Źle: Podłoga na mokrej wylewce. Wybrzusza się i odkleja.](../assets/schematy/p-wilgoc-wylewki.svg)
-
 ## Kiedy warto tam być
 
 Bądź przy ustawianiu poziomu, nie przy samym laniu. Zapytaj o każdy próg: taras, garaż, łazienka, schody. Po miesiącu przyjedź na pomiar wilgotności.
@@ -57,6 +49,14 @@ Bądź przy ustawianiu poziomu, nie przy samym laniu. Zapytaj o każdy próg: ta
 2. Gdzie będą szczeliny dylatacyjne?
 3. Kiedy mogę wejść i kiedy obciążyć?
 4. Kto prowadzi protokół wygrzewania?
+
+## Dobrze czy źle
+
+![Przerwa w wylewce w drzwiach (z góry). Dobrze: W progu jest przerwa z elastyczną wkładką. Źle: Brak przerwy. Wylewka pęka tam, gdzie sama chce.](../assets/schematy/p-dylatacja.svg)
+
+![Wylewka przy ścianie. Dobrze: Miękka taśma na całym obwodzie. Podłoga ma gdzie się rozszerzyć. Źle: Wylewka dotyka ściany. Pęka i przenosi hałas kroków.](../assets/schematy/p-tasma-brzegowa.svg)
+
+![Podłoga na wylewce. Dobrze: Najpierw pomiar wilgotności, potem podłoga. Źle: Podłoga na mokrej wylewce. Wybrzusza się i odkleja.](../assets/schematy/p-wilgoc-wylewki.svg)
 
 ## Typowe błędy
 

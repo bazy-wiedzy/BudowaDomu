@@ -65,6 +65,7 @@ Najwięcej dadzą wizyty w cudzych domach. Umów się z trzema rodzinami, które
 - **[Budowa systemem gospodarczym](../modules/53-budowa-systemem-gospodarczym/README.md):** ile zaoszczędzisz i co robić samemu
 - **[Kredyt i transze](../modules/55-kredyt-i-transze/README.md):** wkład własny, etapy wypłat, teczka dla banku
 - **Zamiast budowy od zera:** [rozpoczęta budowa](../modules/58-przejecie-rozpoczetej-budowy/README.md), [stary dom do remontu](../modules/59-stary-dom-do-remontu/README.md)
+- **[Dom na wynajem](../modules/74-dom-na-wynajem/README.md):** czy to się opłaca i co zbudować
 
 ---
 

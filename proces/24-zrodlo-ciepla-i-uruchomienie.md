@@ -51,10 +51,6 @@ Dla nowego domu 120 m² z tej reguły wychodzi 3,6–4,8 kW. Jeśli oferta mówi
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: hałas pompy ciepła](https://muratordom.pl/instalacje/pompy-ciepla/czy-pompa-ciepla-halasuje-czy-pompa-ciepla-moze-przeszkadzac-sasiadom-aa-gQtA-ZzVV-dWKr.html), [Cenauslug: dobór mocy pompy](https://cenauslug.pl/poradniki/jak-dobrac-moc-pompy-ciepla-do-powierzchni-domu-kalkulator-i-zasady-doboru), [Budujemy Dom: pytania o pompę ciepła](https://budujemydom.pl/files/exw/9497-bd6_2014_180_181.pdf).
 
-## Dobrze czy źle
-
-![Miejsce na pompę ciepła. Dobrze: Stoi na nóżkach, ma wolny wylot powietrza i odpływ wody. Źle: Stoi we wnęce. Wciąga własne zimne powietrze, a woda zamarza.](../assets/schematy/p-pompa-miejsce.svg)
-
 ## Kiedy warto tam być
 
 Bądź podczas uruchomienia i nagraj telefonem szkolenie. Poproś, żeby instalator pokazał trzy rzeczy: jak wyłączyć, jak zmienić temperaturę i co zrobić przy błędzie.
@@ -65,6 +61,10 @@ Bądź podczas uruchomienia i nagraj telefonem szkolenie. Poproś, żeby instala
 2. Kiedy przyjedziesz na regulację?
 3. Co muszę zrobić, żeby nie stracić gwarancji?
 4. Jak odpowietrzyć instalację?
+
+## Dobrze czy źle
+
+![Miejsce na pompę ciepła. Dobrze: Stoi na nóżkach, ma wolny wylot powietrza i odpływ wody. Źle: Stoi we wnęce. Wciąga własne zimne powietrze, a woda zamarza.](../assets/schematy/p-pompa-miejsce.svg)
 
 ## Typowe błędy
 

@@ -31,10 +31,6 @@ Pomiar robi się na gotowych ścianach, a projekt powstaje dużo wcześniej.
 | Szuflady domykają się lekko | wysuń wszystkie do końca | nic nie zahacza |
 | Drzwi trzymają pozycję | otwórz do połowy | nie ruszają się same |
 
-## Dobrze czy źle
-
-![Drzwi i wentylacja. Dobrze: Szczelina pod drzwiami przepuszcza powietrze do łazienki. Źle: Drzwi bez szczeliny. Wentylacja nie działa, lustro paruje.](../assets/schematy/p-drzwi-podciecie.svg)
-
 ## Kiedy warto tam być
 
 Przyjedź, gdy szafki stoją, a blatu jeszcze nie ma. Sprawdź wysokość, gniazda i to, czy zmywarka się otwiera. Blat z kamienia zamyka temat na zawsze.
@@ -45,6 +41,10 @@ Przyjedź, gdy szafki stoją, a blatu jeszcze nie ma. Sprawdź wysokość, gniaz
 2. Kiedy regulacja frontów?
 3. Jak dostanę się do zaworu pod zlewem?
 4. Kto odpowiada za przeciek?
+
+## Dobrze czy źle
+
+![Drzwi i wentylacja. Dobrze: Szczelina pod drzwiami przepuszcza powietrze do łazienki. Źle: Drzwi bez szczeliny. Wentylacja nie działa, lustro paruje.](../assets/schematy/p-drzwi-podciecie.svg)
 
 ## Typowe błędy
 

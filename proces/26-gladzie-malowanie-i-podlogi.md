@@ -36,12 +36,6 @@ Kolejność chroni przed robieniem wszystkiego dwa razy.
 | Podłoga ma szczelinę przy ścianie | zajrzyj pod listwę | wielkość zgodna z instrukcją |
 | Podłoga nie pracuje pod stopą | przejdź każdy pokój | brak uginania i trzasków |
 
-## Dobrze czy źle
-
-![Podłoga na wylewce. Dobrze: Najpierw pomiar wilgotności, potem podłoga. Źle: Podłoga na mokrej wylewce. Wybrzusza się i odkleja.](../assets/schematy/p-wilgoc-wylewki.svg)
-
-![Podłoga drewniana przy ścianie. Dobrze: Zostaje szczelina, którą zakrywa listwa. Źle: Brak szczeliny. Drewno pęcznieje i się wybrzusza.](../assets/schematy/p-podloga-szczelina.svg)
-
 ## Kiedy warto tam być
 
 Obejrzyj ściany po pierwszej warstwie farby, w południe. Wtedy widać rysy i pasy, a malarz ma jeszcze szpachlę w ręku. Przed podłogą bądź przy pomiarze wilgotności.
@@ -52,6 +46,12 @@ Obejrzyj ściany po pierwszej warstwie farby, w południe. Wtedy widać rysy i p
 2. Ile warstw farby jest w cenie?
 3. Jak łączymy podłogę z płytkami?
 4. Czym zabezpieczysz podłogę po ułożeniu?
+
+## Dobrze czy źle
+
+![Podłoga na wylewce. Dobrze: Najpierw pomiar wilgotności, potem podłoga. Źle: Podłoga na mokrej wylewce. Wybrzusza się i odkleja.](../assets/schematy/p-wilgoc-wylewki.svg)
+
+![Podłoga drewniana przy ścianie. Dobrze: Zostaje szczelina, którą zakrywa listwa. Źle: Brak szczeliny. Drewno pęcznieje i się wybrzusza.](../assets/schematy/p-podloga-szczelina.svg)
 
 ## Typowe błędy
 

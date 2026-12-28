@@ -15,6 +15,8 @@ Deszcz z dachu musi zostać na działce i nie może wrócić do fundamentów ani
 | [Podlewanie ogrodu](podlewanie-ogrodu.md) | Wąż / Automatyczne zraszacze / Linia kroplująca | Rury i zawór ogrodowy połóż przed założeniem trawnika. System możesz rozbudowywać etapami. | przed trawnikiem |
 | [Osłona od sąsiadów](oslona-od-sasiadow.md) | Żywopłot zimozielony / Pnącza na siatce / Panele osłonowe / Drzewa | Żywopłot potrzebuje kilku lat. Na taras dodaj punktową osłonę, zamiast grodzić całą działkę. | po ogrodzeniu |
 
+Planujesz basen lub saunę w ogrodzie? Zobacz [basen i sauna](../75-basen-i-sauna/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Ukształtowanie terenu

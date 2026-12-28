@@ -50,16 +50,6 @@ Wystający pas papy jest po to, żeby połączyć go z izolacją podłogi. Nie p
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: hydroizolacja fundamentów](https://muratordom.pl/budowa/fundamenty/hydroizolacja-fundamentow-wykonywanie-izolacji-przeciwwilgociowej-aa-r5yZ-RaP7-cqzc.html), [Inżynier Budownictwa: hydroizolacje bezspoinowe](https://inzynierbudownictwa.pl/?p=6736).
 
-## Dobrze czy źle
-
-![Izolacja pozioma i pionowa. Dobrze: Izolacja ściany łączy się z izolacją podłogi bez przerwy. Źle: Są dwie przerwy. Przez każdą woda wchodzi w mur.](../assets/schematy/p-hydroizolacja-laczenie.svg)
-
-![Ocieplenie przy ziemi. Dobrze: Ocieplenie schodzi ze ściany pod ziemię bez przerwy. Źle: Ocieplenie kończy się nad ziemią. Dolny pas ściany jest zimny.](../assets/schematy/p-cokol-ocieplenie.svg)
-
-![Rura przez ścianę fundamentową. Dobrze: Rura w tulei, a wokół niej uszczelnienie. Źle: Rura zabetonowana lub obłożona zaprawą. Pracuje i przecieka.](../assets/schematy/p-przejscie-rury.svg)
-
-![Zagęszczanie podsypki. Dobrze: Piasek układany warstwami po ok. 20–30 cm, każda ubita osobno. Źle: Cały piasek wsypany naraz. Zagęszczarka ubija tylko wierzch.](../assets/schematy/p-zageszczanie.svg)
-
 ## Kiedy warto tam być
 
 Bądź przed zasypaniem. Obejdź cały dom z kierownikiem i zaznacz kredą każdy pęcherz, dziurę i przejście rury. Zasypka zaczyna się dopiero, gdy kreda zniknie.
@@ -70,6 +60,16 @@ Bądź przed zasypaniem. Obejdź cały dom z kierownikiem i zaznacz kredą każd
 2. Jak ta izolacja połączy się z podłogą?
 3. Czy rury przeszły próbę szczelności?
 4. Czym osłonisz izolację przed kamieniami?
+
+## Dobrze czy źle
+
+![Izolacja pozioma i pionowa. Dobrze: Izolacja ściany łączy się z izolacją podłogi bez przerwy. Źle: Są dwie przerwy. Przez każdą woda wchodzi w mur.](../assets/schematy/p-hydroizolacja-laczenie.svg)
+
+![Ocieplenie przy ziemi. Dobrze: Ocieplenie schodzi ze ściany pod ziemię bez przerwy. Źle: Ocieplenie kończy się nad ziemią. Dolny pas ściany jest zimny.](../assets/schematy/p-cokol-ocieplenie.svg)
+
+![Rura przez ścianę fundamentową. Dobrze: Rura w tulei, a wokół niej uszczelnienie. Źle: Rura zabetonowana lub obłożona zaprawą. Pracuje i przecieka.](../assets/schematy/p-przejscie-rury.svg)
+
+![Zagęszczanie podsypki. Dobrze: Piasek układany warstwami po ok. 20–30 cm, każda ubita osobno. Źle: Cały piasek wsypany naraz. Zagęszczarka ubija tylko wierzch.](../assets/schematy/p-zageszczanie.svg)
 
 ## Typowe błędy
 

@@ -56,12 +56,6 @@ Pożar sadzy w kominie trwa krótko, ale rozgrzewa obudowę. Dlatego odstęp spr
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: kontrola więźby](https://muratordom.pl/budowa/dach/wiezba-dachowa-bez-bledow-jak-sprawdzic-zamowione-drewno-i-skontrolowac-prace-ciesli-przy-montazu-wiezby-aa-Wk37-kbws-5MQc.html), [Cenauslug: błędy przy więźbie](https://cenauslug.pl/poradniki/najczestsze-bledy-przy-montazu-wiezby-dachowej-6-wpadek-ktore-kosztuja-najwiecej), [Warunki techniczne od 1 grudnia 2026 r.](https://www.ppoz.opole.pl/inne/war_tech.html)
 
-## Dobrze czy źle
-
-![Belka na ścianie, czyli murłata. Dobrze: Leży na papie i jest przykręcona do betonu śrubami. Źle: Bez papy i bez śrub. Drewno wilgotnieje, a wiatr może ruszyć dach.](../assets/schematy/p-murlata.svg)
-
-![Drewno przy kominie. Dobrze: Odstęp wypełniony niepalną wełną. Źle: Belka dotyka komina. Grozi pożarem.](../assets/schematy/p-drewno-komin.svg)
-
 ## Kiedy warto tam być
 
 Przyjedź, gdy stoi już cała konstrukcja, a nie ma jeszcze pokrycia. Z drabiny widać wtedy wszystkie złącza. Naciągnij sznurek wzdłuż krokwi i zobacz, czy połać jest równa.
@@ -72,6 +66,12 @@ Przyjedź, gdy stoi już cała konstrukcja, a nie ma jeszcze pokrycia. Z drabiny
 2. Gdzie są stężenia od wiatru?
 3. Jak rozwiązano okna dachowe i komin?
 4. Czy wszystkie złącza mają komplet wkrętów?
+
+## Dobrze czy źle
+
+![Belka na ścianie, czyli murłata. Dobrze: Leży na papie i jest przykręcona do betonu śrubami. Źle: Bez papy i bez śrub. Drewno wilgotnieje, a wiatr może ruszyć dach.](../assets/schematy/p-murlata.svg)
+
+![Drewno przy kominie. Dobrze: Odstęp wypełniony niepalną wełną. Źle: Belka dotyka komina. Grozi pożarem.](../assets/schematy/p-drewno-komin.svg)
 
 ## Typowe błędy
 

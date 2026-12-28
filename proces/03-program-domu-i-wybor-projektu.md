@@ -76,6 +76,7 @@ Zarezerwuj dwa wieczory na chodzenie po rzucie. Rozrysuj parter kredą na parkin
 - **[Dom przyjazny alergikowi](../modules/64-dom-dla-alergika/README.md):** układ, powietrze i materiały
 - **[Dom dwupokoleniowy](../modules/66-dom-dwupokoleniowy/README.md):** układ, instalacje i własność
 - **[Dom bezpieczny dla dzieci](../modules/67-dom-bezpieczny-dla-dzieci/README.md):** co ustalić w projekcie
+- **[Basen i sauna](../modules/75-basen-i-sauna/README.md):** co przewidzieć w projekcie
 
 ---
 

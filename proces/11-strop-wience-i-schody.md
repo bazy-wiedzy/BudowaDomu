@@ -63,16 +63,6 @@ Paleta bloczków na świeżym stropie to częsty i groźny błąd. Zapytaj kiero
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Budujemy Dom: strop monolityczny](https://budujemydom.pl/files/qlt/bd4_07_042_047.pdf), [Murator: błędy przy stropach](https://muratordom.pl/budowa/stropy-balkony-schody/bledy-podczas-wykonywania-stropow-gestozebrowych-i-monolitycznych-wyjasnia-ekspert-aa-zDtA-F47L-fSwN.html), [Warunki techniczne od 1 grudnia 2026 r.](https://www.ppoz.opole.pl/inne/war_tech.html), [Heidelberg Materials: pielęgnacja betonu](https://www.heidelbergmaterials.pl/sites/default/files/assets/document/5f/65/c5_-_pielegnacja_betonu.pdf).
 
-## Dobrze czy źle
-
-![Stemple pod stropem. Dobrze: Stoją gęsto na deskach do czasu wskazanego w projekcie. Źle: Zdjęte za wcześnie. Strop się ugina i pęka.](../assets/schematy/p-stemple.svg)
-
-![Balkon: gdzie leżą główne pręty. Dobrze: Główne pręty są u góry, bo tam płyta się rozciąga. Źle: Główne pręty są na dole. Płyta pęka przy ścianie.](../assets/schematy/p-balkon-prety.svg)
-
-![Wieniec i ocieplenie. Dobrze: Beton jest zakryty ociepleniem od zewnątrz. Źle: Beton wychodzi na elewację. Ciepło ucieka na całym obwodzie domu.](../assets/schematy/p-wieniec.svg)
-
-![Zbrojenie w narożniku (widok z góry). Dobrze: Pręty skręcają za róg i zachodzą na pręty drugiej ściany. Źle: Pręty kończą się przy rogu. Narożnik nie jest niczym połączony.](../assets/schematy/p-naroze-zbrojenia.svg)
-
 ## Kiedy warto tam być
 
 Koniecznie bądź dzień przed betonowaniem. Weź rysunek instalacji i sprawdź, czy każda rura ma swój otwór. Nawiercanie gotowego stropu przecina pręty.
@@ -83,6 +73,16 @@ Koniecznie bądź dzień przed betonowaniem. Weź rysunek instalacji i sprawdź,
 2. Gdzie leżą dodatkowe pręty przy otworach?
 3. Jaka będzie wysokość pierwszego i ostatniego stopnia?
 4. Gdzie są śruby do dachu?
+
+## Dobrze czy źle
+
+![Stemple pod stropem. Dobrze: Stoją gęsto na deskach do czasu wskazanego w projekcie. Źle: Zdjęte za wcześnie. Strop się ugina i pęka.](../assets/schematy/p-stemple.svg)
+
+![Balkon: gdzie leżą główne pręty. Dobrze: Główne pręty są u góry, bo tam płyta się rozciąga. Źle: Główne pręty są na dole. Płyta pęka przy ścianie.](../assets/schematy/p-balkon-prety.svg)
+
+![Wieniec i ocieplenie. Dobrze: Beton jest zakryty ociepleniem od zewnątrz. Źle: Beton wychodzi na elewację. Ciepło ucieka na całym obwodzie domu.](../assets/schematy/p-wieniec.svg)
+
+![Zbrojenie w narożniku (widok z góry). Dobrze: Pręty skręcają za róg i zachodzą na pręty drugiej ściany. Źle: Pręty kończą się przy rogu. Narożnik nie jest niczym połączony.](../assets/schematy/p-naroze-zbrojenia.svg)
 
 ## Typowe błędy
 

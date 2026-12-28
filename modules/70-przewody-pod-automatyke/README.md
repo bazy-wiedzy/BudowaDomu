@@ -49,6 +49,8 @@ To zadanie dla elektryka z uprawnieniami. Ty sprawdzasz trzy rzeczy przed tynkam
 
 ![Przekrój domu z ośmioma miejscami: czujka dymu, czujnik zalania, rozdzielnica, zawór wody, czujnik wilgotności, temperatury, brama i pogodynka](../../assets/schematy/a-gdzie-co.svg)
 
+Pełna lista z kratkami: [kable przed tynkami](../../listy-kontrolne/kable-przed-tynkami.md), także jako [PDF](../../pdf/kable-przed-tynkami.pdf).
+
 ### Odbiór przed tynkami
 
 *Co sprawdzić w pół godziny?*

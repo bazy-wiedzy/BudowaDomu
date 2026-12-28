@@ -67,16 +67,6 @@ Zraszaj, a nie lej zimną wodą na rozgrzany beton. Nagła zmiana temperatury te
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Heidelberg Materials: pielęgnacja betonu](https://www.heidelbergmaterials.pl/sites/default/files/assets/document/5f/65/c5_-_pielegnacja_betonu.pdf).
 
-## Dobrze czy źle
-
-![Zbrojenie i otulina. Dobrze: Pręty na podkładkach. Beton otacza je z każdej strony. Źle: Pręty leżą na gruncie. Woda dochodzi do stali i ją niszczy.](../assets/schematy/p-otulina.svg)
-
-![Zbrojenie w narożniku (widok z góry). Dobrze: Pręty skręcają za róg i zachodzą na pręty drugiej ściany. Źle: Pręty kończą się przy rogu. Narożnik nie jest niczym połączony.](../assets/schematy/p-naroze-zbrojenia.svg)
-
-![Zagęszczanie betonu. Dobrze: Beton zagęszczony wibratorem. Szczelnie otacza pręty. Źle: Beton tylko wylany. Zostają dziury, czyli raki.](../assets/schematy/p-wibrowanie.svg)
-
-![Beton w pierwszych dniach. Dobrze: Beton przykryty i zwilżany zwykle przez co najmniej 7 dni. Źle: Beton schnie na słońcu i wietrze. Pęka i jest słabszy.](../assets/schematy/p-pielegnacja.svg)
-
 ## Kiedy warto tam być
 
 Przyjedź dwa razy: dzień przed betonowaniem na odbiór zbrojenia z kierownikiem i w dniu betonowania. Zrób zdjęcie każdego narożnika z miarką, bo za kilka godzin zniknie pod betonem.
@@ -87,6 +77,16 @@ Przyjedź dwa razy: dzień przed betonowaniem na odbiór zbrojenia z kierownikie
 2. Gdzie wychodzą rury i uziom?
 3. Kto zagęszcza beton i czym?
 4. Jak będziemy go chronić przez pierwszy tydzień?
+
+## Dobrze czy źle
+
+![Zbrojenie i otulina. Dobrze: Pręty na podkładkach. Beton otacza je z każdej strony. Źle: Pręty leżą na gruncie. Woda dochodzi do stali i ją niszczy.](../assets/schematy/p-otulina.svg)
+
+![Zbrojenie w narożniku (widok z góry). Dobrze: Pręty skręcają za róg i zachodzą na pręty drugiej ściany. Źle: Pręty kończą się przy rogu. Narożnik nie jest niczym połączony.](../assets/schematy/p-naroze-zbrojenia.svg)
+
+![Zagęszczanie betonu. Dobrze: Beton zagęszczony wibratorem. Szczelnie otacza pręty. Źle: Beton tylko wylany. Zostają dziury, czyli raki.](../assets/schematy/p-wibrowanie.svg)
+
+![Beton w pierwszych dniach. Dobrze: Beton przykryty i zwilżany zwykle przez co najmniej 7 dni. Źle: Beton schnie na słońcu i wietrze. Pęka i jest słabszy.](../assets/schematy/p-pielegnacja.svg)
 
 ## Typowe błędy
 

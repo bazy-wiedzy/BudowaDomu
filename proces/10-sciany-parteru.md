@@ -58,16 +58,6 @@ Dom zaczyna być widoczny. Najważniejsza jest pierwsza warstwa.
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: murowanie bez błędów](https://muratordom.pl/budowa/sciany-murowane/murowanie-scian-bez-bledow-fachowy-poradnik-aa-fHDt-Hni4-pftj.html), [Warunki techniczne od 1 grudnia 2026 r.](https://www.ppoz.opole.pl/inne/war_tech.html)
 
-## Dobrze czy źle
-
-![Pierwsza warstwa bloczków. Dobrze: Ułożona na zaprawie wyrównującej i sprawdzona poziomicą. Źle: Krzywa od początku. Każda następna warstwa powiela błąd.](../assets/schematy/p-pierwsza-warstwa.svg)
-
-![Przesunięcie bloczków. Dobrze: Spoiny pionowe mijają się. Ściana pracuje jako całość. Źle: Spoiny są prawie jedna nad drugą. Tędy pójdzie pęknięcie.](../assets/schematy/p-przewiazanie.svg)
-
-![Belka nad oknem. Dobrze: Belka mocno wchodzi w ścianę po obu stronach. Źle: Belka ledwo leży na brzegu. Mur pod nią pęka.](../assets/schematy/p-nadproze.svg)
-
-![Mur pod oknem. Dobrze: W spoinie pod oknem leżą pręty wystające poza otwór. Źle: Brak prętów. Od narożników okna idą ukośne rysy.](../assets/schematy/p-pod-oknem.svg)
-
 ## Kiedy warto tam być
 
 Najcenniejsza jest wizyta przy pierwszej warstwie. Połóż na niej poziomicę i zmierz przekątne pokoi. Drugi raz przyjedź, gdy otwory okienne mają już pełną wysokość.
@@ -78,6 +68,16 @@ Najcenniejsza jest wizyta przy pierwszej warstwie. Połóż na niej poziomicę i
 2. Gdzie dajesz zbrojenie pod oknami?
 3. Czym przykryjesz mur na noc?
 4. Jak łączysz ściany działowe z nośnymi?
+
+## Dobrze czy źle
+
+![Pierwsza warstwa bloczków. Dobrze: Ułożona na zaprawie wyrównującej i sprawdzona poziomicą. Źle: Krzywa od początku. Każda następna warstwa powiela błąd.](../assets/schematy/p-pierwsza-warstwa.svg)
+
+![Przesunięcie bloczków. Dobrze: Spoiny pionowe mijają się. Ściana pracuje jako całość. Źle: Spoiny są prawie jedna nad drugą. Tędy pójdzie pęknięcie.](../assets/schematy/p-przewiazanie.svg)
+
+![Belka nad oknem. Dobrze: Belka mocno wchodzi w ścianę po obu stronach. Źle: Belka ledwo leży na brzegu. Mur pod nią pęka.](../assets/schematy/p-nadproze.svg)
+
+![Mur pod oknem. Dobrze: W spoinie pod oknem leżą pręty wystające poza otwór. Źle: Brak prętów. Od narożników okna idą ukośne rysy.](../assets/schematy/p-pod-oknem.svg)
 
 ## Typowe błędy
 

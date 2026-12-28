@@ -32,6 +32,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Remontować czy rozebrać](modules/59-stary-dom-do-remontu/remont-czy-rozbiorka.md) | przed zakupem | Stary dom zamiast nowego |
 | [Jak ustawić dom na wąskiej działce](modules/61-waska-dzialka/jak-ustawic-dom-na-waskiej-dzialce.md) | przed zakupem działki | Dom na wąskiej działce |
 | [Jak uregulować własność](modules/66-dom-dwupokoleniowy/jak-uregulowac-wlasnosc-domu-z-rodzina.md) | przed zainwestowaniem pieniędzy | Dom dwupokoleniowy i dwa mieszkania |
+| [Komu wynająć](modules/74-dom-na-wynajem/komu-wynajac.md) | przed wyborem działki | Dom na wynajem |
+| [Co zbudować pod wynajem](modules/74-dom-na-wynajem/co-zbudowac-pod-wynajem.md) | przed zakupem działki | Dom na wynajem |
 
 ## Zanim wybierzesz projekt
 
@@ -157,6 +159,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak zautomatyzować rolety i żaluzje](modules/71-swiatlo-rolety-cieplo/jak-zautomatyzowac-rolety.md) | przed zamówieniem osłon | Światło, rolety, ciepło i woda na automacie |
 | [Jak połączyć ogrzewanie z resztą domu](modules/71-swiatlo-rolety-cieplo/jak-polaczyc-ogrzewanie-z-domem.md) | przed zakupem źródła ciepła | Światło, rolety, ciepło i woda na automacie |
 | [Czym zarządzać energią](modules/72-energia-pod-kontrola/czym-zarzadzac-energia.md) | przed wyborem falownika i pompy | Energia pod kontrolą |
+| [Gdzie umieścić basen](modules/75-basen-i-sauna/gdzie-umiescic-basen.md) | przed projektem zagospodarowania | Basen i sauna |
+| [Jaka sauna](modules/75-basen-i-sauna/jaka-sauna.md) | przed projektem instalacji | Basen i sauna |
 
 ## Przed startem budowy
 
@@ -306,6 +310,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak wykryć awarię wcześniej](modules/60-awarie-w-domu/jak-wykryc-awarie-wczesniej.md) | przed przeprowadzką | Awarie w domu krok po kroku |
 | [Jakie podłogi i tkaniny](modules/64-dom-dla-alergika/jakie-podlogi-i-tkaniny-dla-alergika.md) | przed wykończeniem | Dom przyjazny alergikowi |
 | [Jakie farby, kleje i meble](modules/64-dom-dla-alergika/jakie-farby-i-meble-dla-alergika.md) | przed zakupami wykończeniowymi | Dom przyjazny alergikowi |
+| [Jaki standard wykończenia](modules/74-dom-na-wynajem/jaki-standard-pod-wynajem.md) | przed wykończeniem | Dom na wynajem |
 
 ## Na zewnątrz domu
 
@@ -318,6 +323,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Trawnik](modules/40-woda-opadowa-i-ogrod/trawnik.md) | po robotach ziemnych | Deszczówka i ogród |
 | [Podlewanie ogrodu](modules/40-woda-opadowa-i-ogrod/podlewanie-ogrodu.md) | przed trawnikiem | Deszczówka i ogród |
 | [Osłona od sąsiadów](modules/40-woda-opadowa-i-ogrod/oslona-od-sasiadow.md) | po ogrodzeniu | Deszczówka i ogród |
+| [Jaki basen](modules/75-basen-i-sauna/jaki-basen.md) | przed projektem ogrodu | Basen i sauna |
 
 ## Po przeprowadzce
 
@@ -339,3 +345,4 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Na czym postawić domowy serwer](modules/73-automatyka-dla-hobbysty/na-czym-postawic-serwer.md) | gdy masz już kilka urządzeń | Automatyka dla hobbysty |
 | [Jak robić własne urządzenia](modules/73-automatyka-dla-hobbysty/jak-robic-wlasne-urzadzenia.md) | gdy znasz już podstawy | Automatyka dla hobbysty |
 | [Jak łączyć się z domem z zewnątrz](modules/73-automatyka-dla-hobbysty/jak-laczyc-sie-z-domem-z-zewnatrz.md) | zanim wyjedziesz na urlop | Automatyka dla hobbysty |
+| [Jaka umowa najmu](modules/74-dom-na-wynajem/jaka-umowa-najmu.md) | przed przekazaniem kluczy | Dom na wynajem |

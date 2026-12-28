@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-285 wyborów i 934 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+292 wybory i 955 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -686,3 +686,20 @@
 | [Na czym postawić domowy serwer](modules/73-automatyka-dla-hobbysty/na-czym-postawic-serwer.md) | Gotowe pudełko / Mały komputer / Raspberry Pi | gdy masz już kilka urządzeń |
 | [Jak robić własne urządzenia](modules/73-automatyka-dla-hobbysty/jak-robic-wlasne-urzadzenia.md) | Gotowe z lokalnym dostępem / Płytka ESP z gotowym programem / Własna elektronika od zera | gdy znasz już podstawy |
 | [Jak łączyć się z domem z zewnątrz](modules/73-automatyka-dla-hobbysty/jak-laczyc-sie-z-domem-z-zewnatrz.md) | Usługa w abonamencie / Własny VPN / Port otwarty w routerze | zanim wyjedziesz na urlop |
+
+### Dom na wynajem
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Komu wynająć](modules/74-dom-na-wynajem/komu-wynajac.md) | Rodzinie na lata / Na pokoje / Na doby | przed wyborem działki |
+| [Co zbudować pod wynajem](modules/74-dom-na-wynajem/co-zbudowac-pod-wynajem.md) | Jeden dom / Dom z dwoma mieszkaniami / Bliźniak | przed zakupem działki |
+| [Jaki standard wykończenia](modules/74-dom-na-wynajem/jaki-standard-pod-wynajem.md) | Najtańszy / Trwały i prosty / Pokazowy | przed wykończeniem |
+| [Jaka umowa najmu](modules/74-dom-na-wynajem/jaka-umowa-najmu.md) | Zwykła umowa / Najem okazjonalny / Firma zarządzająca | przed przekazaniem kluczy |
+
+### Basen i sauna
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jaki basen](modules/75-basen-i-sauna/jaki-basen.md) | Rozstawiany na lato / Gotowa niecka / Murowany lub betonowy | przed projektem ogrodu |
+| [Gdzie umieścić basen](modules/75-basen-i-sauna/gdzie-umiescic-basen.md) | Przy tarasie / W głębi ogrodu / W domu | przed projektem zagospodarowania |
+| [Jaka sauna](modules/75-basen-i-sauna/jaka-sauna.md) | Fińska w domu / Na podczerwień / Domek w ogrodzie | przed projektem instalacji |

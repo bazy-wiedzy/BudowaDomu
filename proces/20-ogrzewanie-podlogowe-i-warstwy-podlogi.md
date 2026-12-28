@@ -58,12 +58,6 @@ Zrób zdjęcie manometru z datą. Lekki spadek na początku jest normalny, bo ru
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: podłogówka krok po kroku](https://muratordom.pl/instalacje/ogrzewanie-podlogowe/instalacja-wodnego-ogrzewania-podlogowego-ukladanie-rur-wylewka-i-test-szczelnosci-aa-jxWM-rhjd-nzRE.html), [KB.pl: próba szczelności podłogówki](https://kb.pl/aktualnosci/budowa-domu/test-szczelnosci-ogrzewania-podlogowego/).
 
-## Dobrze czy źle
-
-![Wylewka przy ścianie. Dobrze: Miękka taśma na całym obwodzie. Podłoga ma gdzie się rozszerzyć. Źle: Wylewka dotyka ściany. Pęka i przenosi hałas kroków.](../assets/schematy/p-tasma-brzegowa.svg)
-
-![Ocieplenie podłogi i rury. Dobrze: Rura w dolnej warstwie, puste miejsca wypełnione, druga warstwa równa. Źle: Płyta leży na rurze i się kołysze. Wylewka nad nią pęka.](../assets/schematy/p-styropian-podloga.svg)
-
 ## Kiedy warto tam być
 
 Przyjedź, gdy rury są rozłożone, ale jeszcze odkryte. Zrób zdjęcie każdego pokoju z góry, z miarką przy ścianie. Sprawdź, czy na rozdzielaczu jest manometr.
@@ -74,6 +68,12 @@ Przyjedź, gdy rury są rozłożone, ale jeszcze odkryte. Zrób zdjęcie każdeg
 2. Gdzie rury leżą gęściej?
 3. Czego nie układasz pod kuchnią i szafą?
 4. Jaki jest poziom podłogi przy tarasie?
+
+## Dobrze czy źle
+
+![Wylewka przy ścianie. Dobrze: Miękka taśma na całym obwodzie. Podłoga ma gdzie się rozszerzyć. Źle: Wylewka dotyka ściany. Pęka i przenosi hałas kroków.](../assets/schematy/p-tasma-brzegowa.svg)
+
+![Ocieplenie podłogi i rury. Dobrze: Rura w dolnej warstwie, puste miejsca wypełnione, druga warstwa równa. Źle: Płyta leży na rurze i się kołysze. Wylewka nad nią pęka.](../assets/schematy/p-styropian-podloga.svg)
 
 ## Typowe błędy
 

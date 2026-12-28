@@ -61,16 +61,6 @@ Różne membrany mają różne wymagania. Poproś o kartę tej, która leży na 
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Murator: membrana dachowa](https://muratordom.pl/budowa/dach/membrany-dachowe-bez-tajemnic-jaka-powinna-byc-membrana-wstepnego-krycia-aa-7NQP-tA2b-MCqQ.html), [Instrukcja membrany Ventia](https://cdn.shopify.com/s/files/1/0024/1270/7886/files/VENTIA_install_guide.pdf).
 
-## Dobrze czy źle
-
-![Łączenie membrany na dachu. Dobrze: Górny pas zachodzi na dolny, jak dachówki. Źle: Dolny pas leży na górnym. Woda spływa pod folię.](../assets/schematy/p-membrana-zaklad.svg)
-
-![Koniec membrany przy rynnie. Dobrze: Membrana wyprowadza wodę na blachę i do rynny. Źle: Membrana kończy się za krótko. Woda trafia w ocieplenie.](../assets/schematy/p-okap.svg)
-
-![Powietrze pod pokryciem. Dobrze: Wlot przy rynnie i wylot w kalenicy. Wilgoć ucieka. Źle: Wloty i wylot zatkane. Pod pokryciem skrapla się woda.](../assets/schematy/p-wentylacja-dachu.svg)
-
-![Uszczelnienie komina na dachu. Dobrze: Blacha wywinięta na komin i wpuszczona w nacięcie. Źle: Sam silikon na styku. Pęka po kilku latach i przecieka.](../assets/schematy/p-komin-obrobka.svg)
-
 ## Kiedy warto tam być
 
 Najważniejsze są dwa momenty: membrana przed łatami i komin z obróbkami. Zrób zdjęcia z bliska. Po zakończeniu poproś o polanie wężem okolic komina oraz okna.
@@ -81,6 +71,16 @@ Najważniejsze są dwa momenty: membrana przed łatami i komin z obróbkami. Zr�
 2. Jak uszczelniony jest komin?
 3. Gdzie są ławy i drabinki?
 4. Ile dachówek zostaje na zapas?
+
+## Dobrze czy źle
+
+![Łączenie membrany na dachu. Dobrze: Górny pas zachodzi na dolny, jak dachówki. Źle: Dolny pas leży na górnym. Woda spływa pod folię.](../assets/schematy/p-membrana-zaklad.svg)
+
+![Koniec membrany przy rynnie. Dobrze: Membrana wyprowadza wodę na blachę i do rynny. Źle: Membrana kończy się za krótko. Woda trafia w ocieplenie.](../assets/schematy/p-okap.svg)
+
+![Powietrze pod pokryciem. Dobrze: Wlot przy rynnie i wylot w kalenicy. Wilgoć ucieka. Źle: Wloty i wylot zatkane. Pod pokryciem skrapla się woda.](../assets/schematy/p-wentylacja-dachu.svg)
+
+![Uszczelnienie komina na dachu. Dobrze: Blacha wywinięta na komin i wpuszczona w nacięcie. Źle: Sam silikon na styku. Pęka po kilku latach i przecieka.](../assets/schematy/p-komin-obrobka.svg)
 
 ## Typowe błędy
 

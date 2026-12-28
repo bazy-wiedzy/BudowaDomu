@@ -53,14 +53,6 @@ Przed zamurowaniem przyłóż do ściany kartę techniczną umywalki, stelaża i
 
 Projekt i instrukcja producenta mają pierwszeństwo. Źródła: [Politechnika Wrocławska: kanalizacja, średnice i spadki](https://wis.pwr.edu.pl/download/9PbCx8THkPEm5jKXFuMD5tVQJuaURXZ2V5ZHM4Bz9BeEVkP39LdzFFNF0Gal5lJzNrM0QpfhwqdG9m,M7fyRsVG1sRT9AIGtBZmpkbD1te1FXZXM3JwwsZGl-ZUV6LHJVaiJXPgA6Yg0gLHM2fz8m/kanalizacja_wod-kan_3_9.pdf), [Murator: wysokości baterii i podejść](https://muratordom.pl/instalacje/instalacja-elektryczna/jak-poprawnie-wykonac-instalacje-na-poddaszu-woda-kanalizacja-elektryka-i-wentylacja-aa-RubB-WGBn-GqrN.html), [Miesięcznik Murator: podejścia w łazience](https://miesiecznik.murator.pl/urzadzamy-lazienke/precyzyjna-ukladanka_5391.html), [Oferteo: odpływy w kuchni i łazience](https://www.oferteo.pl/artykuly/przeniesienie-odplywu-podejsc-wod-kan).
 
-## Dobrze czy źle
-
-![Spadek kanalizacji. Dobrze: Równy spadek w stronę wyjścia z domu. Źle: Rura ma dołek. Zbierają się w nim osady i powstaje zator.](../assets/schematy/p-spadek-rury.svg)
-
-![Rury z wodą w ścianie. Dobrze: Każda rura w miękkiej otulinie. Źle: Gołe rury. Ciepła stygnie, na zimnej skrapla się woda.](../assets/schematy/p-otulina-rur.svg)
-
-![Wycinanie rowków w ścianie nośnej. Dobrze: Wąski rowek pionowy, płytki i zgodny z projektem. Źle: Długi i głęboki rowek poziomy. Osłabia całą ścianę.](../assets/schematy/p-bruzdy.svg)
-
 ## Kiedy warto tam być
 
 Przyjedź na próbę ciśnienia. Zrób zdjęcie manometru na początku i po ustalonym czasie. Do rur kanalizacji wlej wiadro wody i posłuchaj, czy spływa równo.
@@ -71,6 +63,14 @@ Przyjedź na próbę ciśnienia. Zrób zdjęcie manometru na początku i po usta
 2. Na jakiej wysokości są podejścia?
 3. Jak wygłuszony jest pion przy salonie?
 4. Gdzie zakręcę każdą łazienkę?
+
+## Dobrze czy źle
+
+![Spadek kanalizacji. Dobrze: Równy spadek w stronę wyjścia z domu. Źle: Rura ma dołek. Zbierają się w nim osady i powstaje zator.](../assets/schematy/p-spadek-rury.svg)
+
+![Rury z wodą w ścianie. Dobrze: Każda rura w miękkiej otulinie. Źle: Gołe rury. Ciepła stygnie, na zimnej skrapla się woda.](../assets/schematy/p-otulina-rur.svg)
+
+![Wycinanie rowków w ścianie nośnej. Dobrze: Wąski rowek pionowy, płytki i zgodny z projektem. Źle: Długi i głęboki rowek poziomy. Osłabia całą ścianę.](../assets/schematy/p-bruzdy.svg)
 
 ## Typowe błędy
 

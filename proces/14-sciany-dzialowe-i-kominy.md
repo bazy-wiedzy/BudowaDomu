@@ -36,12 +36,6 @@ Układ pokoi staje się prawdziwy. Ostatnia tania chwila na drobne korekty.
 | Otwory drzwiowe pasują do wybranych drzwi | porównaj z kartą producenta | znana jest docelowa wysokość podłogi |
 | Ściana nie jest zaklinowana pod stropem | obejrzyj szczelinę | wypełnienie elastyczne |
 
-## Dobrze czy źle
-
-![Przesunięcie bloczków. Dobrze: Spoiny pionowe mijają się. Ściana pracuje jako całość. Źle: Spoiny są prawie jedna nad drugą. Tędy pójdzie pęknięcie.](../assets/schematy/p-przewiazanie.svg)
-
-![Drewno przy kominie. Dobrze: Odstęp wypełniony niepalną wełną. Źle: Belka dotyka komina. Grozi pożarem.](../assets/schematy/p-drewno-komin.svg)
-
 ## Kiedy warto tam być
 
 Przyjedź, gdy ekipa ustawi tylko pierwszą warstwę. Przejdź po pokojach, otwórz wyobrażone drzwi i postaw karton w miejscu szafy. Przesunięcie jednej warstwy zajmuje kwadrans.
@@ -52,6 +46,12 @@ Przyjedź, gdy ekipa ustawi tylko pierwszą warstwę. Przejdź po pokojach, otw�
 2. Która ściana ma wyciszać sypialnię?
 3. Gdzie będą wzmocnienia pod szafki?
 4. Czy drzwi mają wysokość po podłodze?
+
+## Dobrze czy źle
+
+![Przesunięcie bloczków. Dobrze: Spoiny pionowe mijają się. Ściana pracuje jako całość. Źle: Spoiny są prawie jedna nad drugą. Tędy pójdzie pęknięcie.](../assets/schematy/p-przewiazanie.svg)
+
+![Drewno przy kominie. Dobrze: Odstęp wypełniony niepalną wełną. Źle: Belka dotyka komina. Grozi pożarem.](../assets/schematy/p-drewno-komin.svg)
 
 ## Typowe błędy
 

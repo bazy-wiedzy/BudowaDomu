@@ -39,14 +39,6 @@ Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
 | Podbudowa jest gruba i ubita | przyjedź przed kostką | warstwy zgodne z ofertą |
 | Taras jest niżej od izolacji ściany | zmierz przy progu | woda nie podchodzi pod drzwi |
 
-## Dobrze czy źle
-
-![Teren przy domu. Dobrze: Grunt opada od ściany. Deszcz odpływa. Źle: Grunt opada do ściany. Woda stoi przy fundamencie.](../assets/schematy/p-spadek-terenu.svg)
-
-![Co jest pod kostką. Dobrze: Gruba warstwa ubitego kruszywa, podsypka i krawężnik w betonie. Źle: Kostka na piasku i ziemi. Po zimie robią się koleiny.](../assets/schematy/p-kostka.svg)
-
-![Próg wyjścia na taras. Dobrze: Taras jest niżej albo przed progiem leży odwodnienie. Źle: Taras równo z ramą. Ulewa i topniejący śnieg wchodzą do domu.](../assets/schematy/p-prog-tarasu.svg)
-
 ## Kiedy warto tam być
 
 Najważniejsza jest wizyta przed kostką, gdy widać podbudowę. Poproś o wykopanie małego dołka i zmierz grubość kruszywa. Potem polej wodą i zobacz, dokąd płynie.
@@ -57,6 +49,14 @@ Najważniejsza jest wizyta przed kostką, gdy widać podbudowę. Poproś o wykop
 2. Dokąd spływa woda?
 3. Gdzie przechodzą puste rury?
 4. Co zrobisz przy ścianie domu?
+
+## Dobrze czy źle
+
+![Teren przy domu. Dobrze: Grunt opada od ściany. Deszcz odpływa. Źle: Grunt opada do ściany. Woda stoi przy fundamencie.](../assets/schematy/p-spadek-terenu.svg)
+
+![Co jest pod kostką. Dobrze: Gruba warstwa ubitego kruszywa, podsypka i krawężnik w betonie. Źle: Kostka na piasku i ziemi. Po zimie robią się koleiny.](../assets/schematy/p-kostka.svg)
+
+![Próg wyjścia na taras. Dobrze: Taras jest niżej albo przed progiem leży odwodnienie. Źle: Taras równo z ramą. Ulewa i topniejący śnieg wchodzą do domu.](../assets/schematy/p-prog-tarasu.svg)
 
 ## Typowe błędy
 
@@ -85,6 +85,7 @@ Trasy kabli i rur przed zasypaniem.
 - **[Podjazd, taras i ogrodzenie](../modules/38-podjazd-taras-ogrodzenie/README.md):** [nawierzchnia podjazdu](../modules/38-podjazd-taras-ogrodzenie/nawierzchnia-podjazdu.md), [taras](../modules/38-podjazd-taras-ogrodzenie/taras.md), [zadaszenie tarasu](../modules/38-podjazd-taras-ogrodzenie/zadaszenie-tarasu.md), [ogrodzenie](../modules/38-podjazd-taras-ogrodzenie/ogrodzenie.md), [brama wjazdowa](../modules/38-podjazd-taras-ogrodzenie/brama-wjazdowa.md)
 - **[Deszczówka i ogród](../modules/40-woda-opadowa-i-ogrod/README.md):** [woda z dachu](../modules/40-woda-opadowa-i-ogrod/woda-z-dachu.md), [trawnik](../modules/40-woda-opadowa-i-ogrod/trawnik.md), [podlewanie ogrodu](../modules/40-woda-opadowa-i-ogrod/podlewanie-ogrodu.md), [osłona od sąsiadów](../modules/40-woda-opadowa-i-ogrod/oslona-od-sasiadow.md)
 - **[Garaż, budynki gospodarcze i basen](../modules/39-garaz-i-budynki/README.md):** [budynek gospodarczy](../modules/39-garaz-i-budynki/budynek-gospodarczy.md), [posadzka garażu](../modules/39-garaz-i-budynki/posadzka-garazu.md), [ogrzewać garaż](../modules/39-garaz-i-budynki/ogrzewac-garaz.md), [basen](../modules/39-garaz-i-budynki/basen.md)
+- **[Basen i sauna](../modules/75-basen-i-sauna/README.md):** miejsce, bezpieczeństwo i formalności
 
 ---
 

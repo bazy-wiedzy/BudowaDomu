@@ -46,14 +46,6 @@ Najważniejsza warstwa jest cienka i zaraz zniknie: paroizolacja.
 | Dom jest szczelny | próba wentylatorem przed płytami | zalecane n50 do 1,5 przy wentylacji mechanicznej |
 | Płyty mają przesunięte łączenia | obejrzyj przed szpachlą | brak krzyżowych styków |
 
-## Dobrze czy źle
-
-![Wełna między krokwiami. Dobrze: Wypełnia całe pole, a druga warstwa zakrywa krokwie. Źle: Szczeliny przy drewnie. Tędy ucieka ciepło.](../assets/schematy/p-welna.svg)
-
-![Folia paroizolacyjna przy ścianie. Dobrze: Folia przyklejona do muru masą i dociśnięta. Źle: Folia wisi luźno. Para wchodzi w wełnę i zostaje w niej woda.](../assets/schematy/p-paroizolacja-sciana.svg)
-
-![Układ płyt gipsowych. Dobrze: Styki poprzeczne się mijają. Źle: Cztery rogi w jednym punkcie. Tu pojawi się rysa.](../assets/schematy/p-plyty-gk.svg)
-
 ## Kiedy warto tam być
 
 Przyjedź w dniu, gdy folia jest gotowa, a płyty jeszcze leżą. To najlepszy moment na próbę szczelności. Dziurę zaklejasz wtedy taśmą, a nie remontem.
@@ -64,6 +56,14 @@ Przyjedź w dniu, gdy folia jest gotowa, a płyty jeszcze leżą. To najlepszy m
 2. Jak łączysz folię ze ścianą i oknem?
 3. Gdzie dajesz wzmocnienia?
 4. Jak unikasz pęknięć na łączeniach?
+
+## Dobrze czy źle
+
+![Wełna między krokwiami. Dobrze: Wypełnia całe pole, a druga warstwa zakrywa krokwie. Źle: Szczeliny przy drewnie. Tędy ucieka ciepło.](../assets/schematy/p-welna.svg)
+
+![Folia paroizolacyjna przy ścianie. Dobrze: Folia przyklejona do muru masą i dociśnięta. Źle: Folia wisi luźno. Para wchodzi w wełnę i zostaje w niej woda.](../assets/schematy/p-paroizolacja-sciana.svg)
+
+![Układ płyt gipsowych. Dobrze: Styki poprzeczne się mijają. Źle: Cztery rogi w jednym punkcie. Tu pojawi się rysa.](../assets/schematy/p-plyty-gk.svg)
 
 ## Typowe błędy
 
