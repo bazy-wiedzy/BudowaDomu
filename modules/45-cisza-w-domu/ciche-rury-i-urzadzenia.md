@@ -40,6 +40,24 @@ Wełna i podwójna płyta na osobnym stelażu. Pomaga w gotowym domu, gdy hałas
 - **Minusy:** zabiera kilka centymetrów
 - **Wybierz, gdy:** rury już są
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Projekt dopiero powstaje | dobre rozmieszczenie |
+| Pion musi iść przy sypialni | rury niskoszumowe i obejmy z gumą |
+| Dom gotowy i słychać wodę | obudowa z wełną |
+
+## Przykład
+
+Poproś hydraulika, żeby przed zamknięciem ściany spuścił wodę na piętrze. Przyłóż ucho do muru w salonie. Teraz poprawka to jedna obejma, a po płytkach będzie remont.
+
+## Na co patrzeć
+
+- [ ] rura nie dotyka ściany ani zbrojenia
+- [ ] przejście przez strop w miękkiej otulinie
+- [ ] pompy i centrala na podkładkach tłumiących
+
 ## O co zapytać
 
 1. Którędy idzie pion z łazienki na piętrze?

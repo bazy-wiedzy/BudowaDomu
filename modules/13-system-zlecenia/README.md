@@ -35,6 +35,22 @@ Sprawdź firmę w CEIDG lub KRS, na białej liście VAT, w rejestrach dłużnik�
 
 Zacznij od ekip z najdłuższą kolejką: stan surowy, dach, okna. Między etapami zostaw 2–3 tygodnie zapasu. Uwzględnij dojrzewanie betonu i schnięcie wylewek. Nie umawiaj dwóch mokrych i suchych prac w tym samym pomieszczeniu.
 
+### Pierwsza rozmowa z wykonawcą
+
+*O co pytać, zanim poprosisz o cenę?*
+
+Zapytaj, co budował ostatnio, kto będzie na budowie codziennie i ile robót prowadzi naraz. Potem opowiedz o domu i posłuchaj, czy sam zada pytania o grunt, dojazd i projekt. Ktoś, kto podaje cenę bez oglądania rysunków, nie wycenia Twojego domu.
+
+### Gdy ekipa schodzi z budowy
+
+*Co zrobić pierwszego dnia?*
+
+1. Zrób zdjęcia i film z całej budowy.
+2. Spisz z kierownikiem, co skończono, a co zaczęto.
+3. Zabezpiecz dach, otwory, izolacje i materiały.
+4. Wezwij wykonawcę na piśmie do powrotu w konkretnym terminie.
+5. Nie wpuszczaj następnej ekipy, dopóki stan nie jest opisany.
+6. Przy większej kwocie poradź się prawnika, zanim zerwiesz umowę.
 
 ---
 

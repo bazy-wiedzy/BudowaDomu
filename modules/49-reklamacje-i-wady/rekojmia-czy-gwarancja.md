@@ -40,6 +40,24 @@ Zgłoszenie do ubezpieczyciela zgodnie z polisą. Pomaga po zalaniu, wichurze lu
 - **Minusy:** nie płaci za błędy wykonania i zwykłe zużycie
 - **Wybierz, gdy:** szkodę zrobiła wichura, zalanie lub przepięcie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Wadliwa robota ekipy | zacznij od rękojmi |
+| Zepsuta pompa, okno, brama | sprawdź kartę gwarancyjną |
+| Wichura, pożar, pęknięta rura | zgłoś do ubezpieczyciela |
+
+## Przykład
+
+Pompa ciepła przestaje grzać. Gwarancja producenta obejmuje urządzenie, ale nie źle dobraną moc. Za zły dobór odpowiada ten, kto ją zaprojektował lub sprzedał z montażem. Dlatego napisz do obu.
+
+## Na co patrzeć
+
+- [ ] data odbioru, od której liczy się czas
+- [ ] komplet kart gwarancyjnych i wpisów serwisowych
+- [ ] umowa z opisem zakresu
+
 ## O co zapytać
 
 1. Jaka data jest na protokole odbioru?

@@ -48,6 +48,24 @@ Podłogi, łazienki, drzwi, malowanie. Jeden termin, jedna umowa i jedna lista u
 - **Minusy:** mały wybór materiałów, dopłaty za zmiany
 - **Wybierz, gdy:** nie masz czasu na wykończenie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Masz sprawdzonych instalatorów | stan surowy zamknięty |
+| Pierwszy dom, chcesz sam wybrać łazienki | deweloperski |
+| Mieszkasz daleko | pod klucz |
+
+## Przykład
+
+Oferta mówi „dom od 350 tys. zł”. Małym drukiem: bez fundamentu, transportu, dźwigu i podłączenia mediów. Zrób własną tabelę z tymi wierszami i wyślij ją trzem producentom do wypełnienia.
+
+## Na co patrzeć
+
+- [ ] lista tego, czego nie ma w cenie
+- [ ] termin produkcji i kara za opóźnienie
+- [ ] wzór protokołu odbioru w umowie
+
 ## O co zapytać
 
 1. Czy cena obejmuje fundament, transport, dźwig, przyłącza i VAT?

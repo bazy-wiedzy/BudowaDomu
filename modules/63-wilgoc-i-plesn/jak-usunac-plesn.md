@@ -40,6 +40,24 @@ Opinia z przyczyną i sposobem naprawy. Potrzebujesz dowodu, zanim zaczniesz nap
 - **Minusy:** trwa dłużej, nie niszcz dowodów przed oględzinami
 - **Wybierz, gdy:** dom jest nowy, a wada wynika z budowy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mała plamka na silikonie lub farbie | samemu, w masce |
+| Pleśń wraca lub zajmuje dużą część ściany | firma |
+| Nowy dom, jeszcze na rękojmi | rzeczoznawca przed naprawą |
+
+## Przykład
+
+Plamę przy wannie usuwa wymiana silikonu i lepsze wietrzenie. Plama za szafą na zewnętrznej ścianie wróci, dopóki róg jest zimny. Ten sam środek, dwa różne wyniki, bo przyczyny są inne.
+
+## Na co patrzeć
+
+- [ ] przyczyna znaleziona i usunięta
+- [ ] wilgotność ściany po wysuszeniu
+- [ ] miejsce sprawdzone ponownie po miesiącu
+
 ## O co zapytać
 
 1. Czy ktoś w domu ma astmę, alergię lub osłabioną odporność?

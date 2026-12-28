@@ -21,6 +21,36 @@ Komin kosztuje i przebija dach, więc warto wiedzieć, czy w ogóle jest potrzeb
 
 Uchwała antysmogowa województwa i przepisy gminy mogą ograniczać rodzaj paliwa i urządzenia. Kominek zwykle musi spełniać wymagania ekoprojektu. Przed użyciem potrzebna jest opinia kominiarza, a przewody kontroluje się co najmniej raz w roku.
 
+### Zanim zdecydujesz
+
+*Jaki komin do jakiego urządzenia?*
+
+| Urządzenie | Co odprowadza spaliny | O czym pamiętać |
+|------------|-----------------------|-----------------|
+| pompa ciepła | nic | komin nie jest potrzebny |
+| kocioł gazowy kondensacyjny | rura w rurze przez dach lub ścianę | zgodnie z projektem i przepisami |
+| koza lub kominek na drewno | komin odporny na pożar sadzy | średnica z instrukcji urządzenia |
+| kocioł na pellet | komin odporny na wilgotne spaliny | wyczystka i dostęp |
+
+### Bezpieczny kominek
+
+*Co naprawdę chroni dom?*
+
+- palnik lub wkład bierze powietrze z zewnątrz, a nie z pokoju
+- podłoga przed drzwiczkami jest niepalna
+- drewno więźby ma odstęp podany przez producenta komina
+- czujnik tlenku węgla wisi w tym samym pomieszczeniu i jest testowany
+- popiół stygnie w metalowym pojemniku na zewnątrz
+- przewód czyści kominiarz, tak często, jak wymagają tego przepisy i paliwo
+
+Tlenku węgla nie widać i nie czuć. Gdy czujnik zawyje, a domownicy mają ból głowy lub mdłości, wyjdźcie na zewnątrz i zadzwońcie pod 112.
+
+### Dobre drewno
+
+*Dlaczego kominek dymi?*
+
+Świeże drewno ma w sobie dużo wody, więc zamiast grzać, dymi i brudzi szybę. Liściaste szczapy powinny schnąć pod daszkiem mniej więcej dwa lata. Prosty wilgotnościomierz pokaże, czy zeszły poniżej 20%. Rozpalanie od góry ogranicza dym.
+
 ## Źródła
 
 Przy kominie murowanym drewno trzyma się co najmniej 16 cm od wewnętrznej ścianki. Przy stalowym odległość podaje oznaczenie, na przykład C50 to 50 mm. Meble stawia się co najmniej 80 cm od kominka.

@@ -48,6 +48,24 @@ Betonowe słupy w ziemi i ruszt lub płyta na górze. Dom opiera się na twardej
 - **Minusy:** wycena indywidualna, ciężki sprzęt
 - **Wybierz, gdy:** mocny grunt jest kilka metrów niżej
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Słaba warstwa do metra, sucho | wymiana |
+| Grunt jednakowo słaby pod całym domem | mocniejsza płyta |
+| Kilka metrów torfu | pale |
+
+## Przykład
+
+Po wymianie gruntu przyjeżdża geotechnik z lekką płytą i mierzy zagęszczenie w kilku miejscach. Jeden punkt nie spełnia normy, więc ekipa ubija jeszcze raz. Bez pomiaru dowiedziałbyś się po trzech zimach.
+
+## Na co patrzeć
+
+- [ ] projekt wzmocnienia od uprawnionej osoby
+- [ ] odbiór dna wykopu
+- [ ] wyniki badań na piśmie przed betonem
+
 ## O co zapytać
 
 1. Na jakiej głębokości jest nośna warstwa pod każdym narożnikiem domu?

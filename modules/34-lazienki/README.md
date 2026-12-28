@@ -49,6 +49,20 @@ Na podłogówkę i duży format wybiera się klej odkształcalny, zwykle C2 z do
 
 Opukaj płytki, sprawdź łatą równość, wylej wodę w prysznicu, spuść wodę kilka razy i obejrzyj syfony. Sprawdź dostęp do zaworów, pracę wentylacji, wyłącznik różnicowoprądowy i szczelność kabiny. Rysy na armaturze zgłoś od razu.
 
+### Wysokości, które warto wpisać na rysunek
+
+*Na jakiej wysokości co zawiesić?*
+
+| Element | Zwykle nad podłogą |
+|---------|--------------------|
+| górna krawędź umywalki | 85–90 cm |
+| miska podwieszana | 40–43 cm |
+| bateria prysznicowa | ok. 100–110 cm |
+| deszczownica | 200–220 cm |
+| środek lustra | na wysokości oczu domowników |
+| grzejnik na ręczniki | w zasięgu ręki spod prysznica |
+
+Przymierz się z miarką we własnej łazience i popraw liczby pod siebie.
 
 ## Więcej w bazie Elektryka
 

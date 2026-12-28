@@ -40,6 +40,24 @@ Neutralny mediator albo pozew. Mediator pomaga dojść do zgody szybciej i tanie
 - **Minusy:** czas, koszt i nerwy; firma może już nie istnieć
 - **Wybierz, gdy:** wada jest poważna, a rozmowy nic nie dały
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Firma działa, ale zwleka | wezwanie i rzecznik konsumentów |
+| Straciłeś zaufanie, a wada jest wyceniona | obniżenie ceny lub ugoda |
+| Duża szkoda, wykonawca zaprzecza | mediacja lub sąd |
+
+## Przykład
+
+Pismo brzmi: „Proszę usunąć przeciek przy oknie do 15 marca. Jeśli to nie nastąpi, zlecę naprawę i wystąpię o zwrot kosztów”. Przed zleceniem zastępczej naprawy zapytaj prawnika, czy umowa i przepisy na to pozwalają w Twoim przypadku.
+
+## Na co patrzeć
+
+- [ ] potwierdzenie nadania każdego pisma
+- [ ] dwie wyceny naprawy od innych firm
+- [ ] terminy, po których roszczenie wygasa
+
 ## O co zapytać
 
 1. Czy mam potwierdzenie, że pismo dotarło?

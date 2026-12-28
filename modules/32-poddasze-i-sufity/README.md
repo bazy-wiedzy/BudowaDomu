@@ -40,6 +40,12 @@ Rysy powstają, gdy konstrukcja pracuje, stelaż jest rzadki albo łączenia nie
 
 Zwykle zabierają od kilku do kilkunastu centymetrów, a przy kanałach i klimatyzacji więcej. Oprawy potrzebują miejsca na chłodzenie. Zostaw rewizję przy każdym urządzeniu, zaworze i zasilaczu. Sprawdź wysokość po dodaniu wszystkich warstw.
 
+### Strych i klapa
+
+*Jak nie zrobić dziury w ocieplonym dachu?*
+
+Zwykła klapa ze schodkami bywa zimna i nieszczelna jak otwarte okno. Wybierz ocieploną, z uszczelką, i połącz ją z folią taśmą. Jeśli na strychu ma stać centrala wentylacyjna, przewidź podest, światło i szerokie wejście. Nad ociepleniem zostaw pomost, żeby nie deptać wełny.
+
 ## Źródła
 
 Wełnę układa się w dwóch warstwach, bez ściskania i szczelin, a pasy paroizolacji skleja. Przy pełnym deskowaniu z papą zostawia się szczelinę wentylacyjną 3–4 cm.

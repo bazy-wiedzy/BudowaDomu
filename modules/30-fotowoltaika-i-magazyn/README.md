@@ -33,6 +33,22 @@ Najwięcej wart jest prąd zużyty od razu w domu. Nadwyżka trafia do sieci na 
 
 Przygotuj przewód trójfazowy o przekroju dobranym przez elektryka, skrętkę, miejsce w rozdzielnicy i możliwość sterowania mocą. Nawet wolne ładowanie nocą zwykle wystarcza na codzienne dojazdy. Zmieść gniazdo tak, by kabel nie leżał w przejściu.
 
+### Kiedy zużywać prąd
+
+*Jak skorzystać z własnego słońca bez baterii?*
+
+Pranie, zmywarkę i grzanie wody ustaw na godziny między 10 a 15. Samochód ładuj w weekend w dzień, a w tygodniu tyle, ile potrzeba. Pompa ciepła może podnieść temperaturę w zasobniku w południe, a nie wieczorem. Takie przesunięcia nic nie kosztują, a często dają więcej niż dodatkowy panel.
+
+### Pytania do instalatora paneli
+
+*Jak odróżnić dobrą ofertę?*
+
+- [ ] roczna produkcja policzona dla mojego dachu, z cieniem
+- [ ] marka i model paneli oraz falownika, a nie „lub równoważne”
+- [ ] sposób mocowania i uszczelnienia dachu
+- [ ] zabezpieczenia, uziemienie i protokół pomiarów
+- [ ] kto załatwia zgłoszenie do sieci
+- [ ] gwarancja na montaż, a nie tylko na sprzęt
 
 ## Więcej w bazie Elektryka
 

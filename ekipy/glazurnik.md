@@ -2,6 +2,26 @@
 
 > **Zakres:** hydroizolacja i płytki · **Etap:** po wyschnięciu podłoża · **Zacznij szukać:** 4–8 miesięcy wcześniej
 
+Uszczelnia łazienkę i układa płytki. Płytki widzisz codziennie, a przed wodą chroni to, co jest pod nimi.
+
+## Jak wygląda ta praca
+
+1. sprawdza podłoże i spadki
+2. gruntuje i nakłada hydroizolację z taśmami
+3. rozplanowuje płytki, żeby docinki były symetryczne
+4. klei na całej powierzchni
+5. fuguje i daje silikon w narożnikach
+6. osadza odpływy i rewizje
+
+**Ile to trwa:** jedna łazienka zwykle dwa–trzy tygodnie razem ze schnięciem.
+
+## Przygotuj, zanim przyjadą
+
+- [ ] wszystkie płytki na miejscu, z zapasem
+- [ ] rysunek układu z wysokościami
+- [ ] zamontowane i sprawdzone rury
+- [ ] suche, równe ściany
+
 ## O co zapytać
 
 1. Jaki system hydroizolacji stosujesz?
@@ -29,6 +49,15 @@
 - [ ] fugi
 - [ ] silikony
 - [ ] montaż ceramiki
+
+## Odbiór: sprawdź przed zapłatą
+
+- [ ] zdjęcia hydroizolacji przed płytkami
+- [ ] woda spływa do odpływu, bez kałuż
+- [ ] brak pustego odgłosu przy opukiwaniu
+- [ ] równe fugi i wymienny silikon w narożnikach
+
+⚠️ **Zatrzymaj pracę i zadzwoń do kierownika**, gdy płytki mają być klejone bez hydroizolacji lub na mokrej wylewce.
 
 ---
 

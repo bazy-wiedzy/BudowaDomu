@@ -40,6 +40,24 @@ Okna i drzwi na miejscu. W środku można dalej prowadzić suche prace i trzyma�
 - **Minusy:** wilgoć zostaje w środku, konieczne wietrzenie
 - **Wybierz, gdy:** masz okna i chcesz pracować w środku
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Jest październik, a fundament właśnie skończony | stan zero |
+| Mury gotowe, dekarz wolny | dach i stan surowy otwarty |
+| Okna już zamówione, przyjadą w listopadzie | stan zamknięty |
+
+## Przykład
+
+Najgorszy moment na przerwę to mury bez dachu. Deszcz wchodzi od góry w pustaki, a mróz je rozsadza. Jeśli nie zdążysz z dachem, przykryj wierzch murów folią i dociśnij deskami.
+
+## Na co patrzeć
+
+- [ ] woda odpływa od budynku
+- [ ] przykryte korony murów i strop
+- [ ] polisa obejmuje przerwę w budowie
+
 ## O co zapytać
 
 1. Co dokładnie zabezpieczysz i czy jest to w cenie?

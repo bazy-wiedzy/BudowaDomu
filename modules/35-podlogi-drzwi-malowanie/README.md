@@ -31,6 +31,29 @@ Efekt zależy głównie od podłoża: szlif, odkurzenie, właściwy grunt. Boczn
 
 Łazienki i płytki, gładzie, szlifowanie, sprzątanie, pierwsze malowanie, podłogi, drzwi, kuchnia, listwy, końcowe malowanie, lampy i osprzęt. Kurz zawsze przed czystymi pracami. Podłogę po ułożeniu osłoń oddychającą tekturą lub matą.
 
+### Dom gotowy na malarza i podłogi
+
+*Co sprawdzić przed ostatnim etapem?*
+
+- [ ] wilgotność wylewki i powietrza zmierzona
+- [ ] wszystkie brudne prace zakończone, także szlifowanie
+- [ ] ogrzewanie lub wentylacja utrzymuje stałe warunki
+- [ ] gniazda i lampy zabezpieczone
+- [ ] drzwi, listwy i progi zamówione, z podaną grubością podłogi
+- [ ] ktoś ma klucze i odbiera dostawy
+
+### Schody, balustrady, detale
+
+*Co zostaje na koniec i przeciąga się miesiącami?*
+
+Balustrada, listwy, silikon, drzwiczki rewizyjne i osłony kratek są małe, ale bez nich dom nie jest skończony. Spisz je na jednej liście z nazwiskiem i terminem. Balustrada to też bezpieczeństwo: przy małych dzieciach zamontuj ją przed przeprowadzką, choćby tymczasową. Ostatnią ratę zapłać po odhaczeniu listy.
+
+### Pielęgnacja od pierwszego dnia
+
+*Jak nie zniszczyć nowej podłogi?*
+
+Podklej filcem krzesła, przy wejściu połóż dużą wycieraczkę i utrzymuj wilgotność powietrza podaną przez producenta. Pierwsze mycie zrób środkiem z jego listy. Zachowaj kilka desek i paczkę płytek z numerem partii, bo za pięć lat takich samych już nie kupisz.
+
 ## Źródła
 
 Panele i drewno kładzie się dopiero po pomiarze wilgotności wylewki, a przy podłogówce także po jej wygrzaniu.

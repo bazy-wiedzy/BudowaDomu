@@ -48,6 +48,24 @@ Otwarty poziom nad częścią domu. Salon wydaje się dużo większy, a na górz
 - **Minusy:** hałas i ciepło idą do góry, mało prywatności
 - **Wybierz, gdy:** chcesz wysokiego salonu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dla dwojga, na lata | sam parter |
+| Rodzina z dziećmi, mała działka | poddasze |
+| Dom weekendowy | antresola |
+
+## Przykład
+
+Zmierz przestrzeń, w której naprawdę spędzasz wieczór. Zwykle to stół, kanapa i kuchnia, czyli około 25–30 m². Zaprojektuj ją dobrze, a sypialnie mogą mieć po 9 m².
+
+## Na co patrzeć
+
+- [ ] jeden pion wody dla kuchni i łazienki
+- [ ] schowki pod schodami i do sufitu
+- [ ] miejsce na pralkę, odkurzacz i kurtki
+
 ## O co zapytać
 
 1. Ile metrów zostaje na podłodze po odjęciu ścian, schodów i skosów?

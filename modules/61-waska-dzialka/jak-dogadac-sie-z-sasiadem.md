@@ -40,6 +40,24 @@ Decyzja o wejściu na teren, mediacja albo sprawa cywilna. Urząd może pozwoli�
 - **Minusy:** czas, nerwy i sąsiad na całe życie
 - **Wybierz, gdy:** sąsiad odmawia bez powodu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dobre stosunki | rozmowa z rysunkiem |
+| Potrzebujesz rusztowania na jego trawniku | pisemne porozumienie |
+| Odmowa bez powodu, a ściana musi być ocieplona | droga urzędowa |
+
+## Przykład
+
+„Od 5 do 16 maja rusztowanie zajmie metr trawnika. Do końca maja posieję nową trawę. Tu są zdjęcia stanu dzisiejszego”. Trzy zdania i dwa podpisy załatwiają większość spraw.
+
+## Na co patrzeć
+
+- [ ] zdjęcia płotu, ściany i trawnika przed pracami
+- [ ] numer telefonu do Ciebie, a nie do ekipy
+- [ ] cisza nocna i porządek na ulicy
+
 ## O co zapytać
 
 1. Czego sąsiad boi się najbardziej: cienia, hałasu czy szkód?

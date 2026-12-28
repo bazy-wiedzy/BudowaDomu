@@ -35,6 +35,18 @@ Stosuje się zasadę: dwa razy wysokość plus szerokość stopnia daje około 6
 
 Potrzebują spadku, paroizolacji, ocieplenia, pewnej hydroizolacji i odwodnienia, a całość musi zmieścić się pod progiem drzwi. Najtrudniejsze są próg i krawędź. Poproś o rysunek tych dwóch miejsc oraz próbę wodną przed ułożeniem nawierzchni.
 
+### Podpory pod stropem
+
+*Kiedy można je zabrać?*
+
+Beton twardnieje tygodniami, a w chłodzie wolniej. Datę zdjęcia podpór podaje kierownik, nie ekipa, której brakuje stempli. Przez ten czas nie ustawiaj na stropie palet z bloczkami. Zbyt wczesne rozebranie może wygiąć strop na zawsze.
+
+### Schowek pod schodami
+
+*Co się tam zmieści?*
+
+Najwyższa część pomieści szafę na kurtki lub odkurzacz, średnia szuflady na buty, a najniższa półkę na rzeczy rzadko używane. Pralka i zasobnik też bywają możliwe, jeśli zostawisz wentylację i dojście. Zaplanuj gniazdko i światło, zanim schody zostaną obudowane.
+
 ## Źródła
 
 Podpory stropu usuwa się zwykle po 28 dniach i tylko za zgodą kierownika. Schody: dwie wysokości plus szerokość stopnia to 60–65 cm.

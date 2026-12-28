@@ -40,6 +40,24 @@ Zabudowa na całej ścianie działa jak bufor. Ubrania i powietrze w szafie tłu
 - **Minusy:** słabsze tłumienie niskich dźwięków
 - **Wybierz, gdy:** budżet jest napięty
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Murowany parter | ciężki silikat |
+| Poddasze lub szkielet | podwójne płyty z wełną |
+| Gotowe mieszkanie | szafa na całej ścianie i uszczelnienie drzwi |
+
+## Przykład
+
+Hałas idzie najsłabszą drogą. Dobra ściana z cienkimi drzwiami i szczeliną przy podłodze nie pomoże. Najpierw sprawdź drzwi, kratki i gniazdka naprzeciw siebie, a dopiero potem wybieraj bloczek.
+
+## Na co patrzeć
+
+- [ ] ściana dochodzi do stropu, a nie do sufitu podwieszanego
+- [ ] brak puszek naprzeciw siebie
+- [ ] umywalka i stelaż nie wiszą na ścianie sypialni
+
 ## O co zapytać
 
 1. Jaką izolacyjność w decybelach ma ta ściana i skąd jest ta wartość?

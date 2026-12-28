@@ -39,6 +39,21 @@ Złącze stoi zwykle w granicy działki, a dalszy kabel do domu zapewnia inwesto
 
 Rura osłonowa z pilotem, czyli sznurkiem do przeciągania, kosztuje niewiele, gdy wykop jest otwarty. Ułóż ją od granicy do pomieszczenia technicznego, osobną do bramy i osobną do ogrodu. Zaślep końce i zapisz trasę.
 
+### Kolejność rur w ziemi
+
+*Jak nie rozkopywać działki trzy razy?*
+
+1. Narysuj wszystkie trasy na jednej mapie: woda, ścieki, prąd, internet, deszczówka, ogród.
+2. Zapytaj dostawców o odległości między nimi i głębokość.
+3. Kopcie najpierw najgłębsze, zwykle kanalizację, a na końcu kable.
+4. Przed zasypaniem zrób zdjęcia z miarką i zaproś geodetę.
+5. Ułóż taśmę ostrzegawczą i puste rury na przyszłość.
+
+### Najczęstsze opóźnienia
+
+*Dlaczego prąd bywa dopiero za rok?*
+
+Dostawca musi czasem przebudować linię, uzyskać zgodę właściciela drogi lub sąsiada i zamówić projekt. Złóż więc wnioski od razu po zakupie działki. Raz w miesiącu zapytaj o etap sprawy i zapisuj nazwisko osoby, z którą rozmawiasz. Na budowę przewidź plan zapasowy: tymczasowe zasilanie i zbiornik na wodę.
 
 ## Więcej w bazie Elektryka
 

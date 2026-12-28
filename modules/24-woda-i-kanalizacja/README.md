@@ -47,6 +47,12 @@ Spadek jest potrzebny, by woda zabrała zanieczyszczenia. Pion musi mieć dopły
 
 Instalację napełnia się i utrzymuje ciśnienie przez czas określony przez producenta. Sprawdza się manometr, złącza i spisuje protokół. Odpływy testuje się większą ilością wody. Zrób to przed tynkami i jeszcze raz po zamontowaniu baterii.
 
+### Zawory, które warto znać
+
+*Co zakręcić, gdy leci woda?*
+
+Główny zawór jest za wodomierzem, a dodatkowe powinny być przy każdej łazience, kuchni, pralce i ogrodzie. Podpisz je i pokaż domownikom. Raz na pół roku zakręć i odkręć każdy, bo nieużywany się zapieka. Kran ogrodowy zamyka się i opróżnia przed zimą.
+
 ## Źródła
 
 Podejścia kanalizacyjne mają spadek co najmniej 2%, toaleta rurę 110 mm i stoi blisko pionu, a pion kończy się wywiewką nad dachem.

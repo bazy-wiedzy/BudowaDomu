@@ -40,6 +40,24 @@ Dom od razu zamknięty. Można od razu ogrzewać i pracować w środku. Okna trz
 - **Minusy:** ryzyko uszkodzenia, konieczne wietrzenie
 - **Wybierz, gdy:** i tak są już zamówione
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom ma schnąć i nikt w nim nie pracuje | folia na ramach |
+| Na miejscu są materiały lub narzędzia | płyty lub deski |
+| Chcesz pracować w środku | okna docelowe |
+
+## Przykład
+
+Wichura zrywa folię przybitą samymi zszywkami w jedną noc. Listwy na całym obwodzie i druga warstwa od środka przetrwają zimę. Zajrzyj na budowę po każdym silnym wietrze.
+
+## Na co patrzeć
+
+- [ ] szczeliny do wietrzenia po dwóch stronach domu
+- [ ] zabezpieczone otwory w stropie i klatce schodowej
+- [ ] zadaszenie nad drzwiami, żeby woda nie wchodziła do środka
+
 ## O co zapytać
 
 1. Kto sprawdzi osłony po wichurze?

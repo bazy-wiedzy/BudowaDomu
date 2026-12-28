@@ -40,6 +40,24 @@ Bank zalicza wartość tego, co stoi, po wycenie i fakturach. Fundament i ścian
 - **Minusy:** nie każdy bank to przyjmie, liczą się dokumenty
 - **Wybierz, gdy:** budowa ruszyła za własne pieniądze
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Działka spłacona | działka |
+| Działka też na kredyt | gotówka |
+| Mury już stoją za własne pieniądze | wykonane prace z fakturami |
+
+## Przykład
+
+Działkę kupiono dziesięć lat temu za 60 tys. zł, a dziś rzeczoznawca wycenia ją na 180 tys. Bank zwykle patrzy na obecną wartość, choć każdy ma własne zasady. Zapytaj o to przed złożeniem wniosku.
+
+## Na co patrzeć
+
+- [ ] aktualna księga wieczysta bez obciążeń
+- [ ] faktury na inwestora
+- [ ] kto wybiera i opłaca rzeczoznawcę
+
 ## O co zapytać
 
 1. Czy zaliczycie działkę po cenie zakupu, czy z wyceny?

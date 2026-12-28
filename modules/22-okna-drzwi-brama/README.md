@@ -44,6 +44,17 @@ Sprawdź Ud całych drzwi, próg, uszczelnienie i zamki. Przy bramie zapytaj o U
 
 Porównaj kierunki, kolory, szyby i liczbę okuć z zamówieniem. Sprawdź pion, poziom, płynność, uszczelki i rysy. Obejrzyj podpory oraz taśmy przed zakryciem. Zapisz termin regulacji po pierwszym sezonie grzewczym.
 
+### Zanim podpiszesz zamówienie na okna
+
+*Co sprawdzić na wydruku?*
+
+- [ ] wymiary z pomiaru, a nie z projektu
+- [ ] rysunek każdego okna z kierunkiem otwierania, widziany od środka
+- [ ] kolor z obu stron i kolor klamek
+- [ ] szyba bezpieczna tam, gdzie okno sięga podłogi
+- [ ] rolety, parapety, poszerzenia i ciepły próg w cenie
+- [ ] termin dostawy i montażu, z karą za opóźnienie
+
 ## Źródła
 
 Taśma paroszczelna idzie od środka, paroprzepuszczalna od zewnątrz. Zamiana lub brak tej pierwszej to najczęstszy błąd.

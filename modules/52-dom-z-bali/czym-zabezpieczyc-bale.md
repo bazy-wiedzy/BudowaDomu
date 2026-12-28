@@ -40,6 +40,24 @@ Bez powłoki dekoracyjnej, po zabezpieczeniu technicznym drewna. Drewno srebrzej
 - **Minusy:** nierówny kolor, wymaga twardego i suchego drewna
 - **Wybierz, gdy:** podoba Ci się srebrne drewno i masz szerokie okapy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz zachować kolor i łatwo odnawiać | olej z pigmentem |
+| Mocne słońce i wiatr | lazura, z regularną kontrolą |
+| Lubisz srebrne drewno | naturalne szarzenie |
+
+## Przykład
+
+Pomaluj dwie próbki i przybij je do płotu od południa na jedno lato. We wrześniu porównaj kolor, pęknięcia i to, jak woda spływa. Decyzja na całą ścianę będzie wtedy prosta.
+
+## Na co patrzeć
+
+- [ ] czoła bali zabezpieczone podwójnie
+- [ ] okap i cokół, które trzymają wodę z dala
+- [ ] data ostatniego malowania zapisana w kalendarzu
+
 ## O co zapytać
 
 1. Czym zabezpieczono końce bali i narożniki?

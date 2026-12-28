@@ -40,6 +40,24 @@ Bateria zasila wybrane obwody. Przełącza się sam i pracuje bez hałasu. Zimą
 - **Minusy:** cena, trzeba sprawdzić, czy zestaw naprawdę działa bez sieci
 - **Wybierz, gdy:** masz fotowoltaikę
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Miasto | zapas podstawowy |
+| Wieś i częste wichury | agregat |
+| Masz fotowoltaikę | magazyn z funkcją awaryjną |
+
+## Przykład
+
+Zrób próbę w ciepłą sobotę: wyłącz główny bezpiecznik na trzy godziny. Dowiesz się, gdzie są latarki, czy działa woda i czy brama da się otworzyć ręcznie.
+
+## Na co patrzeć
+
+- [ ] powerbank naładowany, latarka w stałym miejscu
+- [ ] zapas wody, jeśli masz studnię
+- [ ] czujnik czadu, gdy grzejesz ogniem
+
 ## O co zapytać
 
 1. Które obwody mają działać: pompa, lodówka, internet, brama?

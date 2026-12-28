@@ -40,6 +40,24 @@ Podcięcie z wkładką albo iniekcja. Tworzy barierę, której stary dom nigdy n
 - **Minusy:** wymaga dobrej diagnozy i firmy, mur schnie potem miesiącami
 - **Wybierz, gdy:** woda idzie do góry od fundamentu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Plamy po deszczu, zepsute rynny | odprowadzenie wody |
+| Mokra ściana poniżej terenu | izolacja pionowa |
+| Mokry pas metr nad podłogą na całym parterze | przepona pozioma, po badaniu |
+
+## Przykład
+
+Zeskrob tynk na trzech wysokościach: 20, 80 i 150 cm, i zmierz wilgoć muru. Jeśli maleje ku górze, woda idzie od ziemi. Jeśli jest odwrotnie, szukaj jej na dachu.
+
+## Na co patrzeć
+
+- [ ] pomiar przed i po naprawie
+- [ ] brak szczelnej farby i cementu na wilgotnym murze
+- [ ] cierpliwość: gruby mur schnie wiele miesięcy
+
 ## O co zapytać
 
 1. Jaka jest wilgotność muru na różnych wysokościach?

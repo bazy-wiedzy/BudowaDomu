@@ -39,6 +39,17 @@ Jest możliwe po dopełnieniu właściwej procedury dla gotowej części. Musi o
 
 Zapytaj gminę o numer porządkowy i zgłoszenie do podatku od nieruchomości, ujawnij budynek w ewidencji i księdze, zmień polisę z budowy na dom, rozlicz ostatnią transzę i umowy na media. Terminy zapisz w dniu odbioru.
 
+### Ostatni tydzień budowy
+
+*Co odhaczyć przed zgłoszeniem?*
+
+- [ ] teren uporządkowany, droga i chodnik naprawione
+- [ ] schody i balkony mają balustrady
+- [ ] działa ogrzewanie, woda, ścieki i wentylacja
+- [ ] protokoły: prąd, kominy, gaz, szczelność
+- [ ] dziennik budowy uzupełniony i zamknięty
+- [ ] numer domu widoczny z ulicy
+
 ## Źródła
 
 Do zawiadomienia o zakończeniu budowy domu służy formularz PB-16a. Nadzór ma 14 dni na sprzeciw. Przy zamieszkaniu przed końcem wszystkich robót potrzebne jest pozwolenie na użytkowanie.

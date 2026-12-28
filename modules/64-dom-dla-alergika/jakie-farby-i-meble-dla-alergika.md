@@ -40,6 +40,24 @@ Gliny, wapno, oleje, woski. Regulują wilgoć i ładnie wyglądają, ale każdy 
 - **Minusy:** olejki i żywice roślinne też mogą uczulać
 - **Wybierz, gdy:** znasz swoje uczulenia
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Przeprowadzka za pół roku | zwykłe farby i długie wietrzenie |
+| Pokój dziecka, krótki termin | niskoemisyjne |
+| Znasz swoje uczulenia i lubisz naturalne wnętrza | naturalne, po próbie |
+
+## Przykład
+
+Zamknij w słoiku kawałek płyty meblowej na dobę i powąchaj po otwarciu. Silny zapach mówi, że szafa będzie długo oddawać go w sypialni. To prosty test, nie badanie laboratoryjne.
+
+## Na co patrzeć
+
+- [ ] karta techniczna z emisją
+- [ ] krawędzie płyt zaklejone z każdej strony
+- [ ] termin montażu daleko od przeprowadzki
+
 ## O co zapytać
 
 1. Jaką klasę emisji ma ta płyta meblowa?

@@ -42,6 +42,19 @@ Przy zakupie od osoby prywatnej płaci się zwykle 2% podatku od czynności cywi
 
 Oględziny, plan lub WZ, księga wieczysta, media, grunt, umowa przedwstępna z warunkami, kredyt, sprawdzenie księgi w dniu aktu, akt notarialny, wydanie działki z protokołem, zgłoszenie do podatku od nieruchomości. Pieniądze przekazuj na zasadach opisanych w akcie.
 
+### Czego szukać w umowie końcowej
+
+*Co przeczytać dwa razy przed podpisem?*
+
+- [ ] dokładny numer działki, księgi wieczystej i powierzchnia
+- [ ] oświadczenie sprzedającego o braku długów, dzierżawy i sporów
+- [ ] cena, termin zapłaty i numer konta sprzedającego
+- [ ] dzień, w którym działka przechodzi w Twoje ręce
+- [ ] wpisy, które mają zniknąć z księgi, i kto za to płaci
+- [ ] dostęp do drogi: udział albo służebność, a nie obietnica
+
+Poproś notariusza o projekt aktu kilka dni wcześniej. W kancelarii masz prawo pytać o każde słowo.
+
 ## Lista kontrolna
 
 - [Przed zakupem działki](../../listy-kontrolne/przed-zakupem-dzialki.md)

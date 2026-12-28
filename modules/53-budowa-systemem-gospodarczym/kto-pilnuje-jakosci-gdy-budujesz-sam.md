@@ -40,6 +40,24 @@ Druga osoba patrzy tylko w Twoim interesie. Dwie niezależne pary oczu wyłapią
 - **Minusy:** dodatkowy koszt
 - **Wybierz, gdy:** nie masz nikogo, kto zna się na budowie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budowałeś już dom | kierownik w podstawowym zakresie |
+| Pierwsza budowa | kierownik z listą odbiorów |
+| Dużo pracy rodziny przy konstrukcji | kierownik i inspektor |
+
+## Przykład
+
+Wyślij kierownikowi zdjęcia zbrojenia dzień przed betonem, a on odpowiada: „dołożyć dwa pręty w narożniku”. Bez tej wiadomości beton zakryłby błąd na zawsze.
+
+## Na co patrzeć
+
+- [ ] lista wizyt w umowie
+- [ ] zasada: bez zgody nie betonujemy
+- [ ] telefon do kogoś, kto odpowie w dniu roboczym
+
 ## O co zapytać
 
 1. Ile wizyt jest w cenie i ile kosztuje dodatkowa?

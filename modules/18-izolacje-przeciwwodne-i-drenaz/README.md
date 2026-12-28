@@ -41,6 +41,30 @@ Pozioma leży pod ścianą i nie pozwala wodzie wędrować w górę. Pionowa os�
 
 Na ściany w ziemi wybiera się materiał mało nasiąkliwy, a pod podłogę odporny na ściskanie. Płyty układa się w dwóch warstwach na mijankę lub z zamkami. Styk ściany, podłogi i cokołu powinien być narysowany jako osobny detal.
 
+### Miejsca, w których izolacja pęka najczęściej
+
+*Gdzie patrzeć przy odbiorze?*
+
+| Miejsce | Co sprawdzić |
+|---------|--------------|
+| styk ławy i ściany | zaokrąglenie i ciągła warstwa |
+| przejście rury | kołnierz lub mankiet, a nie sama pianka |
+| narożnik zewnętrzny | dodatkowy pas materiału |
+| połączenie z izolacją podłogi | zakład, który widać i da się skleić |
+| cokół | izolacja kilkadziesiąt centymetrów nad ziemią |
+
+### Zasypywanie bez szkody
+
+*Jak nie zniszczyć izolacji w jeden dzień?*
+
+Najpierw materiał musi wyschnąć, a kierownik go obejrzeć. Potem ściany osłania się płytami lub folią i sypie czysty piasek warstwami, po obu stronach. Koparka nie zrzuca ziemi z góry prosto na ścianę. Gruz, kamienie i zamarznięte bryły wyrzuć.
+
+### Opaska wokół domu
+
+*Po co ten pas kamyków?*
+
+Pas żwiru szerokości około 50 cm przepuszcza wodę i nie pozwala błotu pryskać na ścianę. Pod spodem układa się geowłókninę, a krawędź trzyma obrzeże. Teren zawsze opada od domu. Trawa podchodząca pod sam tynk oznacza mokry i zielony cokół.
+
 ## Źródła
 
 Lekka izolacja wystarcza, gdy woda swobodnie wsiąka. Na glinie i przy wysokiej wodzie potrzebna jest przeciwwodna, a o drenażu decyduje grunt.

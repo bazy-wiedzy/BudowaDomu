@@ -40,6 +40,24 @@ Miejsce na paliwo lub dodatkowe urządzenia. Potrzebne przy kotle na pellet, mag
 - **Minusy:** droższe metry domu
 - **Wybierz, gdy:** kocioł na pellet albo magazyn energii i warsztat
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Klimatyzacja i mały bojler, bez zasobnika | szafa techniczna |
+| Pompa ciepła i rekuperator | ok. 4–6 m² |
+| Pellet, magazyn energii, warsztat | co najmniej 8 m² |
+
+## Przykład
+
+Wytnij z kartonu podstawę zasobnika 70 na 70 cm, pralki 60 na 60 i szafki rozdzielacza. Ułóż je na podłodze i spróbuj przejść. Zobaczysz, czy serwisant zmieści się z narzędziami.
+
+## Na co patrzeć
+
+- [ ] wolne miejsce przed każdym urządzeniem według instrukcji
+- [ ] wysokość na wyjęcie anody z zasobnika
+- [ ] wentylacja i światło
+
 ## O co zapytać
 
 1. Jakie wymiary mają urządzenia i ile miejsca wymaga producent przed nimi?

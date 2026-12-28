@@ -40,6 +40,24 @@ Elektrozawór połączony z czujnikami. Zamyka dopływ, choć nikogo nie ma w do
 - **Minusy:** koszt, serwis, trzeba umieć otworzyć ręcznie
 - **Wybierz, gdy:** często wyjeżdżasz
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Zawsze ktoś jest w domu | kontrola własna |
+| Małe dzieci, kominek lub gaz | czujniki z alarmem |
+| Częste wyjazdy | automatyczne zamknięcie wody |
+
+## Przykład
+
+O 23 wodomierz pokazuje 412,350, a o 6 rano 412,398. Nikt nie używał wody, a uciekło 48 litrów. Najczęściej winna jest cieknąca spłuczka.
+
+## Na co patrzeć
+
+- [ ] zawór główny obraca się bez wysiłku
+- [ ] czujki sprawdzone przyciskiem
+- [ ] brak nalotu i kropli przy zasobniku i zaworach
+
 ## O co zapytać
 
 1. Czy czujnik czadu stoi tam, gdzie zaleca producent?

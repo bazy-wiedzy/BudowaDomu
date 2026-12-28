@@ -40,6 +40,24 @@ Standardowa procedura. Dostajesz dokumenty, które bank i późniejszy kupujący
 - **Minusy:** trwa dłużej
 - **Wybierz, gdy:** bierzesz kredyt albo dom wpływa na sąsiada
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Sam jesteś budowlańcem | uproszczona |
+| Pierwszy raz budujesz | uproszczona z kierownikiem |
+| Kredyt lub nietypowa działka | zwykła procedura |
+
+## Przykład
+
+Przed wyborem zadzwoń do banku i do ubezpieczyciela. Zapytaj, czy akceptują dom bez kierownika budowy. Jedna odmowa wystarcza, żeby zmienić zdanie.
+
+## Na co patrzeć
+
+- [ ] warunki dotyczące powierzchni i liczby kondygnacji
+- [ ] oświadczenie o budowie na własne potrzeby
+- [ ] kto odbierze zbrojenie i konstrukcję
+
 ## O co zapytać
 
 1. Czy mój bank przyjmie uproszczone zgłoszenie?

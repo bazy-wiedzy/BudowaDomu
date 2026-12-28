@@ -40,6 +40,18 @@ Przed robotami trzeba sprawdzić, czy decyzja jest ostateczna albo minął termi
 
 Budowa bez wymaganej zgody lub z istotną zmianą bez decyzji może zostać wstrzymana, a legalizacja kosztuje czas i pieniądze. Najprostsza ochrona: żadnych zmian „na słowo”, najpierw pytanie do projektanta, a potem praca.
 
+### Kalendarz formalności
+
+*Co po czym złożyć?*
+
+| Krok | Kto | Uwaga |
+|------|-----|-------|
+| wypis z planu albo wniosek o WZ | Ty | przed wyborem projektu |
+| mapa do celów projektowych | geodeta | potrzebna projektantowi |
+| warunki przyłączenia | dostawcy | składaj równolegle |
+| projekt i uzgodnienia | architekt | droga, woda, zabytki, melioracja |
+| wniosek lub zgłoszenie | Ty albo pełnomocnik | pilnuj wezwań do uzupełnień |
+| zawiadomienie o rozpoczęciu | Ty | przed pierwszym wykopem |
 
 ---
 

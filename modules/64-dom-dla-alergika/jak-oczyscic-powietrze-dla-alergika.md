@@ -40,6 +40,24 @@ Wietrzenie w godzinach, gdy pyłków jest mniej, siatki przeciwpyłkowe. Po desz
 - **Minusy:** pyłki i smog wchodzą razem z powietrzem
 - **Wybierz, gdy:** objawy są lekkie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom w projekcie | rekuperacja z filtrem dokładnym |
+| Mieszkasz już w gotowym domu | oczyszczacz w sypialni |
+| Objawy tylko przez kilka tygodni w roku | okna o dobrej porze i siatki |
+
+## Przykład
+
+Oczyszczacz ma podaną wydajność 300 m³ na godzinę. Sypialnia 14 m² ma 36 m³, więc nawet na niższym biegu przefiltruje powietrze kilka razy w ciągu godziny. Głośniejszy bieg nie jest potrzebny.
+
+## Na co patrzeć
+
+- [ ] koszt i dostępność filtrów
+- [ ] hałas na nocnym biegu
+- [ ] czerpnia z dala od ulicy i zieleni, która pyli
+
 ## O co zapytać
 
 1. Czy centrala poradzi sobie z filtrem F7 bez większego hałasu?

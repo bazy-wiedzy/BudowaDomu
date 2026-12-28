@@ -53,6 +53,24 @@ Bal sklejony z suszonych desek. Najmniej się kurczą i skręcają, dlatego pasu
 - **Minusy:** wyższa cena, mniej surowy wygląd
 - **Wybierz, gdy:** zależy Ci na małym osiadaniu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Góralski charakter, ręczna robota | okrągłe |
+| Prosty dom, rozsądna cena | lite prostokątne |
+| Duże okna, mało niespodzianek | klejone |
+
+## Przykład
+
+Zapytaj, o ile osiądzie ściana wysoka na trzy metry. Dla niesuszonego drewna może to być kilka procent wysokości, czyli nawet kilkanaście centymetrów. Schody, rury i okna muszą na to pozwolić.
+
+## Na co patrzeć
+
+- [ ] wilgotność drewna zmierzona przy dostawie
+- [ ] luzy nad oknami i drzwiami
+- [ ] regulowane podpory pod słupami
+
 ## O co zapytać
 
 1. Jaka jest wilgotność bali w dniu montażu i kto ją mierzy?

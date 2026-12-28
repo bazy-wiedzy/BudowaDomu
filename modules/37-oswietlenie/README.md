@@ -29,6 +29,17 @@ Lumeny mówią, ile jest światła, a waty ile prądu zużywa lampa. Kelwiny opi
 
 W kuchni oświetl blat od przodu, w łazience twarz z boków lustra, przy łóżku daj osobne łączniki, a na schodach światło bez oślepiania. W korytarzu przydaje się czujnik. Łącznik umieść przy wejściu po stronie klamki.
 
+### Łączniki bez błądzenia
+
+*Skąd zapalam i skąd gaszę?*
+
+Przejdź po rzucie palcem od wejścia do łóżka i zaznacz każde miejsce, w którym szukasz światła. Na schodach, w korytarzu i w dużym salonie potrzebujesz dwóch łączników. Przy drzwiach wyjściowych przydaje się jeden, który gasi wszystko. Wysokość ustal tak, żeby sięgało dziecko i osoba na wózku.
+
+### Oszczędne i trwałe LED
+
+*Dlaczego jedna lampa świeci latami, a inna rok?*
+
+Diody nie lubią ciepła. Oprawa bez miejsca na chłodzenie skraca im życie, podobnie jak źle dobrany zasilacz. Wybieraj modele z wymiennym źródłem światła i podanym czasem pracy. Kup jedną lub dwie sztuki więcej z tej samej serii, bo odcień zmienia się między partiami.
 
 ---
 

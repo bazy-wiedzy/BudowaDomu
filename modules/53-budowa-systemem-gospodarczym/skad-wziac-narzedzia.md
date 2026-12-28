@@ -40,6 +40,24 @@ Koparka z operatorem, pompa do betonu, tynk maszynowy. Operator zna swoją maszy
 - **Minusy:** wyższa cena za dzień
 - **Wybierz, gdy:** sprzęt wymaga wprawy lub uprawnień
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Potrzebujesz sprzętu na dwa dni | wypożyczenie |
+| Będzie używany kilka miesięcy | zakup i odsprzedaż |
+| Ciężka maszyna | usługa z operatorem |
+
+## Przykład
+
+Rusztowanie kosztuje przykładowo 60 zł za dzień. Po dwóch miesiącach zapłacisz 3600 zł, a używane kupisz za podobną kwotę i sprzedasz później. Policz próg, zanim podpiszesz umowę wynajmu.
+
+## Na co patrzeć
+
+- [ ] stan techniczny i instrukcja przy odbiorze
+- [ ] kaucja i cena za spóźnienie
+- [ ] komplet barierek i stóp przy rusztowaniu
+
 ## O co zapytać
 
 1. Co jest w cenie wypożyczenia: transport, paliwo, tarcze?

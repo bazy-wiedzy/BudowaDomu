@@ -40,6 +40,24 @@ Urządzenia pod skosami. Parter zostaje dla ludzi, ale każdy przeciek leci w d�
 - **Minusy:** ciężki zasobnik nad pokojami, ryzyko zalania, drgania, trudne wniesienie sprzętu
 - **Wybierz, gdy:** na parterze naprawdę nie ma miejsca
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom parterowy z garażem | parter, przy garażu lub wiatrołapie |
+| Mały dom do 110 m² | razem z pralnią |
+| Bardzo mała działka, wysoki strych | poddasze, po uzgodnieniu ze stropem i hałasem |
+
+## Przykład
+
+Na rzucie pomieszczenie techniczne sąsiaduje z sypialnią dziecka. Pompa obiegowa włącza się w nocy i buczy w ścianie. Zamiana miejscami z garderobą na etapie rysunku nic nie kosztuje.
+
+## Na co patrzeć
+
+- [ ] blisko miejsca, gdzie wchodzą woda, prąd i kanalizacja
+- [ ] drzwi, przez które przejdzie zasobnik
+- [ ] ciężka ściana od strony sypialni
+
 ## O co zapytać
 
 1. Czy zasobnik przejdzie przez drzwi i zakręt korytarza?

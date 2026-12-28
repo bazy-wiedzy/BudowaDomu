@@ -45,6 +45,19 @@ Szacunkowo wylewka cementowa schnie około tygodnia na każdy centymetr pierwszy
 
 Mierz łatą 2 m, poziomicą, kątownikiem i laserem. Dopuszczalne odchyłki zależą od rodzaju materiału, normy i umowy, dlatego wpisz je przed pracą. Tabela wartości jest w dziale [Kontrola inwestora](../../inwestor/tolerancje.md).
 
+### Pierwsze tygodnie po wylewce
+
+*Co wolno, a czego nie?*
+
+| Kiedy | Co robić |
+|-------|----------|
+| pierwsze dni | okna zamknięte, brak słońca i przeciągu, nikt nie chodzi |
+| potem | krótkie wietrzenie, brak ciężkich palet |
+| kolejne tygodnie | regularne wietrzenie, wygrzewanie według protokołu |
+| przed podłogą | pomiar wilgotności w kilku miejscach |
+
+Dokładne dni podaje karta produktu lub wykonawca.
+
 ## Źródła
 
 Dopuszczalna wilgotność przed podłogą: cementowa 2%, z ogrzewaniem 1,8%; anhydrytowa 0,5%, z ogrzewaniem 0,3%. Wygrzewanie zaczyna się zwykle po 21 dniach (cementowa) lub 7 dniach (anhydrytowa).

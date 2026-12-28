@@ -48,6 +48,24 @@ Ocieplona, ogrzewana, z dużymi oknami od strony ogrodu. Od strony doliny jest j
 - **Minusy:** najdroższa; bez okien i wysokości to nie jest pokój na stały pobyt
 - **Wybierz, gdy:** dom stoi na skarpie i dół ma okna
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dużo przetworów, warzywnik | schowek i spiżarnia |
+| Mały parter | technika i pralnia |
+| Skarpa z widokiem | pokoje od strony ogrodu |
+
+## Przykład
+
+Lista: rowery, opony, zasobnik, regał z weki. Razem 14 m². Garaż wydłużony o 4 m pomieści to samo bez wykopu i izolacji. Dopiero gdy lista ma 40 m², piwnica zaczyna się bronić.
+
+## Na co patrzeć
+
+- [ ] wysokość po wykończeniu
+- [ ] wentylacja każdego pomieszczenia
+- [ ] drugie wyjście lub duże okno, jeśli ktoś ma tam spać
+
 ## O co zapytać
 
 1. Czy ta rzecz może stać na parterze lub w garażu?

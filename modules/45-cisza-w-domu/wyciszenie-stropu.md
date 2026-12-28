@@ -40,6 +40,24 @@ Dywan, wykładzina, lepszy podkład pod panele. Zatrzymuje stuk obcasów i zabaw
 - **Minusy:** ogranicza wybór podłogi i osłabia podłogówkę
 - **Wybierz, gdy:** szukasz poprawy w gotowym domu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Wylewki dopiero będą | podłoga pływająca |
+| Podłoga gotowa, a z góry słychać rozmowy | sufit podwieszany z wełną |
+| Słychać głównie kroki | dywan i lepszy podkład |
+
+## Przykład
+
+Przed wylewką przejdź wzdłuż ścian z latarką. Taśma brzegowa ma być ciągła, także przy rurach i w progach. Dziesięć minut kontroli decyduje, czy tupanie usłyszysz na dole przez następne lata.
+
+## Na co patrzeć
+
+- [ ] taśma wyższa niż gotowa wylewka
+- [ ] żadnych grudek zaprawy pod spodem
+- [ ] płytki i listwy nie łączą podłogi ze ścianą na sztywno
+
 ## O co zapytać
 
 1. Jaki materiał będzie pod wylewką i czy jest akustyczny, a nie tylko ciepły?

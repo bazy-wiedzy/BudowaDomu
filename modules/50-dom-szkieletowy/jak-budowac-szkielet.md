@@ -48,6 +48,24 @@ Z fabryki przyjeżdża szkielet z poszyciem, wełnę i folię układa się w dom
 - **Minusy:** środka nie zobaczysz, decyzje o gniazdach zapadają wcześnie
 - **Wybierz, gdy:** liczy się termin i ufasz producentowi
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Wąski dojazd, mały dom | montaż na działce |
+| Chcesz szybkości i kontroli | panele otwarte |
+| Zależy Ci na krótkim czasie na działce | panele zamknięte |
+
+## Przykład
+
+Zanim ściany zostaną zamknięte, przyłóż wilgotnościomierz do dziesięciu słupków. Zapisz wyniki i zrób zdjęcie. Mokre drewno zamknięte w folii to najpewniejszy przepis na pleśń.
+
+## Na co patrzeć
+
+- [ ] drewno konstrukcyjne z oznaczeniem klasy i suszone
+- [ ] podwalina na izolacji, zakotwiona w fundamencie
+- [ ] poszycie i stężenia według projektu
+
 ## O co zapytać
 
 1. Czy mogę zobaczyć dom tej ekipy w trakcie budowy i drugi po pięciu latach?

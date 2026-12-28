@@ -29,6 +29,29 @@ Lista zależy od rodzaju, powierzchni, liczby obiektów na działce i planu miej
 
 Mokre auto wnosi wodę i sól. Ciepło bez wentylacji przyspiesza korozję bardziej niż suchy chłód. Zapewnij wlot i wylot powietrza oraz odpływ z wymaganym separatorem lub innym rozwiązaniem z projektu. Drzwi do domu powinny być szczelne.
 
+### Garaż, z którego da się korzystać
+
+*Jakie wymiary sprawdzić?*
+
+| Co | Wygodnie |
+|----|----------|
+| szerokość dla jednego auta | ok. 3,5–4 m w środku |
+| szerokość dla dwóch aut | ok. 6–6,5 m |
+| długość | ok. 6–7 m, z regałem lub rowerami |
+| brama dla jednego auta | ok. 2,5 m szerokości lub więcej |
+| wysokość bramy | zmierz auto z bagażnikiem dachowym |
+
+### Przejście z garażu do domu
+
+*Jak nie wpuścić spalin i zimna?*
+
+Drzwi muszą być szczelne, ciepłe i mieć samozamykacz, a wymagania przeciwpożarowe podaje projekt. Najlepiej, gdy między garażem a korytarzem jest mały przedsionek z szafą. Podłoga garażu powinna być odrobinę niżej, żeby woda i opary nie wchodziły dalej. Silnika nie rozgrzewaj w środku, nawet przy otwartej bramie.
+
+### Porządek od pierwszego dnia
+
+*Co przygotować na ścianach?*
+
+Zanim wniesiesz pudła, zamontuj szyny lub mocne płyty na dwóch ścianach. Rowery, opony i narty powieś, a podłogę zostaw autu. Farby i paliwo trzymaj w zamykanej szafce z dala od ciepła i dzieci. Dwa podwójne gniazda na wysokości blatu i dobre światło nad stołem zrobią z kąta warsztat.
 
 ---
 

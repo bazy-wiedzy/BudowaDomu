@@ -40,6 +40,24 @@ Osobny mały garaż, często na granicy. Front pozostaje mieszkalny, a hałas tr
 - **Minusy:** dojazd zabiera ćwierć szerokości działki
 - **Wybierz, gdy:** z boku mieści się dojazd ok. 3 m
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom odsunięty od ulicy o 5–6 m | miejsce lub wiata przed domem |
+| Dom piętrowy, mroźne zimy | garaż w bryle |
+| Działka ma wjazd z dwóch stron | garaż w głębi |
+
+## Przykład
+
+Dom o szerokości 6 m z garażem 3,3 m zostawia od frontu 2,7 m na drzwi i korytarz. Kuchnia trafia w środek domu. Narysuj obie wersje, zanim uznasz garaż za konieczny.
+
+## Na co patrzeć
+
+- [ ] długość miejsca co najmniej 5 m, bez wystawania na chodnik
+- [ ] drzwi auta da się otworzyć
+- [ ] kabel do ładowania w ziemi
+
 ## O co zapytać
 
 1. Czy przy zaparkowanym aucie otworzę drzwi i przejdę z wózkiem?

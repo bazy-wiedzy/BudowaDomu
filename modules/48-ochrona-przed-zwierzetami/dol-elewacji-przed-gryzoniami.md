@@ -40,6 +40,24 @@ Płytki klinkierowe, kamień lub tynk mozaikowy. Zniesie zęby, łopatę i kosia
 - **Minusy:** droższy, musi być dobrze przyklejony
 - **Wybierz, gdy:** dom stoi przy polu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Ocieplenie dopiero będzie układane | zawinięta siatka z klejem |
+| Cokół cofnięty | metalowa listwa startowa z zamkniętymi narożnikami |
+| Dom przy polu lub lesie | twardy materiał na dole |
+
+## Przykład
+
+Połóż się na trawie i zajrzyj pod dolną krawędź elewacji. Jeśli widzisz biały styropian, mysz też go widzi. Uszczelnienie zaprawą i siatką to jedno popołudnie.
+
+## Na co patrzeć
+
+- [ ] brak odkrytego ocieplenia na dole i przy tarasie
+- [ ] zamknięte przejścia rur i kabli
+- [ ] kratki z drobną, metalową siatką
+
 ## O co zapytać
 
 1. Jak wygląda spód ocieplenia? Pokaż na zdjęciu z telefonu położonego na ziemi.

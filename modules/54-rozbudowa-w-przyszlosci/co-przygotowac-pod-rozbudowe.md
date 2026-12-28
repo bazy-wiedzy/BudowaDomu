@@ -40,6 +40,24 @@ Mocniejszy fundament, ściany i strop. Dom od razu unosi to, co dopiero powstani
 - **Minusy:** płacisz dziś za coś, co może nie powstać
 - **Wybierz, gdy:** masz już datę i plan drugiego etapu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Rozbudowa to tylko luźny pomysł | wolne miejsce na działce |
+| Prawdopodobnie za kilka lat | miejsce i drobiazgi w konstrukcji |
+| Termin i projekt już znasz | pełna konstrukcja |
+
+## Przykład
+
+W ścianie salonu wmurowano nadproże nad „oknem”, którego jeszcze nie ma, a pod podłogą leży zaślepiona rura. Po pięciu latach wystarczy wyciąć mur pod nadprożem i podłączyć nową część.
+
+## Na co patrzeć
+
+- [ ] opis i zdjęcia przygotowanych miejsc
+- [ ] plan miejscowy pozwala na większą zabudowę
+- [ ] rozdzielnica i ogrzewanie mają zapas
+
 ## O co zapytać
 
 1. O ile zdrożeje konstrukcja, jeśli policzymy ją na dodatkowe piętro?

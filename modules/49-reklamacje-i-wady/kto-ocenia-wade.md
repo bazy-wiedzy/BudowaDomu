@@ -40,6 +40,24 @@ Można wnioskować o zabezpieczenie dowodu jeszcze przed procesem. Jego opinia m
 - **Minusy:** trwa, wymaga wniosku i zaliczki
 - **Wybierz, gdy:** sprawa idzie do sądu, a dowód zaraz zniknie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Rysa na tynku | kierownik budowy lub inspektor |
+| Przeciek, zapadanie, pęknięcia przez mur | niezależny rzeczoznawca |
+| Sprawa idzie do sądu | biegły sądowy |
+
+## Przykład
+
+Naklej na pęknięcie cienki pasek gipsu lub plastikowy wskaźnik i wpisz datę. Jeśli po miesiącu pasek pęknie, ruch trwa. Taki prosty zapis pomaga każdemu, kto będzie oceniał wadę.
+
+## Na co patrzeć
+
+- [ ] uprawnienia i specjalność osoby
+- [ ] opinia wskazuje przyczynę, a nie tylko skutek
+- [ ] zdjęcia z miarką i datą
+
 ## O co zapytać
 
 1. Czy opinia wskaże przyczynę, a nie tylko opisze skutek?

@@ -40,6 +40,24 @@ Dodatkowe piętro lub podniesiony dach. Nie tracisz ogrodu, ale podczas prac dom
 - **Minusy:** konstrukcja musi być na to policzona, na czas prac dom traci dach
 - **Wybierz, gdy:** działka jest mała
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Wysoki dach i mocny strop | do środka |
+| Szeroka działka | w bok |
+| Mała działka, wzmocnione fundamenty | w górę |
+
+## Przykład
+
+Zapytaj, kiedy naprawdę będziesz potrzebować miejsca. Jeśli za trzy lata urodzi się drugie dziecko, najszybciej wykończysz poddasze. Jeśli za piętnaście zamieszkają z Wami rodzice, lepsze będzie skrzydło na parterze.
+
+## Na co patrzeć
+
+- [ ] dostęp koparki do miejsca rozbudowy
+- [ ] schody i korytarz prowadzące w tę stronę
+- [ ] odległości od granic po rozbudowie
+
 ## O co zapytać
 
 1. Jaką powierzchnię zabudowy i wysokość dopuszcza plan miejscowy lub WZ?

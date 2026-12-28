@@ -40,6 +40,24 @@ Zbrojenie i mury związane ze starą ścianą. Nie ma szczeliny, ale każdy ruch
 - **Minusy:** przy nierównym osiadaniu pojawiają się rysy
 - **Wybierz, gdy:** dobudowa jest mała, a grunt dobrze zbadany
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dobudowa podobnej wielkości co dom | dylatacja |
+| Boisz się naruszyć stary dom | lekki łącznik |
+| Mały ganek lub wykusz | decyzja konstruktora, czasem sztywne połączenie |
+
+## Przykład
+
+Nowa część osiada o centymetr. Przy sztywnym połączeniu pojawia się ukośna rysa od podłogi do sufitu. Przy dylatacji widać tylko lekko przesuniętą listwę, którą można poprawić.
+
+## Na co patrzeć
+
+- [ ] szczelina biegnie przez wszystko: fundament, ściany, dach i podłogę
+- [ ] wypełnienie elastyczne i szczelne
+- [ ] poziom nowego fundamentu nie podkopuje starego
+
 ## O co zapytać
 
 1. Na jakiej głębokości jest stary fundament i kto to sprawdził?

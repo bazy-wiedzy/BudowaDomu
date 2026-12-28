@@ -40,6 +40,24 @@ Małe, lekkie, mieszczą się w pralce. Zostawiasz miękkość tam, gdzie napraw
 - **Minusy:** trzeba je naprawdę prać
 - **Wybierz, gdy:** potrzebujesz ciszy
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Uczulenie na roztocza | gładka podłoga i mało tkanin |
+| Zimne stopy, brak podłogówki | drewno lub korek |
+| Pokój dziecka | mały dywanik do prania |
+
+## Przykład
+
+Policz tkaniny w sypialni: zasłony, narzuta, dywan, poduszki ozdobne, zagłówek. Usuń na miesiąc połowę i zapisuj, jak się śpi. To tańsze niż wymiana podłogi, a o leczeniu i tak decyduje lekarz.
+
+## Na co patrzeć
+
+- [ ] możliwość prania w 60°C
+- [ ] brak szczelin i progów, w których zbiera się kurz
+- [ ] łóżko, pod którym da się odkurzyć
+
 ## O co zapytać
 
 1. Czy zmieści się to do pralki i czy wytrzyma pranie w 60°C?

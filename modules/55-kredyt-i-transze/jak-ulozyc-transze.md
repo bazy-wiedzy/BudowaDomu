@@ -40,6 +40,24 @@ Wypłata po każdym większym zakresie. Płacisz odsetki od małych kwot, ale ci
 - **Minusy:** dużo kontroli, każda może kosztować
 - **Wybierz, gdy:** budujesz etapami i bank to dopuszcza
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Generalny wykonawca i mało faktur | cztery lub pięć według etapów |
+| Masz dużo własnych pieniędzy | dwie lub trzy duże |
+| Małe ekipy, płacisz co tydzień | więcej transz, jeśli bank to zaakceptuje |
+
+## Przykład
+
+Bank wypłaca następną część po kontroli, która trwa dwa tygodnie. Dekarz chce zapłaty w dniu odbioru. Zostaw więc na koncie co najmniej równowartość jednej jego faktury.
+
+## Na co patrzeć
+
+- [ ] opis etapu taki sam w umowie z bankiem i wykonawcą
+- [ ] sposób kontroli: zdjęcia, wizyta czy faktury
+- [ ] termin zakończenia budowy z zapasem
+
 ## O co zapytać
 
 1. Ile dni mija od wniosku do przelewu?

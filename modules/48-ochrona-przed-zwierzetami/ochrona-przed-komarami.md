@@ -40,6 +40,24 @@ Drzwi z siatki w prowadnicy. Przechodzisz na taras jednym ruchem ręki. Próg pr
 - **Minusy:** dolna szyna, cena
 - **Wybierz, gdy:** wychodzisz na taras wiele razy dziennie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Kilka okien otwieranych na noc | ramkowe |
+| I tak zamawiasz rolety | rolowane w tej samej skrzynce |
+| Codzienne wyjście na taras | przesuwne lub plisowane |
+
+## Przykład
+
+Nie potrzebujesz siatek wszędzie. Przejdź po domu i zaznacz okna, które latem otwierasz wieczorem. Zwykle to dwie sypialnie, kuchnia i drzwi tarasowe.
+
+## Na co patrzeć
+
+- [ ] siatkę da się zdjąć do mycia
+- [ ] brak szczelin przy zawiasach
+- [ ] kolor ramki zgodny z oknem
+
 ## O co zapytać
 
 1. Czy prowadnica zmieści się obok żaluzji?

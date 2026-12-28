@@ -40,6 +40,24 @@ Instalator, który robił dom. Zna układ rur i wie, gdzie są zawory. Miej nume
 - **Minusy:** bywa niedostępny w nocy
 - **Wybierz, gdy:** awaria jest mała albo na gwarancji
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Zapach gazu, zerwany kabel na ulicy | pogotowie sieci |
+| Pęknięta rura w niedzielę | pomoc z polisy |
+| Nic nie płynie ani nie iskrzy, ale nie działa | własny fachowiec |
+
+## Przykład
+
+Powieś na drzwiach rozdzielnicy kartkę: numery alarmowe, numer polisy, hydraulik, elektryk, serwis ogrzewania. Obok zdjęcie zaworu wody i głównego wyłącznika. Skorzysta z niej też opiekunka do dzieci.
+
+## Na co patrzeć
+
+- [ ] numery zapisane na papierze, nie tylko w telefonie
+- [ ] limity pomocy w polisie
+- [ ] zdjęcia szkody przed naprawą
+
 ## O co zapytać
 
 1. Jaki numer pomocy mam w polisie i jakie są limity?

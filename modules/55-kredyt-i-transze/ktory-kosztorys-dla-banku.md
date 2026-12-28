@@ -40,6 +40,24 @@ Kwoty większe od prawdziwych. Bank porówna kwoty ze swoimi tabelami i może za
 - **Minusy:** musisz rozliczyć pracę, której nie było
 - **Wybierz, gdy:** nie wybieraj tej drogi
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Masz oferty i projekt | realny z rezerwą |
+| Bank ma minimalne stawki za metr | sprawdź je przed wypełnieniem formularza |
+| Kusi Cię niższa kwota dla niższej raty | policz, za co dokończysz dom |
+
+## Przykład
+
+Kosztorys mówi 600 tys. zł, a oferty sumują się do 690 tys. Brakuje 90 tys. zł i będzie ich brakować właśnie przy wykończeniu, gdy oszczędności już się skończyły.
+
+## Na co patrzeć
+
+- [ ] ceny z podatkiem VAT
+- [ ] osobne wiersze na przyłącza, ogrodzenie i podjazd
+- [ ] zgodność z kolejnymi transzami
+
 ## O co zapytać
 
 1. Jaka jest u Was najniższa kwota za metr w kosztorysie?

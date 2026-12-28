@@ -40,6 +40,24 @@ Część stoku się ścina, część podsypuje. Powstaje płaskie miejsce pod ty
 - **Minusy:** mury oporowe, nasyp osiada, nie stawiaj na nim domu bez projektu
 - **Wybierz, gdy:** różnica jest niewielka
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Spadek powyżej metra na długości domu, widok w dół | dom wcięty w stok |
+| Lekki spadek | fundament na schodkach |
+| Bardzo łagodny teren, szeroka działka | niewielkie wyrównanie |
+
+## Przykład
+
+Zbuduj model z kartonu: przytnij go tak, jak opada działka, i postaw na nim pudełko domu. Od razu widać, gdzie powstanie ściana w ziemi, a gdzie schody. Architekt zrozumie Cię w minutę.
+
+## Na co patrzeć
+
+- [ ] pomiary wysokości od geodety
+- [ ] droga wody z góry stoku
+- [ ] wjazd możliwy w śniegu
+
 ## O co zapytać
 
 1. Jaka jest różnica wysokości w obrysie domu?

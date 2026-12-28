@@ -40,6 +40,24 @@ Kocioł, komin i zasobnik. Sprawdzone rozwiązanie, lecz zajmuje miejsce i wymag
 - **Minusy:** przyłącze lub skład, przeglądy, miejsce
 - **Wybierz, gdy:** masz gaz w ulicy albo miejsce na skład
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom letni i weekendowy | klimatyzacja z grzaniem i maty |
+| Mieszkasz cały rok | mała pompa powietrze–woda albo klimatyzacja z osobną wodą użytkową |
+| Tani gaz w ulicy lub zapas drewna | kocioł, po sprawdzeniu przepisów |
+
+## Przykład
+
+Dobrze ocieplone 70 m² potrzebuje w mróz mniej więcej tyle mocy co dwa czajniki. Najmniejsze pompy ciepła bywają za duże i ciągle się wyłączają. Zapytaj o najmniejszą moc, a nie o największą.
+
+## Na co patrzeć
+
+- [ ] obliczenie strat ciepła
+- [ ] rozwiązanie na ciepłą wodę
+- [ ] dopływ ciepła do zamkniętej sypialni i łazienki
+
 ## O co zapytać
 
 1. Ile kilowatów potrzebuje ten dom przy największym mrozie?

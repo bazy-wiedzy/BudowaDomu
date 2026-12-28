@@ -49,6 +49,24 @@ Dwa domy sklejone ścianami. Każdy oszczędza jedną ścianę i traci tylko jed
 - **Minusy:** trzeba zgodzić się na projekt i termin, plan musi na to pozwalać
 - **Wybierz, gdy:** obaj chcecie budować
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Plan nic nie mówi o granicy, 16 m szerokości lub więcej | na środku lub bliżej jednej strony |
+| Działka wąska, plan pozwala na zbliżenie | 1,5 m od granicy albo na granicy |
+| Sąsiad też chce budować | bliźniak |
+
+## Przykład
+
+Weź działkę 12 m. Po odjęciu dwóch pasów po 3 m zostaje 6 m domu na zewnątrz, a w środku około 5 m. Przy ustawieniu w granicy i 4 m z drugiej strony masz 8 m. Te dwa metry zmieniają cały układ.
+
+## Na co patrzeć
+
+- [ ] linia zabudowy i zapisy planu
+- [ ] odporność ogniowa ściany przy granicy
+- [ ] miejsce na okap, rynnę i ocieplenie po własnej stronie
+
 ## O co zapytać
 
 1. Czy na działce da się narysować kwadrat 16 × 16 m?

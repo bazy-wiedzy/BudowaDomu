@@ -16,11 +16,14 @@ def main(plik):
         nr,sl=k.split('/');f=glob.glob(f'{R}{nr}-*/{sl}.md')
         if len(f)!=1: print('BRAK',k);continue
         s=open(f[0]).read()
-        if '## Najczęstsza pomyłka' in s: print('jest',k);continue
-        assert len(d['s'])>=2 and len(d['q'])==3 and len(d['c'])>=3 and d['p'] and d['e'],k
+        if '## Twoja sytuacja' in s: print('jest',k);continue
+        jest='## O co zapytać' in s
+        assert len(d['s'])>=2 and len(d['c'])>=3 and d['p'] and (jest or (len(d['q'])==3 and d['e'])),k
         o='## Twoja sytuacja\n\n| Sytuacja | Od czego zacząć |\n|----------|-----------------|\n'
         o+=''.join(f'| {a} | {b} |\n' for a,b in d['s'])
         o+=f"\n## Przykład\n\n{d['p']}\n\n## Na co patrzeć\n\n"+''.join(f'- [ ] {x}\n' for x in d['c'])
+        if jest:
+            i=s.index('## O co zapytać');open(f[0],'w').write(s[:i]+o+'\n'+s[i:]);n+=1;continue
         o+='\n## O co zapytać\n\n'+''.join(f'{i}. {x}\n' for i,x in enumerate(d['q'],1))
         o+=f"\n## Najczęstsza pomyłka\n\n⚠️ {d['e']}\n\n"
         i=s.rfind('\n---\n')+1

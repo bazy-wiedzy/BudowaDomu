@@ -40,6 +40,24 @@ Mury, dach i instalacje z pomocą znajomych fachowców. Największa oszczędnoś
 - **Minusy:** często kilka lat, ryzyko błędów i wypadków, brak rękojmi na własną pracę
 - **Wybierz, gdy:** w rodzinie są budowlańcy i nikt nie goni
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pracujesz na etacie i masz weekendy | wykończenie i ogród |
+| Masz urlop i silne ręce do pomocy | pomoc ekipom |
+| W rodzinie jest murarz i cieśla | prawie wszystko, z kierownikiem |
+
+## Przykład
+
+Policz godziny. Malowanie domu 120 m² to dla amatora około dwóch tygodni pracy z przygotowaniem. Podziel oszczędność przez te godziny i porównaj ze swoją stawką w pracy.
+
+## Na co patrzeć
+
+- [ ] osoba z uprawnieniami przy prądzie, gazie i konstrukcji
+- [ ] sprzęt ochronny i ktoś drugi na budowie
+- [ ] gwarancja materiału nie wymaga montażu przez firmę
+
 ## O co zapytać
 
 1. Ile godzin tygodniowo naprawdę mam przez najbliższe dwa lata?

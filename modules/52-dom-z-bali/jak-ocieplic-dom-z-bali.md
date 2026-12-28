@@ -40,6 +40,24 @@ Dwie cieńsze ściany z bali, a między nimi ocieplenie. Drewno widać z obu str
 - **Minusy:** najdroższa, gruba, wymaga dokładnego projektu
 - **Wybierz, gdy:** chcesz bali z obu stron
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Najważniejszy jest widok bali z zewnątrz | od środka |
+| Chcesz drewnianych ścian w pokojach | od zewnątrz |
+| Duży budżet i bale z obu stron | podwójna ściana |
+
+## Przykład
+
+Ściana z bali osiada, a ocieplenie i okna nie mogą jej w tym przeszkadzać. Poproś wykonawcę o rysunek, który pokaże, gdzie jest luz i ile ma centymetrów. Jeśli takiego nie ma, szukaj innej firmy.
+
+## Na co patrzeć
+
+- [ ] ruszt z przesuwnymi mocowaniami
+- [ ] obliczenie wilgoci w ścianie od projektanta
+- [ ] szczelne połączenia przy oknach i stropie
+
 ## O co zapytać
 
 1. Jaki współczynnik U ma cała ściana i kto to obliczył?

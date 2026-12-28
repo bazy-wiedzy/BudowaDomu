@@ -36,6 +36,34 @@ Pierwszą warstwę układa się na izolacji i wyrównuje zaprawą. Kolejne przes
 
 Nadproże przenosi ciężar nad otworem na boki. Wieniec to żelbetowa obręcz w poziomie stropu, a trzpień żelbetowy słupek usztywniający mur. Nie wolno przecinać ich na rury i kable. Od zewnątrz potrzebują ocieplenia, bo beton dobrze przewodzi ciepło.
 
+### Bruzdy, kołki i otwory
+
+*Czego nie wolno zrobić ścianie nośnej?*
+
+Pozioma bruzda osłabia mur znacznie bardziej niż pionowa. Długich, poziomych wycięć nie robi się bez zgody konstruktora. Rury kanalizacji lepiej schować w szachcie niż w ścianie. Każdy nowy otwór w ścianie nośnej wymaga nadproża i podpory na czas prac.
+
+### Rysy w murach
+
+*Która jest zwykła, a która groźna?*
+
+| Rysa | Co robić |
+|------|----------|
+| cienka jak włos, w tynku | zapisz datę, obserwuj |
+| wzdłuż spoiny, bez zmian | sprawdź po sezonie |
+| ukośna od rogu okna | pokaż kierownikowi, możliwy brak zbrojenia |
+| szersza niż 1 mm albo rośnie | wezwij konstruktora |
+| po obu stronach ściany | wezwij konstruktora od razu |
+
+### Odbiór murów
+
+*Co sprawdzić w pół godziny?*
+
+- [ ] poziomica 2 m przyłożona do każdej ściany w dwóch miejscach
+- [ ] przekątne pokoi i otworów
+- [ ] pełne spoiny i przesunięte łączenia bloczków
+- [ ] wysokość otworów liczona od gotowej podłogi
+- [ ] osłonięty wierzch muru na czas deszczu
+
 ## Źródła
 
 Pierwszą warstwę układa się na zaprawie cementowej i idealnie poziomuje. Spoiny pionowe mijają się o co najmniej 0,4 wysokości bloczka, a pod oknem daje się zbrojenie sięgające 50 cm poza otwór.

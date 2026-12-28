@@ -40,6 +40,24 @@ Kosze z kamieniem albo cięższe bloczki. Woda przecieka między kamieniami i ni
 - **Minusy:** koszt, zbrojenie, odwodnienie
 - **Wybierz, gdy:** różnica jest duża lub obok stoi samochód
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dużo miejsca, łagodny stok | skarpa z roślinami |
+| Różnica do około metra | gabiony lub bloczki |
+| Wysoka ściana, dom lub podjazd obok | mur żelbetowy z projektem |
+
+## Przykład
+
+Metr sześcienny mokrej ziemi waży około dwóch ton. Na dziesięciometrowy mur o wysokości dwóch metrów napierają więc całe tony. Dlatego murek z bloczków fundamentowych, postawiony na oko, przewraca się po pierwszej mokrej wiośnie.
+
+## Na co patrzeć
+
+- [ ] drenaż i żwir za ścianą
+- [ ] otwory lub rura odprowadzająca wodę
+- [ ] barierka na górze, jeśli można spaść
+
 ## O co zapytać
 
 1. Od jakiej wysokości mur wymaga projektu i formalności?

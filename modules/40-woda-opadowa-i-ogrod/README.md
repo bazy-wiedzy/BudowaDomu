@@ -35,6 +35,15 @@ Najpierw rozluźnij ubity przez sprzęt grunt i rozłóż humus. Drzewa sadź z 
 
 Zaznacz je na planie działki od razu, nawet jeśli powstaną za kilka lat. Zajmują powierzchnię zabudowy lub teren zielony, wymagają kabli i odległości od granic. Dzięki temu nie zablokuje ich zbiornik, drenaż lub drzewo.
 
+### Co przygotować, zanim przyjedzie ziemia
+
+*Jak nie rozkopywać trawnika po roku?*
+
+- [ ] rury do kranów, zraszaczy i zbiornika
+- [ ] kabel do lamp, altany, bramy i robota koszącego
+- [ ] puste rury pod ścieżkami i podjazdem
+- [ ] zebrany gruz i spulchniona ziemia
+- [ ] spadek od domu i miejsce, w którym woda może wsiąknąć
 
 ---
 

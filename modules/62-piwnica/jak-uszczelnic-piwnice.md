@@ -40,6 +40,24 @@ Podłoga i ściany z betonu wodoszczelnego, z taśmami w miejscach przerw. Dodat
 - **Minusy:** wymaga projektu, dobrej ekipy i nadzoru
 - **Wybierz, gdy:** woda stoi wysoko
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Piasek i głęboka woda | lekka izolacja |
+| Glina, woda po ulewach | ciężka izolacja |
+| Woda powyżej dna piwnicy | biała wanna |
+
+## Przykład
+
+Przed zasypaniem obejdź ściany z kierownikiem i zaznacz kredą każde zadrapanie, pęcherz i przejście rury. Ekipa poprawia je tego samego dnia. Po zasypaniu ta sama poprawka oznacza koparkę.
+
+## Na co patrzeć
+
+- [ ] połączenie izolacji podłogi i ściany
+- [ ] mankiety na rurach
+- [ ] osłona przed kamieniami przed zasypaniem
+
 ## O co zapytać
 
 1. Jaki jest najwyższy możliwy poziom wody, a nie ten z dnia badania?

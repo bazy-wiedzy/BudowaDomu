@@ -50,6 +50,12 @@ Dekarz przed startem musi dostać listę: okna, komin, odpowietrzenie kanalizacj
 
 Obejrzyj linie z daleka, a detale na zdjęciach lub z rusztowania. Od środka szukaj światła i śladów wody. Sprawdź kalenicę, okap, kosze, komin, rynny, zabezpieczenia śniegowe i dostęp dla kominiarza. Zrób drugi przegląd po pierwszej ulewie z wiatrem.
 
+### Wejście na dach
+
+*Jak dostanie się tam kominiarz?*
+
+Potrzebny jest wyłaz lub drabina, a od niego stopnie i ława przy kominie. Punkt kotwienia dla liny przyda się też monterowi paneli i osobie czyszczącej rynny. Zaplanuj to razem z pokryciem, bo później trzeba rozbierać dachówki.
+
 ## Źródła
 
 Norma dopuszcza dla dachu płaskiego 1% spadku, a fachowcy zalecają 2–3%, dwa wpusty lub wpust z przelewem awaryjnym i przegląd dwa razy w roku.

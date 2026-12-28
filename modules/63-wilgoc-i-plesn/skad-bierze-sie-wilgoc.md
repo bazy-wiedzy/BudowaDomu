@@ -40,6 +40,24 @@ Dach, taras, fundament, rura, fuga. Plama ma często żółtą obwódkę i rośn
 - **Minusy:** trudno znaleźć, bo woda wędruje daleko od dziury
 - **Wybierz, gdy:** plama rośnie po deszczu albo przez cały rok
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Mokre szyby w całym domu | za wilgotne powietrze |
+| Jeden ciemny róg zimą | zimne miejsce |
+| Plama rośnie latem lub po burzy | woda z zewnątrz lub z rury |
+
+## Przykład
+
+Przyklej taśmą kawałek folii 30 na 30 cm do mokrej ściany i zostaw na dwa dni. Krople od strony pokoju wskazują na wilgoć z powietrza. Mokro pod folią oznacza, że woda idzie ze ściany. To wskazówka, nie dowód.
+
+## Na co patrzeć
+
+- [ ] data i pogoda przy każdym zdjęciu
+- [ ] rynna, dach i cokół po drugiej stronie ściany
+- [ ] wskazanie wodomierza przy zamkniętych kranach
+
 ## O co zapytać
 
 1. Kiedy plama się powiększa: w mróz, po deszczu czy zawsze?

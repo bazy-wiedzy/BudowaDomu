@@ -37,6 +37,18 @@ Projekt wskazuje wysokość i położenie wody, odpływu, płyty, piekarnika, zm
 
 Najczęściej psują się prowadnice i zawiasy oraz puchną krawędzie przy zlewie. Dopłać do pełnego wysuwu, sprawdzonych okuć i starannego uszczelnienia. Efektowny front można później wymienić, a słaby korpus i układ zostają.
 
+### Kalendarz kuchni
+
+*Kiedy co zamówić?*
+
+| Moment | Co musi być gotowe |
+|--------|--------------------|
+| przed instalacjami | układ, sprzęty, punkty wody i prądu |
+| przed tynkami | rura lub gniazdo do okapu, wzmocnienia pod szafki |
+| po tynkach i podłodze | ostateczny pomiar |
+| po montażu szafek | pomiar i montaż blatu |
+| na końcu | podłączenie, silikon, regulacja frontów |
+
 ## Źródła
 
 Blat ustawia się ok. 10–15 cm poniżej zgiętego łokcia, zwykle na 85–90 cm lub wyżej. Między dwoma rzędami szafek zostaw 120 cm, a przy wyspie co najmniej 90 cm.

@@ -24,6 +24,29 @@ Kurtka domu. Grubość to połowa sukcesu, druga połowa to klej, kołki i brak 
 
 Podłoże, grunt, klej, płyty, ewentualne kołki, warstwa kleju z siatką, grunt i tynk. Elementy powinny należeć do jednego przebadanego systemu. Kontroluj po przyklejeniu, po siatce i przed zdjęciem rusztowania. Styki przy oknach wymagają listew lub taśm.
 
+### Kolejność prac na elewacji
+
+*Co musi być gotowe, zanim wejdzie ekipa?*
+
+1. Tynki i wylewki w środku wyschły, żeby wilgoć nie szła w ocieplenie.
+2. Okna, drzwi i parapety są na miejscu.
+3. Kable do lamp, kamer, rolet i bramy wystają ze ściany.
+4. Haki rynien i obróbki dachu uwzględniają grubość ocieplenia.
+5. Wzmocnienia pod markizę, balustradę i klimatyzator są przygotowane.
+6. Jednostka zewnętrzna pompy ciepła jest odsunięta o grubość styropianu.
+
+### Pogoda ma znaczenie
+
+*Kiedy ekipa powinna przerwać?*
+
+Klej i tynk nie lubią deszczu, mrozu, wiatru ani ostrego słońca. Zwykle pracuje się od około 5 do 25°C, zgodnie z kartą produktu. Siatki na rusztowaniu chronią ścianę przed słońcem i ulewą. Prośba o przyspieszenie prac w listopadzie kończy się często plamami i pęcherzami.
+
+### Mycie i naprawy
+
+*Jak utrzymać ładną ścianę?*
+
+Raz w roku obejdź dom i obejrzyj miejsca pod parapetami, przy rynnach oraz od północy. Kurz spłucz wodą pod małym ciśnieniem. Zielony nalot usuwa się preparatem do elewacji, zgodnie z instrukcją. Dziurę zaklej od razu, bo ptaki i woda szybko ją powiększą. Zachowaj kod koloru.
+
 ## Źródła
 
 Prace prowadzi się od 5 do 25°C. Klej idzie po obwodzie płyty i plackami w środku, na co najmniej 40% powierzchni (część zaleceń mówi o 60%), a pasy siatki zachodzą na siebie 10 cm.

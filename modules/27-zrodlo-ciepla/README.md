@@ -48,6 +48,12 @@ Moc akustyczna opisuje urządzenie, a ciśnienie akustyczne to, co słychać w d
 
 Dodaj urządzenie, montaż, przyłącze, komin, serwis, paliwo i przewidywaną wymianę. Policz okres 15 lat w kilku scenariuszach cen. Nie porównuj samej ceny kotła z całą instalacją pompy. W małym, bardzo ciepłym domu różnica rachunków może nie spłacić drogiego systemu.
 
+### Ciepła woda przez cały rok
+
+*Jak dobrać zasobnik?*
+
+Dla czterech osób często wybiera się około 200–300 litrów, zależnie od wanny i pryszniców. Za mały wymaga częstego dogrzewania, a za duży traci ciepło. Zapytaj o powierzchnię wężownicy, bo pompa ciepła potrzebuje większej niż kocioł. Raz na jakiś czas woda powinna się mocniej podgrzać, żeby ograniczyć bakterie.
+
 ## Źródła
 
 Moc dobiera się na podstawie obliczeń strat ciepła (OZC), a nie metrażu. Za duża pompa często się włącza, zużywa szybciej i podnosi rachunki.

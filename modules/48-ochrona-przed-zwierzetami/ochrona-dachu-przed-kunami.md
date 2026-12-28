@@ -40,6 +40,24 @@ Twarda warstwa pod pokryciem. Nawet jeśli zwierzę wejdzie pod dachówkę, nie 
 - **Minusy:** droższy dach, słabe miejsca zostają przy okapie
 - **Wybierz, gdy:** i tak wybierasz dach deskowany
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Zwykła zabudowa podmiejska | metalowa siatka w okapie i koszach |
+| Las obok, sąsiedzi mają kuny | siatka i pełne deskowanie |
+| Problemem są ptaki | grzebień okapowy |
+
+## Przykład
+
+Kuna wchodzi przez otwór niewiele większy od pięści, a na dach dostaje się po rynnie lub gałęzi. Przytnij drzewa na dwa metry od domu i obejrzyj miejsca, gdzie dach garażu dotyka ściany.
+
+## Na co patrzeć
+
+- [ ] zdjęcia okapu i koszy przed zakryciem
+- [ ] siatka przykręcona, a nie przyklejona
+- [ ] wentylacja dachu nadal drożna
+
 ## O co zapytać
 
 1. Pokaż na zdjęciach okap, kosze i kalenicę przed zakryciem.

@@ -40,6 +40,24 @@ Urządzenie zbiera wodę do zbiornika. Zbiera kilka lub kilkanaście litrów na 
 - **Minusy:** prąd, hałas, nie usuwa przyczyny
 - **Wybierz, gdy:** dom wysycha po budowie lub zalaniu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Szyby parują tylko rano | wietrzenie i nawyki |
+| Kratka nie wciąga kartki | poprawa wentylacji |
+| Dom po budowie lub zalaniu | osuszacz na kilka tygodni |
+
+## Przykład
+
+Postaw higrometr w sypialni i zapisz wynik o 22 i o 7. Skok z 50 na 68% oznacza, że w nocy brakuje wymiany powietrza. Uchyl drzwi do korytarza i porównaj następny ranek.
+
+## Na co patrzeć
+
+- [ ] dopływ powietrza pod drzwiami
+- [ ] czyste filtry i kratki
+- [ ] pranie schnące w miejscu z wywiewem
+
 ## O co zapytać
 
 1. Czy przy zamkniętych oknach kratka wciąga kartkę papieru?

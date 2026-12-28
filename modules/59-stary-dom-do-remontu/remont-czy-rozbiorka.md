@@ -40,6 +40,24 @@ Kupujesz działkę z przyłączami. Dostajesz nowoczesny układ i ciepłe ścian
 - **Minusy:** koszt rozbiórki, dłużej, obowiązują dzisiejsze przepisy o odległościach
 - **Wybierz, gdy:** fundamenty lub ściany są w złym stanie
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Zdrowa konstrukcja, dobry układ | remont |
+| Dom stoi za blisko granicy, ale jest legalny | generalna przebudowa |
+| Pęknięte fundamenty, niskie pomieszczenia | rozbiórka |
+
+## Przykład
+
+Policz obie drogi do końca: remont z ociepleniem, oknami i instalacjami oraz nowy dom z rozbiórką. Gdy remont przekracza około dwóch trzecich ceny nowego domu, zwykle warto poważnie rozważyć budowę. To próg orientacyjny, nie reguła.
+
+## Na co patrzeć
+
+- [ ] ekspertyza konstrukcji i stropów
+- [ ] materiały niebezpieczne, na przykład eternit
+- [ ] czy stary dom nie jest objęty ochroną
+
 ## O co zapytać
 
 1. Które elementy konstrukcji zostają na pewno?

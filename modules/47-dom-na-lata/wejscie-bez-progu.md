@@ -40,6 +40,24 @@ Zostawiasz wolny pas przy wejściu. Dziś korzystasz z dwóch stopni, a obok ro�
 - **Minusy:** kiedyś trzeba ją dobudować
 - **Wybierz, gdy:** teraz jej nie potrzebujesz
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom 15–30 cm nad terenem | teren podniesiony do wejścia |
+| Różnica poziomów ponad pół metra | pochylnia |
+| Nie potrzebujesz tego dziś | schody i wolny pas obok |
+
+## Przykład
+
+Przy nachyleniu 6% wejście wyższe o 30 cm wymaga podjazdu długiego na 5 m. Zmierz, czy zmieści się między furtką a drzwiami. Jeśli nie, poprowadź go wzdłuż ściany.
+
+## Na co patrzeć
+
+- [ ] korytko przed drzwiami podłączone do odpływu
+- [ ] daszek nad wejściem
+- [ ] izolacja ściany wyżej niż podniesiony teren
+
 ## O co zapytać
 
 1. Jak będzie odprowadzona woda sprzed progu?

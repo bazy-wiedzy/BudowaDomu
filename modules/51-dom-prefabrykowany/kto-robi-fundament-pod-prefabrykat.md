@@ -40,6 +40,24 @@ Fundament według rysunku producenta. Najtaniej, ale fundament krzywy o dwa cent
 - **Minusy:** krzywa płyta może zatrzymać montaż i dźwig na Twój koszt
 - **Wybierz, gdy:** masz sprawdzoną firmę i dobrego kierownika
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Chcesz jednej odpowiedzialności | producent domu |
+| Producent poleca lokalną ekipę | firma wskazana, po sprawdzeniu ceny |
+| Masz świetnego wykonawcę płyty | własna ekipa z odbiorem geodety |
+
+## Przykład
+
+Producent dopuszcza zwykle odchyłkę rzędu kilku milimetrów na całej ścianie. Dla ekipy, która robi ławy pod murowane domy, to dużo ostrzejsze wymaganie niż zwykle. Pokaż jej tę liczbę przed wyceną.
+
+## Na co patrzeć
+
+- [ ] rysunek z tolerancjami i miejscem każdego przepustu
+- [ ] pomiar przekątnych i poziomów na piśmie
+- [ ] fundament odebrany przez producenta przed produkcją lub dostawą
+
 ## O co zapytać
 
 1. Jaka jest dopuszczalna odchyłka poziomu i wymiarów, na piśmie?

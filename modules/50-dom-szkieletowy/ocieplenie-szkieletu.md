@@ -48,6 +48,24 @@ Rozdrobniony papier z dodatkami, wdmuchiwany pod ciśnieniem. Ekipa z maszyną w
 - **Minusy:** może osiąść, gdy jest za mało gęsta; trudno sprawdzić wzrokiem
 - **Wybierz, gdy:** masz firmę z maszyną
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Standardowy budżet | wełna mineralna |
+| Upalne poddasze, lubisz naturalne materiały | włókno drzewne |
+| Zamknięte, trudne pola | celuloza |
+
+## Przykład
+
+Poproś o zostawienie jednej ściany otwartej do Twojej wizyty. Wciśnij dłoń przy słupku i w narożniku. Jeśli znajdujesz szczelinę, w całym domu są ich dziesiątki.
+
+## Na co patrzeć
+
+- [ ] brak szczelin przy słupkach i za puszkami
+- [ ] pełna grubość, bez zgniatania
+- [ ] przy celulozie: zapis gęstości lub zużytych worków
+
 ## O co zapytać
 
 1. Ile centymetrów i jaki współczynnik U ma cała ściana ze słupkami, a nie samo ocieplenie?

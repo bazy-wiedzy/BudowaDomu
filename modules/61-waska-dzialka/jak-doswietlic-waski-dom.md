@@ -40,6 +40,24 @@ Salon z kuchnią na przestrzał, szklane drzwi, jasne ściany. Najtańszy sposó
 - **Minusy:** hałas i zapachy, mniej ścian na szafki
 - **Wybierz, gdy:** dom jest krótki
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom długi na ponad 14 m | wcięcie lub patio |
+| Ciemne schody lub łazienka w środku | okna dachowe |
+| Krótki dom, okna z dwóch końców | otwarty plan i szyby w środku |
+
+## Przykład
+
+Światło z okna sięga w głąb pokoju mniej więcej na dwie i pół jego wysokości. Przy górnej krawędzi na 2,5 m to około 6 m. W domu długim na 16 m środek pozostaje więc ciemny.
+
+## Na co patrzeć
+
+- [ ] wysokie okna, aż pod sufit
+- [ ] jasne podłogi i sufity
+- [ ] brak okna naprzeciw okna sąsiada
+
 ## O co zapytać
 
 1. Które pokoje nie będą miały okna i czy mogą go nie mieć?

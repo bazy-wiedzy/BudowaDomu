@@ -40,6 +40,24 @@ Drzwi na poziomie terenu od strony doliny. Wjedziesz taczką i kosiarką bez jed
 - **Minusy:** tylko na skarpie
 - **Wybierz, gdy:** działka opada
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Korzystasz codziennie | schody w domu |
+| Warsztat, rowery, drewno | wejście z zewnątrz, z daszkiem |
+| Działka opada | wyjście na ogród |
+
+## Przykład
+
+Zmierz pralkę, zamrażarkę i zasobnik. Najszersza z tych rzeczy plus 10 cm to najmniejsza szerokość schodów i drzwi. Zakręt 90 stopni wymaga jeszcze więcej.
+
+## Na co patrzeć
+
+- [ ] szerokość i wysokość nad głową
+- [ ] poręcz i światło z dwóch łączników
+- [ ] odpływ przy schodach zewnętrznych sprawdzony wiadrem wody
+
 ## O co zapytać
 
 1. Gdzie odpłynie woda z zewnętrznych schodów w czasie ulewy?

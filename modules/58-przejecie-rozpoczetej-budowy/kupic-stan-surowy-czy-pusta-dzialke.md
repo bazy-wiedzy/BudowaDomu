@@ -40,6 +40,24 @@ Szukasz dalej. Zaczynasz od zera, ale wiesz o każdej warstwie. Często wychodzi
 - **Minusy:** dłużej i więcej formalności
 - **Wybierz, gdy:** chcesz własnego układu i ciepłego domu
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Komplet dokumentów, układ Ci pasuje | dokończenie bez zmian |
+| Dobra lokalizacja, drobne błędy | dokończenie z poprawkami i niższą ceną |
+| Brak papierów i pęknięcia | pusta działka |
+
+## Przykład
+
+Odejmij od ceny wartość samej działki. To, co zostało, płacisz za mury. Porównaj tę kwotę z ofertą na nowy stan surowy, pomniejszoną o koszt poprawek i ekspertyz.
+
+## Na co patrzeć
+
+- [ ] hipoteka i zadłużenie w księdze wieczystej
+- [ ] nieopłacone faktury i spory z wykonawcami
+- [ ] możliwość uzyskania kredytu na dokończenie
+
 ## O co zapytać
 
 1. Ile kosztuje dokończenie według dwóch niezależnych ofert?

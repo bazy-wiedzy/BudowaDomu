@@ -40,6 +40,24 @@ Wolne koło 150 cm, drzwi 90 cm, uchwyty. Wózek może się tu obrócić, a obok
 - **Minusy:** większa powierzchnia
 - **Wybierz, gdy:** ktoś porusza się na wózku lub może to być potrzebne
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom piętrowy, wszyscy zdrowi | prysznic bez progu już teraz |
+| Mieszkacie z rodzicami | łazienka dostępna dla wózka |
+| Bardzo mały parter | toaleta z podejściem pod prysznic |
+
+## Przykład
+
+Narysuj na podłodze kredą koło o średnicy 150 cm. Tyle miejsca potrzebuje wózek na obrót. Jeśli umywalka ma pod spodem pustkę, może ona należeć do tego koła.
+
+## Na co patrzeć
+
+- [ ] drzwi 90 cm, otwierane na zewnątrz lub przesuwne
+- [ ] wzmocnienia w ścianach pod uchwyty, ze zdjęciem
+- [ ] podłoga nieśliska na mokro
+
 ## O co zapytać
 
 1. Czy drzwi otwierają się na zewnątrz albo przesuwają?

@@ -32,6 +32,34 @@ Rozdzielacz dzieli wodę na pętle. Rozstaw rur decyduje o oddawaniu ciepła, a 
 
 Zaczyna się po czasie wymaganym dla danej wylewki i podnosi temperaturę małymi krokami, potem powoli obniża. Przebieg zapisuje się w protokole, którego może żądać producent podłogi. Wygrzewanie nie zwalnia z pomiaru wilgotności.
 
+### Gdzie nie układać rur
+
+*Co musi zostać chłodne lub wolne?*
+
+Pod stałą zabudową kuchenną, brodzikiem i szafą do podłogi rury zwykle się pomija. Spiżarnia i miejsce na lodówkę też nie potrzebują ciepła. Pod oknami tarasowymi rury układa się gęściej. Zaznacz na planie miejsca, w których będziesz wiercić: ograniczniki drzwi, wyspa, balustrada.
+
+### Dom się przegrzewa
+
+*Co sprawdzić, zanim kupisz klimatyzację?*
+
+1. Czy słońce jest zatrzymywane przed szybą, a nie za nią?
+2. Czy nocą da się bezpiecznie otworzyć okna po dwóch stronach domu?
+3. Czy rekuperator ma włączone obejście, które latem nie odzyskuje ciepła?
+4. Czy poddasze ma wystarczająco dużo ocieplenia?
+5. Czy podłogówka nie grzeje się przypadkiem od zasobnika?
+
+### Temperatury na start
+
+*Ile stopni w którym pokoju?*
+
+| Pokój | Orientacyjnie |
+|-------|---------------|
+| salon, pokój dzieci | 20–22°C |
+| sypialnia | 17–20°C |
+| łazienka | 23–24°C |
+| garderoba, korytarz | 18–20°C |
+| pomieszczenie techniczne | tyle, ile wyjdzie, byle nie zamarzło |
+
 ## Źródła
 
 Podłogówka pracuje zwykle z wodą o temperaturze ok. 30–35°C, co jest korzystne dla pompy ciepła.

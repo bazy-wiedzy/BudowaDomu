@@ -30,6 +30,36 @@ Przygotuj przejścia do bramy, furtki, lamp, domku, garażu, basenu, stacji ład
 
 Sprawdź plan miejscowy, granicę i zasady przy drodze. Furtka i brama nie powinny otwierać się na ulicę. Słupki muszą mieć fundament poniżej wpływu mrozu lub rozwiązanie przewidziane w projekcie. Ustal z sąsiadem stronę, koszt i dostęp.
 
+### Podjazd w liczbach
+
+*Czy zaparkuję i zawrócę?*
+
+| Co | Wygodny wymiar |
+|----|----------------|
+| miejsce dla jednego auta | ok. 2,5–3 na 5–6 m |
+| szerokość dojazdu | ok. 3 m, przy bramie więcej |
+| odległość przed garażem | co najmniej długość auta z otwartą bramą |
+| zawracanie | dodatkowe pole ok. 5 m głębokości |
+
+Rozstaw na działce krzesła w miejscu przyszłych krawędzi i przejedź swoim samochodem.
+
+### Kolejność prac wokół domu
+
+*Co zrobić przed kostką?*
+
+1. Zakończ elewację i zdejmij rusztowanie.
+2. Zakop rury, kable i zbiornik na deszczówkę.
+3. Ustal poziomy: próg, taras, podjazd, brama.
+4. Zrób fundament bramy i ogrodzenia.
+5. Ułóż podbudowę, obrzeża i nawierzchnię.
+6. Na końcu rozłóż ziemię i posadź rośliny.
+
+### Śmietnik, skrzynka, rowery
+
+*O czym zapomina projekt ogrodu?*
+
+Zostaw utwardzone miejsce na cztery lub pięć pojemników, z dojściem z domu i na ulicę. Skrzynka na paczki i listy powinna być dostępna bez wchodzenia na posesję. Rowery potrzebują zadaszenia i czegoś, do czego je przypniesz. Kran i gniazdko z przodu domu przydadzą się do mycia auta i światełek.
+
 ## Źródła
 
 Pod podjazdem podbudowa ma zwykle 20–40 cm, a spadek od domu 1,5–2%. Kostka 6 cm wystarcza dla aut do 3,5 tony, choć część źródeł zaleca od razu 8 cm.

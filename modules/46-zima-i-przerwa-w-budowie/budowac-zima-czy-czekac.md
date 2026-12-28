@@ -40,6 +40,24 @@ Domieszki, osłony, nagrzewnice i mierzenie temperatury. Mieszanka i świeży mu
 - **Minusy:** koszt, ryzyko, wymaga dobrego kierownika
 - **Wybierz, gdy:** termin jest naprawdę ważny
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Skończył się stan zero, prognozy złe | przerwa do wiosny |
+| Dom zamknięty, okna wstawione | prace suche |
+| Goni Cię termin, a budżet jest większy | praca z ogrzewaniem i pomiarem temperatury |
+
+## Przykład
+
+Umowa mówi: betonujemy, jeśli przez trzy dni po wylaniu temperatura betonu pozostanie dodatnia. Kto to mierzy i zapisuje? Jeśli nikt, lepiej poczekać dwa tygodnie, niż skuwać strop.
+
+## Na co patrzeć
+
+- [ ] termometr w betonie i zapis pomiarów
+- [ ] przykryte materiały, zwłaszcza zaprawy i wełna
+- [ ] woda spuszczona z węży i zaworów
+
 ## O co zapytać
 
 1. Jaką minimalną temperaturę podaje producent zaprawy, kleju i betonu?

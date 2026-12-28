@@ -38,6 +38,21 @@ Weź ołówek i narysuj trasę każdego domownika: pobudka, łazienka, ubranie, 
 
 Wystarczą drobiazgi: jedno wejście bez wysokich schodów, drzwi 90 cm, pokój i prysznic na parterze, wzmocnienia ścian pod uchwyty, łączniki w wygodnym miejscu. Na etapie projektu kosztują mało, a pomagają też z wózkiem i nogą w gipsie.
 
+### Zakupy, śmieci, pranie
+
+*Które drogi pokonujesz codziennie?*
+
+Narysuj na rzucie trzy linie: z auta do lodówki, z kuchni do kosza na zewnątrz i z sypialni do pralki. Jeśli przecinają salon lub schody, dom będzie męczył. Dobre linie są krótkie, a po drodze jest blat lub półka, żeby coś odłożyć.
+
+### Schowki, o których się zapomina
+
+*Gdzie to wszystko stanie?*
+
+- odkurzacz, mop i drabina: wnęka 60 na 60 cm z gniazdkiem
+- walizki i ozdoby świąteczne: strych z porządnym wejściem
+- buty poza sezonem i narty: szafa w garażu lub wiatrołapie
+- papier, leki, żarówki: płytka szafka w korytarzu
+- karma, miska i legowisko, jeśli masz zwierzę
 
 ---
 

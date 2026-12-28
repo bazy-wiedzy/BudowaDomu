@@ -51,6 +51,24 @@ Płyta usztywnia i jednocześnie uszczelnia. Trudno ją przypadkiem przebić, a 
 - **Minusy:** nie każda płyta jest szczelna, wszystko zależy od taśm
 - **Wybierz, gdy:** i tak chcesz mocnej ściany do wieszania szafek
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Ściana z wentylowaną elewacją, mały budżet | folia |
+| Budowa w mokrym sezonie, dach słabo oddycha | membrana inteligentna |
+| Dużo szafek i półek na ścianach | płyta OSB |
+
+## Przykład
+
+W dniu próby szczelności przyłóż mokrą dłoń do gniazdek i narożników. Zimny strumyk powietrza wskazuje dziurę. Zaklejenie jej teraz trwa minutę, po płytach zajmie dzień.
+
+## Na co patrzeć
+
+- [ ] osobna warstwa na kable przed folią
+- [ ] taśmy systemowe, a nie pakowe
+- [ ] wynik próby na piśmie
+
 ## O co zapytać
 
 1. Jaką taśmą kleicie zakłady i jak uszczelniacie puszki oraz rury?

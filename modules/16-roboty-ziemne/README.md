@@ -34,6 +34,22 @@ Maszyna ubija tylko ograniczoną grubość, dlatego układa się cienkie warstwy
 
 Trzeba ją zebrać i odprowadzić bez rozmywania dna. Rozmoczoną warstwę usuwa się i zastępuje materiałem wskazanym przez geotechnika. Nie betonuje się w wodzie „bo beton wyprze”. Przy ciągłym napływie potrzebny jest plan odwodnienia.
 
+### Bezpieczny wykop
+
+*Kiedy ściana ziemi może runąć?*
+
+Ziemia trzyma się pionowo tylko pozornie, zwłaszcza po deszczu. Głębszy wykop potrzebuje skarp albo rozpór, a hałda i ciężarówka muszą stać z dala od krawędzi. Nikt nie wchodzi do wąskiego rowu głębszego niż metr bez zabezpieczenia. Na noc wykop trzeba ogrodzić.
+
+### Co zostaje w ziemi przed fundamentem
+
+*O czym łatwo zapomnieć?*
+
+- przepusty na wodę, prąd, internet i ogród
+- rury kanalizacji ze spadkiem, sprawdzone wodą
+- uziom, czyli stalowa taśma dla instalacji elektrycznej
+- przewód do pompy ciepła i do bramy
+- zdjęcia tego wszystkiego z miarką
+
 ## Źródła
 
 Piasek i pospółkę zagęszcza się warstwami, zwykle po 20–30 cm, a pod podłogą nawet po 10–15 cm. Pod podłogą na gruncie wymaga się wskaźnika co najmniej 0,95.

@@ -40,6 +40,24 @@ Niska taca z odpływem lub czujnikiem. Zbiera małe wycieki spod pralki lub zaso
 - **Minusy:** mała pojemność
 - **Wybierz, gdy:** kratki nie da się już zrobić
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budujesz i wylewki jeszcze nie ma | kratka w podłodze i spadek |
+| Dom gotowy, często pusty | czujnik i zawór odcinający |
+| Pralka na piętrze | taca, a do tego czujnik |
+
+## Przykład
+
+Zrób próbę: wylej na podłogę wiadro wody. Jeśli płynie do kratki, a nie pod drzwi, spadek jest dobry. Zrób to przed ustawieniem urządzeń, bo później nic już nie poprawisz.
+
+## Na co patrzeć
+
+- [ ] spadek w stronę kratki
+- [ ] próg lub uszczelka przy drzwiach do pokoi
+- [ ] główny zawór wody opisany i pod ręką
+
 ## O co zapytać
 
 1. Gdzie trafi woda z zaworu bezpieczeństwa zasobnika?

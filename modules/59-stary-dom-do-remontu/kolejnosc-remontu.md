@@ -40,6 +40,24 @@ Jedna duża budowa. Kończysz najszybciej, bo ekipy pracują bez omijania mebli.
 - **Minusy:** potrzebna cała kwota i dobry projekt
 - **Wybierz, gdy:** masz budżet i gdzie mieszkać
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dach cieknie | najpierw suchy i bezpieczny dom |
+| Musisz mieszkać na miejscu | jedna część do mieszkania |
+| Masz pełny budżet i mieszkanie | wszystko naraz |
+
+## Przykład
+
+Ktoś odnawia podłogi, a pół roku później wymienia instalację elektryczną. Bruzdy w świeżych ścianach i pył na parkiecie kosztują drugi remont. Kolejność od dachu w dół i od brudnego do czystego chroni przed tym.
+
+## Na co patrzeć
+
+- [ ] przegląd dachu, komina i prądu przed pierwszą zimą
+- [ ] plan wszystkich rur i kabli przed tynkami
+- [ ] odcięcie kurzu od części, w której mieszkasz
+
 ## O co zapytać
 
 1. Co zniszczy się samo, jeśli poczeka rok?

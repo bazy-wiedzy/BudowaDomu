@@ -40,6 +40,24 @@ Szafy jedna nad drugą, a w stropie zaplanowany otwór. Dziś są to dwie zwykł
 - **Minusy:** zajmuje miejsce na obu piętrach
 - **Wybierz, gdy:** budujesz duży dom na dziesięciolecia
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Dom z sypialnią na dole | pełne życie na parterze |
+| Projekt ma schody jednobiegowe | poszerz je i zostaw gniazdo na krzesełko |
+| Ktoś w rodzinie już ma trudności z chodzeniem | miejsce na windę |
+
+## Przykład
+
+Szyb małej windy zajmuje mniej więcej tyle co szafa 1,2 na 1,4 m. Na planie rysujesz więc dwie szafy, jedną nad drugą, i zaznaczasz otwór w stropie. Do czasu, aż będą potrzebne, trzymasz w nich kurtki i pościel.
+
+## Na co patrzeć
+
+- [ ] gniazdo u góry i na dole schodów
+- [ ] ściana, która utrzyma szynę
+- [ ] otwór narysowany przez konstruktora
+
 ## O co zapytać
 
 1. Czy konstruktor może przewidzieć otwór w stropie na przyszłość?

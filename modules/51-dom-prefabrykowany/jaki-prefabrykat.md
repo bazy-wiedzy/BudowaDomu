@@ -45,6 +45,24 @@ Przyjeżdżają całe segmenty z łazienką i instalacją. Większość prac ko�
 - **Minusy:** ograniczona szerokość pomieszczeń, transport, wąskie drogi
 - **Wybierz, gdy:** dom jest mały, a dojazd szeroki
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Zwykła działka, zależy Ci na cieple | panele drewniane |
+| Hałas ulicy, lubisz masywne ściany | betonowe lub keramzytowe |
+| Mały dom, bardzo krótki czas na budowie | moduły |
+
+## Przykład
+
+Przejedź trasą, którą pojedzie ciężarówka. Niski wiadukt, ciasny zakręt albo linia energetyczna nad drogą mogą wykluczyć moduły. Zrób zdjęcia i wyślij producentowi przed podpisaniem umowy.
+
+## Na co patrzeć
+
+- [ ] dom pokazowy lub zamieszkany, który możesz obejrzeć
+- [ ] dokumenty dopuszczające system
+- [ ] miejsce na dźwig i jego zasięg
+
 ## O co zapytać
 
 1. Czy mogę obejrzeć fabrykę i dom sprzed pięciu lat?

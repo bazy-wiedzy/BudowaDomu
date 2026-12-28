@@ -40,6 +40,24 @@ Ustalenie trybu z urzędem, często z oceną tego, co stoi. Potrzebna, gdy pozwo
 - **Minusy:** ryzyko, czas i brak pewności
 - **Wybierz, gdy:** pozwolenie wygasło
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Budowa zgodna z projektem | przeniesienie pozwolenia |
+| Okna lub ściany są w innych miejscach | przeniesienie i zmiana projektu |
+| Brak dziennika, lata przerwy | nowa procedura, po rozmowie z urzędem |
+
+## Przykład
+
+Pozwolenie może stracić ważność, gdy budowa stoi dłużej niż trzy lata. Datę ostatniego wpisu w dzienniku sprawdź przed ceną. Od niej zależy, czy kupujesz dom w budowie, czy stertę problemów.
+
+## Na co patrzeć
+
+- [ ] oryginał dziennika i projektu
+- [ ] zgoda poprzedniego inwestora na piśmie
+- [ ] porównanie projektu z tym, co stoi
+
 ## O co zapytać
 
 1. Kiedy pozwolenie stało się ostateczne?

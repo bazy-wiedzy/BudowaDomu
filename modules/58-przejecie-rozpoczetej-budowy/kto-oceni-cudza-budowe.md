@@ -40,6 +40,24 @@ Odkrywki, pomiary, badanie betonu i wnioski na piśmie. Ktoś odsłania fundamen
 - **Minusy:** koszt i czas, potrzebna zgoda sprzedającego
 - **Wybierz, gdy:** budowa stała lub brakuje dokumentów
 
+## Twoja sytuacja
+
+| Sytuacja | Od czego zacząć |
+|----------|-----------------|
+| Pierwsza wizyta | własne oględziny |
+| Poważnie myślisz o zakupie | inspektor |
+| Mur bez dachu od lat lub brak papierów | ekspertyza konstruktora |
+
+## Przykład
+
+Zabierz śrubokręt, latarkę i poziomicę. Wbij śrubokręt w zaprawę: jeśli się kruszy jak piasek, zapisz to. Potem przyłóż poziomicę do ścian i sprawdź, czy woda stoi w środku.
+
+## Na co patrzeć
+
+- [ ] zdjęcia fundamentu i izolacji z czasu budowy
+- [ ] stan prętów wystających z betonu
+- [ ] ślady wody na stropie i ścianach
+
 ## O co zapytać
 
 1. Które elementy da się ocenić tylko po odkrywce?

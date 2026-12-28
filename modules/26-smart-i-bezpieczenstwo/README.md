@@ -30,6 +30,34 @@ Na kopii rzutu zaznacz internet, telewizję, kamery, domofon, czujki, rolety, br
 
 Wybieraj urządzenia, które działają lokalnie i mają zwykły przycisk. Światło, ogrzewanie i brama powinny działać bez internetu. Zapisz hasła i konfigurację w teczce domu. Popularny otwarty standard ułatwia wymianę części.
 
+### Lista kabli przed tynkami
+
+*Co położyć, nawet jeśli nic jeszcze nie kupujesz?*
+
+| Dokąd | Po co |
+|-------|-------|
+| sufit korytarza na każdym piętrze | punkt Wi-Fi |
+| biurka i telewizor | internet kablem |
+| narożniki elewacji | kamery |
+| drzwi, okna i brama | czujniki, rolety, domofon |
+| kotłownia i licznik | sterowanie i pomiary |
+| dach i ogród | antena, stacja pogodowa, robot koszący |
+
+### Hasła i prywatność
+
+*Kto jeszcze widzi Twój dom?*
+
+Zmień hasła fabryczne w kamerze, routerze i sterownikach. Włącz automatyczne aktualizacje i osobną sieć dla urządzeń. Instalator po zakończeniu prac przekazuje Ci konto właściciela i usuwa własny dostęp. Kamery kieruj na swój teren, a gości uprzedź, że nagrywasz.
+
+### Czujniki, które naprawdę ratują
+
+*Od czego zacząć z małym budżetem?*
+
+1. dym na każdej kondygnacji
+2. tlenek węgla przy każdym spalaniu i blisko sypialni
+3. zalanie pod pralką, zmywarką i zasobnikiem
+4. otwarcie drzwi i okien na parterze
+5. zawór odcinający wodę
 
 ## Więcej w bazie Elektryka
 
