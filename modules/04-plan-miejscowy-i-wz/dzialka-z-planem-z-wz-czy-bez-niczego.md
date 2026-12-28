@@ -63,6 +63,7 @@ Decyzja WZ mówi: dach dwuspadowy 35–45 stopni, szerokość frontu do 12 m. Ty
 1. Czy gmina ma już plan ogólny i co mówi o tym miejscu?
 2. Czy WZ da się przenieść na mnie i kto to załatwi?
 3. Czy mój projekt mieści się we wszystkich punktach decyzji?
+4. Czy sprzedający sam złoży wniosek o WZ, zanim podpiszemy umowę końcową?
 
 ## Najczęstsza pomyłka
 
@@ -71,6 +72,8 @@ Decyzja WZ mówi: dach dwuspadowy 35–45 stopni, szerokość frontu do 12 m. Ty
 ## Uwaga
 
 ⚠️ Dla wniosków złożonych od 1 września 2026 r. gmina bez obowiązującego planu ogólnego nie wyda nowej WZ.
+
+⚠️ **Od 1 stycznia 2027 r.** decyzję WZ dostaje tylko ten, kto ma prawo do dysponowania działką na cele budowlane. Jako kupujący potrzebujesz więc sprzedającego: to on składa wniosek albo daje Ci takie prawo w umowie. Szczegóły: [warunki zabudowy po reformie](README.md#warunki-zabudowy-po-reformie).
 
 ---
 

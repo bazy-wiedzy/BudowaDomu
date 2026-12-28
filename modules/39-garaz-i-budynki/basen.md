@@ -8,6 +8,8 @@
 
 Zacznij od taniego basenu sezonowego i sprawdź, jak często ktoś z niego korzysta.
 
+Koszty, bezpieczeństwo dzieci i formalności: [basen i sauna](../75-basen-i-sauna/README.md).
+
 ## Opcje na rysunku
 
 ![Basen: A Rozporowy lub stelażowy, B Wkopany z tworzywa lub kompozytu, C Betonowy, D Staw kąpielowy](../../assets/schematy/abc-basen.svg)
@@ -75,7 +77,7 @@ Kup basen za kilkaset złotych i zapisuj na kalendarzu dni, w których ktoś pł
 ## O co zapytać
 
 1. Ile rocznie kosztuje prąd, chemia, woda i serwis?
-2. Czy potrzebuję zgłoszenia?
+2. Czy basen przekracza 50 m²? Mniejszy przy domu jednorodzinnym nie wymaga zgłoszenia od 7 stycznia 2026 r.
 3. Dokąd odprowadzę wodę na zimę?
 
 ## Najczęstsza pomyłka

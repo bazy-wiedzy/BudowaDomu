@@ -78,6 +78,10 @@ Stały dach o głębokości 4 m zabiera słońce z salonu także w styczniu. Prz
 2. Czy potrzebne jest zgłoszenie lub pozwolenie?
 3. Kto uszczelni styk z elewacją?
 
+## Formalności
+
+Taras do 35 m² z dachem do 35 m² nie wymaga formalności, większy trzeba zgłosić. Cała lista: [co postawisz bez formalności](../39-garaz-i-budynki/co-bez-formalnosci.md).
+
 ## Najczęstsza pomyłka
 
 ⚠️ Przykręcenie ciężkiej markizy do samego styropianu na zwykłych kołkach.

@@ -8,7 +8,7 @@
 
 | Pozycja | Orientacyjnie | Źródło |
 |---------|---------------|--------|
-| WZ, gdy nie jesteś właścicielem | 598 zł | [Urząd Miasta Mysłowice](https://archiwum.myslowice.pl/media/Jak-zalatwic-sprawe.pdf) |
+| WZ, gdy nie jesteś właścicielem, ale masz prawo do dysponowania działką | 598 zł | [Urząd Miasta Mysłowice](https://archiwum.myslowice.pl/media/Jak-zalatwic-sprawe.pdf) |
 | Podział na dwie działki | 3 500–4 600 zł netto | [HomePortal](https://homeportal.pl/artykul/podzial-dzialki-krok-po-kroku-ile-kosztuje-ile-trwa-i-kto-placi-za-wznowienie-granic/) |
 | Zjazd z drogi gminnej | ok. 8 000–12 000 zł | [Domknijto](https://domknijto.pl/poradnik/zjazd-z-drogi-na-dzialke-zezwolenie-zarzadcy) |
 | Projekt zjazdu | 1 000–3 000 zł | jak wyżej |

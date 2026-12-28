@@ -36,6 +36,15 @@ To dokument dla całej gminy, który zastąpił studium. Dzieli teren na strefy 
 
 Dla wniosków złożonych od 1 września 2026 r. nowa decyzja jest możliwa tylko tam, gdzie obowiązuje plan ogólny. Nowe decyzje są ważne 5 lat od uprawomocnienia. Bezterminowe pozostały te prawomocne przed 1 stycznia 2026 r. lub wydane w sprawach wszczętych przed 16 października 2025 r. Szczegóły i źródła: [RESOURCES](../../RESOURCES.md).
 
+![Do 31 grudnia 2026 o warunki zabudowy może wystąpić każdy, od 1 stycznia 2027 tylko osoba z prawem do dysponowania działką na cele budowlane](../../assets/schematy/f-wz-2027.svg)
+
+**Od 1 stycznia 2027 r.** decyzję WZ dostaje tylko ten, kto ma prawo do dysponowania działką na cele budowlane, i składa o tym oświadczenie. Dawna rada „wystąp o warunki, zanim kupisz” wymaga więc udziału sprzedającego. Są dwie drogi:
+
+1. **Wniosek składa sprzedający**, a po zakupie występujesz o przeniesienie decyzji na siebie.
+2. **Umowa ze sprzedającym daje Ci prawo do dysponowania działką na cele budowlane** i wniosek składasz sam. Zwykła zgoda na złożenie wniosku może nie wystarczyć, więc treść umowy ustal z notariuszem lub prawnikiem.
+
+W obu przypadkach umowa przedwstępna powinna zależeć od uzyskania WZ. Sprawy wszczęte do końca 2026 r. toczą się po staremu. Źródła: [Murator](https://muratordom.pl/prawo/formalnosci-budowlane/koniec-z-uzyskiwaniem-wuzetek-na-cudze-dzialki-wazna-zmiana-dla-inwestorow-wchodzi-juz-za-kilka-dni-aa-cego-yXBV-26vk.html), [Kancelarium](https://kancelarium.pl/aktualnosci/dzialka-bez-planu-ogolnego-czy-dostaniesz-warunki-zabudowy).
+
 ### Działka rolna, leśna i odrolnienie
 
 *Czy na tanim gruncie rolnym da się legalnie zbudować dom?*

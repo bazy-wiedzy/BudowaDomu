@@ -56,6 +56,7 @@ Sprzedający dostał lepszą ofertę i się wycofuje. Przy zwykłej umowie pisem
 
 - [ ] numer księgi wieczystej i wszyscy właściciele w umowie
 - [ ] termin umowy końcowej i warunki, od których zależy
+- [ ] kto występuje o warunki zabudowy: od 2027 r. potrzebne jest prawo do dysponowania działką na cele budowlane, więc zapisz to w umowie
 - [ ] co się dzieje z wpłatą, gdy bank odmówi albo wyjdzie wada działki
 
 ## O co zapytać

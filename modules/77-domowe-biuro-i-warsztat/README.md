@@ -55,7 +55,9 @@ Biurko z regulowaną wysokością warto wybrać, gdy przy tym samym blacie pracu
 
 Sam adres firmy i laptop na stole zwykle nie podnoszą podatku od nieruchomości. Wyższą stawkę płaci się za część domu zajętą **wyłącznie** na działalność. Najwyższe stawki w 2026 r. to 1,25 zł za m² części mieszkalnej i 35,53 zł za m² części firmowej, a dokładną ustala gmina.
 
-Przykład: gabinet 12 m² tylko dla firmy to najwyżej ok. 426 zł rocznie zamiast 15 zł. Pokój, w którym także śpią goście, zwykle traktuje się inaczej.
+Od 1 stycznia 2027 r. limity rosną do 1,29 zł i 36,49 zł.
+
+Przykład na 2027 r.: gabinet 12 m² tylko dla firmy to najwyżej ok. 438 zł rocznie zamiast 15,50 zł. Pokój, w którym także śpią goście, zwykle traktuje się inaczej.
 
 Gabinet z klientami, warsztat usługowy lub salon mogą wymagać zgłoszenia zmiany sposobu użytkowania w starostwie, zgodności z planem miejscowym i wymagań sanitarnych lub przeciwpożarowych. Zapytaj projektanta, gminę i księgowego, zanim zaczniesz remont.
 
@@ -89,6 +91,7 @@ Posadzka: żywica lub utwardzony beton łatwo się czyści, a mata pod nogami os
 - [Murator: biuro w domu, rady architekta](https://muratordom.pl/wnetrza/inne-pomieszczenia/biuro-w-domu-architekt-radzi-jak-je-urzadzic-i-na-co-zwrocic-uwage-aa-gWEs-P8un-GCjP.html)
 - [ABB: domowe biuro, ustawienie biurka](https://new.abb.com/news/pl/detail/126294/home-office-nowa-rzeczywistosc-pracy)
 - [ING Księgowość: działalność w domu, stawki 2026](https://www.ingksiegowosc.pl/news/prowadzenie-firmy/dzialalnosc-gospodarcza-w-mieszkaniu)
+- [Warszawa w Pigułce: stawki na 2027 r.](https://warszawawpigulce.pl/wlasciciele-domow-i-mieszkan-moga-zaplacic-wiecej-od-stycznia-nowe-stawki-podatku-niektorych-czekaja-spore-wydatki/)
 - [Omega: kiedy lokal jest zajęty na firmę](https://biuro-rachunkowe-omega.pl/aktualnosci/podatek-od-nieruchomosci-2026/)
 - [Oferteo: instalacja elektryczna w garażu](https://www.oferteo.pl/artykuly/instalacja-elektryczna-w-garazu)
 - [Elektryk.io: garaż i warsztat, obwody](https://elektryk.io/instalacje-elektryczne/jak-zrobic-instalacje-elektryczna-w-garazu-schemat-przekroje-i-zabezpieczenia)

@@ -19,6 +19,7 @@ Rysunki w `assets/schematy/` powstają z tych skryptów w Pythonie (bez dodatkow
 | `rys_auto.py` | automatyka domu, 12 rysunków |
 | `rys_nowe9.py` | wynajem, basen, sauna |
 | `rys_ogrod.py` | ogród, drzewa, biuro, warsztat |
+| `rys_formal.py` | formalności przy małych budowlach, warunki zabudowy |
 | `rys_liczby.py` | wymiary do odbiorów: schody, łazienka, mur, komin, beton |
 | `rys_ceny.py` | wykresy cen opcji i sekcje „Ile to kosztuje” |
 | `rys_dzialka.py` | pusta działka: media, zjazd, wykopy, odległości |

@@ -92,6 +92,10 @@ Wykop dołek głęboki na 30 cm i wlej wiadro wody. Po namoczeniu wlej drugie i 
 2. Co na to gmina i sąsiad?
 3. Czy jest dotacja na zbiornik?
 
+## Formalności
+
+Zbiornik na deszczówkę do 5 m³ nie wymaga formalności, a od 5 do 15 m³ potrzebne jest zgłoszenie. Cała lista: [co postawisz bez formalności](../39-garaz-i-budynki/co-bez-formalnosci.md).
+
 ## Najczęstsza pomyłka
 
 ⚠️ Wypuszczenie rynien na trawnik przy granicy. Woda płynie do sąsiada, a przepisy zabraniają kierowania jej na cudzy grunt.

@@ -33,6 +33,8 @@ Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
 
 ## Co sprawdzić jako inwestor
 
+Do druku: [odbiór terenu i ogrodu](../listy-kontrolne/odbior-ogrodu.md).
+
 | Co | Jak | Dobrze, gdy |
 |----|-----|-------------|
 | Woda nie płynie do domu | polewaj wężem lub obejrzyj po deszczu | spadek na zewnątrz |

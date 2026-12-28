@@ -55,7 +55,7 @@ Budowa bez wymaganej zgody lub z istotną zmianą bez decyzji może zostać wstr
 
 ## Źródła
 
-Na pozwolenie urząd ma do 65 dni od kompletnego wniosku. Na sprzeciw do zgłoszenia ma 21 dni, a skrócenie tego terminu do 14 było na razie projektem. Przed złożeniem sprawdź aktualny tekst ustawy.
+Na pozwolenie urząd ma do 65 dni od kompletnego wniosku. Na sprzeciw do zgłoszenia ma 21 dni. Część poradników podaje już 14 dni, ale jednolity tekst ustawy z 2026 r. nadal mówi o 21. Krótszy termin dotyczy tylko wybranych zgłoszeń. Przed złożeniem sprawdź aktualny tekst ustawy.
 
 - [Rankomat: pozwolenie na budowę, koszt i czas](https://rankomat.pl/nieruchomosci/ile-kosztuje-pozwolenie-na-budowe)
 - [Gazeta Prawna: zmiany w 2026](https://www.gazetaprawna.pl/prawnik/orzecznictwo/artykuly/10967468,zmiany-w-prawie-budowlanym-od-2026-co-sie-zmienia-dla-inwestorow-i-s.html)

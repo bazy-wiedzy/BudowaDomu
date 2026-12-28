@@ -18,7 +18,7 @@ Najpierw trzeba ustalić, czy na działce w ogóle wolno postawić dom. Reszta w
 1. **Zapytaj gminę o plan ogólny.** Dla wniosków składanych od 1 września 2026 r. nowe WZ są możliwe tam, gdzie obowiązuje plan ogólny, i na terenie oznaczonym jako obszar uzupełnienia zabudowy.
 2. **Zbierz dokumenty:** mapę zasadniczą (albo ewidencyjną, gdy zasadniczej nie ma), potwierdzenie dostępu do drogi, dokumenty o mediach.
 3. **Opisz dom z zapasem.** Podaj przedział powierzchni, wysokość, kąt i układ dachu, liczbę miejsc postojowych, garaż. Zbyt dokładny opis zwiąże Ci ręce.
-4. **Złóż wniosek** na urzędowym formularzu. Właściciel działki nie płaci opłaty skarbowej. Kto właścicielem nie jest, płaci 598 zł.
+4. **Złóż wniosek** na urzędowym formularzu. **Od 1 stycznia 2027 r.** decyzję WZ dostaje tylko ten, kto ma prawo do dysponowania działką na cele budowlane, na przykład właściciel. Właściciel nie płaci opłaty skarbowej, inna uprawniona osoba płaci 598 zł. Kupujesz dopiero działkę? Wniosek składa sprzedający albo Ty, na podstawie umowy, która daje Ci takie prawo.
 5. **Pilnuj pism.** Urząd prosi o uzupełnienia, a termin na odpowiedź jest krótki.
 6. **Przeczytaj projekt decyzji i samą decyzję:** linia zabudowy, szerokość elewacji, wysokość, dach, obsługa komunikacyjna, media.
 7. **Poczekaj, aż będzie ostateczna.** Sąsiedzi mogą się odwołać.

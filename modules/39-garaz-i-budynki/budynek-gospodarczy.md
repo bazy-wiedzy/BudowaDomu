@@ -75,7 +75,7 @@ Wypisz, co stoi dziś w piwnicy lub garażu: cztery rowery, opony, kosiarka, nar
 
 ## O co zapytać
 
-1. Czy wystarczy zgłoszenie, czy nic nie trzeba?
+1. Czy wystarczy zgłoszenie, czy nic nie trzeba? Sprawdź [listę z limitami](co-bez-formalnosci.md).
 2. Na czym będzie stał?
 3. Czy zmieści się taczka i otwarte drzwi?
 

@@ -85,6 +85,12 @@ Zostawione drzewo ogrodź deskami na czas budowy w szerokości korony. Nie skła
 - [ ] trawnik podlewany rano, a nie w południe
 - [ ] bez nawozu w pierwszych tygodniach po posadzeniu
 
+### Odbiór prac
+
+*Co sprawdzić, zanim zapłacisz?*
+
+Pełna lista z kratkami: [odbiór terenu i ogrodu](../../listy-kontrolne/odbior-ogrodu.md), także jako [PDF](../../pdf/odbior-ogrodu.pdf).
+
 ### Czego nie zapomnieć
 
 *Co wraca jako żal po roku?*

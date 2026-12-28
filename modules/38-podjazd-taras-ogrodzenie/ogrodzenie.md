@@ -52,6 +52,10 @@ Działka 25 na 40 m ma 130 m obwodu. Różnica 200 zł na metrze to 26 tys. zł.
 2. Czy sąsiad dorzuci się do wspólnego odcinka?
 3. Gdzie staną śmietnik, licznik i skrzynka?
 
+## Formalności
+
+Ogrodzenie do 2,2 m nie wymaga zgłoszenia, wyższe już tak. Cała lista: [co postawisz bez formalności](../39-garaz-i-budynki/co-bez-formalnosci.md).
+
 ## Najczęstsza pomyłka
 
 ⚠️ Pełna podmurówka na terenie ze spadkiem. Woda zbiera się przed nią albo u sąsiada.

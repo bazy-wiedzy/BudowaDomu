@@ -23,7 +23,7 @@ Garaż ma być też warsztatem? Prąd, układ i bezpieczeństwo: [domowe biuro i
 
 *Które budynki wymagają zgłoszenia, a które nie?*
 
-Lista zależy od rodzaju, powierzchni, liczby obiektów na działce i planu miejscowego. Część wymaga zgłoszenia, a część zwalnia się z obu formalności. Przepisy zmieniły się w 2026 r., więc przed zakupem domku lub wiaty sprawdź aktualny art. 29 Prawa budowlanego albo zapytaj starostwo.
+Od 7 stycznia 2026 r. więcej rzeczy przy domu nie wymaga żadnych formalności. Wiatę do 50 m² postawisz od razu, ale garaż do 35 m² trzeba zgłosić. Cała lista z limitami i pułapkami: [co postawisz bez formalności](co-bez-formalnosci.md).
 
 ### Wilgoć i wentylacja garażu
 

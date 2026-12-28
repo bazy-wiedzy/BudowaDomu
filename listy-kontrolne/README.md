@@ -19,6 +19,7 @@ Do wydrukowania albo otwarcia w telefonie na miejscu.
 | [Oględziny starego domu](../modules/59-stary-dom-do-remontu/README.md#oględziny-przed-zakupem) | przed zakupem | [59](../modules/59-stary-dom-do-remontu/README.md) |
 | [Zanim kupisz wąską działkę](../modules/61-waska-dzialka/README.md#zanim-kupisz-wąską-działkę) | przed zakupem | [61](../modules/61-waska-dzialka/README.md) |
 | [Piwnica przed zasypaniem](../modules/62-piwnica/README.md#odbiór-przed-zasypaniem) | po izolacji, przed ziemią | [62](../modules/62-piwnica/README.md) |
+| [Odbiór terenu i ogrodu](odbior-ogrodu.md) | po pracach wokół domu | [28](../proces/28-teren-wokol-domu.md), [76](../modules/76-ogrod-krok-po-kroku/README.md) |
 | [Kable przed tynkami](kable-przed-tynkami.md) | po ułożeniu przewodów, przed tynkarzami | [16](../proces/16-instalacja-elektryczna-i-niskopradowa.md), [70](../modules/70-przewody-pod-automatyke/README.md) |
 | [Automatyka przed tynkami](../modules/70-przewody-pod-automatyke/README.md#odbiór-przed-tynkami) | po ułożeniu przewodów | [70](../modules/70-przewody-pod-automatyke/README.md) |
 
@@ -30,5 +31,6 @@ Kartki A4 z kratkami, miejscem na notatki i rysunkami „dobrze / źle”.
 - [Działka od zera (PDF)](../pdf/dzialka-od-zera.pdf)
 - [Przed zakupem działki (PDF, 2 strony)](../pdf/przed-zakupem-dzialki.pdf)
 - [Przed betonowaniem fundamentów (PDF, 2 strony)](../pdf/przed-betonowaniem-fundamentow.pdf)
+- [Odbiór terenu i ogrodu (PDF)](../pdf/odbior-ogrodu.pdf)
 - [Kable przed tynkami (PDF)](../pdf/kable-przed-tynkami.pdf)
 - [Odbiory wszystkich etapów (PDF, osobna kartka na każdy etap)](../pdf/odbiory-etapow.pdf)
