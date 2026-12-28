@@ -53,6 +53,11 @@ Wyższa bariera. Jedno dobrze ustawione drzewo zasłania okno na piętrze sąsia
 - **Minusy:** liście, korzenie, odległość od domu
 - **Wybierz, gdy:** sąsiad ma okna na piętrze
 
+## Na zdjęciach
+
+![Gabion jako osłona w ogrodzie. Zatrzymuje spojrzenia i część hałasu, ale zajmuje sporo miejsca.](../../assets/foto/gabion-mur.jpg)
+*Gabion jako osłona w ogrodzie. Zatrzymuje spojrzenia i część hałasu, ale zajmuje sporo miejsca.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

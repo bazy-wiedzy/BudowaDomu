@@ -6,6 +6,9 @@
 
 Dwie lub trzy tafle z gazem między nimi.
 
+![Okna czekają na montaż oparte pionowo, w folii. Tak samo powinny stać u Ciebie, nigdy na płasko.](../assets/foto/okna-dostawa.jpg)
+*Okna czekają na montaż oparte pionowo, w folii. Tak samo powinny stać u Ciebie, nigdy na płasko.*
+
 - **Gdzie się stosuje:** okna i drzwi tarasowe
 - **Jak czytać oznaczenia:**
     - Ug, np. 0,5

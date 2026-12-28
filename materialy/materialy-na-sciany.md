@@ -32,6 +32,9 @@ Lekkie bloczki pełne porów z powietrzem. Łatwo je ciąć i są stosunkowo cie
 
 Wypalona glina z drobnymi porami i pionowymi kanałami.
 
+![Pustaki z ceramiki poryzowanej. Boki wchodzą w siebie jak puzzle, więc pionowej spoiny się nie robi.](../assets/foto/pustaki-poryzowane.jpg)
+*Pustaki z ceramiki poryzowanej. Boki wchodzą w siebie jak puzzle, więc pionowej spoiny się nie robi.*
+
 - **Gdzie się stosuje:** ściany nośne i działowe
 - **Jak czytać oznaczenia:**
     - klasa wytrzymałości
@@ -46,6 +49,9 @@ Wypalona glina z drobnymi porami i pionowymi kanałami.
 ## Silikat
 
 Ciężkie bloczki z piasku, wapna i wody. Bardzo ciche i mocne.
+
+![Pojedyncza cegła silikatowa z miarką. Wymiary sprawdzisz sam zaraz po dostawie.](../assets/foto/cegla-silikatowa.jpg)
+*Pojedyncza cegła silikatowa z miarką. Wymiary sprawdzisz sam zaraz po dostawie.*
 
 - **Gdzie się stosuje:** ściany nośne, ściany między sypialniami
 - **Jak czytać oznaczenia:**

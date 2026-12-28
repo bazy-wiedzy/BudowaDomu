@@ -21,6 +21,9 @@ Podwieszaj tylko tam, gdzie coś ukrywasz: kanały, oświetlenie, klimatyzację.
 ![Sufit z płyt po pierwszym szpachlowaniu łączeń i wkrętów.](../../assets/foto/sufit-gk.jpg)
 *Sufit z płyt po pierwszym szpachlowaniu łączeń i wkrętów.*
 
+![Taśma i szpachelki do łączeń płyt. Bez taśmy po pierwszej zimie pokażą się rysy.](../../assets/foto/narzedzia-gk.jpg)
+*Taśma i szpachelki do łączeń płyt. Bez taśmy po pierwszej zimie pokażą się rysy.*
+
 ## A. Tynk na stropie
 
 Gładki strop malowany. Zachowujesz całą wysokość pokoju i nic nie może spaść ani skrzypieć. Kable do lamp trzeba położyć wcześniej, w bruzdach lub na stropie.

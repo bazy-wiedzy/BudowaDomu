@@ -68,6 +68,9 @@ Powłoka pod płytkami.
 
 Zatrzymuje wodę, a wypuszcza parę.
 
+![Rura przechodzi przez membranę. Niebieska taśma otula ją dookoła bez żadnej przerwy. Tak ma wyglądać każde przejście.](../assets/foto/uszczelnienie-rury-w-membranie.jpg)
+*Rura przechodzi przez membranę. Niebieska taśma otula ją dookoła bez żadnej przerwy. Tak ma wyglądać każde przejście.*
+
 - **Gdzie się stosuje:** pod pokryciem dachu, na ścianie szkieletowej
 - **Jak czytać oznaczenia:**
     - Sd: im mniejsze, tym łatwiej przepuszcza parę

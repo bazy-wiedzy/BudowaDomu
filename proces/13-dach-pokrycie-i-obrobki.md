@@ -30,6 +30,12 @@ Dom przestaje moknąć. Przecieki powstają zwykle na stykach, a nie na środku 
 ![Dom w trakcie budowy: jedna połać ma już pokrycie i okno dachowe, a obok widać gołą konstrukcję.](../assets/foto/budowa-zabrze-3.jpg)
 *Dom w trakcie budowy: jedna połać ma już pokrycie i okno dachowe, a obok widać gołą konstrukcję.*
 
+![Czarna membrana, na niej kontrłaty wzdłuż dachu i łaty w poprzek. Dachówka zawiśnie na łatach, a pod nią przepłynie powietrze.](../assets/foto/laty-i-kontrlaty.jpg)
+*Czarna membrana, na niej kontrłaty wzdłuż dachu i łaty w poprzek. Dachówka zawiśnie na łatach, a pod nią przepłynie powietrze.*
+
+![Warstwy dachu przy okapie: krokiew, membrana, kontrłaty, łaty, dachówka i rynna.](../assets/foto/okap-warstwy.png)
+*Warstwy dachu przy okapie: krokiew, membrana, kontrłaty, łaty, dachówka i rynna.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

@@ -49,6 +49,11 @@ Schowane w dachu lub elewacji. Z ulicy ich nie widać, bo leżą w grubości dac
 - **Minusy:** przeciek trafia w ścianę
 - **Wybierz, gdy:** dom jest minimalistyczny, a detal dopracowany
 
+## Na zdjęciach
+
+![Warstwy dachu przy okapie: krokiew, membrana, kontrłaty, łaty, dachówka i rynna.](../../assets/foto/okap-warstwy.png)
+*Warstwy dachu przy okapie: krokiew, membrana, kontrłaty, łaty, dachówka i rynna.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

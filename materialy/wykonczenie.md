@@ -38,6 +38,9 @@ Zaprawy o różnej przyczepności i elastyczności.
 
 Fuga wypełnia spoiny, a silikon elastycznie łączy płaszczyzny.
 
+![Fugowanie: masa trafia we wszystkie szczeliny, a nadmiar zmywa się, zanim stwardnieje.](../assets/foto/fugowanie.jpg)
+*Fugowanie: masa trafia we wszystkie szczeliny, a nadmiar zmywa się, zanim stwardnieje.*
+
 - **Gdzie się stosuje:** płytki
 - **Jak czytać oznaczenia:**
     - CG2 WA to mniejsza nasiąkliwość

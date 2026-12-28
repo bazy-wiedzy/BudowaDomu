@@ -40,6 +40,11 @@ Zabudowa na całej ścianie działa jak bufor. Ubrania i powietrze w szafie tłu
 - **Minusy:** słabsze tłumienie niskich dźwięków
 - **Wybierz, gdy:** budżet jest napięty
 
+## Na zdjęciach
+
+![Mur z cegły silikatowej: biały, ciężki i dobrze tłumiący hałas. Spoiny w kolejnych warstwach mijają się.](../../assets/foto/mur-silikatowy.jpg)
+*Mur z cegły silikatowej: biały, ciężki i dobrze tłumiący hałas. Spoiny w kolejnych warstwach mijają się.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

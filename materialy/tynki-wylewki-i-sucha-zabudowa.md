@@ -70,6 +70,9 @@ Warstwa rozkładająca obciążenie i ciepło.
 
 Gips między arkuszami kartonu.
 
+![Taśma i szpachelki do łączeń płyt. Bez taśmy po pierwszej zimie pokażą się rysy.](../assets/foto/narzedzia-gk.jpg)
+*Taśma i szpachelki do łączeń płyt. Bez taśmy po pierwszej zimie pokażą się rysy.*
+
 - **Gdzie się stosuje:** sufity, poddasza, ściany
 - **Jak czytać oznaczenia:**
     - A zwykła

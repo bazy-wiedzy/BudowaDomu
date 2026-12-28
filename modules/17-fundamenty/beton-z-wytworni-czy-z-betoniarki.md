@@ -31,6 +31,11 @@ Cement, kruszywo i woda w betoniarce. Ktoś odmierza łopatą, więc każda porc
 - **Minusy:** nierówna wytrzymałość
 - **Wybierz, gdy:** chodzi o osadzenie słupka lub drobną naprawę
 
+## Na zdjęciach
+
+![Pompa podaje beton na siatkę zbrojenia. Pręty leżą na podkładkach, a nie na ziemi.](../../assets/foto/betonowanie-pompa.jpg)
+*Pompa podaje beton na siatkę zbrojenia. Pręty leżą na podkładkach, a nie na ziemi.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

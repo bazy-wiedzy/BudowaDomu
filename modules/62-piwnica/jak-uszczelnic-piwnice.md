@@ -40,6 +40,11 @@ Podłoga i ściany z betonu wodoszczelnego, z taśmami w miejscach przerw. Dodat
 - **Minusy:** wymaga projektu, dobrej ekipy i nadzoru
 - **Wybierz, gdy:** woda stoi wysoko
 
+## Na zdjęciach
+
+![Ściana piwnicy przed zasypaniem: różowe płyty ocieplenia, a niżej czarna warstwa ochronna. Teraz jest ostatnia chwila na zdjęcia i poprawki.](../../assets/foto/sciana-piwnicy-izolacja.jpg)
+*Ściana piwnicy przed zasypaniem: różowe płyty ocieplenia, a niżej czarna warstwa ochronna. Teraz jest ostatnia chwila na zdjęcia i poprawki.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

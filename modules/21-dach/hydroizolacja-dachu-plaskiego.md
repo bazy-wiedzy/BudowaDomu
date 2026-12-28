@@ -55,6 +55,11 @@ Roślinność nad hydroizolacją. Rozchodniki chronią izolację przed słońcem
 - **Minusy:** ciężar i pielęgnacja
 - **Wybierz, gdy:** konstrukcja to uwzględnia
 
+## Na zdjęciach
+
+![Zielony dach z rozchodnikami. Na dole widać szeroki odpływ, który nie może zarosnąć.](../../assets/foto/dach-zielony.jpg)
+*Zielony dach z rozchodnikami. Na dole widać szeroki odpływ, który nie może zarosnąć.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

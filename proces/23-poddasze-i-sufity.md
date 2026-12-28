@@ -30,6 +30,9 @@ Najważniejsza warstwa jest cienka i zaraz zniknie: paroizolacja.
 ![Skutek nieszczelnej folii: wilgotne powietrze dostało się do ocieplenia i na drewnie wyrosła pleśń.](../assets/foto/paroizolacja-dziury-plesn.jpg)
 *Skutek nieszczelnej folii: wilgotne powietrze dostało się do ocieplenia i na drewnie wyrosła pleśń.*
 
+![Płyty gipsowo-kartonowe leżą na płasko, a w ścianach jest już wełna. Zanim znikną pod płytami, obejrzyj szczeliny.](../assets/foto/plyty-gk-i-welna.jpg)
+*Płyty gipsowo-kartonowe leżą na płasko, a w ścianach jest już wełna. Zanim znikną pod płytami, obejrzyj szczeliny.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

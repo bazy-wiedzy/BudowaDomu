@@ -32,6 +32,9 @@ Między sypialnią a łazienką: [cicha ściana](../45-cisza-w-domu/sciana-sypia
 ![Płyty gipsowe na paletach. Muszą leżeć płasko i sucho.](../../assets/foto/plyty-gk-stos.jpg)
 *Płyty gipsowe na paletach. Muszą leżeć płasko i sucho.*
 
+![Płyty gipsowo-kartonowe leżą na płasko, a w ścianach jest już wełna. Zanim znikną pod płytami, obejrzyj szczeliny.](../../assets/foto/plyty-gk-i-welna.jpg)
+*Płyty gipsowo-kartonowe leżą na płasko, a w ścianach jest już wełna. Zanim znikną pod płytami, obejrzyj szczeliny.*
+
 ## A. Beton komórkowy
 
 Lekkie bloczki 8–12 cm. Szybko się muruje i łatwo w nich wyciąć bruzdę pod kabel. Cienka ściana słabo tłumi rozmowy, więc nie dawaj jej między sypialniami.

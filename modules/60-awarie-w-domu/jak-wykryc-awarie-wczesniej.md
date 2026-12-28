@@ -40,6 +40,11 @@ Elektrozawór połączony z czujnikami. Zamyka dopływ, choć nikogo nie ma w do
 - **Minusy:** koszt, serwis, trzeba umieć otworzyć ręcznie
 - **Wybierz, gdy:** często wyjeżdżasz
 
+## Na zdjęciach
+
+![Czujka dymu na suficie. Raz w miesiącu naciśnij przycisk testu.](../../assets/foto/czujka-dymu.jpg)
+*Czujka dymu na suficie. Raz w miesiącu naciśnij przycisk testu.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

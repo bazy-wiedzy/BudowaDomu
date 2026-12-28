@@ -24,6 +24,9 @@ Jeśli w okolicy nie ma sprawdzonej ekipy cieśli, wybierz panele z fabryki. Naj
 ![Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.](../../assets/foto/prefabrykat-budowa.jpg)
 *Dźwig opuszcza gotową ścianę piętra. Okna są już osadzone, a na dole czeka złożony parter.*
 
+![Dach z gotowych wiązarów na domu szkieletowym. Trójkąty stoją gęsto i wypełniają strych.](../../assets/foto/wiazary-na-domu.jpg)
+*Dach z gotowych wiązarów na domu szkieletowym. Trójkąty stoją gęsto i wypełniają strych.*
+
 ## A. Cięcie i montaż na działce
 
 Cieśle składają ściany na płycie i podnoszą je ręcznie. Nie potrzebujesz dźwigu ani dużej ciężarówki. Drewno leży jednak na dworze, dlatego musi być suche, przykryte i mierzone wilgotnościomierzem.

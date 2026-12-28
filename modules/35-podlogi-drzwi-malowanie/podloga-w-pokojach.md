@@ -22,6 +22,11 @@ Na podłogówce sprawdź opór cieplny. Płytki przewodzą najlepiej, a deska wa
 | **D. Winyl** | średni | są dzieci i zwierzęta |
 | **E. Gres** | średni | wykańczasz kuchnię, hol i łazienkę |
 
+## Na zdjęciach
+
+![Podłoga na zatrzask, a obok cienki podkład. Podkład wyrównuje i wycisza, ale musi pasować do ogrzewania podłogowego.](../../assets/foto/podloga-na-klik.jpg)
+*Podłoga na zatrzask, a obok cienki podkład. Podkład wyrównuje i wycisza, ale musi pasować do ogrzewania podłogowego.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

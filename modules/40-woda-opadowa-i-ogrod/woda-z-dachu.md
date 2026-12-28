@@ -62,6 +62,11 @@ Odpływ do sieci. Rura odprowadza deszcz do gminnej sieci. Potrzebujesz zgody i 
 - **Minusy:** opłaty, wymagana zgoda
 - **Wybierz, gdy:** sieć istnieje, a grunt nie chłonie
 
+## Na zdjęciach
+
+![Beczka podłączona do rynny. Stoi na podwyższeniu, żeby zmieściła się konewka, i ma przelew na nadmiar wody.](../../assets/foto/beczka-na-deszczowke.jpg)
+*Beczka podłączona do rynny. Stoi na podwyższeniu, żeby zmieściła się konewka, i ma przelew na nadmiar wody.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

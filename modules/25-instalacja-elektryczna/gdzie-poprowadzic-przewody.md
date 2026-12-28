@@ -44,6 +44,11 @@ Trasy w przestrzeni sufitu. Łatwo dołożyć lub wymienić przewód, dopóki su
 - **Minusy:** tylko tam, gdzie jest sufit
 - **Wybierz, gdy:** planujesz zabudowę
 
+## Na zdjęciach
+
+![Zielona rurka na kabel w ściance z profili. Montuje się ją, zanim ściana dostanie drugą płytę.](../../assets/foto/peszel-w-sciance.jpg)
+*Zielona rurka na kabel w ściance z profili. Montuje się ją, zanim ściana dostanie drugą płytę.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

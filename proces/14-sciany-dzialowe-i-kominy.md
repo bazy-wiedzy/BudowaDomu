@@ -25,6 +25,9 @@ Układ pokoi staje się prawdziwy. Ostatnia tania chwila na drobne korekty.
 ![Domy na etapie ścian parteru. Wystające pręty to zbrojenie słupków, które zostaną zalane betonem.](../assets/foto/budowa-zabrze-4.jpg)
 *Domy na etapie ścian parteru. Wystające pręty to zbrojenie słupków, które zostaną zalane betonem.*
 
+![Zielona rurka na kabel w ściance z profili. Montuje się ją, zanim ściana dostanie drugą płytę.](../assets/foto/peszel-w-sciance.jpg)
+*Zielona rurka na kabel w ściance z profili. Montuje się ją, zanim ściana dostanie drugą płytę.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

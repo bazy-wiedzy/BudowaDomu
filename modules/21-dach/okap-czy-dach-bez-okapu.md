@@ -35,6 +35,11 @@ Dach wystaje poza ściany. Działa jak daszek czapki: osłania ścianę, okna i 
 - **Minusy:** zacieki, słońce, trudny detal rynny
 - **Wybierz, gdy:** elewacja jest odporna, a wykonawca doświadczony
 
+## Na zdjęciach
+
+![Ten sam układ przy szczycie: dachówka wystaje poza ścianę i osłania ją przed deszczem.](../../assets/foto/szczyt-dachu-warstwy.png)
+*Ten sam układ przy szczycie: dachówka wystaje poza ścianę i osłania ją przed deszczem.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

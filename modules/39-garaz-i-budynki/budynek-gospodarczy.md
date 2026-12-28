@@ -49,6 +49,11 @@ Trwały budynek. Wytrzyma tyle co dom i może mieć prąd, wodę oraz ogrzewanie
 - **Minusy:** koszt fundamentu
 - **Wybierz, gdy:** potrzebujesz pracowni
 
+## Na zdjęciach
+
+![Drewniany domek na narzędzia. Stoi na utwardzonym podłożu, więc podłoga nie ciągnie wody z ziemi.](../../assets/foto/domek-ogrodowy.jpg)
+*Drewniany domek na narzędzia. Stoi na utwardzonym podłożu, więc podłoga nie ciągnie wody z ziemi.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

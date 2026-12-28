@@ -15,6 +15,13 @@ Jak sprawdzać postępy i jakość, gdy nie jest się budowlańcem. Nie musisz u
 | [Dziennik inwestora](dziennik.md) | gotowy szablon notatek |
 | [Sygnały dobrej i złej ekipy](sygnaly.md) | ocena bez wiedzy technicznej |
 
+
+
+## Na zdjęciach
+
+![Poziomice różnych długości. Do ścian wybierz co najmniej metrową, a najlepiej dwumetrową łatę.](../assets/foto/poziomice.jpg)
+*Poziomice różnych długości. Do ścian wybierz co najmniej metrową, a najlepiej dwumetrową łatę.*
+
 ## Pięć zasad
 
 1. **Odbieraj przed zakryciem.** Zbrojenie przed betonem, izolację przed ziemią, rury przed wylewką, folię przed płytą.

@@ -62,6 +62,11 @@ Płomień na etanolu. Nie potrzebuje komina, ale daje mało ciepła i zużywa tl
 - **Minusy:** zużywa tlen, ryzyko pożaru, prawie nie grzeje
 - **Wybierz, gdy:** chodzi wyłącznie o dekorację i dbasz o wietrzenie
 
+## Na zdjęciach
+
+![Wolnostojąca koza na niepalnej podłodze. Rura dymowa jest krótka i łatwo ją wyczyścić.](../../assets/foto/koza-na-drewno.jpg)
+*Wolnostojąca koza na niepalnej podłodze. Rura dymowa jest krótka i łatwo ją wyczyścić.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

@@ -22,6 +22,11 @@ Front reprezentacyjny, boki i tył z paneli lub siatki z żywopłotem to najleps
 | **D. Murowane lub gabiony** | wysoki | działka jest przy ruchliwej drodze |
 | **E. Drewno** | średni | pasuje do domu i masz czas na olejowanie |
 
+## Na zdjęciach
+
+![Gabion jako osłona w ogrodzie. Zatrzymuje spojrzenia i część hałasu, ale zajmuje sporo miejsca.](../../assets/foto/gabion-mur.jpg)
+*Gabion jako osłona w ogrodzie. Zatrzymuje spojrzenia i część hałasu, ale zajmuje sporo miejsca.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

@@ -72,6 +72,11 @@ Maty, folie lub grzejniki. Instalacja jest najtańsza i prawie się nie psuje. R
 - **Minusy:** najdroższa kilowatogodzina ciepła
 - **Wybierz, gdy:** zapotrzebowanie jest bardzo małe
 
+## Na zdjęciach
+
+![Kocioł na pellet w kotłowni. Obok widać czerwone naczynie, które przejmuje zmiany objętości wody w instalacji.](../../assets/foto/kociol-pellet.jpg)
+*Kocioł na pellet w kotłowni. Obok widać czerwone naczynie, które przejmuje zmiany objętości wody w instalacji.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

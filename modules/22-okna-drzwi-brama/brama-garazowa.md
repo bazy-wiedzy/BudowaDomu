@@ -53,6 +53,11 @@ Dwa skrzydła. Otwiera się jak zwykłe drzwi, bez prądu i sprężyn. Skrzydła
 - **Minusy:** śnieg i wiatr
 - **Wybierz, gdy:** budynek jest gospodarczy
 
+## Na zdjęciach
+
+![Brama rolowana: wąskie listwy zwijają się nad otworem, więc sufit garażu zostaje wolny.](../../assets/foto/brama-rolowana.jpg)
+*Brama rolowana: wąskie listwy zwijają się nad otworem, więc sufit garażu zostaje wolny.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

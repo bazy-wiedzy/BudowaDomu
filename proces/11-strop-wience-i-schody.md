@@ -31,6 +31,9 @@ Strop spina ściany i na wiele lat ustala, którędy biegną kominy, schody i ka
 ![Zbrojenie stropu przed zalaniem. Żółta skrzynka zostawia otwór na przejście instalacji.](../assets/foto/strop-rury-w-betonie.jpg)
 *Zbrojenie stropu przed zalaniem. Żółta skrzynka zostawia otwór na przejście instalacji.*
 
+![Gotowe zbrojenie płyty: pręty w dwóch kierunkach, a z góry wystają rury na instalacje. Policz je z rysunkiem przed betonem.](../assets/foto/siatka-zbrojenia.jpg)
+*Gotowe zbrojenie płyty: pręty w dwóch kierunkach, a z góry wystają rury na instalacje. Policz je z rysunkiem przed betonem.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

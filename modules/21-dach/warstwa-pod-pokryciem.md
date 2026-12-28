@@ -46,6 +46,14 @@ OSB lub MFP i folia. Sztywne płyty usztywniają dach i tłumią deszcz, a folia
 - **Minusy:** opór dla pary, trzeba dobrze zaprojektować
 - **Wybierz, gdy:** wymaga tego system pokrycia
 
+## Na zdjęciach
+
+![Czarna membrana, na niej kontrłaty wzdłuż dachu i łaty w poprzek. Dachówka zawiśnie na łatach, a pod nią przepłynie powietrze.](../../assets/foto/laty-i-kontrlaty.jpg)
+*Czarna membrana, na niej kontrłaty wzdłuż dachu i łaty w poprzek. Dachówka zawiśnie na łatach, a pod nią przepłynie powietrze.*
+
+![Rura przechodzi przez membranę. Niebieska taśma otula ją dookoła bez żadnej przerwy. Tak ma wyglądać każde przejście.](../../assets/foto/uszczelnienie-rury-w-membranie.jpg)
+*Rura przechodzi przez membranę. Niebieska taśma otula ją dookoła bez żadnej przerwy. Tak ma wyglądać każde przejście.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

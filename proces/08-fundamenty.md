@@ -40,6 +40,9 @@ Powstaje podstawa domu: ławy ze ścianami albo płyta. Prawie wszystko zostanie
 ![Zbrojenie ławy w szalunku tuż przed betonowaniem. To ostatni moment na odbiór przez kierownika.](../assets/foto/zbrojenie-lawy.jpg)
 *Zbrojenie ławy w szalunku tuż przed betonowaniem. To ostatni moment na odbiór przez kierownika.*
 
+![Beton podawany z kosza na dźwigu do szalunku. Jedna osoba od razu zagęszcza go wibratorem.](../assets/foto/betonowanie-kosz.jpg)
+*Beton podawany z kosza na dźwigu do szalunku. Jedna osoba od razu zagęszcza go wibratorem.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

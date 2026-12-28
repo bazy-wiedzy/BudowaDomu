@@ -40,6 +40,14 @@ Czujniki zalania i zawór z siłownikiem. Gdy czujnik poczuje wodę, zawór przy
 - **Minusy:** montaż przy głównym zaworze
 - **Wybierz, gdy:** często wyjeżdżasz
 
+## Na zdjęciach
+
+![Czujka dymu na suficie. Raz w miesiącu naciśnij przycisk testu.](../../assets/foto/czujka-dymu.jpg)
+*Czujka dymu na suficie. Raz w miesiącu naciśnij przycisk testu.*
+
+![Czujka tlenku węgla z wyświetlaczem. Ten model pokazuje też temperaturę, dlatego liczba na ekranie nie musi oznaczać czadu.](../../assets/foto/czujka-czadu.jpg)
+*Czujka tlenku węgla z wyświetlaczem. Ten model pokazuje też temperaturę, dlatego liczba na ekranie nie musi oznaczać czadu.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

@@ -22,6 +22,11 @@ Kolejność chroni przed robieniem wszystkiego dwa razy.
 6. Zamontuj drzwi i listwy
 7. Wykonaj ostatnie malowanie
 
+## Na zdjęciach
+
+![Podłoga na zatrzask, a obok cienki podkład. Podkład wyrównuje i wycisza, ale musi pasować do ogrzewania podłogowego.](../assets/foto/podloga-na-klik.jpg)
+*Podłoga na zatrzask, a obok cienki podkład. Podkład wyrównuje i wycisza, ale musi pasować do ogrzewania podłogowego.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

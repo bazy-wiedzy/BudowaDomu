@@ -66,6 +66,11 @@ Jak ścieżka. Prosty, tani i odporny na wszystko, co spadnie z grilla. Dobrze u
 - **Minusy:** prostszy wygląd
 - **Wybierz, gdy:** budżet jest napięty
 
+## Na zdjęciach
+
+![Deski po kilku latach bez oleju. Szary kolor jest naturalny i sam w sobie nie szkodzi.](../../assets/foto/deski-tarasowe.jpg)
+*Deski po kilku latach bez oleju. Szary kolor jest naturalny i sam w sobie nie szkodzi.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

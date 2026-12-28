@@ -29,6 +29,9 @@
 4. Zachowaj etykietę, deklarację właściwości użytkowych i numer partii.
 5. Postaw materiał na paletach i osłoń przed deszczem oraz słońcem.
 
+![Paleta bloczków silikatowych. Waży ponad tonę, dlatego stawia się ją na twardym gruncie.](../assets/foto/paleta-silikatow.jpg)
+*Paleta bloczków silikatowych. Waży ponad tonę, dlatego stawia się ją na twardym gruncie.*
+
 ## Zamiennik: czy się zgodzić
 
 Zamiennik jest dobry, jeśli ma nie gorsze parametry z projektu, pasuje do systemu i zaakceptował go projektant lub kierownik. Porównuj liczby, a nie nazwy marek. Dla styropianu będą to lambda i wytrzymałość, dla bloczków klasa i gęstość, dla okna Uw i g, a dla kleju klasa. Różnicę ceny rozlicz na piśmie.

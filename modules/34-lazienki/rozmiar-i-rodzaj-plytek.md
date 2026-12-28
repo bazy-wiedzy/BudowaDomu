@@ -53,6 +53,11 @@ Drobne elementy. Dopasuje się do spadku i zaokrągleń, a liczne fugi zmniejsza
 - **Minusy:** mnóstwo fug
 - **Wybierz, gdy:** układasz dno prysznica
 
+## Na zdjęciach
+
+![Duża płytka na przyssawce i czarne klipsy, które wyrównują krawędzie, dopóki klej nie zwiąże.](../../assets/foto/plytki-poziomowanie.jpg)
+*Duża płytka na przyssawce i czarne klipsy, które wyrównują krawędzie, dopóki klej nie zwiąże.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

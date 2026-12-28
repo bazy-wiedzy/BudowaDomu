@@ -25,6 +25,12 @@ Nad parterem bez użytkowego poddasza wiązary zwykle są najszybsze i najtańsz
 ![Wiązary prefabrykowane ustawione jeden obok drugiego.](../../assets/foto/dom-budowa-uk.jpg)
 *Wiązary prefabrykowane ustawione jeden obok drugiego.*
 
+![Cieśla ustawia krokwie. Dopóki nie ma pokrycia, wszystkie złącza widać jak na dłoni: to najlepszy moment na odbiór.](../../assets/foto/ciesla-na-wiezbie.jpg)
+*Cieśla ustawia krokwie. Dopóki nie ma pokrycia, wszystkie złącza widać jak na dłoni: to najlepszy moment na odbiór.*
+
+![Dach z gotowych wiązarów na domu szkieletowym. Trójkąty stoją gęsto i wypełniają strych.](../../assets/foto/wiazary-na-domu.jpg)
+*Dach z gotowych wiązarów na domu szkieletowym. Trójkąty stoją gęsto i wypełniają strych.*
+
 ## A. Więźba tradycyjna
 
 Krokwie, jętki, płatwie montowane przez cieśli. Cieśla docina i łączy elementy na budowie, więc można dopasować je do trudnego kształtu. Zostawia wolne poddasze, w którym da się mieszkać.

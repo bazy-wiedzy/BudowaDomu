@@ -21,6 +21,11 @@ Dom zostaje zamknięty i można zacząć prace w środku.
 5. Regulują okucia
 6. Zabezpieczają ramy na czas tynków
 
+## Na zdjęciach
+
+![Okna czekają na montaż oparte pionowo, w folii. Tak samo powinny stać u Ciebie, nigdy na płasko.](../assets/foto/okna-dostawa.jpg)
+*Okna czekają na montaż oparte pionowo, w folii. Tak samo powinny stać u Ciebie, nigdy na płasko.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

@@ -36,6 +36,9 @@ Trzy popularne materiały kosztują prawie tyle samo. Wybieraj według ciszy, ci
 ![Pustaki z ceramiki poryzowanej.](../../assets/foto/ceramika-murowanie.jpg)
 *Pustaki z ceramiki poryzowanej.*
 
+![Mur z cegły silikatowej: biały, ciężki i dobrze tłumiący hałas. Spoiny w kolejnych warstwach mijają się.](../../assets/foto/mur-silikatowy.jpg)
+*Mur z cegły silikatowej: biały, ciężki i dobrze tłumiący hałas. Spoiny w kolejnych warstwach mijają się.*
+
 ## A. Ceramika poryzowana
 
 Pustaki z otworami. Lekko chłodzi latem i dobrze trzyma ciepło, a bloczki łączą się na pióro i wpust. Jest krucha, więc bruzdy i kołki wymagają delikatności.

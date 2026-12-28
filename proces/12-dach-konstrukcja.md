@@ -28,6 +28,9 @@ Powstaje więźba lub montowane są wiązary.
 ![Wiązary przyjeżdżają ciężarówką. Droga i brama muszą zmieścić długi transport.](../assets/foto/wiazary-dostawa.jpg)
 *Wiązary przyjeżdżają ciężarówką. Droga i brama muszą zmieścić długi transport.*
 
+![Cieśla ustawia krokwie. Dopóki nie ma pokrycia, wszystkie złącza widać jak na dłoni: to najlepszy moment na odbiór.](../assets/foto/ciesla-na-wiezbie.jpg)
+*Cieśla ustawia krokwie. Dopóki nie ma pokrycia, wszystkie złącza widać jak na dłoni: to najlepszy moment na odbiór.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

@@ -46,6 +46,12 @@ Ceny stropów bardzo się różnią między źródłami. Inne zestawienie tego s
 ![Kratownice ze stali na płycie filigran.](../../assets/foto/filigran-1.jpg)
 *Kratownice ze stali na płycie filigran.*
 
+![Gotowe zbrojenie płyty: pręty w dwóch kierunkach, a z góry wystają rury na instalacje. Policz je z rysunkiem przed betonem.](../../assets/foto/siatka-zbrojenia.jpg)
+*Gotowe zbrojenie płyty: pręty w dwóch kierunkach, a z góry wystają rury na instalacje. Policz je z rysunkiem przed betonem.*
+
+![Ceramiczny pustak stropowy. Opiera się bokami na belkach, a z góry przykrywa go beton.](../../assets/foto/pustak-stropowy.jpg)
+*Ceramiczny pustak stropowy. Opiera się bokami na belkach, a z góry przykrywa go beton.*
+
 ## A. Monolityczny żelbetowy
 
 Płyta zbrojona i lana na miejscu. Można nadać mu dowolny kształt i oprzeć go na wielu ścianach. Wymaga pełnego szalunku, dużo stali i podpór przez kilka tygodni.

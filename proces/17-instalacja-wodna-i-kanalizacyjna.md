@@ -22,6 +22,11 @@ Powstają podejścia do łazienek, kuchni i ogrodu.
 6. Wykonaj próbę ciśnieniową
 7. Sfotografuj trasy
 
+## Na zdjęciach
+
+![Niebieska rura PEX z zaworami. Osobny zawór przy każdej gałęzi pozwala naprawić jeden kran bez zakręcania całego domu.](../assets/foto/rury-pex-zawory.jpg)
+*Niebieska rura PEX z zaworami. Osobny zawór przy każdej gałęzi pozwala naprawić jeden kran bez zakręcania całego domu.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

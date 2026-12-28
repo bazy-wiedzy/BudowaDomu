@@ -40,6 +40,11 @@ Kosze z kamieniem albo cięższe bloczki. Woda przecieka między kamieniami i ni
 - **Minusy:** koszt, zbrojenie, odwodnienie
 - **Wybierz, gdy:** różnica jest duża lub obok stoi samochód
 
+## Na zdjęciach
+
+![Gabiony, czyli kosze z kamieniem, podtrzymują skarpę. Woda przecieka między kamieniami i nie napiera na mur.](../../assets/foto/gabion-skarpa.jpg)
+*Gabiony, czyli kosze z kamieniem, podtrzymują skarpę. Woda przecieka między kamieniami i nie napiera na mur.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

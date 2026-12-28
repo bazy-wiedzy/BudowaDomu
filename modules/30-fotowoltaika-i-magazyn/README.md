@@ -19,6 +19,11 @@ Panele można dołożyć później, pod warunkiem że dach, kable i rozdzielnica
 | [Magazyn energii](magazyn-energii.md) | Bez magazynu / Magazyn domowy / Magazynowanie w cieple | Przygotuj miejsce i trasę, a decyzję podejmij po roku pomiarów. Opłacalność zależy od zasad rozliczeń i taryfy. | miejsce w projekcie |
 | [Ładowanie samochodu](ladowanie-samochodu.md) | Sam kabel na przyszłość / Gniazdo jednofazowe / Wallbox | Połóż kabel trójfazowy i sieciowy do miejsca postoju nawet bez elektryka w planach. | przed tynkami i podjazdem |
 
+## Na zdjęciach
+
+![Falowniki na ścianie pomieszczenia technicznego. Potrzebują odstępów, wentylacji i miejsca na serwis.](../../assets/foto/falowniki.jpg)
+*Falowniki na ścianie pomieszczenia technicznego. Potrzebują odstępów, wentylacji i miejsca na serwis.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Rozliczanie prosumenta

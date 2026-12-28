@@ -6,6 +6,9 @@
 
 Giętka rura z tworzywa, często z warstwą aluminium.
 
+![Narzędzia i złączki do rur PEX: zaciskarka (1), złączki (2–4), pierścienie (5–7) i nożyce (8). Muszą pasować do jednego systemu.](../assets/foto/narzedzia-pex.jpg)
+*Narzędzia i złączki do rur PEX: zaciskarka (1), złączki (2–4), pierścienie (5–7) i nożyce (8). Muszą pasować do jednego systemu.*
+
 - **Gdzie się stosuje:** woda, podłogówka
 - **Jak czytać oznaczenia:**
     - średnica i ścianka, np. 16×2

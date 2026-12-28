@@ -37,6 +37,9 @@ Stal lub aluminium z powłokami ochronnymi.
 
 Drewniany ruszt pod pokryciem. Kontrłata tworzy szczelinę wentylacyjną.
 
+![Czarna membrana, na niej kontrłaty wzdłuż dachu i łaty w poprzek. Dachówka zawiśnie na łatach, a pod nią przepłynie powietrze.](../assets/foto/laty-i-kontrlaty.jpg)
+*Czarna membrana, na niej kontrłaty wzdłuż dachu i łaty w poprzek. Dachówka zawiśnie na łatach, a pod nią przepłynie powietrze.*
+
 - **Gdzie się stosuje:** dach skośny, elewacja wentylowana
 - **Jak czytać oznaczenia:**
     - przekrój, impregnacja, wilgotność

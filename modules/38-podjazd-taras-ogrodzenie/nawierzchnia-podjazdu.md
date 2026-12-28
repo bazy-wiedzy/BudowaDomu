@@ -26,6 +26,11 @@ O trwałości decyduje podbudowa, a nie wierzch. Nawierzchnia przepuszczalna uł
 | **D. Płyty ażurowe z trawą** | średni | potrzebujesz miejsca dodatkowego |
 | **E. Beton lany** | średni | masz dobrą ekipę |
 
+## Na zdjęciach
+
+![Ostry, łamany kamień klinuje się i trzyma pod kołami lepiej niż okrągły żwir.](../../assets/foto/grys-podjazd.jpg)
+*Ostry, łamany kamień klinuje się i trzyma pod kołami lepiej niż okrągły żwir.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

@@ -20,6 +20,9 @@ Prefabrykaty nawierzchni.
 
 Deski na legarach.
 
+![Deski po kilku latach bez oleju. Szary kolor jest naturalny i sam w sobie nie szkodzi.](../assets/foto/deski-tarasowe.jpg)
+*Deski po kilku latach bez oleju. Szary kolor jest naturalny i sam w sobie nie szkodzi.*
+
 - **Gdzie się stosuje:** taras, elewacja
 - **Jak czytać oznaczenia:**
     - klasa trwałości drewna
@@ -49,6 +52,9 @@ Chronią drewno przed wodą, słońcem i grzybem.
 ## Żwir, grys i kora
 
 Sypkie materiały na ścieżki, opaskę wokół domu i rabaty.
+
+![Ostry, łamany kamień klinuje się i trzyma pod kołami lepiej niż okrągły żwir.](../assets/foto/grys-podjazd.jpg)
+*Ostry, łamany kamień klinuje się i trzyma pod kołami lepiej niż okrągły żwir.*
 
 - **Gdzie się stosuje:** opaska przy cokole, podjazd z kratką, ogród
 - **Jak czytać oznaczenia:**

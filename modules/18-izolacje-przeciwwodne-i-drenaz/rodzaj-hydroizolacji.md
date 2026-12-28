@@ -40,6 +40,11 @@ System na stałe parcie wody. Woda może stać przy ścianie miesiącami, a w ś
 - **Minusy:** koszt, specjalistyczna ekipa
 - **Wybierz, gdy:** fundament jest poniżej wody
 
+## Na zdjęciach
+
+![Ściana piwnicy przed zasypaniem: różowe płyty ocieplenia, a niżej czarna warstwa ochronna. Teraz jest ostatnia chwila na zdjęcia i poprawki.](../../assets/foto/sciana-piwnicy-izolacja.jpg)
+*Ściana piwnicy przed zasypaniem: różowe płyty ocieplenia, a niżej czarna warstwa ochronna. Teraz jest ostatnia chwila na zdjęcia i poprawki.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

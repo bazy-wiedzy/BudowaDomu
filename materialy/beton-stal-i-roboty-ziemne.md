@@ -6,6 +6,9 @@
 
 Sztuczny kamień z cementu, kruszywa, wody i domieszek. Znosi ogromne ściskanie, ale słabo rozciąganie.
 
+![Pompa podaje beton na siatkę zbrojenia. Pręty leżą na podkładkach, a nie na ziemi.](../assets/foto/betonowanie-pompa.jpg)
+*Pompa podaje beton na siatkę zbrojenia. Pręty leżą na podkładkach, a nie na ziemi.*
+
 - **Gdzie się stosuje:** fundamenty, stropy, wieńce, słupy
 - **Jak czytać oznaczenia:**
     - klasa, np. C20/25: druga liczba to wytrzymałość kostki w MPa
@@ -34,6 +37,9 @@ Słabszy beton na warstwę wyrównującą. Nie jest konstrukcją.
 ## Stal zbrojeniowa
 
 Pręty przejmują rozciąganie, którego beton nie zniesie. Żebra na powierzchni trzymają je w betonie.
+
+![Żebrowane pręty z lekkim nalotem rdzy. Taki nalot jest dopuszczalny, łuszcząca się rdza i błoto już nie.](../assets/foto/prety-zbrojeniowe.jpg)
+*Żebrowane pręty z lekkim nalotem rdzy. Taki nalot jest dopuszczalny, łuszcząca się rdza i błoto już nie.*
 
 - **Gdzie się stosuje:** ławy, płyty, stropy, nadproża
 - **Jak czytać oznaczenia:**

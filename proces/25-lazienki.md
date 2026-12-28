@@ -22,6 +22,11 @@ Najbardziej pracochłonne metry w domu.
 6. Zamontuj ceramikę, baterie i kabinę
 7. Sprawdź szczelność i odpływ
 
+## Na zdjęciach
+
+![Duża płytka na przyssawce i czarne klipsy, które wyrównują krawędzie, dopóki klej nie zwiąże.](../assets/foto/plytki-poziomowanie.jpg)
+*Duża płytka na przyssawce i czarne klipsy, które wyrównują krawędzie, dopóki klej nie zwiąże.*
+
 ## Co sprawdzić jako inwestor
 
 | Co | Jak | Dobrze, gdy |

@@ -40,6 +40,11 @@ Lutowane lub zaprasowane rury. Trwała, cienka i odporna na słońce oraz temper
 - **Minusy:** cena, wrażliwość na niektórą wodę
 - **Wybierz, gdy:** rury są widoczne w pomieszczeniu technicznym
 
+## Na zdjęciach
+
+![Niebieska rura PEX z zaworami. Osobny zawór przy każdej gałęzi pozwala naprawić jeden kran bez zakręcania całego domu.](../../assets/foto/rury-pex-zawory.jpg)
+*Niebieska rura PEX z zaworami. Osobny zawór przy każdej gałęzi pozwala naprawić jeden kran bez zakręcania całego domu.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |
