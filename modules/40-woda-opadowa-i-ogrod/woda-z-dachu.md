@@ -90,7 +90,7 @@ Wykop dołek głęboki na 30 cm i wlej wiadro wody. Po namoczeniu wlej drugie i 
 
 1. Ile wody spadnie z mojego dachu w ulewie?
 2. Co na to gmina i sąsiad?
-3. Czy jest dotacja na zbiornik?
+3. Czy zbiornik spełnia warunki dotacji (co najmniej 2 m³)? Zobacz [dotacje i ulgi](../01-budzet-i-finansowanie/dotacje-i-ulgi.md).
 
 ## Formalności
 

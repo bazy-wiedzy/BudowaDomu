@@ -12,6 +12,8 @@
 | **Kto może wystąpić o WZ** | Od 1 stycznia 2027 r. tylko osoba z prawem do dysponowania działką na cele budowlane. Sprawy wszczęte wcześniej toczą się po staremu | [Murator](https://muratordom.pl/prawo/formalnosci-budowlane/koniec-z-uzyskiwaniem-wuzetek-na-cudze-dzialki-wazna-zmiana-dla-inwestorow-wchodzi-juz-za-kilka-dni-aa-cego-yXBV-26vk.html) |
 | **Ważność WZ** | Nowe decyzje wygasają po 5 latach. Bezterminowe pozostają te, które stały się prawomocne przed 1 stycznia 2026 r. albo pochodzą z postępowań wszczętych przed 16 października 2025 r. | [samorzad.gov.pl](https://samorzad.gov.pl/web/gmina-lutomiersk/jak-plan-ogolny-wplynie-na-warunki-zabudowy-wz) |
 | **Nowe warunki techniczne budynków** | Obowiązują od 1 grudnia 2026 r. (Dz.U. 2026 poz. 1579). W okresie przejściowym, do 20 marca 2028 r., inwestor może wybrać projektowanie według dotychczasowych | [Murator](https://muratordom.pl/prawo/finanse/nowe-warunki-techniczne-2026-juz-obowiazuja-to-nowa-rzeczywistosc-prawna-dla-budownictwa-co-kiedy-i-jak-musisz-zmienic-aa-Lwbu-XU62-fHQh.html) |
+| **Stare studnie bez zgody** | Studnię sprzed 18 sierpnia 2026 r. można zalegalizować bez opłaty i kary. Kompletny wniosek do 31 grudnia 2027 r. | [farmer.pl](https://www.farmer.pl/finanse/abolicja-nie-oznacza-automatycznej-legalizacji-studni-weszla-nowelizacja-prawa-wodnego,182051.html) |
+| **Dotacje przy nowym domu** | Moje Ciepło przyjmuje wnioski do 26 lutego 2027 r., deszczówka do 31 grudnia 2027 r. | [Zestawienie](modules/01-budzet-i-finansowanie/dotacje-i-ulgi.md) |
 
 ## Akty prawne
 

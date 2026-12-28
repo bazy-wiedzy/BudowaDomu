@@ -18,7 +18,7 @@ SRC = os.path.join(OUT, "src")
 REPO = "https://github.com/bazy-wiedzy/BudowaDomu"
 LINK = re.compile(r"(\]\()([^)\s]+)(\))")
 
-PLIKI_GLOWNE = ["README.md", "ROADMAP.md", "DECYZJE.md", "KIEDY.md", "SLOWNICZEK.md", "RESOURCES.md", "LICENSE.md", "assets/CREDITS.md"]
+PLIKI_GLOWNE = ["README.md", "ROADMAP.md", "DECYZJE.md", "KIEDY.md", "SLOWNICZEK.md", "slowniczek-z-obrazkami.md", "RESOURCES.md", "LICENSE.md", "assets/CREDITS.md"]
 # katalogi kopiowane na stronę bez zmian (obrazy, strony HTML, PDF-y) — odnośniki do nich zostają względne
 STATYCZNE = {"assets": (".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp"), "www": (".html",), "pdf": (".pdf",), "arkusze": (".xlsx",)}
 
@@ -140,7 +140,7 @@ def pozycje(lista, wciecie):
 
 
 # menu
-nav = ["nav:", "  - Start:", "    - index.md", "    - Roadmapa: ROADMAP.md", "    - Słowniczek: SLOWNICZEK.md",
+nav = ["nav:", "  - Start:", "    - index.md", "    - Roadmapa: ROADMAP.md", "    - Słowniczek z obrazkami: slowniczek-z-obrazkami.md", "    - Słowniczek: SLOWNICZEK.md",
        "    - Źródła i przepisy: RESOURCES.md", "    - Licencja: LICENSE.md", "    - Autorzy zdjęć: assets/CREDITS.md"]
 
 

@@ -62,7 +62,7 @@ Dach 150 m² i 600 mm deszczu rocznie to na papierze 90 m³ wody, w praktyce mni
 
 1. Ile litrów rocznie naprawdę zużyję?
 2. Co się stanie, gdy zbiornik będzie pusty?
-3. Czy gmina ma dotację?
+3. Czy dostanę dotację na zbiornik? Zobacz [dotacje i ulgi](../01-budzet-i-finansowanie/dotacje-i-ulgi.md).
 
 ## Najczęstsza pomyłka
 

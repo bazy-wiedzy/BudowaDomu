@@ -49,7 +49,9 @@ Rura powinna leżeć poniżej głębokości przemarzania z zapasem około 40 cm 
 | głębsza niż 30 m | projekt robót geologicznych i formalności wodnoprawne |
 | większy pobór albo firma | pozwolenie wodnoprawne |
 
-Poradniki różnie piszą o tym, czy samą obudowę studni trzeba zgłosić jako roboty budowlane. Zapytaj w swoim starostwie i zachowaj odpowiedź.
+Prawo budowlane nie wymaga pozwolenia ani zgłoszenia na obudowę studni. Sądy rozumieją przez to także jej część pod ziemią. Niektóre starostwa żądały jednak papierów, więc zadzwoń przed wierceniem i zachowaj odpowiedź.
+
+**Kupujesz działkę ze starą studnią?** Zapytaj o papiery. Studnia głębsza niż 30 m albo z dużym poborem mogła wymagać pozwolenia. Jeśli powstała bez niego przed 18 sierpnia 2026 r., można ją zalegalizować bez opłaty i kary. Kompletny wniosek musi trafić do Wód Polskich do **31 grudnia 2027 r.** Dokumenty przygotowuje się tygodniami, więc poproś o to sprzedającego przed zakupem.
 
 ### Odległości od 1 grudnia 2026 r.
 
@@ -97,4 +99,6 @@ Wiertnica to zwykle ciężarówka z masztem. Potrzebuje twardego dojazdu i wolne
 - [Przyłącze wodociągowe i kanalizacyjne krok po kroku — k3project.pl](https://k3project.pl/poradniki/przylacze-wod-kan-krok-po-kroku/)
 - [Podłączenie wody i kanalizacji, opłaty zakładu — eporady24.pl](https://www.eporady24.pl/podlaczenie_wody_i_kanalizacji_na_dzialce,pytania,8,113,6191.html)
 - [Studnia do 30 m, przepisy — panstudniarz.pl](https://panstudniarz.pl/o-nas/kompendium-wiedzy/133-studnia-glebinowa-do-30m/)
+- [Studnia a prawo budowlane — Murator](https://muratordom.pl/prawo/formalnosci-budowlane/budowa-studni-glebinowej-na-dzialce-przepisy-aa-hos6-bdSj-KMXP.html)
+- [Legalizacja starych studni do końca 2027 r. — farmer.pl](https://www.farmer.pl/finanse/abolicja-nie-oznacza-automatycznej-legalizacji-studni-weszla-nowelizacja-prawa-wodnego,182051.html)
 - [Warunki techniczne od 1 grudnia 2026 r., § 25–27 — tekst do czytania](https://www.ppoz.opole.pl/inne/war_tech.html)

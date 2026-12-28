@@ -42,7 +42,7 @@ Zapisz z aplikacji, ile energii zużywasz od zachodu do rana. Jeśli 5 kWh, maga
 
 ## Najczęstsza pomyłka
 
-⚠️ Zakup największego magazynu z powodu dotacji. Dotacja nie zwraca reszty rachunku.
+⚠️ Zakup największego magazynu z powodu dotacji. Dotacja nie zwraca reszty rachunku. Warunki: [dotacje i ulgi](../01-budzet-i-finansowanie/dotacje-i-ulgi.md).
 
 ## Ile to kosztuje
 

@@ -25,7 +25,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 | [Kiedy zdecydować](KIEDY.md) | O czym myśleć teraz, a co może poczekać? |
 | [Roadmapa](ROADMAP.md) | Od czego zacząć na moim etapie? |
 | [Listy kontrolne](listy-kontrolne/README.md) | Co zabrać na działkę i budowę? |
-| [Słowniczek](SLOWNICZEK.md), [źródła i przepisy](RESOURCES.md) | Co znaczy to słowo i gdzie jest to zapisane? |
+| [Słowniczek z obrazkami](slowniczek-z-obrazkami.md), [pełny słowniczek](SLOWNICZEK.md), [źródła i przepisy](RESOURCES.md) | Co znaczy to słowo i gdzie jest to zapisane? |
 
 ## Mam konkretną sytuację
 

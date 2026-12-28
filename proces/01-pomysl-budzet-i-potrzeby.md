@@ -60,7 +60,7 @@ Najwięcej dadzą wizyty w cudzych domach. Umów się z trzema rodzinami, które
 
 ## Wybory związane z tym etapem
 
-- **[Budżet i finansowanie](../modules/01-budzet-i-finansowanie/README.md):** [skąd wziąć pieniądze na budowę](../modules/01-budzet-i-finansowanie/skad-wziac-pieniadze-na-budowe.md), [jak oszacować koszt](../modules/01-budzet-i-finansowanie/jak-oszacowac-koszt.md), [ile rezerwy odłożyć](../modules/01-budzet-i-finansowanie/ile-rezerwy-odlozyc.md), [na czym ciąć koszty](../modules/01-budzet-i-finansowanie/na-czym-ciac-koszty.md)
+- **[Budżet i finansowanie](../modules/01-budzet-i-finansowanie/README.md):** [skąd wziąć pieniądze na budowę](../modules/01-budzet-i-finansowanie/skad-wziac-pieniadze-na-budowe.md), [jak oszacować koszt](../modules/01-budzet-i-finansowanie/jak-oszacowac-koszt.md), [ile rezerwy odłożyć](../modules/01-budzet-i-finansowanie/ile-rezerwy-odlozyc.md), [na czym ciąć koszty](../modules/01-budzet-i-finansowanie/na-czym-ciac-koszty.md), [dotacje i ulgi](../modules/01-budzet-i-finansowanie/dotacje-i-ulgi.md)
 - **[Układ i bryła domu](../modules/08-uklad-i-bryla-domu/README.md):** [parterowy, z poddaszem czy piętrowy](../modules/08-uklad-i-bryla-domu/parterowy-z-poddaszem-czy-pietrowy.md), [metraż](../modules/08-uklad-i-bryla-domu/metraz.md), [bryła domu](../modules/08-uklad-i-bryla-domu/bryla-domu.md), [piwnica](../modules/08-uklad-i-bryla-domu/piwnica.md), [wysokość pomieszczeń](../modules/08-uklad-i-bryla-domu/wysokosc-pomieszczen.md), [garaż](../modules/08-uklad-i-bryla-domu/garaz.md)
 - **[Budowa systemem gospodarczym](../modules/53-budowa-systemem-gospodarczym/README.md):** ile zaoszczędzisz i co robić samemu
 - **[Kredyt i transze](../modules/55-kredyt-i-transze/README.md):** wkład własny, etapy wypłat, teczka dla banku

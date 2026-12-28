@@ -43,7 +43,7 @@ Zyskujesz mniej przebić dachu, przeglądów i opłat. Musisz za to zapewnić od
 
 *Jakie programy działają i czego wymagają jeszcze przed budową?*
 
-Programy zmieniają się co kilka miesięcy, a część wymaga wniosku przed zakupem lub przed zakończeniem budowy. Zanim podpiszesz umowę na pompę lub panele, sprawdź stronę operatora programu, wymagania techniczne i dokumenty. Nie wpisuj niepewnej dotacji do budżetu.
+Nowy dom może dostać zwrot części kosztów pompy ciepła, ale tylko przy EP do 55 i z wnioskiem do 26 lutego 2027 r. O EP trzeba pomyśleć już w projekcie. Większość programów zwraca pieniądze dopiero po zapłaceniu faktur. Pełna lista z kwotami: [dotacje i ulgi przy nowym domu](../01-budzet-i-finansowanie/dotacje-i-ulgi.md). Nie wpisuj niepewnej dotacji do budżetu.
 
 ## Źródła
 

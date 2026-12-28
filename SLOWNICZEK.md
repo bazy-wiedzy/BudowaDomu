@@ -2,7 +2,7 @@
 
 Słowa, które padną na budowie, wyjaśnione po ludzku.
 
-[← README](README.md)
+[← README](README.md) · **[Słowniczek z obrazkami: 36 słów narysowanych](slowniczek-z-obrazkami.md)**
 
 ![Z czego składa się dom: kalenica: szczyt dachu, krokiew, jętka, murłata, okap z rynną, ścianka kolankowa, strop, wieniec, nadproże nad oknem, ściana nośna, ściana działowa, hydroizolacja i podkład, ściana fundamentowa, ława fundamentowa, zasypka, komin](assets/schematy/dom-z-czego-sie-sklada.svg)
 

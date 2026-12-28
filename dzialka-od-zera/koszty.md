@@ -28,7 +28,7 @@ Do tego dochodzi kabel od skrzynki do domu, badania gruntu, geodeta, ogrodzenie 
 
 ## Trzy przykłady
 
-Tylko media i zjazd, bez dokumentów, ogrodzenia i badań. Przyłącze prądu policzono dla 15 kW: około 800–1 400 zł netto.
+Tylko media i zjazd, bez dokumentów, ogrodzenia i badań. Przyłącze prądu policzono dla 15 kW: około 800–1 400 zł netto. To stawki na 2026 r. Nowe na 2027 r. sprawdź w taryfie swojego operatora.
 
 | | Sieć w ulicy | Bez kanalizacji | Bez wody i kanalizacji |
 |---|---|---|---|

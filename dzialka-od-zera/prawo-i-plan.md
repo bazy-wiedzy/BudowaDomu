@@ -47,6 +47,8 @@ Etap 2 jest potrzebny dla klas **I, II i III** oraz dla klas **IV–VI na glebac
 - Decyzję trzeba mieć **przed** pozwoleniem na budowę lub zgłoszeniem.
 - Dla domu jednorodzinnego do **500 m²** wyłączanego gruntu nie płaci się należności ani opłat rocznych. Zwolnienie dotyczy opłat, a nie samej decyzji.
 - Do 500 m² liczy się nie tylko dom, ale też to, co projekt wyłącza z rolnictwa: podjazd, taras, opaska. Zapytaj w starostwie, jak liczą.
+- Gdy wyłączasz więcej niż 500 m², sądy różnie rozstrzygają, czy płaci się tylko za nadwyżkę, czy za całość. Najbezpieczniej zmieścić się w limicie.
+- Od 1 września 2026 r. na ziemi klas I–III nie trzeba zgody ministra, jeśli działka leży w „obszarze uzupełnienia zabudowy” z planu ogólnego. Dotyczy to etapu 1. Etap 2 u starosty zostaje.
 
 **Las** to osobna i trudniejsza sprawa. Jeśli w ewidencji widzisz „Ls”, zapytaj gminę i starostwo, zanim zapłacisz choćby zadatek. Wygląd działki nie ma tu znaczenia: „Ls” może być łąką.
 
@@ -95,6 +97,7 @@ Każda nowa działka musi mieć dostęp do drogi publicznej. Całość trwa zwyk
 
 ## Źródła
 
+- [Odrolnienie działki pod dom — wzbudowa.pl](https://wzbudowa.pl/jak-odrolnic-dzialke-pod-budowe-domu/)
 - [Wniosek o warunki zabudowy — gov.pl](https://www.gov.pl/web/gov/zloz-wniosek-o-ustalenie-lokalizacji-inwestycji-celu-publicznego-albo-warunkow-zabudowy)
 - [Plan ogólny a warunki zabudowy — sej-pro.pl](https://sej-pro.pl/poradnik/plan-ogolny-gminy-a-warunki-zabudowy/)
 - [Wyłączenie z produkcji rolnej pod dom — praworolne.info](https://www.praworolne.info/wylaczenie-z-produkcji-rolnej-pod-dom-jednorodzinny-decyzja-oplaty-i-zwolnienia-1090-material.html)

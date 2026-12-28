@@ -51,6 +51,10 @@ Dom finansowany z obecnego lokum. Dostajesz całą kwotę naraz, ale musisz gdzi
 - **Minusy:** trzeba gdzieś mieszkać w trakcie
 - **Wybierz, gdy:** możesz przeczekać u rodziny lub w wynajmie
 
+## Pomoc państwa
+
+Brakuje Ci wkładu własnego? Sprawdź Rodzinny Kredyt Mieszkaniowy. Kwoty, warunki i terminy: [dotacje i ulgi przy nowym domu](dotacje-i-ulgi.md).
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

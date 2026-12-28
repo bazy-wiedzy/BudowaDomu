@@ -72,7 +72,7 @@ Masz 30 tys. zł do wydania. Panele dołożysz za trzy lata w dwa dni. Dziesięc
 
 1. Ile kilowatogodzin rocznie oszczędza ta dopłata?
 2. Czy da się to zrobić później bez kucia?
-3. Czy jest na to dotacja i jakie ma warunki?
+3. Czy jest na to dotacja i jakie ma warunki? Zobacz [dotacje i ulgi](../01-budzet-i-finansowanie/dotacje-i-ulgi.md).
 
 ## Najczęstsza pomyłka
 

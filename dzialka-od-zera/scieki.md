@@ -32,6 +32,7 @@ Ustal to **przed** projektem domu. Zapytaj też, czy kanał przyjmuje deszczówk
 - **Odległości przy domu jednorodzinnym** (zbiornik do 15 m³): 5 m od okien i drzwi, 2 m od granicy, 15 m od studni.
 - **Szczelność:** zbiornik ma być szczelny i zabezpieczony przed wypłynięciem. Pusty zbiornik w mokrym gruncie potrafi się unieść jak łódka.
 - **Dojazd:** wóz asenizacyjny musi stanąć blisko. Zapytaj firmę o długość węża.
+- **Wentylacja:** wylot rury z szamba ma być co najmniej 0,5 m nad ziemią. Ustaw go z dala od tarasu.
 - **Papiery:** umowa na wywóz i rachunki. Gmina prowadzi ewidencję i kontroluje je co najmniej raz na 2 lata.
 
 ![Dźwig samochodowy podnosi betonowy zbiornik](../assets/foto/oczyszczalnia-dzwig.jpg)
@@ -48,8 +49,8 @@ Ile starczy: cztery osoby zużywają około 0,4–0,6 m³ na dobę, więc 10 m³
 ## C. Oczyszczalnia
 
 - **Zgoda na budowę:** do 7,5 m³ na dobę wystarczy zgłoszenie w starostwie.
-- **Druga zgoda:** odprowadzenie oczyszczonych ścieków do gruntu może wymagać zgłoszenia wodnoprawnego w Wodach Polskich. Zależy od rozwiązania, więc zapytaj z góry producenta i urząd.
-- **Trzecie pismo:** przed uruchomieniem zgłaszasz oczyszczalnię w gminie.
+- **Druga zgoda:** odprowadzenie oczyszczonych ścieków do gruntu zwykle wymaga zgłoszenia wodnoprawnego w Wodach Polskich. Urząd ma 30 dni na sprzeciw. Załatw to **przed** zgłoszeniem w starostwie.
+- **Trzecie pismo:** zgłoś oczyszczalnię w gminie co najmniej 30 dni przed uruchomieniem.
 - **Zakaz:** plan miejscowy albo istniejąca kanalizacja może wykluczyć oczyszczalnię.
 
 | Dokąd idzie woda | Wybierz, gdy |
@@ -72,6 +73,8 @@ Zamów go u geotechnika razem z badaniem gruntu. Orientacyjnie: wykop dołek na 
 
 ![Studnia i ścieki na działce: 5 m od granicy, 15 m od szamba, 20 m od drenażu](../assets/schematy/dz-odleglosci.svg)
 
+Projekt według starych przepisów? W okresie przejściowym, do 20 marca 2028 r., można je wybrać. Wtedy odległość studni od drenażu to nadal 30 m, a nie 20 m. Zapytaj projektanta, według których przepisów pracuje.
+
 Narysuj te odległości na mapie, zanim architekt ustawi dom. Na działce 700 m² ze studnią miejsca zostaje naprawdę mało.
 
 ## Kontrola przed zasypaniem
@@ -92,5 +95,6 @@ Narysuj te odległości na mapie, zanim architekt ustawi dom. Na działce 700 m�
 ## Źródła
 
 - [Warunki techniczne od 1 grudnia 2026 r., § 22, 25, 28–30 — tekst do czytania](https://www.ppoz.opole.pl/inne/war_tech.html)
+- [Szambo czy oczyszczalnia, zgłoszenia i okres przejściowy — pozytywniezbudowani.pl](https://pozytywniezbudowani.pl/blog/szambo-czy-oczyszczalnia-przydomowa/)
 - [Szambo: zgłoszenie, dokumenty, kontrole — mojeszambo.pl](https://mojeszambo.pl/szambo-przepisy/)
 - [Szambo czy oczyszczalnia, przepisy z grudnia 2026 r. — gankowo.pl](https://gankowo.pl/szambo-czy-oczyszczalnia/)
