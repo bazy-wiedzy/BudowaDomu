@@ -14,7 +14,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 |-------|-----------------------------|
 | [**Proces budowy**](proces/README.md) | Co się dzieje po kolei? 30 etapów z przebiegiem prac, kontrolą i typowymi błędami |
 | [**Działka od zera**](dzialka-od-zera/README.md) | Pusta działka bez planu, drogi i mediów: co, gdzie, kiedy i za ile załatwić? |
-| [**Wybory**](DECYZJE.md) | A, B czy C? 265 wyborów i 870 opisanych opcji: czym są, plusy, minusy, kiedy warto |
+| [**Wybory**](DECYZJE.md) | A, B czy C? 285 wyborów i 934 opisane opcje: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
 | [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty |
@@ -177,6 +177,12 @@ Działy z wyborami, w kolejności budowy. Każdy zawiera też krótkie wyjaśnie
 | 65 | [Budowa na odległość](modules/65-budowa-na-odleglosc/README.md) | 3 | kto zastąpi Cię na budowie; jak podejmować decyzje zdalnie; jak płacić na odległość |
 | 66 | [Dom dwupokoleniowy i dwa mieszkania](modules/66-dom-dwupokoleniowy/README.md) | 3 | jak podzielić dom na dwa mieszkania; wspólne czy osobne instalacje; jak uregulować własność |
 | 67 | [Dom bezpieczny dla dzieci](modules/67-dom-bezpieczny-dla-dzieci/README.md) | 3 | jaka balustrada przy dzieciach; jak zabezpieczyć okna; jak uniknąć poparzeń |
+| 68 | [Automatyka domu: od czego zacząć](modules/68-automatyka-od-czego-zaczac/README.md) | 3 | ile automatyki potrzebujesz; kto zrobi automatykę; jak sterować domem na co dzień |
+| 69 | [Systemy automatyki: który wybrać](modules/69-systemy-automatyki/README.md) | 4 | przewodowa czy radiowa; który system przewodowy; jaka łączność bezprzewodowa; jaka centrala |
+| 70 | [Przewody i rozdzielnica pod automatykę](modules/70-przewody-pod-automatyke/README.md) | 3 | jak prowadzić przewody do światła; co położyć przy łącznikach; jaka rozdzielnica pod automatykę |
+| 71 | [Światło, rolety, ciepło i woda na automacie](modules/71-swiatlo-rolety-cieplo/README.md) | 4 | jak sterować światłem; jak zautomatyzować rolety i żaluzje; jaki czujnik do pokoju; jak połączyć ogrzewanie z resztą domu |
+| 72 | [Energia pod kontrolą](modules/72-energia-pod-kontrola/README.md) | 3 | jak mierzyć zużycie prądu; czym zarządzać energią; jaka taryfa do automatyki |
+| 73 | [Automatyka dla hobbysty](modules/73-automatyka-dla-hobbysty/README.md) | 3 | na czym postawić domowy serwer; jak robić własne urządzenia; jak łączyć się z domem z zewnątrz |
 
 <!-- mapa:end -->
 

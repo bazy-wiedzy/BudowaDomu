@@ -24,6 +24,8 @@ Panele można dołożyć później, pod warunkiem że dach, kable i rozdzielnica
 ![Falowniki na ścianie pomieszczenia technicznego. Potrzebują odstępów, wentylacji i miejsca na serwis.](../../assets/foto/falowniki.jpg)
 *Falowniki na ścianie pomieszczenia technicznego. Potrzebują odstępów, wentylacji i miejsca na serwis.*
 
+Jak zgrać panele, pompę i samochód: [energia pod kontrolą](../72-energia-pod-kontrola/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Rozliczanie prosumenta

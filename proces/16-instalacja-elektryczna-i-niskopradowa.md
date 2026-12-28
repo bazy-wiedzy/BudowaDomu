@@ -99,6 +99,8 @@ Każda ściana z miarką, sufit i podłoga.
 - **[Instalacja elektryczna](../modules/25-instalacja-elektryczna/README.md):** [podejście do liczby gniazd](../modules/25-instalacja-elektryczna/podejscie-do-liczby-gniazd.md), [gdzie rozdzielnica i jak duża](../modules/25-instalacja-elektryczna/gdzie-rozdzielnica-i-jak-duza.md), [gdzie poprowadzić przewody](../modules/25-instalacja-elektryczna/gdzie-poprowadzic-przewody.md), [uziom](../modules/25-instalacja-elektryczna/uziom.md), [ochrona odgromowa](../modules/25-instalacja-elektryczna/ochrona-odgromowa.md), [zasilanie awaryjne](../modules/25-instalacja-elektryczna/zasilanie-awaryjne.md)
 - **[Inteligentny dom, sieć i bezpieczeństwo](../modules/26-smart-i-bezpieczenstwo/README.md):** [dom tradycyjny czy inteligentny](../modules/26-smart-i-bezpieczenstwo/dom-tradycyjny-czy-inteligentny.md), [sieć domowa](../modules/26-smart-i-bezpieczenstwo/siec-domowa.md), [alarm](../modules/26-smart-i-bezpieczenstwo/alarm.md), [wejście do domu](../modules/26-smart-i-bezpieczenstwo/wejscie-do-domu.md), [wykrywanie zagrożeń](../modules/26-smart-i-bezpieczenstwo/wykrywanie-zagrozen.md)
 - **[Oświetlenie](../modules/37-oswietlenie/README.md):** [plan oświetlenia](../modules/37-oswietlenie/plan-oswietlenia.md), [rodzaj opraw](../modules/37-oswietlenie/rodzaj-opraw.md), [barwa światła](../modules/37-oswietlenie/barwa-swiatla.md), [oświetlenie zewnętrzne](../modules/37-oswietlenie/oswietlenie-zewnetrzne.md)
+- **[Przewody i rozdzielnica pod automatykę](../modules/70-przewody-pod-automatyke/README.md):** lista kabli przed tynkami
+- **[Światło, rolety, ciepło i woda](../modules/71-swiatlo-rolety-cieplo/README.md):** gdzie dać czujniki
 
 ---
 

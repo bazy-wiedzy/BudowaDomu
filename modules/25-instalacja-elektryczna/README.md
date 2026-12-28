@@ -17,6 +17,8 @@ Gniazdek nigdy nie jest za dużo. Moduł skupia się na decyzjach inwestora, a t
 | [Ochrona odgromowa](ochrona-odgromowa.md) | Same ograniczniki przepięć / Instalacja odgromowa i ograniczniki | Ograniczniki przepięć są potrzebne w każdym nowym domu. O piorunochronie decyduje ocena ryzyka projektanta. | przed ociepleniem elewacji |
 | [Zasilanie awaryjne](zasilanie-awaryjne.md) | Brak / Agregat z przełącznikiem / Magazyn energii z funkcją awaryjną / UPS dla wybranych urządzeń | Przygotuj wydzielone obwody awaryjne: lodówka, światło, internet, sterowanie ogrzewaniem. Źródło można dobrać później. | przed montażem rozdzielnicy |
 
+Myślisz o automatyce? Lista kabli i puszek: [przewody i rozdzielnica pod automatykę](../70-przewody-pod-automatyke/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Spacer z ołówkiem: gniazda, światło, sterowanie

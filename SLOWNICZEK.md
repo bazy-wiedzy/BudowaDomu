@@ -14,11 +14,13 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Biała wanna** | Podłoga i ściany piwnicy z betonu wodoszczelnego, bez osobnej izolacji | [62](modules/62-piwnica/README.md) |
 | **Bloczek** | Element, z którego muruje się ściany, większy od cegły | [19](modules/19-technologia-scian/README.md) |
 | **Chudziak** | Warstwa słabszego betonu jako równe podłoże pod dalsze warstwy | [17](modules/17-fundamenty/README.md) |
+| **Czujnik obecności** | Czujnik, który wykrywa także osobę siedzącą bez ruchu | [71](modules/71-swiatlo-rolety-cieplo/README.md) |
 | **Deskowanie** | Forma na beton albo pełne poszycie dachu z desek, zależnie od rozmowy | [17](modules/17-fundamenty/README.md), [21](modules/21-dach/README.md) |
 | **Dziennik budowy** | Oficjalny zapis przebiegu budowy, prowadzony na budowie | [12](modules/12-pozwolenie-i-zgloszenie/README.md), [15](modules/15-plac-budowy-i-nadzor/README.md) |
 | **Dylatacja** | Celowa szczelina, dzięki której materiał może się rozszerzać bez pękania | [33](modules/33-tynki-i-wylewki/README.md) |
 | **EP** | Ile energii ze źródeł pierwotnych zużywa dom na m² rocznie. Ten wskaźnik ma limit w przepisach | [02](modules/02-fizyka-domu/README.md), [11](modules/11-koncepcja-energetyczna/README.md) |
 | **Geotechnik** | Bada grunt i ocenia, co można na nim postawić | [06](modules/06-grunt-i-woda/README.md) |
+| **HEMS** | Sterownik, który decyduje, kiedy dom zużywa prąd | [72](modules/72-energia-pod-kontrola/README.md) |
 | **Higrometr** | Miernik wilgotności powietrza | [63](modules/63-wilgoc-i-plesn/README.md) |
 | **Humus** | Żyzna wierzchnia warstwa ziemi. Zdejmuje się ją spod domu i odkłada do ogrodu | [16](modules/16-roboty-ziemne/README.md) |
 | **Inspektor nadzoru** | Pilnuje jakości w imieniu inwestora | [15](modules/15-plac-budowy-i-nadzor/README.md) |
@@ -29,11 +31,14 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Karencja** | Okres, w którym spłacasz same odsetki, bez kapitału | [55](modules/55-kredyt-i-transze/README.md) |
 | **Kierownik budowy** | Osoba z uprawnieniami, która prowadzi budowę i odpowiada za nią | [15](modules/15-plac-budowy-i-nadzor/README.md) |
 | **Klasa betonu** | Wytrzymałość betonu. W C20/25 większa liczba to wynik badania kostki w MPa | [17](modules/17-fundamenty/README.md) |
+| **KNX** | Wspólny standard automatyki przewodowej, używany przez wielu producentów | [69](modules/69-systemy-automatyki/README.md) |
 | **Krokiew** | Ukośna belka niosąca połać dachu | [21](modules/21-dach/README.md) |
 | **Lambda (λ)** | Jak łatwo materiał przepuszcza ciepło. Im mniej, tym lepiej | [02](modules/02-fizyka-domu/README.md) |
 | **Linia zabudowy** | Linia na planie, której dom nie może przekroczyć lub do której musi dochodzić | [04](modules/04-plan-miejscowy-i-wz/README.md) |
 | **Ława** | Betonowy pas pod ścianami, który przekazuje ich ciężar na grunt | [17](modules/17-fundamenty/README.md) |
+| **Magistrala** | Cienki kabel, którym rozmawiają urządzenia automatyki | [69](modules/69-systemy-automatyki/README.md) |
 | **Mapa do celów projektowych** | Aktualna mapa działki od geodety, na której rysuje się projekt | [10](modules/10-projekt-domu/README.md), [15](modules/15-plac-budowy-i-nadzor/README.md) |
+| **Matter** | Wspólny język urządzeń domowych różnych firm | [69](modules/69-systemy-automatyki/README.md) |
 | **Mostek cieplny** | Miejsce, przez które ciepło ucieka szybciej niż obok | [02](modules/02-fizyka-domu/README.md) |
 | **MPZP** | Miejscowy plan zagospodarowania przestrzennego: co i jak wolno budować | [04](modules/04-plan-miejscowy-i-wz/README.md) |
 | **Mur oporowy** | Ściana, która podtrzymuje ziemię na różnych poziomach | [56](modules/56-trudny-grunt-i-skarpa/README.md) |
@@ -59,6 +64,8 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Rękojmia** | Odpowiedzialność wykonawcy za wady, wynikająca z ustawy, bez osobnego dokumentu | [49](modules/49-reklamacje-i-wady/README.md) |
 | **Rekuperator** | Urządzenie, które wymienia powietrze i oddaje świeżemu ciepło z zużytego | [29](modules/29-wentylacja/README.md) |
 | **Rzędna** | Wysokość punktu, podana względem poziomu morza lub podłogi parteru | [16](modules/16-roboty-ziemne/README.md) |
+| **Scena** | Jeden przycisk, który ustawia kilka urządzeń naraz | [68](modules/68-automatyka-od-czego-zaczac/README.md) |
+| **SG Ready** | Prosty sygnał dla pompy ciepła, że prąd jest teraz tani | [72](modules/72-energia-pod-kontrola/README.md) |
 | **Służebność** | Prawo korzystania z cudzej działki, na przykład do przejazdu, wpisane do księgi wieczystej | [61](modules/61-waska-dzialka/README.md) |
 | **Stan deweloperski** | Tynki, wylewki i instalacje bez wykończenia. Zakres zawsze ustala umowa | [00](modules/00-budowa-od-a-do-z/README.md) |
 | **Stan surowy otwarty** | Ściany, stropy i dach, bez okien | [00](modules/00-budowa-od-a-do-z/README.md) |
@@ -80,3 +87,4 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Wysadzina** | Podniesienie gruntu przez mróz | [06](modules/06-grunt-i-woda/README.md), [17](modules/17-fundamenty/README.md) |
 | **WZ, „wuzetka”** | Decyzja o warunkach zabudowy tam, gdzie nie ma planu miejscowego | [04](modules/04-plan-miejscowy-i-wz/README.md) |
 | **Zbrojenie** | Stalowe pręty w betonie. Beton znosi ściskanie, stal rozciąganie | [17](modules/17-fundamenty/README.md) |
+| **Zigbee** | Oszczędna sieć radiowa dla czujników i modułów | [69](modules/69-systemy-automatyki/README.md) |

@@ -8,6 +8,8 @@
 
 Dla większości wystarczy tradycyjna instalacja z głębokimi puszkami i przewodem neutralnym przy łącznikach. Automatykę bezprzewodową dodasz później.
 
+Ile to kosztuje i co wybrać na początek: [automatyka domu, od czego zacząć](../68-automatyka-od-czego-zaczac/README.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

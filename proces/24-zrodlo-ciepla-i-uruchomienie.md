@@ -87,6 +87,7 @@ Bądź podczas uruchomienia i nagraj telefonem szkolenie. Poproś, żeby instala
 ## Wybory związane z tym etapem
 
 - **[Źródło ciepła](../modules/27-zrodlo-ciepla/README.md):** [czym ogrzewać dom](../modules/27-zrodlo-ciepla/czym-ogrzewac-dom.md), [rodzaj pompy ciepła](../modules/27-zrodlo-ciepla/rodzaj-pompy-ciepla.md), [pompa monoblok czy split](../modules/27-zrodlo-ciepla/pompa-monoblok-czy-split.md), [gdzie postawić jednostkę zewnętrzną](../modules/27-zrodlo-ciepla/gdzie-postawic-jednostke-zewnetrzna.md), [bufor ciepła](../modules/27-zrodlo-ciepla/bufor-ciepla.md)
+- **[Energia pod kontrolą](../modules/72-energia-pod-kontrola/README.md):** pomiar, taryfa i sterownik
 
 ---
 

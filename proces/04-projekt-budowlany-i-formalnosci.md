@@ -65,6 +65,8 @@ Umów z projektantem spotkanie przed złożeniem wniosku. Przejdźcie razem po r
 - **[Projekt domu](../modules/10-projekt-domu/README.md):** [projekt gotowy czy indywidualny](../modules/10-projekt-domu/projekt-gotowy-czy-indywidualny.md), [jak szczegółowy projekt](../modules/10-projekt-domu/jak-szczegolowy-projekt.md), [kto prowadzi projekt](../modules/10-projekt-domu/kto-prowadzi-projekt.md), [bIM i model 3D czy rysunki 2D](../modules/10-projekt-domu/bim-i-model-3d-czy-rysunki-2d.md)
 - **[Mały dom do 70 m²](../modules/57-maly-dom/README.md):** warunki uproszczonego zgłoszenia
 - **[Wąska działka](../modules/61-waska-dzialka/README.md):** odległości od granicy i rozmowa z sąsiadem
+- **[Automatyka: od czego zacząć](../modules/68-automatyka-od-czego-zaczac/README.md):** co warto mieć, co jest wygodą, a co hobby
+- **[Systemy automatyki](../modules/69-systemy-automatyki/README.md):** kable, radio i marki
 
 ---
 

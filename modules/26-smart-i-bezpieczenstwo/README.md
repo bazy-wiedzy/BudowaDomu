@@ -16,6 +16,8 @@ Automatyka, internet, alarm i czujniki. Większość można dokupić później, 
 | [Wejście do domu](wejscie-do-domu.md) | Klucz / Klawiatura lub czytnik / Zamek sterowany telefonem | Zamek elektroniczny jest wygodny, o ile zostaje zwykły klucz na awarię. | przed zamówieniem drzwi |
 | [Wykrywanie zagrożeń](wykrywanie-zagrozen.md) | Czujki bateryjne / Czujki połączone / System z odcięciem wody | Czujka dymu na każdej kondygnacji i czadu przy każdym spalaniu to podstawa. Zawór odcinający wodę chroni przed najczęstszą szkodą. | przed tynkami |
 
+Szczegóły, ceny i konkretne systemy znajdziesz w sześciu działach: [od czego zacząć](../68-automatyka-od-czego-zaczac/README.md), [systemy](../69-systemy-automatyki/README.md), [przewody](../70-przewody-pod-automatyke/README.md), [światło, rolety, ciepło i woda](../71-swiatlo-rolety-cieplo/README.md), [energia](../72-energia-pod-kontrola/README.md) i [strefa hobbysty](../73-automatyka-dla-hobbysty/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Mapa przewodów niskoprądowych

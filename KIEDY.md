@@ -151,6 +151,12 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Wspólne czy osobne instalacje](modules/66-dom-dwupokoleniowy/wspolne-czy-osobne-instalacje.md) | w trakcie projektowania | Dom dwupokoleniowy i dwa mieszkania |
 | [Jaka balustrada przy dzieciach](modules/67-dom-bezpieczny-dla-dzieci/jaka-balustrada-przy-dzieciach.md) | przed zamówieniem schodów | Dom bezpieczny dla dzieci |
 | [Jak zabezpieczyć okna](modules/67-dom-bezpieczny-dla-dzieci/jak-zabezpieczyc-okna-przed-dzieckiem.md) | przed zamówieniem okien | Dom bezpieczny dla dzieci |
+| [Ile automatyki potrzebujesz](modules/68-automatyka-od-czego-zaczac/ile-automatyki-potrzebujesz.md) | przed projektem instalacji | Automatyka domu: od czego zacząć |
+| [Przewodowa czy radiowa](modules/69-systemy-automatyki/automatyka-przewodowa-czy-radiowa.md) | przed układaniem przewodów | Systemy automatyki: który wybrać |
+| [Który system przewodowy](modules/69-systemy-automatyki/ktory-system-przewodowy.md) | przed projektem instalacji | Systemy automatyki: który wybrać |
+| [Jak zautomatyzować rolety i żaluzje](modules/71-swiatlo-rolety-cieplo/jak-zautomatyzowac-rolety.md) | przed zamówieniem osłon | Światło, rolety, ciepło i woda na automacie |
+| [Jak połączyć ogrzewanie z resztą domu](modules/71-swiatlo-rolety-cieplo/jak-polaczyc-ogrzewanie-z-domem.md) | przed zakupem źródła ciepła | Światło, rolety, ciepło i woda na automacie |
+| [Czym zarządzać energią](modules/72-energia-pod-kontrola/czym-zarzadzac-energia.md) | przed wyborem falownika i pompy | Energia pod kontrolą |
 
 ## Przed startem budowy
 
@@ -187,6 +193,10 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Kto zastąpi Cię na budowie](modules/65-budowa-na-odleglosc/kto-zastapi-cie-na-budowie.md) | przed wyborem wykonawcy | Budowa na odległość |
 | [Jak podejmować decyzje zdalnie](modules/65-budowa-na-odleglosc/jak-podejmowac-decyzje-zdalnie.md) | przed rozpoczęciem budowy | Budowa na odległość |
 | [Jak płacić na odległość](modules/65-budowa-na-odleglosc/jak-placic-na-odleglosc.md) | przed podpisaniem umowy | Budowa na odległość |
+| [Kto zrobi automatykę](modules/68-automatyka-od-czego-zaczac/kto-zrobi-automatyke.md) | przed wyborem elektryka | Automatyka domu: od czego zacząć |
+| [Jak prowadzić przewody do światła](modules/70-przewody-pod-automatyke/jak-prowadzic-przewody-do-swiatla.md) | przed rozpoczęciem elektryki | Przewody i rozdzielnica pod automatykę |
+| [Co położyć przy łącznikach](modules/70-przewody-pod-automatyke/co-polozyc-przy-lacznikach.md) | przed rozpoczęciem elektryki | Przewody i rozdzielnica pod automatykę |
+| [Jaka rozdzielnica pod automatykę](modules/70-przewody-pod-automatyke/rozdzielnica-pod-automatyke.md) | przed zamknięciem projektu instalacji | Przewody i rozdzielnica pod automatykę |
 
 ## Przy stanie zero
 
@@ -223,6 +233,10 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Czym zasłonić okna i drzwi na zimę](modules/46-zima-i-przerwa-w-budowie/czym-zaslonic-otwory.md) | przed przerwą | Zima i przerwa w budowie |
 | [Jak zamknąć dach przed kunami i ptakami](modules/48-ochrona-przed-zwierzetami/ochrona-dachu-przed-kunami.md) | przed pokryciem dachu | Kuny, myszy i owady |
 | [Szczelna warstwa od środka](modules/50-dom-szkieletowy/szczelna-warstwa-od-srodka.md) | przed instalacjami w ścianach | Dom szkieletowy krok po kroku |
+| [Jak sterować domem na co dzień](modules/68-automatyka-od-czego-zaczac/jak-sterowac-domem-na-co-dzien.md) | przed rozmieszczeniem łączników | Automatyka domu: od czego zacząć |
+| [Jak sterować światłem](modules/71-swiatlo-rolety-cieplo/jak-sterowac-swiatlem.md) | przed rozmieszczeniem łączników | Światło, rolety, ciepło i woda na automacie |
+| [Jaki czujnik do pokoju](modules/71-swiatlo-rolety-cieplo/jaki-czujnik-do-pokoju.md) | przed tynkami, jeśli ma być na kablu | Światło, rolety, ciepło i woda na automacie |
+| [Jak mierzyć zużycie prądu](modules/72-energia-pod-kontrola/jak-mierzyc-zuzycie-pradu.md) | przed zamknięciem projektu rozdzielnicy | Energia pod kontrolą |
 
 ## Zanim powstaną tynki i wylewki
 
@@ -319,3 +333,9 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Skąd bierze się wilgoć](modules/63-wilgoc-i-plesn/skad-bierze-sie-wilgoc.md) | zanim cokolwiek zamalujesz | Wilgoć i pleśń w domu |
 | [Jak usunąć pleśń](modules/63-wilgoc-i-plesn/jak-usunac-plesn.md) | zaraz po zauważeniu | Wilgoć i pleśń w domu |
 | [Jak obniżyć wilgotność na co dzień](modules/63-wilgoc-i-plesn/jak-obnizyc-wilgotnosc.md) | w sezonie grzewczym | Wilgoć i pleśń w domu |
+| [Jaka łączność bezprzewodowa](modules/69-systemy-automatyki/jaka-lacznosc-bezprzewodowa.md) | przed zakupem pierwszych urządzeń | Systemy automatyki: który wybrać |
+| [Jaka centrala](modules/69-systemy-automatyki/jaka-centrala.md) | przed zakupem urządzeń | Systemy automatyki: który wybrać |
+| [Jaka taryfa do automatyki](modules/72-energia-pod-kontrola/jaka-taryfa-do-automatyki.md) | po pierwszym roku pomiarów | Energia pod kontrolą |
+| [Na czym postawić domowy serwer](modules/73-automatyka-dla-hobbysty/na-czym-postawic-serwer.md) | gdy masz już kilka urządzeń | Automatyka dla hobbysty |
+| [Jak robić własne urządzenia](modules/73-automatyka-dla-hobbysty/jak-robic-wlasne-urzadzenia.md) | gdy znasz już podstawy | Automatyka dla hobbysty |
+| [Jak łączyć się z domem z zewnątrz](modules/73-automatyka-dla-hobbysty/jak-laczyc-sie-z-domem-z-zewnatrz.md) | zanim wyjedziesz na urlop | Automatyka dla hobbysty |

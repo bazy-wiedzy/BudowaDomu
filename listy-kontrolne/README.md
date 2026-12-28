@@ -19,6 +19,7 @@ Do wydrukowania albo otwarcia w telefonie na miejscu.
 | [Oględziny starego domu](../modules/59-stary-dom-do-remontu/README.md#oględziny-przed-zakupem) | przed zakupem | [59](../modules/59-stary-dom-do-remontu/README.md) |
 | [Zanim kupisz wąską działkę](../modules/61-waska-dzialka/README.md#zanim-kupisz-wąską-działkę) | przed zakupem | [61](../modules/61-waska-dzialka/README.md) |
 | [Piwnica przed zasypaniem](../modules/62-piwnica/README.md#odbiór-przed-zasypaniem) | po izolacji, przed ziemią | [62](../modules/62-piwnica/README.md) |
+| [Automatyka przed tynkami](../modules/70-przewody-pod-automatyke/README.md#odbiór-przed-tynkami) | po ułożeniu przewodów | [70](../modules/70-przewody-pod-automatyke/README.md) |
 
 ## Do druku
 

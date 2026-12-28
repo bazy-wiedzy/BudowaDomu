@@ -16,6 +16,7 @@ Rysunki w `assets/schematy/` powstają z tych skryptów w Pythonie (bez dodatkow
 | `rys_nowe7.py` | piwnica, pleśń, dom alergika |
 | `rys_nowe8.py` | budowa na odległość, dwa mieszkania, dzieci |
 | `rys_kroki.py` | instrukcje krok po kroku, sześć kadrów |
+| `rys_auto.py` | automatyka domu, 12 rysunków |
 | `rys_liczby.py` | wymiary do odbiorów: schody, łazienka, mur, komin, beton |
 | `rys_ceny.py` | wykresy cen opcji i sekcje „Ile to kosztuje” |
 | `rys_dzialka.py` | pusta działka: media, zjazd, wykopy, odległości |

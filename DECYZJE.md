@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-265 wyborów i 870 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+285 wyborów i 934 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -636,3 +636,53 @@
 | [Jaka balustrada przy dzieciach](modules/67-dom-bezpieczny-dla-dzieci/jaka-balustrada-przy-dzieciach.md) | Pionowe szczeble / Szkło bezpieczne / Pełna ścianka | przed zamówieniem schodów |
 | [Jak zabezpieczyć okna](modules/67-dom-bezpieczny-dla-dzieci/jak-zabezpieczyc-okna-przed-dzieckiem.md) | Klamka z kluczykiem / Ogranicznik otwarcia / Wyższy parapet lub stała szyba na dole | przed zamówieniem okien |
 | [Jak uniknąć poparzeń](modules/67-dom-bezpieczny-dla-dzieci/jak-uniknac-poparzen.md) | Bateria termostatyczna / Mieszacz przy zasobniku / Sama ostrożność | przed zakupem baterii |
+
+### Automatyka domu: od czego zacząć
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Ile automatyki potrzebujesz](modules/68-automatyka-od-czego-zaczac/ile-automatyki-potrzebujesz.md) | Samo przygotowanie / Rozsądny zestaw / Cały dom w jednym systemie / Automatyka jako hobby | przed projektem instalacji |
+| [Kto zrobi automatykę](modules/68-automatyka-od-czego-zaczac/kto-zrobi-automatyke.md) | Elektryk od całej instalacji / Integrator / Samodzielnie, z elektrykiem do 230 V | przed wyborem elektryka |
+| [Jak sterować domem na co dzień](modules/68-automatyka-od-czego-zaczac/jak-sterowac-domem-na-co-dzien.md) | Przyciski ścienne / Czujniki / Aplikacja w telefonie / Głos | przed rozmieszczeniem łączników |
+
+### Systemy automatyki: który wybrać
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Przewodowa czy radiowa](modules/69-systemy-automatyki/automatyka-przewodowa-czy-radiowa.md) | Przewodowa / Radiowa / Mieszana | przed układaniem przewodów |
+| [Który system przewodowy](modules/69-systemy-automatyki/ktory-system-przewodowy.md) | KNX / Loxone / Grenton lub Ampio | przed projektem instalacji |
+| [Jaka łączność bezprzewodowa](modules/69-systemy-automatyki/jaka-lacznosc-bezprzewodowa.md) | Wi-Fi / Zigbee / Thread z Matter / Z-Wave | przed zakupem pierwszych urządzeń |
+| [Jaka centrala](modules/69-systemy-automatyki/jaka-centrala.md) | Aplikacja producenta / Gotowa bramka / Home Assistant / Centrala systemu przewodowego | przed zakupem urządzeń |
+
+### Przewody i rozdzielnica pod automatykę
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak prowadzić przewody do światła](modules/70-przewody-pod-automatyke/jak-prowadzic-przewody-do-swiatla.md) | Zwykła, przez łączniki / Wszystko do rozdzielnicy / Mieszana | przed rozpoczęciem elektryki |
+| [Co położyć przy łącznikach](modules/70-przewody-pod-automatyke/co-polozyc-przy-lacznikach.md) | Zwykła puszka / Głęboka z przewodem neutralnym / Dodatkowa skrętka lub magistrala | przed rozpoczęciem elektryki |
+| [Jaka rozdzielnica pod automatykę](modules/70-przewody-pod-automatyke/rozdzielnica-pod-automatyke.md) | Zwykła z zapasem / Duża na wszystko / Dwie: prąd i automatyka | przed zamknięciem projektu instalacji |
+
+### Światło, rolety, ciepło i woda na automacie
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak sterować światłem](modules/71-swiatlo-rolety-cieplo/jak-sterowac-swiatlem.md) | Zwykłe łączniki / Czujnik ruchu z limitem jasności / Sceny i ściemnianie | przed rozmieszczeniem łączników |
+| [Jak zautomatyzować rolety i żaluzje](modules/71-swiatlo-rolety-cieplo/jak-zautomatyzowac-rolety.md) | Przycisk, pilot i zegar / Słońce i temperatura / Pogodynka z wiatrem i deszczem | przed zamówieniem osłon |
+| [Jaki czujnik do pokoju](modules/71-swiatlo-rolety-cieplo/jaki-czujnik-do-pokoju.md) | Czujnik ruchu / Czujnik obecności / Bez czujnika | przed tynkami, jeśli ma być na kablu |
+| [Jak połączyć ogrzewanie z resztą domu](modules/71-swiatlo-rolety-cieplo/jak-polaczyc-ogrzewanie-z-domem.md) | Każde osobno / Prosta współpraca / Jeden system steruje wszystkim | przed zakupem źródła ciepła |
+
+### Energia pod kontrolą
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak mierzyć zużycie prądu](modules/72-energia-pod-kontrola/jak-mierzyc-zuzycie-pradu.md) | Licznik operatora / Miernik główny i kilka obwodów / Każdy obwód osobno | przed zamknięciem projektu rozdzielnicy |
+| [Czym zarządzać energią](modules/72-energia-pod-kontrola/czym-zarzadzac-energia.md) | Ustawienia urządzeń / Gotowy sterownik energii (HEMS) / Własny system | przed wyborem falownika i pompy |
+| [Jaka taryfa do automatyki](modules/72-energia-pod-kontrola/jaka-taryfa-do-automatyki.md) | Stała cena / Strefowa, tańsza nocą / Dynamiczna | po pierwszym roku pomiarów |
+
+### Automatyka dla hobbysty
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Na czym postawić domowy serwer](modules/73-automatyka-dla-hobbysty/na-czym-postawic-serwer.md) | Gotowe pudełko / Mały komputer / Raspberry Pi | gdy masz już kilka urządzeń |
+| [Jak robić własne urządzenia](modules/73-automatyka-dla-hobbysty/jak-robic-wlasne-urzadzenia.md) | Gotowe z lokalnym dostępem / Płytka ESP z gotowym programem / Własna elektronika od zera | gdy znasz już podstawy |
+| [Jak łączyć się z domem z zewnątrz](modules/73-automatyka-dla-hobbysty/jak-laczyc-sie-z-domem-z-zewnatrz.md) | Usługa w abonamencie / Własny VPN / Port otwarty w routerze | zanim wyjedziesz na urlop |

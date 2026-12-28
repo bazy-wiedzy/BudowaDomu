@@ -15,6 +15,8 @@
 | [Barwa światła](barwa-swiatla.md) | Ciepła / Neutralna / Zmienna | Ciepła 2700–3000 K do odpoczynku, neutralna ok. 4000 K do pracy. W jednym pomieszczeniu nie mieszaj przypadkowo. | przed zakupem opraw |
 | [Oświetlenie zewnętrzne](oswietlenie-zewnetrzne.md) | Czujnik ruchu / Wyłącznik zmierzchowy / Lampy solarne / Oprawy ogrodowe na kablu | Przy wejściu i podjeździe czujnik ruchu, w ogrodzie kilka słabych punktów. Kieruj światło w dół. | przed zasypaniem kabli w ogrodzie |
 
+Czujniki, sceny i ściemnianie: [światło, rolety, ciepło i woda na automacie](../71-swiatlo-rolety-cieplo/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Lumeny, kelwiny, CRI

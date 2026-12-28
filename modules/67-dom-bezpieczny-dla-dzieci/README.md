@@ -79,4 +79,4 @@ Przy połknięciu leku, środka czystości lub baterii dzwoń od razu pod 112, t
 
 ---
 
-[← Dom dwupokoleniowy i dwa mieszkania](../66-dom-dwupokoleniowy/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Dom dwupokoleniowy i dwa mieszkania](../66-dom-dwupokoleniowy/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Automatyka domu: od czego zacząć →](../68-automatyka-od-czego-zaczac/README.md)
