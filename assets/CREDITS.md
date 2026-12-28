@@ -137,3 +137,9 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `sauna-domek.jpg` | Sillerkiil | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maakivist_postvundamendil,_tahutud_palgist_ja_moodulkorstnaga_saun.jpg) |
 | `wodomierz-radiowy.jpg` | Boutboul | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WMBUS_Water_Meter_for_submetering.jpg) |
 | `basen-stelazowy.jpg` | Bart Everson | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raccoons_Mid-City_New_Orleans.jpg) |
+| `trawnik-z-rolki-ukladanie.jpg` | Distinct Lawns | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sod_Installation.jpg) |
+| `zraszacz.jpg` | Anton | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sprinkler_Irrigation_-_Sprinkler_head.JPG) |
+| `glebogryzarka.jpg` | Santeri Viinamäki | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Norlett_5210_Garden_tiller.jpg) |
+| `drzewo-ogrodzone-budowa.jpg` | Giftzwerg 88 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baustelle_Palazzo_T%C3%BCbingen_06.jpg) |
+| `laka-kwietna-ogrod.jpg` | John Sutton | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cambridge_Botanic_Garden,_wildflower_meadow_-_geograph.org.uk_-_6880260.jpg) |
+| `warsztat-wnetrze.jpg` | Shixart1985 | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Garage_workshop_for_metal_work.jpg) |
