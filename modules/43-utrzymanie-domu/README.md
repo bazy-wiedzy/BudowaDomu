@@ -47,6 +47,14 @@ Orientacyjnie: silikony i filtry miesiące lub kilka lat, malowanie 5–10 lat, 
 
 Zbierz projekt ze zmianami, pozwolenie, dziennik lub jego dane, protokoły, zdjęcia instalacji, gwarancje, kolory farb, numery płytek, hasła i kontakty. Trzymaj wersję papierową i kopię cyfrową. Ułatwia naprawy, ubezpieczenie i sprzedaż.
 
+## Źródła
+
+Przewody kominowe i instalację gazową sprawdza się co najmniej raz w roku, a stan budynku oraz instalację elektryczną i odgromową raz na 5 lat. Brak protokołu może utrudnić wypłatę odszkodowania.
+
+- [Inżynier Budownictwa: przeglądy domu, kto i kiedy](https://inzynierbudownictwa.pl/przeglady-domu-jednorodzinnego-co-kiedy-i-kto-musi-skontrolowac/)
+- [Link4: obowiązkowe przeglądy](https://www.link4.pl/blog/jakie-przeglady-w-domu-jednorodzinnym-sa-obowiazkowe-terminy-koszty-i-przepisy)
+- [Rankomat: przeglądy a ubezpieczenie](https://rankomat.pl/nieruchomosci/obowiazkowe-przeglady-techniczne-a-ubezpieczenie-domu)
+- [Murator: przeglądy raz na rok i na pięć lat](https://muratordom.pl/prawo/formalnosci-budowlane/przeglady-techniczne-domu-konieczne-raz-na-rok-raz-na-piec-lat-a-czasem-natychmiast-nie-tylko-przewody-kominowe-sa-wazne-aa-axMi-A4ip-JTgL.html)
 
 ---
 

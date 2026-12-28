@@ -59,6 +59,14 @@ Poproś notariusza o projekt aktu kilka dni wcześniej. W kancelarii masz prawo 
 
 - [Przed zakupem działki](../../listy-kontrolne/przed-zakupem-dzialki.md)
 
+## Źródła
+
+Księga wieczysta jest dostępna bezpłatnie w internecie, jeśli znasz jej numer. Pokazuje właściciela, hipoteki i służebności. Sprzedający powinien podać numer bez problemu.
+
+- [TabelaOfert: zakup działki krok po kroku](https://tabelaofert.pl/blog/rynek-mieszkaniowy/zakup-dzialki-wyjasnienie-procesu-i-formalnosci)
+- [OnGeo: jak sprawdzić działkę i jej obciążenia](https://www.blog.ongeo.pl/jak-sprawdzic-dzialke-przed-kupnem)
+- [Elektroniczne księgi wieczyste](https://ekw.ms.gov.pl/)
+
 ---
 
 [← Co wolno tu zbudować: plan miejscowy, plan ogólny i WZ](../04-plan-miejscowy-i-wz/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Grunt i woda: badania geotechniczne →](../06-grunt-i-woda/README.md)

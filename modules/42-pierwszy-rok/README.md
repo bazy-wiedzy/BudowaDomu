@@ -39,6 +39,29 @@ Zacznij od otwarcia wszystkich pętli i ustawienia przepływów. Potem obniżaj 
 
 Zbieraj usterki w jednym pliku: data, miejsce, zdjęcie, kto odpowiada. Wysyłaj pisemnie i wyznaczaj realny termin. Pilne, jak przeciek, zgłoś od razu i zabezpiecz miejsce. Przed końcem gwarancji zrób pełny obchód z inspektorem.
 
+### Pierwszy tydzień w domu
+
+*Co zrobić, zanim rozpakujesz kartony?*
+
+- [ ] znajdź i podpisz zawór wody, główny wyłącznik prądu i zawór gazu
+- [ ] sprawdź czujniki dymu i tlenku węgla przyciskiem
+- [ ] zapisz stany liczników i zrób zdjęcie
+- [ ] wymień wkładki w drzwiach, które miały klucze dla ekip
+- [ ] zmień hasła do routera, alarmu i bramy
+- [ ] ustaw niski bieg rekuperacji na noc i sprawdź, czy słychać ją w sypialni
+
+### Cztery pory roku w nowym domu
+
+*Na co patrzeć, gdy wszystko dzieje się pierwszy raz?*
+
+| Pora | Co obserwować |
+|------|---------------|
+| zima | parowanie szyb, zimne rogi, rachunek, odladzanie pompy |
+| wiosna | rynny, dach po śniegu, woda przy cokole |
+| lato | przegrzewanie pokoi, praca rolet, trawnik i podlewanie |
+| jesień | liście w odpływach, filtry, przegląd ogrzewania |
+
+Zapisuj uwagi w jednym miejscu. Po roku będzie to gotowa lista dla wykonawców i do planu przeglądów.
 
 ---
 

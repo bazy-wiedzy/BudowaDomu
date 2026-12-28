@@ -34,6 +34,22 @@ Nie zawsze. O ciszy decydują różne grubości szyb, szczelność i montaż. Py
 
 Drzwi to najsłabsze miejsce. Do sypialni wybierz pełne skrzydło z uszczelką. Pamiętaj, że przy wentylacji mechanicznej potrzebna jest szczelina, więc rozważ kratkę z tłumikiem.
 
+### Cisza jeszcze na rysunku
+
+*Co można poprawić ołówkiem za darmo?*
+
+1. Sypialnie jak najdalej od ulicy, garażu i pompy ciepła.
+2. Szafy na ścianach między pokojami.
+3. Łazienka nad łazienką lub kuchnią, a nie nad salonem.
+4. Drzwi sypialni nie naprzeciw siebie.
+5. Schody i telewizor nie na ścianie pokoju dziecka.
+
+### Pogłos, czyli dlaczego w nowym domu dudni
+
+*Co zrobić z echem w salonie?*
+
+Gładkie ściany, szkło i płytki odbijają głos, więc rozmowa męczy. Pomagają zasłony, dywan, kanapa z tkaniny, regał z książkami i sufit z materiału, który pochłania dźwięk. Klaśnij w pustym pokoju, a potem po wniesieniu mebli. Echo znika szybciej, niż myślisz, więc z panelami akustycznymi poczekaj do przeprowadzki.
+
 ## Źródła
 
 - [Murator: wygłuszenie stropu i ścian](https://muratordom.pl/wnetrza/prace-wykonczeniowe/izolacja-akustyczna-stropu-wygluszenie-scian-mury-na-strazy-ciszy-aa-sBdW-jhKs-9Yaw.html)

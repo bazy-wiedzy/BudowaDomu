@@ -35,11 +35,11 @@ Mokre auto wnosi wodę i sól. Ciepło bez wentylacji przyspiesza korozję bardz
 
 | Co | Wygodnie |
 |----|----------|
-| szerokość dla jednego auta | ok. 3,5–4 m w środku |
-| szerokość dla dwóch aut | ok. 6–6,5 m |
+| szerokość dla jednego auta | ok. 4 m w środku |
+| szerokość dla dwóch aut | ok. 6,5–7 m |
 | długość | ok. 6–7 m, z regałem lub rowerami |
 | brama dla jednego auta | ok. 2,5 m szerokości lub więcej |
-| wysokość bramy | zmierz auto z bagażnikiem dachowym |
+| wysokość bramy | ok. 2,3 m w świetle; zmierz auto z bagażnikiem dachowym |
 
 ### Przejście z garażu do domu
 
@@ -52,6 +52,15 @@ Drzwi muszą być szczelne, ciepłe i mieć samozamykacz, a wymagania przeciwpo�
 *Co przygotować na ścianach?*
 
 Zanim wniesiesz pudła, zamontuj szyny lub mocne płyty na dwóch ścianach. Rowery, opony i narty powieś, a podłogę zostaw autu. Farby i paliwo trzymaj w zamykanej szafce z dala od ciepła i dzieci. Dwa podwójne gniazda na wysokości blatu i dobre światło nad stołem zrobią z kąta warsztat.
+
+## Źródła
+
+Przepisowe minimum w środku to 3,1 × 5 m dla jednego auta i 5,6 × 5 m dla dwóch, a wysokość co najmniej 2,2 m. Wygodnie jest dopiero przy ok. 4 m i 6,5–7 m szerokości oraz co najmniej 6 m długości.
+
+- [Murator: garaż w bryle domu, wymiary](https://muratordom.pl/budowa/garaz/garaz-w-bryle-domu-jaka-wielkosc-aa-HPqM-gac9-4Fpt.html)
+- [Murator: garaż przy domu, jak wybrać](https://muratordom.pl/budowa/garaz/garaz-przy-domu-jak-wybrac-jedno-czy-dwustanowiskowy-jaka-brama-jaki-wjazd-aa-tkQ9-ApHW-PHsf.html)
+- [Murator: garaż na dwa samochody](https://muratordom.pl/budowa/garaz/garaz-na-dwa-samochody-czy-mniejszy-jak-dobrac-wielkosc-garazu-aa-S1Ef-jkvw-ExnT.html)
+- [KB.pl: wymiary bram garażowych](https://kb.pl/wyposazenie/bramy-garazowe/standardowe-wymiary-bram-garazowych-sprawdzamy-krok-po-kroku/)
 
 ---
 

@@ -34,6 +34,25 @@ Tak, ale zbyt gęsta siatka zapycha się kurzem i dławi powietrze. Przy wentyla
 
 Jesienią obejdź dom z latarką: okap, kratki, dół elewacji, przejścia rur i skrzynki rolet. Świeże okruchy styropianu lub wełny pod ścianą to pierwszy sygnał.
 
+### Skąd wiadomo, że ktoś już tu mieszka
+
+*Jakie ślady zostawia nieproszony gość?*
+
+| Ślad | Kto to może być |
+|------|-----------------|
+| nocny tupot, odchody na strychu, kawałki wełny | kuna |
+| drobne czarne ziarenka, przegryzione opakowania | myszy |
+| kulki styropianu pod ścianą | ptaki, na przykład dzięcioł, albo gryzonie |
+| drobny pył pod belką, okrągłe dziurki | owady w drewnie |
+
+Zanim zamkniesz otwór, upewnij się, że w środku nie zostało zwierzę lub młode. Część gatunków jest pod ochroną, więc przy ptakach i nietoperzach zapytaj gminę lub specjalistę.
+
+### Dom, który nie zaprasza
+
+*Co zmienić wokół budynku?*
+
+Drewno kominkowe ułóż z dala od ściany, a kosze zamykaj. Przytnij gałęzie, po których da się wejść na dach. Zasyp dziury pod tarasem i schodami, a karmę dla zwierząt trzymaj w pudełku. Kompostownik postaw po drugiej stronie ogrodu.
+
 ## Źródła
 
 - [Inżynier Budownictwa: kuna a budowa domu](https://inzynierbudownictwa.pl/jak-pozbyc-sie-kuny-na-jesieni-wchodzi-do-domu/)

@@ -37,6 +37,23 @@ Noga w gipsie, wózek dziecięcy, starszy rodzic, a kiedyś Ty sam. Kilka decyzj
 
 Drzwi najlepiej 90–100 cm, minimum 80 cm. Do obrotu potrzebne jest koło 140–150 cm. Lokalne zwężenie korytarza do 90 cm jest do przyjęcia na krótkim odcinku.
 
+### Kuchnia i sypialnia na później
+
+*Co zmienić w układzie, żeby służył także z laską lub na wózku?*
+
+- szuflady zamiast głębokich szafek na dole
+- piekarnik i zmywarka na wysokości rąk, bez schylania
+- fragment blatu, przy którym można usiąść
+- 90 cm wolnego miejsca przynajmniej z jednej strony łóżka
+- gniazda ok. 40–50 cm nad podłogą, a łączniki ok. 90–110 cm
+- światło nocne na drodze z łóżka do łazienki
+
+### Kiedy ten temat wraca
+
+*Dla kogo jest dom bez progów?*
+
+Nie tylko dla seniorów. Skorzysta rodzic z wózkiem, ktoś po operacji kolana, kurier z lodówką i dziecko na hulajnodze. Szerokie drzwi i prysznic bez brodzika nie wyglądają jak w szpitalu. Większość kosztuje niewiele, gdy powstaje razem z domem, a po latach oznacza remont.
+
 ## Źródła
 
 - [PFRON: projektowanie bez barier](https://owda.pfron.org.pl/images/publikacje/projektowanie-bez-barier-wytyczne.pdf)

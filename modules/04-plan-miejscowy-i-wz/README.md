@@ -58,6 +58,15 @@ W Geoportalu wpisz numer działki, włącz granice, uzbrojenie terenu i plany. Z
 
 - [Przed zakupem działki](../../listy-kontrolne/przed-zakupem-dzialki.md)
 
+## Źródła
+
+Decyzje WZ wydane według nowych zasad są ważne 5 lat od uprawomocnienia. Po wejściu w życie planu ogólnego nową decyzję można dostać tylko w obszarze uzupełnienia zabudowy. Starsza, prawomocna decyzja bezterminowa zwykle nadal działa. Stan na grudzień 2026 r.
+
+- [Gazeta Prawna: plan ogólny i WZ od 2026](https://www.gazetaprawna.pl/prawnik/orzecznictwo/artykuly/10967468,zmiany-w-prawie-budowlanym-od-2026-co-sie-zmienia-dla-inwestorow-i-s.html)
+- [Gmina Lutomiersk: plan ogólny a warunki zabudowy](https://samorzad.gov.pl/web/gmina-lutomiersk/jak-plan-ogolny-wplynie-na-warunki-zabudowy-wz)
+- [Inżynier Budownictwa: bezterminowa WZ a plan ogólny](https://inzynierbudownictwa.pl/dzialka-z-bezterminowa-wz-w-planie-ogolnym-strefa-otwarta-czy-wz-ka-jest-wazna/)
+- [Grant Thornton: zmiany w planowaniu 2026](https://grantthornton.pl/publikacja/zmiany-w-planowaniu-inwestycji-w-2026-r/)
+
 ---
 
 [← Wybór działki](../03-wybor-dzialki/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Stan prawny i zakup działki →](../05-stan-prawny-i-zakup/README.md)

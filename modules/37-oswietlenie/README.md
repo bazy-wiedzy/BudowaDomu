@@ -41,6 +41,15 @@ Przejdź po rzucie palcem od wejścia do łóżka i zaznacz każde miejsce, w kt
 
 Diody nie lubią ciepła. Oprawa bez miejsca na chłodzenie skraca im życie, podobnie jak źle dobrany zasilacz. Wybieraj modele z wymiennym źródłem światła i podanym czasem pracy. Kup jedną lub dwie sztuki więcej z tej samej serii, bo odcień zmienia się między partiami.
 
+## Źródła
+
+Do odpoczynku poleca się światło 2700–3000 K, a do pracy ok. 4000 K. Niski wskaźnik oddawania barw sprawia, że kolory wyglądają inaczej niż w dzień.
+
+- [Murator: parametry i barwa światła](https://muratordom.pl/wnetrza/projekty-i-aranzacje/parametry-i-barwa-swiatla-jak-dobrac-zrodla-swiatla-do-wnetrza-aa-ahab-RGPP-Csoj.html)
+- [Murator: oświetlenie salonu](https://muratordom.pl/instalacje/instalacja-elektryczna/nowoczesne-oswietlenie-salonu-jak-dobrze-oswietlic-salon-jakie-oswietlenie-do-salonu-cieple-czy-zimne-aa-RRxr-nbnk-iUc9.html)
+- [Media Expert: światło w łazience](https://www.mediaexpert.pl/poradniki/dom-i-ogrod/oswietlenie-lazienkowe)
+- [KB.pl: oświetlenie pokój po pokoju](https://kb.pl/porady/twoje-wnetrze-w-najlepszym-swietle-jak-dobrac-oswietlenie-ktore-robi-roznice-_wp25/)
+
 ---
 
 [← Kuchnia i zabudowa stała](../36-kuchnia-i-zabudowa/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Podjazd, taras i ogrodzenie →](../38-podjazd-taras-ogrodzenie/README.md)

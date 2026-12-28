@@ -40,6 +40,13 @@ Ustal datę, weź projekt, łatę, laser i kierownika lub inspektora. Zapisz ka�
 
 Rękojmia wynika z przepisów, a gwarancja z dobrowolnego dokumentu, więc trzeba przeczytać jej warunki. Wady zgłaszaj na piśmie, ze zdjęciem i terminem. Polisa budowy chroni przed nagłymi zdarzeniami, ale nie naprawia złej roboty. Terminy, kolejność kroków i wzór pisma: [Reklamacje i wady po budowie](../49-reklamacje-i-wady/README.md).
 
+## Źródła
+
+Umowę o roboty budowlane zawiera się na piśmie, a dokumentacja jest jej częścią. Płatność po etapach i większa kwota zostawiona na koniec pomagają doprowadzić prace do końca. Późniejsze ustalenia spisuje się w aneksie.
+
+- [Murator: 14 rzeczy w umowie z wykonawcą](https://muratordom.pl/przed-budowa/organizacja-budowy/umowa-o-wykonawstwo-na-co-zwrocic-uwage-aa-iRm5-Q3zj-g6hb.html)
+- [Murator: wzór umowy o roboty budowlane](https://muratordom.pl/prawo/wzory-umow/wzor-umowy-o-roboty-budowlane,133_4197.html?cat=133)
+- [Infor: zabezpieczenia w umowie, kaucja](https://www.infor.pl/prawo/gmina/nieruchomosci/744909,Zabezpieczenia-w-umowie-o-roboty-budowlane.html)
 
 ---
 

@@ -45,6 +45,15 @@ Zaznacz je na planie działki od razu, nawet jeśli powstaną za kilka lat. Zajm
 - [ ] zebrany gruz i spulchniona ziemia
 - [ ] spadek od domu i miejsce, w którym woda może wsiąknąć
 
+## Źródła
+
+Nie wolno zmienić odpływu wody ze szkodą dla sąsiada, a gmina może nakazać przywrócenie poprzedniego stanu. Studnia chłonna powinna stać co najmniej 2 m od budynku, a dno skrzynek rozsączających zwykle metr nad wodą gruntową.
+
+- [Murator: gdzie odprowadzić deszczówkę](https://muratordom.pl/budowa/dach/gdzie-odprowadzic-deszczowke-jak-odprowadzic-wode-deszczowa-z-dachu-i-rynien-aa-UhX7-WmkS-A9op.html)
+- [Inżynier Budownictwa: zmiana terenu a zalewanie sąsiada](https://inzynierbudownictwa.pl/?p=52077)
+- [Wavin: poradnik o wodzie wokół domu (PDF)](https://mediahub.wavin.com/asset/60d7c7aa-4356-4dfc-8ab4-e6287499367e/Poradnik-Zagospodarowanie-wody-woko-domu.pdf)
+- [Wrocław: katalog dobrych praktyk „Złap deszcz” (PDF)](https://mrmw.um.wroc.pl/wp-content/uploads/2021/03/katalog-dobrych-praktyk-zlap-deszcz-1.pdf)
+
 ---
 
 [← Garaż, budynki gospodarcze i basen](../39-garaz-i-budynki/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Zakończenie budowy →](../41-zakonczenie-budowy/README.md)

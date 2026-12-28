@@ -57,6 +57,15 @@ Elektryk powinien przekazać protokół z pomiarów, schemat, opis rozdzielnicy 
 - [Uziemienia](https://bazy-wiedzy.github.io/elektryka/modules/13-uziemienia-i-wyrownanie/)
 - [Pomiary](https://bazy-wiedzy.github.io/elektryka/modules/23-pomiary-odbiorcze-i-okresowe/)
 
+## Źródła
+
+W domu 150 m² planuje się orientacyjnie 80–120 punktów elektrycznych. Każdy obwód ma własny wyłącznik nadprądowy, a duże urządzenia osobne obwody. W rozdzielnicy zostawia się zapas miejsca.
+
+- [Murator: ile obwodów w domu](https://muratordom.pl/instalacje/instalacja-elektryczna/obwody-elektryczne-dom-jednorodzinny-aa-TkqF-2sJ9-YDQ6.html)
+- [Murator: koszt i liczba punktów w domu 150 m²](https://muratordom.pl/instalacje/instalacja-elektryczna/dom-150-m2-i-nowa-instalacja-elektryczna-sprawdzilismy-ceny-w-polsce-jaki-jest-koszt-robocizny-i-materialow-aa-tPYE-cN27-s6dM.html)
+- [Murator: rozdzielnica, puszki, obwody](https://muratordom.pl/instalacje/instalacja-elektryczna/elementy-instalacji-elektrycznej-rodzielnica-puszki-i-obwody-elektryczne-aa-tZ9J-3mTm-xjuJ.html)
+- [Murator: na czym nie oszczędzać](https://muratordom.pl/instalacje/inne-instalacje/jakie-instalacje-warto-miec-w-domu-a-z-czego-mozna-zrezygnowac-aa-AQjc-uTem-6Dyt.html)
+
 ---
 
 [← Woda i kanalizacja w domu](../24-woda-i-kanalizacja/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Inteligentny dom, sieć i bezpieczeństwo →](../26-smart-i-bezpieczenstwo/README.md)

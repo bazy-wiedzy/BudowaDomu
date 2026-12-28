@@ -34,6 +34,18 @@ Tak, jeśli rozdzielnica nie wisi pod rurami i ma wolny dostęp z przodu. Zaplan
 
 Nowe przepisy stawiają mu wymagania, m.in. czujki dymu i tlenku węgla. Sprawdź [magazyn energii](../30-fotowoltaika-i-magazyn/magazyn-energii.md) przed narysowaniem ścian.
 
+### Rysunek ściany z urządzeniami
+
+*Jak uniknąć przeróbek po montażu?*
+
+Poproś instalatora o prosty rysunek każdej ściany: co wisi, co stoi, gdzie wchodzą rury i którędy wychodzi powietrze. Dopisz miejsce na pralkę, półkę i odkurzacz. Na podłodze zaznacz taśmą obrys zasobnika i centrali. Jeśli drzwiczek nie da się otworzyć do końca, przesuń urządzenie teraz, a nie po podłączeniu.
+
+### Instrukcja na drzwiach
+
+*Co powinien wiedzieć ktoś, kto tu wejdzie pierwszy raz?*
+
+Powieś kartkę ze zdjęciami zaworów i trzema numerami telefonu. Podpisz rury: zimna, ciepła, ogrzewanie, ogród. Obok trzymaj daty wymiany filtrów, sól do zmiękczacza i klucz do odpowietrzania. Przy awarii skorzysta z tego każdy domownik.
+
 ## Źródła
 
 - [Murator: kotłownia z pompą ciepła](https://muratordom.pl/instalacje/pompy-ciepla/kotlownia-z-pompa-ciepla-wymagania-jak-duza-musi-byc-kotlownia-pod-pompe-ciepla-aa-8jNH-YGFM-bLUY.html)

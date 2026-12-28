@@ -62,6 +62,14 @@ Weź mapę, telefon z kompasem i buty na błoto. Sprawdź wilgoć, spadek, drzew
 
 - [Oględziny działki](../../listy-kontrolne/ogledziny-dzialki.md)
 
+## Źródła
+
+Sprawdzanie działki zaczyna się od księgi wieczystej i ewidencji gruntów, a potem przechodzi do planu, drogi i mediów. Dokumenty nie zastąpią obejrzenia terenu i rozmowy z dostawcami.
+
+- [Murator: jak sprawdzić działkę przed zakupem](https://muratordom.pl/przed-budowa/dzialka/moze-sie-okazac-ze-nic-nie-wyjdzie-z-planow-budowy-domu-wiec-lepiej-sprawdz-dzialke-przed-zakupem-oto-jak-to-zrobic-aa-sqsJ-4Sk7-XVaQ.html)
+- [OnGeo: co sprawdzić przed zakupem](https://www.blog.ongeo.pl/co-sprawdzic-przez-zakupem-dzialki)
+- [KB.pl: zakup działki krok po kroku](https://kb.pl/budownictwo/porady-budowlane/jak-bezpiecznie-kupic-dzialke-budowlana-krok-po-kroku-_wp26/)
+
 ---
 
 [← Fizyka domu po ludzku](../02-fizyka-domu/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Co wolno tu zbudować: plan miejscowy, plan ogólny i WZ →](../04-plan-miejscowy-i-wz/README.md)
