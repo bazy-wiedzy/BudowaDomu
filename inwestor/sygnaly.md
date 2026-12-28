@@ -19,6 +19,8 @@ Nie trzeba znać się na budownictwie, żeby zauważyć większość z nich.
 
 **Alkohol, brak zabezpieczeń na wysokości i odmowa kontroli** to powody do natychmiastowej rozmowy z kierownikiem, a nie do upomnienia.
 
+Co odpowiedzieć w konkretnej chwili: [rozmowa z ekipą](rozmowa-z-ekipa.md).
+
 ## Jak być dobrym inwestorem
 
 - podejmuj decyzje na czas i na piśmie

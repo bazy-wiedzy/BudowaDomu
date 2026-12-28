@@ -44,6 +44,24 @@ O przyłącze pytasz operatora.
 
 **Co zwykle warto:** kabel. O wyborze często decyduje jednak operator, bo zależy to od sieci w ulicy.
 
+## Ile kosztuje przyłącze
+
+Płacisz stawkę za każdy kilowat zamówionej mocy. Kwoty netto, dolicz 23% VAT.
+
+| Operator | Kabel, zł za kW | Ze słupa, zł za kW | Rok taryfy | Kabel przy 15 kW, brutto |
+|----------|-----------------|--------------------|------------|--------------------------|
+| Energa | 62,13 | 50,20 | **2027** | ok. 1 150 zł |
+| Enea | 65,31 | 18,55 | **2027** | ok. 1 200 zł |
+| Stoen (Warszawa) | 55,37 | 15,84 | 2026 | ok. 1 020 zł |
+| Tauron | 73,63 | 35,43 | 2026 | ok. 1 360 zł |
+| PGE | 92,02 | 15,84 | 2026 | ok. 1 700 zł |
+
+Urząd Regulacji Energetyki zatwierdził taryfy na 2027 r. dla wszystkich pięciu firm 17 grudnia 2026 r. Przy trzech ostatnich podajemy jeszcze stawki z 2026 r. W Enerdze i Enei kabel zdrożał o około 5–9%, więc u pozostałych też załóż niewielki wzrost i sprawdź taryfę operatora.
+
+**Daleko od sieci?** Gdy przyłącze jest dłuższe niż 200 m, większość operatorów dolicza opłatę za każdy następny metr. W Enerdze w 2027 r. to 45,57 zł netto za metr kabla. Przy 300 m daje to dodatkowe 4 557 zł netto.
+
+Osobno płacisz elektrykowi za kabel od skrzynki do domu.
+
 ## Gdzie postawić skrzynkę
 
 - w linii ogrodzenia, z dostępem od ulicy
@@ -85,6 +103,10 @@ W okresie budowy obowiązuje zwykle inna taryfa niż w domu. **Po odbiorze domu 
 
 ## Źródła
 
+- [Taryfa Energi na 2027 r., pkt 5.5 i 5.6 — URE](https://bip.ure.gov.pl/download/3/21394/ENERGAOperator.pdf)
+- [Taryfa Enei na 2027 r., pkt 4.5 — URE](https://bip.ure.gov.pl/download/3/21395/EneaOperator.pdf)
+- [Wszystkie taryfy zatwierdzone w 2026 r. — URE](https://bip.ure.gov.pl/bip/taryfy-i-inne-decyzje-b/energia-elektryczna/4911,Taryfy-opublikowane-w-2026-r.html)
+- [Stawki pięciu operatorów na 2026 r. — dzialkopedia.pl](https://dzialkopedia.pl/poradnik/przylacze-pradu-do-dzialki-koszt-procedura)
 - [Przyłączenie domu krok po kroku — Enea Operator](https://www.operator.enea.pl/procedura-krok-po-kroku-dla-domu)
 - [Dom jednorodzinny — PGE Dystrybucja](https://pgedystrybucja.pl/przylaczenia/dom-jednorodzinny)
 - [Ile kosztuje przyłącze prądu — budowadomu.pl](https://budowadomu.pl/poradnik/ile-kosztuje-przylacze-pradu)

@@ -38,6 +38,8 @@ Krótko, z miejscem, podstawą, oczekiwaniem i terminem.
 | „Kierownik widział” | „Świetnie, poproszę o wpis lub wiadomość od niego” |
 | „Jak nie ma zaufania, to schodzimy” | „Zaufanie jest, a potwierdzenie na piśmie chroni obie strony. Tak zapisaliśmy w umowie” |
 
+Więcej takich sytuacji, etap po etapie: [rozmowa z ekipą](rozmowa-z-ekipa.md).
+
 ## Gdy spór trwa
 
 Zleć niezależnemu inspektorowi krótką opinię. Wezwij pisemnie do poprawy z terminem. Przed wejściem innej ekipy udokumentuj stan robót. Zastępcze wykonanie, odstąpienie od umowy i potrącenia skonsultuj z prawnikiem.

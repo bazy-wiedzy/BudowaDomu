@@ -12,7 +12,7 @@
 | Podział na dwie działki | 3 500–4 600 zł netto | [HomePortal](https://homeportal.pl/artykul/podzial-dzialki-krok-po-kroku-ile-kosztuje-ile-trwa-i-kto-placi-za-wznowienie-granic/) |
 | Zjazd z drogi gminnej | ok. 8 000–12 000 zł | [Domknijto](https://domknijto.pl/poradnik/zjazd-z-drogi-na-dzialke-zezwolenie-zarzadcy) |
 | Projekt zjazdu | 1 000–3 000 zł | jak wyżej |
-| Prąd: przyłącze kablowe | 55–92 zł netto za kilowat mocy | [Gruntownie](https://gruntownie.eu/blog/przylacze-pradu-do-dzialki-koszt-2026) |
+| Prąd: przyłącze kablowe | 55–92 zł netto za kilowat mocy w 2026 r. ([tabela operatorów](prad.md)) | [Gruntownie](https://gruntownie.eu/blog/przylacze-pradu-do-dzialki-koszt-2026) |
 | Woda z wodociągu | 3 000–12 000 zł | [Budarium](https://budarium.pl/finanse/przylacza-do-domu-koszty/) |
 | Studnia: odwiert | 200–350 zł za metr, w trudnym gruncie ponad 400 zł | [kb.pl](https://kb.pl/aktualnosci/dom/koszt-i-metody-wiercenia-studni-_z/) |
 | Studnia 30 m z wyposażeniem | ok. 15 000 zł | [kb.pl](https://kb.pl/aktualnosci/budowa-domu/studnia-za-15-tys-zl-czy-wodociag/) |
@@ -28,7 +28,7 @@ Do tego dochodzi kabel od skrzynki do domu, badania gruntu, geodeta, ogrodzenie 
 
 ## Trzy przykłady
 
-Tylko media i zjazd, bez dokumentów, ogrodzenia i badań. Przyłącze prądu policzono dla 15 kW: około 800–1 400 zł netto. To stawki na 2026 r. Nowe na 2027 r. sprawdź w taryfie swojego operatora.
+Tylko media i zjazd, bez dokumentów, ogrodzenia i badań. Przyłącze prądu policzono dla 15 kW: około 800–1 400 zł netto. To stawki z 2026 r. W 2027 r. załóż kilka procent więcej. Tabela operatorów: [prąd krok po kroku](prad.md).
 
 | | Sieć w ulicy | Bez kanalizacji | Bez wody i kanalizacji |
 |---|---|---|---|

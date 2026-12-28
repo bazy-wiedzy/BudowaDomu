@@ -28,3 +28,5 @@ Kogo zatrudnić, kiedy zacząć szukać, o co zapytać i po czym poznać, że le
 | [Malarz i parkieciarz](malarz-i-parkieciarz.md) | gładzie, farby, podłogi | wykończenie | 2–4 miesiące wcześniej |
 | [Stolarz i kuchnia](stolarz-i-kuchnia.md) | meble na wymiar | projekt przed instalacjami | 3–6 miesięcy wcześniej |
 | [Brukarz i ogrodnik](brukarz-i-ogrodnik.md) | podjazd, taras, zieleń | po ciężkim sprzęcie | 3–6 miesięcy wcześniej |
+
+Nie rozumiesz, co mówi wykonawca? Zobacz [rozmowę z ekipą](../inwestor/rozmowa-z-ekipa.md): slang, wymówki i gotowe odpowiedzi.

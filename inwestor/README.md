@@ -12,6 +12,7 @@ Jak sprawdzać postępy i jakość, gdy nie jest się budowlańcem. Nie musisz u
 | [Liczby na budowie](liczby-na-budowie.md) | centymetry, dni i stopnie do sprawdzenia od wykopu po balustradę |
 | [Tolerancje](tolerancje.md) | ile milimetrów to jeszcze norma |
 | [Gdy coś jest źle](gdy-cos-jest-zle.md) | jak reagować i nie zapłacić za poprawki |
+| [Rozmowa z ekipą](rozmowa-z-ekipa.md) | co znaczy to, co słyszysz, i co odpowiedzieć |
 | [Dziennik inwestora](dziennik.md) | gotowy szablon notatek |
 | [Sygnały dobrej i złej ekipy](sygnaly.md) | ocena bez wiedzy technicznej |
 
