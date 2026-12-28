@@ -13,6 +13,7 @@ Jak sprawdzać postępy i jakość, gdy nie jest się budowlańcem. Nie musisz u
 | [Tolerancje](tolerancje.md) | ile milimetrów to jeszcze norma |
 | [Gdy coś jest źle](gdy-cos-jest-zle.md) | jak reagować i nie zapłacić za poprawki |
 | [Rozmowa z ekipą](rozmowa-z-ekipa.md) | co znaczy to, co słyszysz, i co odpowiedzieć |
+| [Gdy budowa staje](gdy-budowa-staje.md) | ekipa zniknęła, brak pieniędzy, wypadek, kontrola: pierwszy ruch |
 | [Dziennik inwestora](dziennik.md) | gotowy szablon notatek |
 | [Sygnały dobrej i złej ekipy](sygnaly.md) | ocena bez wiedzy technicznej |
 

@@ -22,6 +22,8 @@ Kierownik, inspektor, geodeta i ogrodzony plac. Kto pilnuje jakości, gdy Ciebie
 ![Drzewo ogrodzone na czas budowy. Płot trzyma sprzęt i palety z dala od korzeni.](../../assets/foto/drzewo-ogrodzone-budowa.jpg)
 *Drzewo ogrodzone na czas budowy. Płot trzyma sprzęt i palety z dala od korzeni.*
 
+**[Gdy budowa staje](../../inwestor/gdy-budowa-staje.md):** wypadek, kontrola, zmiana kierownika, zniknięcie ekipy. Przeczytaj, zanim będzie potrzebne.
+
 ## Co jeszcze warto wiedzieć
 
 ### Kierownik budowy

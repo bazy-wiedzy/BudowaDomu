@@ -42,4 +42,6 @@ Więcej takich sytuacji, etap po etapie: [rozmowa z ekipą](rozmowa-z-ekipa.md).
 
 ## Gdy spór trwa
 
+Ekipa zeszła z budowy albo firma ma kłopoty? Kolejne kroki i wzór wezwania: [gdy budowa staje](gdy-budowa-staje.md).
+
 Zleć niezależnemu inspektorowi krótką opinię. Wezwij pisemnie do poprawy z terminem. Przed wejściem innej ekipy udokumentuj stan robót. Zastępcze wykonanie, odstąpienie od umowy i potrącenia skonsultuj z prawnikiem.

@@ -23,6 +23,7 @@ Rysunki w `assets/schematy/` powstają z tych skryptów w Pythonie (bez dodatkow
 | `rys_slowa.py` | słowniczek z obrazkami: 36 słów na sześciu planszach, oś dotacji |
 | `rys_slowa2.py` | słowniczek z obrazkami, część druga, i sceny rozmów z ekipą |
 | `rys_umowa.py` | umowa, płatności, dwie oferty, ilości materiału, zagadki |
+| `rys_kryzys.py` | gdy budowa staje: osiem sytuacji i pierwszy ruch |
 | `rys_liczby.py` | wymiary do odbiorów: schody, łazienka, mur, komin, beton |
 | `rys_ceny.py` | wykresy cen opcji i sekcje „Ile to kosztuje” |
 | `rys_dzialka.py` | pusta działka: media, zjazd, wykopy, odległości |

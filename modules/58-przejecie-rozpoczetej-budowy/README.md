@@ -14,6 +14,8 @@ Dom w stanie surowym kusi, bo mury już stoją. Kupujesz jednak także cudze bł
 | [Jak uporządkować pozwolenie](jak-przejac-pozwolenie.md) | Przeniesienie pozwolenia / Przeniesienie i zmiana projektu / Nowa procedura | Uzależnij zakup od ważnego pozwolenia i kompletu dokumentów. Pozwolenie nie przechodzi samo razem z działką. | przed aktem notarialnym |
 | [Stan surowy czy pusta działka](kupic-stan-surowy-czy-pusta-dzialke.md) | Dokończenie bez zmian / Dokończenie z poprawkami / Pusta działka | Dokończ cudzy dom tylko wtedy, gdy pasuje Ci układ i konstrukcja jest zdrowa. Inaczej potraktuj ofertę jak działkę z kosztem rozbiórki. | przed zakupem |
 
+Przerwała się Twoja własna budowa? Zobacz [gdy budowa staje](../../inwestor/gdy-budowa-staje.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Dokumenty do ręki
