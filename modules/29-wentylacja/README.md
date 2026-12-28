@@ -26,6 +26,8 @@ Szczelny dom sam nie oddycha. Wentylację wybiera się przed projektem, bo kana�
 | [Rodzaj wymiennika](rodzaj-wymiennika.md) | Przeciwprądowy standardowy / Entalpiczny / Obrotowy | Jeśli zimą masz bardzo suche powietrze, rozważ wymiennik odzyskujący wilgoć. | przed zakupem centrali |
 | [Gruntowy wymiennik ciepła](gruntowy-wymiennik-ciepla.md) | Bez wymiennika / Glikolowy / Powietrzny rurowy | Dla typowego domu z nowoczesną rekuperacją zwykle się nie opłaca. | przed zagospodarowaniem działki |
 
+Filtry i powietrze przy alergii: [dom przyjazny alergikowi](../64-dom-dla-alergika/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Jak działa rekuperator

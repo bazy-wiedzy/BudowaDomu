@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-247 wyborów i 816 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+256 wyborów i 843 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -588,3 +588,27 @@
 | [Jak doświetlić wąski dom](modules/61-waska-dzialka/jak-doswietlic-waski-dom.md) | Wcięcie lub patio / Okna dachowe i świetliki / Otwarty plan i szyby w środku | w trakcie projektowania |
 | [Gdzie postawić auto](modules/61-waska-dzialka/gdzie-postawic-auto-na-waskiej-dzialce.md) | Miejsce lub wiata przed domem / Garaż w bryle od frontu / Garaż w głębi działki | przed wyborem projektu |
 | [Jak dogadać się z sąsiadem](modules/61-waska-dzialka/jak-dogadac-sie-z-sasiadem.md) | Rozmowa z rysunkiem / Pisemne porozumienie / Droga urzędowa lub sąd | zanim złożysz wniosek |
+
+### Piwnica bez wilgoci
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Do czego ma służyć piwnica](modules/62-piwnica/do-czego-ma-sluzyc-piwnica.md) | Schowek i spiżarnia / Technika i pralnia / Pokoje, siłownia, kino | przed wyborem projektu |
+| [Jak uszczelnić piwnicę](modules/62-piwnica/jak-uszczelnic-piwnice.md) | Lekka izolacja / Ciężka izolacja przeciwwodna / Biała wanna | przed projektem konstrukcji |
+| [Jak wejść do piwnicy](modules/62-piwnica/jak-wejsc-do-piwnicy.md) | Schody w domu / Wejście z zewnątrz / Wyjście na ogród | w trakcie projektowania |
+
+### Wilgoć i pleśń w domu
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Skąd bierze się wilgoć](modules/63-wilgoc-i-plesn/skad-bierze-sie-wilgoc.md) | Za wilgotne powietrze / Zimne miejsce w ścianie / Woda z zewnątrz lub z rury | zanim cokolwiek zamalujesz |
+| [Jak usunąć pleśń](modules/63-wilgoc-i-plesn/jak-usunac-plesn.md) | Samemu / Firma od osuszania i odgrzybiania / Rzeczoznawca i reklamacja | zaraz po zauważeniu |
+| [Jak obniżyć wilgotność na co dzień](modules/63-wilgoc-i-plesn/jak-obnizyc-wilgotnosc.md) | Nawyki i wietrzenie / Poprawa wentylacji / Osuszacz powietrza | w sezonie grzewczym |
+
+### Dom przyjazny alergikowi
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak oczyścić powietrze](modules/64-dom-dla-alergika/jak-oczyscic-powietrze-dla-alergika.md) | Rekuperacja z filtrem dokładnym / Oczyszczacz w sypialni / Okna i nawiewniki | przed projektem wentylacji |
+| [Jakie podłogi i tkaniny](modules/64-dom-dla-alergika/jakie-podlogi-i-tkaniny-dla-alergika.md) | Płytki, panele lub winyl / Drewno lub korek / Dywany i zasłony do prania | przed wykończeniem |
+| [Jakie farby, kleje i meble](modules/64-dom-dla-alergika/jakie-farby-i-meble-dla-alergika.md) | Zwykłe, dobrze wywietrzone / Niskoemisyjne z oznaczeniem / Naturalne | przed zakupami wykończeniowymi |

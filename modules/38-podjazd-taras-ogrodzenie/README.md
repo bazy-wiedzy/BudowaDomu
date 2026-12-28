@@ -30,6 +30,13 @@ Przygotuj przejścia do bramy, furtki, lamp, domku, garażu, basenu, stacji ład
 
 Sprawdź plan miejscowy, granicę i zasady przy drodze. Furtka i brama nie powinny otwierać się na ulicę. Słupki muszą mieć fundament poniżej wpływu mrozu lub rozwiązanie przewidziane w projekcie. Ustal z sąsiadem stronę, koszt i dostęp.
 
+## Źródła
+
+Pod podjazdem podbudowa ma zwykle 20–40 cm, a spadek od domu 1,5–2%. Kostka 6 cm wystarcza dla aut do 3,5 tony, choć część źródeł zaleca od razu 8 cm.
+
+- [Murator: podjazd z kostki lub żwiru](https://muratordom.pl/ogrod/nawierzchnie/budowa-podjazdu-z-kostki-lub-zwiru-krok-po-kroku-aa-GaSx-nNsx-LQ9Q.html)
+- [Budujemy Dom: jaka kostka nie będzie falowała](https://budujemydom.pl/wokol-domu/ogrod/a/120923-jaka-kostka-brukowa-nie-bedzie-falowala-po-zimie)
+- [KB.pl: dlaczego podjazd się zapada](https://kb.pl/aktualnosci/ogrod/rozebrany-podjazd-z-kostki-brukowej/)
 
 ---
 

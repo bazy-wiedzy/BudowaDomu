@@ -59,6 +59,10 @@ Obliczenia dla przykładowego domu ok. 120 m², na środku widełek.
 
 ![Słaby grunt, dom ok. 100 m² rzutu, tys. zł: Wymiana gruntu do 1 m 14–28, Mocniejsza płyta 15–30, Pale, same 10–30](../../assets/schematy/cena-grunt.svg)
 
+### [Piwnica](../62-piwnica/do-czego-ma-sluzyc-piwnica.md)
+
+![Piwnica, zł/m²: Większa, ok. 100–150 m² 2 900–3 600, Mała, ok. 50 m² 3 000–4 200](../../assets/schematy/cena-piwnica.svg)
+
 ## Ciepły dom
 
 ### [Okna](../22-okna-drzwi-brama/material-okien.md)

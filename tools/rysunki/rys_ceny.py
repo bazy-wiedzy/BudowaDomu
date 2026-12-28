@@ -6,6 +6,9 @@ R0='/home/claude/budowadomu/'
 f=lambda v:f"{v:,}".replace(","," ")
 M='https://muratordom.pl/'
 S={
+'pw1':('uArchitekta: czy piwnica się opłaca w 2026','https://www.uarchitekta.pl/porada/piwnica-w-nowym-domu,490'),
+'pw2':('Strzelec-Południe: piwnica 100 m²','https://strzelec-poludnie.pl/koszt-budowy-piwnicy-100m2'),
+'pw3':('Bol-Trans: piwnica 100 m² w 2026','https://bol-trans.com.pl/ile-kosztuje-budowa-piwnicy-100-m2-w-2026'),
 'sg1':('PlansPlace: koszt słabego gruntu 2026','https://plansplace.pl/blog/slaby-grunt-koszt-fundamentow-2026'),
 'sg2':('Grunt to Fundament: wymiana gruntu','https://grunttofundament.pl/poradnik/wymiana-gruntu-pod-fundamenty/'),
 'sg3':('Cenniki Budowlane: fundamenty 2026','https://cennikibudowlane.com.pl/blog/ile-kosztuja-fundamenty/'),
@@ -100,6 +103,9 @@ D=[
 ('dom70','57-maly-dom/jaki-maly-dom','Mały dom 70 m²','tys. zł','sam budynek, bez działki, przyłączy i ogrodzenia',
  [('Stan surowy zamknięty',250,310),('Stan deweloperski',350,520),('Pod klucz',420,680)],
  'Metr małego domu jest zwykle droższy niż metr dużego, bo kuchnia, łazienka, przyłącza i źródło ciepła kosztują podobnie. Oferty za połowę tej kwoty najczęściej nie obejmują części prac.',['m1','m2']),
+('piwnica','62-piwnica/do-czego-ma-sluzyc-piwnica','Piwnica','zł/m²','stan surowy z izolacją',
+ [('Większa, ok. 100–150 m²',2900,3600),('Mała, ok. 50 m²',3000,4200)],
+ 'Dom z pełną piwnicą kosztuje zwykle o 20–30% więcej niż bez niej. Dolicz wykończenie, schody i wentylację. Wysoka woda lub glina podnoszą cenę najbardziej. Dla porównania zapytaj o koszt tylu samych metrów na parterze.',['pw1','pw2','pw3']),
 ('podlogi','35-podlogi-drzwi-malowanie/podloga-w-pokojach','Podłoga','zł/m²','materiał i ułożenie, bez podkładu i listew',
  [('Panele laminowane',110,180),('Panele winylowe',165,290),('Płytki gresowe',160,350),('Drewno',200,350)],
  'Kwoty to suma ceny materiału i osobno podanego montażu; dla winylu przyjęto stawkę jak za panele. Przy 80 m² pokoi drewno zamiast laminatu to średnio ok. 10 tys. zł więcej.',['po1','po2','po3','po4']),
@@ -122,7 +128,7 @@ OG='''**Rachunek na 10 lat** dla domu 150 m²: urządzenie plus ogrzewanie, bez 
 
 Do gazu dolicz przyłącze, komin i stałe opłaty. Od 1 stycznia 2030 r. nowe przepisy nie pozwalają na kotły gazowe w nowych domach. Inne modele podają wyższe rachunki, na przykład GLOBEnergia od 4 256 zł rocznie dla domu według norm z 2017 r., razem z ciepłą wodą, więc patrz na różnice między opcjami, a nie na same kwoty.'''
 NOWE={'wylewka','ogrodzenie','podlogowka','prefabrykat'}
-def dz(n): return 28 if n in ('okna','ocieplenie','bale','grunt','dom70') else 27 if n in NOWE else 26
+def dz(n): return 28 if n in ('okna','ocieplenie','bale','grunt','dom70','piwnica') else 27 if n in NOWE else 26
 def num(v): return (f"{v:.1f}".rstrip('0').rstrip('.').replace('.',',') if isinstance(v,float) else f(v))
 def rys(n,_p,t,j,z,w,*r):
     mx=max(x[2] for x in w); st=next(s for s in (1,2,5,10,20,50,100,200,300,500,1000,2000,5000) if mx/s<=6); X0,W=24,540; k=W/(mx*1.12)

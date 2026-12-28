@@ -72,6 +72,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jaki układ małego domu](modules/57-maly-dom/jaki-maly-dom.md) | przed wyborem projektu | Mały dom do 70 m² |
 | [Uproszczona procedura czy zwykła](modules/57-maly-dom/prosta-procedura-czy-zwykla.md) | przed zleceniem projektu | Mały dom do 70 m² |
 | [Gdzie postawić auto](modules/61-waska-dzialka/gdzie-postawic-auto-na-waskiej-dzialce.md) | przed wyborem projektu | Dom na wąskiej działce |
+| [Do czego ma służyć piwnica](modules/62-piwnica/do-czego-ma-sluzyc-piwnica.md) | przed wyborem projektu | Piwnica bez wilgoci |
 
 ## W trakcie projektowania
 
@@ -142,6 +143,9 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Co, gdy długo nie ma prądu](modules/60-awarie-w-domu/co-gdy-dlugo-nie-ma-pradu.md) | w trakcie projektu elektryki | Awarie w domu krok po kroku |
 | [Jak doświetlić wąski dom](modules/61-waska-dzialka/jak-doswietlic-waski-dom.md) | w trakcie projektowania | Dom na wąskiej działce |
 | [Jak dogadać się z sąsiadem](modules/61-waska-dzialka/jak-dogadac-sie-z-sasiadem.md) | zanim złożysz wniosek | Dom na wąskiej działce |
+| [Jak uszczelnić piwnicę](modules/62-piwnica/jak-uszczelnic-piwnice.md) | przed projektem konstrukcji | Piwnica bez wilgoci |
+| [Jak wejść do piwnicy](modules/62-piwnica/jak-wejsc-do-piwnicy.md) | w trakcie projektowania | Piwnica bez wilgoci |
+| [Jak oczyścić powietrze](modules/64-dom-dla-alergika/jak-oczyscic-powietrze-dla-alergika.md) | przed projektem wentylacji | Dom przyjazny alergikowi |
 
 ## Przed startem budowy
 
@@ -277,6 +281,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Dół elewacji i cokół przed gryzoniami](modules/48-ochrona-przed-zwierzetami/dol-elewacji-przed-gryzoniami.md) | przed ociepleniem ścian | Kuny, myszy i owady |
 | [Moskitiery](modules/48-ochrona-przed-zwierzetami/ochrona-przed-komarami.md) | przed ociepleniem i roletami | Kuny, myszy i owady |
 | [Jak wykryć awarię wcześniej](modules/60-awarie-w-domu/jak-wykryc-awarie-wczesniej.md) | przed przeprowadzką | Awarie w domu krok po kroku |
+| [Jakie podłogi i tkaniny](modules/64-dom-dla-alergika/jakie-podlogi-i-tkaniny-dla-alergika.md) | przed wykończeniem | Dom przyjazny alergikowi |
+| [Jakie farby, kleje i meble](modules/64-dom-dla-alergika/jakie-farby-i-meble-dla-alergika.md) | przed zakupami wykończeniowymi | Dom przyjazny alergikowi |
 
 ## Na zewnątrz domu
 
@@ -301,3 +307,6 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Kto ma ocenić wadę](modules/49-reklamacje-i-wady/kto-ocenia-wade.md) | przed naprawą | Reklamacje i wady po budowie |
 | [Co zrobić, gdy wykonawca nie naprawia](modules/49-reklamacje-i-wady/co-gdy-wykonawca-nie-naprawia.md) | gdy minie termin z pisma | Reklamacje i wady po budowie |
 | [Kogo wezwać do awarii](modules/60-awarie-w-domu/kto-naprawia-awarie.md) | zanim coś się zepsuje | Awarie w domu krok po kroku |
+| [Skąd bierze się wilgoć](modules/63-wilgoc-i-plesn/skad-bierze-sie-wilgoc.md) | zanim cokolwiek zamalujesz | Wilgoć i pleśń w domu |
+| [Jak usunąć pleśń](modules/63-wilgoc-i-plesn/jak-usunac-plesn.md) | zaraz po zauważeniu | Wilgoć i pleśń w domu |
+| [Jak obniżyć wilgotność na co dzień](modules/63-wilgoc-i-plesn/jak-obnizyc-wilgotnosc.md) | w sezonie grzewczym | Wilgoć i pleśń w domu |

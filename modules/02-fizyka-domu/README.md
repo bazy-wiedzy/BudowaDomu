@@ -6,6 +6,8 @@ Ciepło, wilgoć i powietrze decydują o tym, czy w domu jest ciepło, sucho i t
 
 **Warto przeczytać wcześniej:** [Budowa domu od A do Z](../00-budowa-od-a-do-z/README.md)
 
+Masz już plamę na ścianie? Zacznij od działu [wilgoć i pleśń](../63-wilgoc-i-plesn/README.md).
+
 ## Jak to wygląda
 
 ![Dwie linie, które nie mogą mieć przerw: okna i drzwi: styk ramy z ocieploną ścianą, cokół: styk ściany, podłogi i fundamentu, okap: styk ściany z dachem](../../assets/schematy/dom-dwie-linie.svg)

@@ -13,6 +13,7 @@ Rysunki w `assets/schematy/` powstają z tych skryptów w Pythonie (bez dodatkow
 | `rys_nowe4.py`, `rys_nowe5.py` | transze, skarpa, słaby grunt, dom 70 m², cudza budowa, stary dom, awarie |
 | `modul.py` | tworzy strony modułu z danych: wybory, opcje, źródła, wpisy w spisach |
 | `rys_nowe6.py` | wąska działka: rachunek 12 m, plan domu, granica |
+| `rys_nowe7.py` | piwnica, pleśń, dom alergika |
 | `rys_liczby.py` | wymiary do odbiorów: schody, łazienka, mur, komin, beton |
 | `rys_ceny.py` | wykresy cen opcji i sekcje „Ile to kosztuje” |
 | `rys_dzialka.py` | pusta działka: media, zjazd, wykopy, odległości |

@@ -11,6 +11,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | Słowo | Po ludzku | Moduł |
 |-------|-----------|-------|
 | **Adaptacja** | Dopasowanie gotowego projektu do działki przez uprawnionego projektanta | [10](modules/10-projekt-domu/README.md) |
+| **Biała wanna** | Podłoga i ściany piwnicy z betonu wodoszczelnego, bez osobnej izolacji | [62](modules/62-piwnica/README.md) |
 | **Bloczek** | Element, z którego muruje się ściany, większy od cegły | [19](modules/19-technologia-scian/README.md) |
 | **Chudziak** | Warstwa słabszego betonu jako równe podłoże pod dalsze warstwy | [17](modules/17-fundamenty/README.md) |
 | **Deskowanie** | Forma na beton albo pełne poszycie dachu z desek, zależnie od rozmowy | [17](modules/17-fundamenty/README.md), [21](modules/21-dach/README.md) |
@@ -18,6 +19,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Dylatacja** | Celowa szczelina, dzięki której materiał może się rozszerzać bez pękania | [33](modules/33-tynki-i-wylewki/README.md) |
 | **EP** | Ile energii ze źródeł pierwotnych zużywa dom na m² rocznie. Ten wskaźnik ma limit w przepisach | [02](modules/02-fizyka-domu/README.md), [11](modules/11-koncepcja-energetyczna/README.md) |
 | **Geotechnik** | Bada grunt i ocenia, co można na nim postawić | [06](modules/06-grunt-i-woda/README.md) |
+| **Higrometr** | Miernik wilgotności powietrza | [63](modules/63-wilgoc-i-plesn/README.md) |
 | **Humus** | Żyzna wierzchnia warstwa ziemi. Zdejmuje się ją spod domu i odkłada do ogrodu | [16](modules/16-roboty-ziemne/README.md) |
 | **Inspektor nadzoru** | Pilnuje jakości w imieniu inwestora | [15](modules/15-plac-budowy-i-nadzor/README.md) |
 | **Inwestor** | Osoba, która buduje dom, czyli Ty | [00](modules/00-budowa-od-a-do-z/README.md) |
@@ -50,6 +52,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Powierzchnia zabudowy** | Obrys domu widziany z góry | [08](modules/08-uklad-i-bryla-domu/README.md), [12](modules/12-pozwolenie-i-zgloszenie/README.md) |
 | **Prefabrykat** | Element zrobiony w fabryce i tylko składany na budowie, np. cała ściana | [51](modules/51-dom-prefabrykowany/README.md) |
 | **Próba szczelności** | Badanie wentylatorem, ile powietrza ucieka przez nieszczelności domu | [29](modules/29-wentylacja/README.md) |
+| **Przepompownia** | Urządzenie, które podnosi ścieki lub wodę do wyżej położonej rury | [62](modules/62-piwnica/README.md) |
 | **Punkt rosy** | Temperatura, w której para zamienia się w wodę | [02](modules/02-fizyka-domu/README.md) |
 | **Rękojmia** | Odpowiedzialność wykonawcy za wady, wynikająca z ustawy, bez osobnego dokumentu | [49](modules/49-reklamacje-i-wady/README.md) |
 | **Rekuperator** | Urządzenie, które wymienia powietrze i oddaje świeżemu ciepło z zużytego | [29](modules/29-wentylacja/README.md) |

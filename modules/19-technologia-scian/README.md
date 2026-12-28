@@ -36,6 +36,14 @@ Pierwszą warstwę układa się na izolacji i wyrównuje zaprawą. Kolejne przes
 
 Nadproże przenosi ciężar nad otworem na boki. Wieniec to żelbetowa obręcz w poziomie stropu, a trzpień żelbetowy słupek usztywniający mur. Nie wolno przecinać ich na rury i kable. Od zewnątrz potrzebują ocieplenia, bo beton dobrze przewodzi ciepło.
 
+## Źródła
+
+Pierwszą warstwę układa się na zaprawie cementowej i idealnie poziomuje. Spoiny pionowe mijają się o co najmniej 0,4 wysokości bloczka, a pod oknem daje się zbrojenie sięgające 50 cm poza otwór.
+
+- [Murator: murowanie ścian bez błędów](https://muratordom.pl/budowa/sciany-murowane/murowanie-scian-bez-bledow-fachowy-poradnik-aa-fHDt-Hni4-pftj.html)
+- [Murator: uszkodzenia ścian z betonu komórkowego](https://muratordom.pl/budowa/sciany-murowane/uszkodzenia-scian-z-betonu-komorkowego-przyczyny-naprawa-zadbaj-o-detale-a-unikniesz-usterek-radzi-ekspert-aa-4p5w-WvWG-ewNf.html)
+- [Budujemy Dom: błędy przy ścianach zewnętrznych](https://budujemydom.pl/stan-surowy/sciany-i-stropy/a/10867-najczestsze-bledy-przy-budowie-scian-zewnetrznych-i-ich-naprawa)
+- [Izolacje: odbiór robót murarskich](https://www.izolacje.com.pl/artykul/sciany-stropy/191525,warunki-techniczne-wykonania-i-odbioru-robot-murarskich)
 
 ---
 

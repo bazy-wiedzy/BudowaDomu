@@ -40,6 +40,7 @@ Kolejność chroni przed robieniem wszystkiego dwa razy.
 ## Wybory związane z tym etapem
 
 - **[Podłogi, drzwi wewnętrzne i malowanie](../modules/35-podlogi-drzwi-malowanie/README.md):** [podłoga w pokojach](../modules/35-podlogi-drzwi-malowanie/podloga-w-pokojach.md), [układ jednej podłogi czy podział](../modules/35-podlogi-drzwi-malowanie/uklad-jednej-podlogi-czy-podzial.md), [drzwi wewnętrzne](../modules/35-podlogi-drzwi-malowanie/drzwi-wewnetrzne.md), [farba](../modules/35-podlogi-drzwi-malowanie/farba.md), [gładź](../modules/35-podlogi-drzwi-malowanie/gladz.md), [listwy przypodłogowe](../modules/35-podlogi-drzwi-malowanie/listwy-przypodlogowe.md)
+- **[Dom przyjazny alergikowi](../modules/64-dom-dla-alergika/README.md):** podłogi, farby i meble
 
 ---
 

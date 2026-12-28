@@ -37,6 +37,7 @@ Dom schnie, osiada i jest regulowany.
 - **[Reklamacje i wady](../modules/49-reklamacje-i-wady/README.md):** terminy i [wzór pisma](../modules/49-reklamacje-i-wady/wzor-reklamacji.md)
 - **[Przeglądy rok po roku](../modules/43-utrzymanie-domu/przeglady-rok-po-roku.md):** plan na pierwsze dziesięć lat
 - **[Awarie w domu](../modules/60-awarie-w-domu/README.md):** co robić, gdy leci woda, czuć gaz lub nie ma prądu
+- **[Wilgoć i pleśń](../modules/63-wilgoc-i-plesn/README.md):** co jest normalne w nowym domu, a co nie
 
 ---
 

@@ -18,6 +18,7 @@ Do wydrukowania albo otwarcia w telefonie na miejscu.
 | [Oględziny rozpoczętej budowy](../modules/58-przejecie-rozpoczetej-budowy/README.md#oględziny-w-godzinę) | przed zakupem | [58](../modules/58-przejecie-rozpoczetej-budowy/README.md) |
 | [Oględziny starego domu](../modules/59-stary-dom-do-remontu/README.md#oględziny-przed-zakupem) | przed zakupem | [59](../modules/59-stary-dom-do-remontu/README.md) |
 | [Zanim kupisz wąską działkę](../modules/61-waska-dzialka/README.md#zanim-kupisz-wąską-działkę) | przed zakupem | [61](../modules/61-waska-dzialka/README.md) |
+| [Piwnica przed zasypaniem](../modules/62-piwnica/README.md#odbiór-przed-zasypaniem) | po izolacji, przed ziemią | [62](../modules/62-piwnica/README.md) |
 
 ## Do druku
 

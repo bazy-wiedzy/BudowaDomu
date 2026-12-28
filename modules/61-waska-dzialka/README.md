@@ -142,4 +142,4 @@ Cena powinna być wyraźnie niższa niż za zwykłą działkę, bo projekt indyw
 
 ---
 
-[← Awarie w domu krok po kroku](../60-awarie-w-domu/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Awarie w domu krok po kroku](../60-awarie-w-domu/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Piwnica bez wilgoci →](../62-piwnica/README.md)

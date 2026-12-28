@@ -39,6 +39,13 @@ Jest możliwe po dopełnieniu właściwej procedury dla gotowej części. Musi o
 
 Zapytaj gminę o numer porządkowy i zgłoszenie do podatku od nieruchomości, ujawnij budynek w ewidencji i księdze, zmień polisę z budowy na dom, rozlicz ostatnią transzę i umowy na media. Terminy zapisz w dniu odbioru.
 
+## Źródła
+
+Do zawiadomienia o zakończeniu budowy domu służy formularz PB-16a. Nadzór ma 14 dni na sprzeciw. Przy zamieszkaniu przed końcem wszystkich robót potrzebne jest pozwolenie na użytkowanie.
+
+- [e-Budownictwo: zawiadomienie PB-16a](https://wnioski.gunb.gov.pl/report/wniosek/epb15_zb_zakonczenie_budowy/)
+- [Biznes.gov.pl: zakończenie budowy i odbiór częściowy](https://www.biznes.gov.pl/pl/portal/ou565?teryt=20&institutionId=5268)
+- [Murator: odbiór domu w 2026 roku](https://muratordom.pl/prawo/porady-prawne/odbior-domu-w-2026-roku-jakie-dokumenty-przygotowac-zeby-legalnie-zamieszkac-aa-pmTd-2DSp-CDbt.html)
 
 ---
 

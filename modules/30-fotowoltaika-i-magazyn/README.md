@@ -38,6 +38,14 @@ Przygotuj przewód trójfazowy o przekroju dobranym przez elektryka, skrętkę, 
 
 - [Fotowoltaika, wallboxy i magazyny](https://bazy-wiedzy.github.io/elektryka/modules/26-fotowoltaika-pompy-wallboxy/)
 
+## Źródła
+
+Nadwyżkę sprzedajesz taniej, niż kupujesz prąd, dlatego liczy się zużycie na miejscu: bez magazynu zwykle ok. 20–40% produkcji, z magazynem 10 kWh ok. 65–80%. Stan na grudzień 2026 r.
+
+- [TS Energy: zasady i przykłady rachunków](https://www.tsenergy.com.pl/poradnik/net-billing---zasady-rozliczenia-fotowoltaiki-przyklady-rachunkow)
+- [Teraz Energia: jak rozliczać prąd w 2026](https://terazenergia.pl/baza-wiedzy/net-billing-2026-jak-rozliczac)
+- [Instal-House: ceny godzinowe i ujemne](https://instal-house.com.pl/blog/czy-fotowoltaika-oplaca-sie-2026.html)
+
 ---
 
 [← Wentylacja](../29-wentylacja/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Ocieplenie i elewacja →](../31-elewacja-i-ocieplenie/README.md)

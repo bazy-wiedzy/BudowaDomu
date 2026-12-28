@@ -37,6 +37,13 @@ Projekt wskazuje wysokość i położenie wody, odpływu, płyty, piekarnika, zm
 
 Najczęściej psują się prowadnice i zawiasy oraz puchną krawędzie przy zlewie. Dopłać do pełnego wysuwu, sprawdzonych okuć i starannego uszczelnienia. Efektowny front można później wymienić, a słaby korpus i układ zostają.
 
+## Źródła
+
+Blat ustawia się ok. 10–15 cm poniżej zgiętego łokcia, zwykle na 85–90 cm lub wyżej. Między dwoma rzędami szafek zostaw 120 cm, a przy wyspie co najmniej 90 cm.
+
+- [Budujemy Dom: wymiary przy remoncie kuchni](https://budujemydom.pl/wystroj-wnetrz/kuchnia/a/118620-remont-kuchni-bez-chaosu-co-wymienic)
+- [Budujemy Dom: układy kuchni i wyspa](https://budujemydom.pl/wystroj-wnetrz/kuchnia/a/102750-przeniesienie-instalacji-w-kuchni-jak-to-zrobic-i-ile-kosztuje)
+- [Murator: wysokość szafek i blatu](https://muratordom.pl/wnetrza/kuchnia/kuchnia-na-wymiar-jaka-wysokosc-szafek-i-blatu-aa-4Qm6-xFjB-NpzB.html)
 
 ---
 

@@ -1,0 +1,55 @@
+# Jak uszczelnić piwnicę
+
+**Lekka izolacja, ciężka czy biała wanna?**
+
+> **Dział:** [Piwnica bez wilgoci](README.md) · **Zdecyduj najpóźniej:** przed projektem konstrukcji
+
+## Co zwykle warto
+
+Decyduje woda, a nie cena. Gdy badania pokazują wodę blisko podłogi albo glinę wokół domu, wybierz izolację przeciwwodną lub białą wannę.
+
+## Opcje w skrócie
+
+| Opcja | Koszt | Wybierz, gdy |
+|-------|-------|--------------|
+| **A. Lekka izolacja** | niski | piasek, a woda co najmniej metr pod fundamentem |
+| **B. Ciężka izolacja przeciwwodna** | wysoki | grunt jest gliniasty lub woda czasem się podnosi |
+| **C. Biała wanna** | wysoki | woda stoi wysoko |
+
+## A. Lekka izolacja
+
+Masa lub papa na ścianach i pod podłogą.
+
+- **Plusy:** tania, znana ekipom
+- **Minusy:** nie zatrzyma wody, która napiera
+- **Wybierz, gdy:** piasek, a woda co najmniej metr pod fundamentem
+
+## B. Ciężka izolacja przeciwwodna
+
+Kilka warstw papy albo grube masy, z osłoną.
+
+- **Plusy:** sprawdzona także przy murowanych ścianach
+- **Minusy:** każda dziura po zasypaniu jest nie do znalezienia
+- **Wybierz, gdy:** grunt jest gliniasty lub woda czasem się podnosi
+
+## C. Biała wanna
+
+Podłoga i ściany z betonu wodoszczelnego, z taśmami w miejscach przerw.
+
+- **Plusy:** beton sam jest izolacją, przeciek widać i da się go uszczelnić
+- **Minusy:** wymaga projektu, dobrej ekipy i nadzoru
+- **Wybierz, gdy:** woda stoi wysoko
+
+## O co zapytać
+
+1. Jaki jest najwyższy możliwy poziom wody, a nie ten z dnia badania?
+2. Kto odbierze izolację przed zasypaniem i zrobi zdjęcia?
+3. Jak uszczelnione są rury przechodzące przez ścianę?
+
+## Najczęstsza pomyłka
+
+Zasypanie ścian w dniu nałożenia izolacji, bez odbioru i osłony. Gruz z wykopu rozcina ją od razu.
+
+---
+
+[← Do czego ma służyć piwnica](do-czego-ma-sluzyc-piwnica.md) · [wszystkie wybory w dziale](README.md) · [Jak wejść do piwnicy →](jak-wejsc-do-piwnicy.md)
