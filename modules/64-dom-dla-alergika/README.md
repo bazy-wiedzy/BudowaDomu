@@ -75,4 +75,4 @@ Po szlifowaniu gładzi pył siedzi wszędzie, także w kanałach. Kanały wentyl
 
 ---
 
-[← Wilgoć i pleśń w domu](../63-wilgoc-i-plesn/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Wilgoć i pleśń w domu](../63-wilgoc-i-plesn/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Budowa na odległość →](../65-budowa-na-odleglosc/README.md)

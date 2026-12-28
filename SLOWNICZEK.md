@@ -23,6 +23,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Humus** | Żyzna wierzchnia warstwa ziemi. Zdejmuje się ją spod domu i odkłada do ogrodu | [16](modules/16-roboty-ziemne/README.md) |
 | **Inspektor nadzoru** | Pilnuje jakości w imieniu inwestora | [15](modules/15-plac-budowy-i-nadzor/README.md) |
 | **Inwestor** | Osoba, która buduje dom, czyli Ty | [00](modules/00-budowa-od-a-do-z/README.md) |
+| **Inwestor zastępczy** | Pełnomocnik, który prowadzi budowę w Twoim imieniu | [65](modules/65-budowa-na-odleglosc/README.md) |
 | **Jętka** | Pozioma belka spinająca parę krokwi | [21](modules/21-dach/README.md) |
 | **Kalenica** | Najwyższa, pozioma krawędź dachu | [21](modules/21-dach/README.md) |
 | **Karencja** | Okres, w którym spłacasz same odsetki, bez kapitału | [55](modules/55-kredyt-i-transze/README.md) |
@@ -46,6 +47,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Paroizolacja** | Folia od strony wnętrza, która nie wpuszcza pary do ocieplenia | [02](modules/02-fizyka-domu/README.md), [32](modules/32-poddasze-i-sufity/README.md) |
 | **Plan ogólny** | Dokument całej gminy, od którego zależy między innymi możliwość wydania WZ | [04](modules/04-plan-miejscowy-i-wz/README.md) |
 | **Podciąg** | Belka, która zastępuje ścianę pod stropem | [20](modules/20-stropy-i-schody/README.md) |
+| **Podlicznik** | Mały licznik za głównym, który pokazuje zużycie jednej części domu | [66](modules/66-dom-dwupokoleniowy/README.md) |
 | **Podwalina** | Dolna belka ściany szkieletowej, przykręcona do fundamentu | [50](modules/50-dom-szkieletowy/README.md) |
 | **Połać** | Jedna płaszczyzna dachu | [21](modules/21-dach/README.md) |
 | **Powierzchnia użytkowa** | Powierzchnia pomieszczeń, z której się korzysta. Nie mylić z powierzchnią zabudowy | [08](modules/08-uklad-i-bryla-domu/README.md) |
@@ -65,6 +67,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Strop** | Konstrukcja między piętrami | [20](modules/20-stropy-i-schody/README.md) |
 | **System gospodarczy** | Budowa, którą prowadzi sam inwestor, z częścią prac własnych | [53](modules/53-budowa-systemem-gospodarczym/README.md) |
 | **Szalunek** | Forma, w którą wlewa się beton | [17](modules/17-fundamenty/README.md), [20](modules/20-stropy-i-schody/README.md) |
+| **Szkło laminowane** | Dwie szyby sklejone folią, które po pęknięciu zostają na miejscu | [67](modules/67-dom-bezpieczny-dla-dzieci/README.md) |
 | **Transza** | Część kredytu wypłacana po ukończeniu etapu budowy | [55](modules/55-kredyt-i-transze/README.md) |
 | **Trzpień** | Żelbetowy słupek w murze | [19](modules/19-technologia-scian/README.md) |
 | **U (współczynnik przenikania ciepła)** | Ile ciepła ucieka przez 1 m² przegrody. Im mniej, tym cieplej | [02](modules/02-fizyka-domu/README.md) |

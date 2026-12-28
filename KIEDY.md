@@ -31,6 +31,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Stan surowy czy pusta działka](modules/58-przejecie-rozpoczetej-budowy/kupic-stan-surowy-czy-pusta-dzialke.md) | przed zakupem | Przejęcie rozpoczętej budowy |
 | [Remontować czy rozebrać](modules/59-stary-dom-do-remontu/remont-czy-rozbiorka.md) | przed zakupem | Stary dom zamiast nowego |
 | [Jak ustawić dom na wąskiej działce](modules/61-waska-dzialka/jak-ustawic-dom-na-waskiej-dzialce.md) | przed zakupem działki | Dom na wąskiej działce |
+| [Jak uregulować własność](modules/66-dom-dwupokoleniowy/jak-uregulowac-wlasnosc-domu-z-rodzina.md) | przed zainwestowaniem pieniędzy | Dom dwupokoleniowy i dwa mieszkania |
 
 ## Zanim wybierzesz projekt
 
@@ -73,6 +74,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Uproszczona procedura czy zwykła](modules/57-maly-dom/prosta-procedura-czy-zwykla.md) | przed zleceniem projektu | Mały dom do 70 m² |
 | [Gdzie postawić auto](modules/61-waska-dzialka/gdzie-postawic-auto-na-waskiej-dzialce.md) | przed wyborem projektu | Dom na wąskiej działce |
 | [Do czego ma służyć piwnica](modules/62-piwnica/do-czego-ma-sluzyc-piwnica.md) | przed wyborem projektu | Piwnica bez wilgoci |
+| [Jak podzielić dom na dwa mieszkania](modules/66-dom-dwupokoleniowy/jak-podzielic-dom-na-dwa-mieszkania.md) | przed projektem | Dom dwupokoleniowy i dwa mieszkania |
 
 ## W trakcie projektowania
 
@@ -146,6 +148,9 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak uszczelnić piwnicę](modules/62-piwnica/jak-uszczelnic-piwnice.md) | przed projektem konstrukcji | Piwnica bez wilgoci |
 | [Jak wejść do piwnicy](modules/62-piwnica/jak-wejsc-do-piwnicy.md) | w trakcie projektowania | Piwnica bez wilgoci |
 | [Jak oczyścić powietrze](modules/64-dom-dla-alergika/jak-oczyscic-powietrze-dla-alergika.md) | przed projektem wentylacji | Dom przyjazny alergikowi |
+| [Wspólne czy osobne instalacje](modules/66-dom-dwupokoleniowy/wspolne-czy-osobne-instalacje.md) | w trakcie projektowania | Dom dwupokoleniowy i dwa mieszkania |
+| [Jaka balustrada przy dzieciach](modules/67-dom-bezpieczny-dla-dzieci/jaka-balustrada-przy-dzieciach.md) | przed zamówieniem schodów | Dom bezpieczny dla dzieci |
+| [Jak zabezpieczyć okna](modules/67-dom-bezpieczny-dla-dzieci/jak-zabezpieczyc-okna-przed-dzieckiem.md) | przed zamówieniem okien | Dom bezpieczny dla dzieci |
 
 ## Przed startem budowy
 
@@ -179,6 +184,9 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak ułożyć transze](modules/55-kredyt-i-transze/jak-ulozyc-transze.md) | przed złożeniem wniosku | Kredyt i transze krok po kroku |
 | [Jaki kosztorys dać bankowi](modules/55-kredyt-i-transze/ktory-kosztorys-dla-banku.md) | przed złożeniem wniosku | Kredyt i transze krok po kroku |
 | [W jakiej kolejności remontować](modules/59-stary-dom-do-remontu/kolejnosc-remontu.md) | przed pierwszą ekipą | Stary dom zamiast nowego |
+| [Kto zastąpi Cię na budowie](modules/65-budowa-na-odleglosc/kto-zastapi-cie-na-budowie.md) | przed wyborem wykonawcy | Budowa na odległość |
+| [Jak podejmować decyzje zdalnie](modules/65-budowa-na-odleglosc/jak-podejmowac-decyzje-zdalnie.md) | przed rozpoczęciem budowy | Budowa na odległość |
+| [Jak płacić na odległość](modules/65-budowa-na-odleglosc/jak-placic-na-odleglosc.md) | przed podpisaniem umowy | Budowa na odległość |
 
 ## Przy stanie zero
 
@@ -259,6 +267,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak wyciszyć strop](modules/45-cisza-w-domu/wyciszenie-stropu.md) | przed wylewką na piętrze | Cisza w domu |
 | [Ciche rury i urządzenia](modules/45-cisza-w-domu/ciche-rury-i-urzadzenia.md) | przed instalacjami | Cisza w domu |
 | [Co zrobić z wilgocią w murach](modules/59-stary-dom-do-remontu/wilgoc-w-starych-murach.md) | przed tynkami | Stary dom zamiast nowego |
+| [Jak uniknąć poparzeń](modules/67-dom-bezpieczny-dla-dzieci/jak-uniknac-poparzen.md) | przed zakupem baterii | Dom bezpieczny dla dzieci |
 
 ## Przy wykończeniu i elewacji
 

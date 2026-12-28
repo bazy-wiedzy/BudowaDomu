@@ -22,6 +22,10 @@ Dom przestaje moknąć. Przecieki powstają zwykle na stykach, a nie na środku 
 6. Wykonaj obróbki kominów, koszy i ścian
 7. Zamontuj wentylację kalenicy, ławy kominiarskie i zabezpieczenia przeciwśniegowe
 
+## Krok po kroku
+
+![Dach krok po kroku: 1. Połóż murłatę na izolacji i przykręć ją do wieńca. 2. Ustaw krokwie i stężenia. Czas na odbiór kierownika. 3. Rozwiń membranę od dołu do góry, z zakładami. 4. Przybij kontrłaty wzdłuż krokwi. Tędy płynie powietrze. 5. Łaty w poprzek, w rozstawie z instrukcji pokrycia. 6. Ułóż dachówkę od okapu. Na końcu gąsiory i obróbki.](../assets/schematy/k-dach.svg)
+
 ## Na zdjęciach
 
 ![Dachówki rozłożone w stosach na łatach, żeby równo obciążyć obie połacie.](../assets/foto/dachowki-3.jpg)

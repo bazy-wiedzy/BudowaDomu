@@ -23,6 +23,10 @@ Najdroższe metry w domu i najtrudniejsze do poprawienia. Projekt powstaje przed
 | [Rozmiar i rodzaj płytek](rozmiar-i-rodzaj-plytek.md) | Glazura ścienna / Gres średniego formatu / Wielki format / Mozaika | Do podłogi gres o dobrej antypoślizgowości. Format 60×60 jest najłatwiejszym kompromisem. | przed zakupem płytek |
 | [Baterie](baterie.md) | Natynkowe / Podtynkowe / Termostatyczne | Podtynkowe wyglądają lepiej, ale element w ścianie zostaje na lata. Kupuj markę z dostępnymi częściami. | przed tynkami |
 
+## Krok po kroku
+
+![Łazienka: co jest pod płytkami: 1. Podłoże suche, równe, ze spadkiem do odpływu. 2. Odkurz i zagruntuj ściany oraz podłogę. 3. Wklej taśmy w narożniki i kołnierz przy odpływie. 4. Pomaluj izolacją dwa razy. Druga warstwa po wyschnięciu pierwszej. 5. Zatkaj odpływ i zalej podłogę na dobę. Szukaj przecieków. 6. Dopiero teraz płytki. W narożniku silikon, a nie fuga.](../../assets/schematy/k-lazienka.svg)
+
 ## Co jeszcze warto wiedzieć
 
 ### Projekt łazienki

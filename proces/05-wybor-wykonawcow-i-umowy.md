@@ -68,6 +68,7 @@ Pojedź na budowę, którą kandydat prowadzi teraz, bez wielkiej zapowiedzi. Po
 - **[Plac budowy, nadzór i bezpieczeństwo](../modules/15-plac-budowy-i-nadzor/README.md):** [kierownik budowy](../modules/15-plac-budowy-i-nadzor/kierownik-budowy.md), [inspektor nadzoru](../modules/15-plac-budowy-i-nadzor/inspektor-nadzoru.md), [ogrodzenie placu](../modules/15-plac-budowy-i-nadzor/ogrodzenie-placu.md), [zaplecze i ochrona budowy](../modules/15-plac-budowy-i-nadzor/zaplecze-i-ochrona-budowy.md)
 - **[Dom prefabrykowany](../modules/51-dom-prefabrykowany/README.md):** umowa, płatności i zakres ceny
 - **[Budowa systemem gospodarczym](../modules/53-budowa-systemem-gospodarczym/README.md):** gdy sam prowadzisz budowę
+- **[Budowa na odległość](../modules/65-budowa-na-odleglosc/README.md):** kto Cię zastąpi, decyzje i płatności
 
 ---
 

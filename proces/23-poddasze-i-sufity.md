@@ -22,6 +22,10 @@ Najważniejsza warstwa jest cienka i zaraz zniknie: paroizolacja.
 6. Popraw nieszczelności
 7. Przykręć płyty, zazbrój i zaszpachluj łączenia
 
+## Krok po kroku
+
+![Poddasze: od krokwi do płyty: 1. Zmierz wilgotność drewna. Mokrego nie zakrywaj. 2. Włóż wełnę lekko na wcisk, bez szczelin. 3. Zamontuj stelaż i drugą warstwę pod krokwiami. 4. Rozłóż folię od strony pokoju, z zakładami. 5. Zaklej zakłady, kable i styki ze ścianą. Zrób próbę szczelności. 6. Dopiero teraz przykręć płyty.](../assets/schematy/k-poddasze.svg)
+
 ## Na zdjęciach
 
 ![Poddasze z paroizolacją i drewnianym rusztem pod płyty. Teraz jest czas na odbiór folii.](../assets/foto/paroizolacja-poddasze.jpg)

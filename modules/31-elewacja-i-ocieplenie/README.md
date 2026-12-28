@@ -16,6 +16,10 @@ Kurtka domu. Grubość to połowa sukcesu, druga połowa to klej, kołki i brak 
 | [Rodzaj tynku elewacyjnego](rodzaj-tynku-elewacyjnego.md) | Akrylowy / Silikonowy / Silikatowy / Mineralny | Silikonowy najlepiej łączy odporność na brud z trwałością. Kup cały system jednego producenta. | przed zakupem systemu |
 | [Cokół](cokol.md) | Tynk mozaikowy / Płytki klinkierowe lub kamień / Cofnięty cokół z tynkiem | Cokół dostaje wodę, śnieg i sól. Wybierz materiał, który da się umyć i naprawić. | przed elewacją |
 
+## Krok po kroku
+
+![Ocieplenie ściany krok po kroku: 1. Sprawdź ścianę: czysta, sucha i równa. 2. Klej płyty od dołu, z przesunięciem. Bez kleju w szczelinach. 3. Po związaniu kleju przykręć kołki według projektu. 4. Zatop siatkę w kleju. Przy rogach okien ukośne łatki. 5. Zagruntuj, gdy klej wyschnie. 6. Nałóż tynk na całą ścianę bez przerwy. Na koniec obróbki.](../../assets/schematy/k-elewacja.svg)
+
 ## Co jeszcze warto wiedzieć
 
 ### System ocieplenia warstwa po warstwie

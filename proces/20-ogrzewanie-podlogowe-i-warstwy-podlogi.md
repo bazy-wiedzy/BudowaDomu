@@ -22,6 +22,10 @@ Pod wylewką znika system, którego naprawa oznacza kucie.
 6. Napełnij i wykonaj próbę
 7. Utrzymuj ciśnienie podczas wylewania
 
+## Krok po kroku
+
+![Ciepła podłoga krok po kroku: 1. Sprawdź poziom i odkurz podłoże. 2. Taśma przy ścianach, styropian w dwóch warstwach na mijankę. 3. Folia z zakładami, wywinięta na ściany. 4. Rozłóż rury według planu. Przy oknach gęściej. 5. Napełnij i zostaw pod ciśnieniem. Zrób zdjęcia z miarką. 6. Wylej wylewkę. Manometr nadal pokazuje ciśnienie.](../assets/schematy/k-podloga.svg)
+
 ## Na zdjęciach
 
 ![Rozdzielacz i pętle rur. Każda pętla ma osobny zawór.](../assets/foto/rozdzielacz-podlogowki.jpg)

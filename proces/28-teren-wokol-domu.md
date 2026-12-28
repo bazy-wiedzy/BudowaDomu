@@ -22,6 +22,10 @@ Ciężki sprzęt wyjechał, więc można urządzać otoczenie.
 6. Postaw ogrodzenie i bramę
 7. Rozłóż humus, posadź rośliny, załóż trawnik
 
+## Krok po kroku
+
+![Podjazd z kostki krok po kroku: 1. Zdejmij miękką ziemię. Dno od razu ze spadkiem od domu. 2. Pierwsza warstwa kruszywa, najwyżej 15 cm. Ubij. 3. Następne warstwy i obrzeża osadzone w betonie. 4. Równa, cienka podsypka. Po niej już się nie chodzi. 5. Układaj kostkę z kilku palet naraz. 6. Zamieć piasek w szczeliny i zagęść płytą z gumą.](../assets/schematy/k-kostka.svg)
+
 ## Na zdjęciach
 
 ![Brukarz osadza kostkę pojedynczo i dobija ją młotkiem. Sznurek lub krawędź trzyma linię.](../assets/foto/brukowanie-1.jpg)

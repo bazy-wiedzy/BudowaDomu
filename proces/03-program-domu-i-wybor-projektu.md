@@ -74,6 +74,8 @@ Zarezerwuj dwa wieczory na chodzenie po rzucie. Rozrysuj parter kredą na parkin
 - **[Wąska działka](../modules/61-waska-dzialka/README.md):** ustawienie domu, światło, auto
 - **[Piwnica bez wilgoci](../modules/62-piwnica/README.md):** do czego, za ile i kiedy zrezygnować
 - **[Dom przyjazny alergikowi](../modules/64-dom-dla-alergika/README.md):** układ, powietrze i materiały
+- **[Dom dwupokoleniowy](../modules/66-dom-dwupokoleniowy/README.md):** układ, instalacje i własność
+- **[Dom bezpieczny dla dzieci](../modules/67-dom-bezpieczny-dla-dzieci/README.md):** co ustalić w projekcie
 
 ---
 

@@ -6,13 +6,15 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 
 ![Z czego składa się dom: kalenica: szczyt dachu, krokiew, jętka, murłata, okap z rynną, ścianka kolankowa, strop, wieniec, nadproże nad oknem, ściana nośna, ściana działowa, hydroizolacja i podkład, ściana fundamentowa, ława fundamentowa, zasypka, komin](assets/schematy/dom-z-czego-sie-sklada.svg)
 
+> **Na telefonie:** stuknij rysunek lub zdjęcie, aby otworzyć je na cały ekran. Drugie stuknięcie powiększa jeszcze bardziej.
+
 ## Co tu znajdziesz
 
 | Dział | Na jakie pytanie odpowiada |
 |-------|-----------------------------|
 | [**Proces budowy**](proces/README.md) | Co się dzieje po kolei? 30 etapów z przebiegiem prac, kontrolą i typowymi błędami |
 | [**Działka od zera**](dzialka-od-zera/README.md) | Pusta działka bez planu, drogi i mediów: co, gdzie, kiedy i za ile załatwić? |
-| [**Wybory**](DECYZJE.md) | A, B czy C? 256 wyborów i 843 opisane opcje: czym są, plusy, minusy, kiedy warto |
+| [**Wybory**](DECYZJE.md) | A, B czy C? 265 wyborów i 870 opisanych opcji: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
 | [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty |
@@ -172,6 +174,9 @@ Działy z wyborami, w kolejności budowy. Każdy zawiera też krótkie wyjaśnie
 | 62 | [Piwnica bez wilgoci](modules/62-piwnica/README.md) | 3 | do czego ma służyć piwnica; jak uszczelnić piwnicę; jak wejść do piwnicy |
 | 63 | [Wilgoć i pleśń w domu](modules/63-wilgoc-i-plesn/README.md) | 3 | skąd bierze się wilgoć; jak usunąć pleśń; jak obniżyć wilgotność na co dzień |
 | 64 | [Dom przyjazny alergikowi](modules/64-dom-dla-alergika/README.md) | 3 | jak oczyścić powietrze; jakie podłogi i tkaniny; jakie farby, kleje i meble |
+| 65 | [Budowa na odległość](modules/65-budowa-na-odleglosc/README.md) | 3 | kto zastąpi Cię na budowie; jak podejmować decyzje zdalnie; jak płacić na odległość |
+| 66 | [Dom dwupokoleniowy i dwa mieszkania](modules/66-dom-dwupokoleniowy/README.md) | 3 | jak podzielić dom na dwa mieszkania; wspólne czy osobne instalacje; jak uregulować własność |
+| 67 | [Dom bezpieczny dla dzieci](modules/67-dom-bezpieczny-dla-dzieci/README.md) | 3 | jaka balustrada przy dzieciach; jak zabezpieczyć okna; jak uniknąć poparzeń |
 
 <!-- mapa:end -->
 

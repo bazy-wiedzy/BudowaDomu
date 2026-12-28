@@ -22,6 +22,10 @@ Zewnętrzna kurtka domu. Prawie każdy błąd przykryje tynk, więc liczą się 
 6. Zatop siatkę w kleju i wzmocnij naroża okien
 7. Zagruntuj i nałóż tynk bez przerw na jednej ścianie
 
+## Krok po kroku
+
+![Ocieplenie ściany krok po kroku: 1. Sprawdź ścianę: czysta, sucha i równa. 2. Klej płyty od dołu, z przesunięciem. Bez kleju w szczelinach. 3. Po związaniu kleju przykręć kołki według projektu. 4. Zatop siatkę w kleju. Przy rogach okien ukośne łatki. 5. Zagruntuj, gdy klej wyschnie. 6. Nałóż tynk na całą ścianę bez przerwy. Na koniec obróbki.](../assets/schematy/k-elewacja.svg)
+
 ## Na zdjęciach
 
 ![Klejenie grubego styropianu przy ziemi.](../assets/foto/elewacja-wdvs-18cm.jpg)

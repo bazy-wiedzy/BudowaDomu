@@ -21,6 +21,10 @@ Dom zostaje zamknięty i można zacząć prace w środku.
 5. Regulują okucia
 6. Zabezpieczają ramy na czas tynków
 
+## Krok po kroku
+
+![Montaż okna krok po kroku: 1. Wyrównaj i odkurz otwór. Taśma nie przyklei się do pyłu. 2. Ustaw ramę na klinach. Sprawdź poziom i pion. 3. Przykręć ramę kotwami. Sama pianka jej nie trzyma. 4. Wypełnij szczelinę pianką na całej głębokości. 5. Od pokoju taśma szczelna, od dworu taśma, która wypuszcza parę. 6. Ocieplenie zachodzi na ramę. Potem parapety i regulacja.](../assets/schematy/k-okno.svg)
+
 ## Na zdjęciach
 
 ![Okna czekają na montaż oparte pionowo, w folii. Tak samo powinny stać u Ciebie, nigdy na płasko.](../assets/foto/okna-dostawa.jpg)

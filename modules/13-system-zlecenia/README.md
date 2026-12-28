@@ -15,6 +15,8 @@ Jedna firma, kilka ekip czy własne ręce. Od tego zależy cena, ilość nerwów
 | [Kto kupuje materiały](kto-kupuje-materialy.md) | Wykonawca / Inwestor / Podział | Konstrukcję i chemię najczęściej lepiej zostawić wykonawcy, a wybierać samodzielnie okna, płytki i wyposażenie. | przed umową z wykonawcą |
 | [Skąd wziąć wykonawcę](skad-wziac-wykonawce.md) | Polecenie / Portal z ofertami / Lokalna firma budowlana | Najwięcej mówi obejrzana budowa i rozmowa z inwestorem sprzed dwóch lat. | co najmniej pół roku przed startem |
 
+Mieszkasz daleko od budowy? Zacznij od działu [budowa na odległość](../65-budowa-na-odleglosc/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Zapytanie ofertowe i porównanie ofert

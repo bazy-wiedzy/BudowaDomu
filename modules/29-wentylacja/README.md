@@ -12,6 +12,10 @@ Szczelny dom sam nie oddycha. Wentylację wybiera się przed projektem, bo kana�
 
 ![Jak działa rekuperator: zużyte powietrze ogrzewa świeże](../../assets/schematy/jak-rekuperator.svg)
 
+## Krok po kroku
+
+![Rekuperacja krok po kroku: 1. Projekt podaje ilość powietrza dla każdego pokoju. 2. Zostaw otwory w stropie i ścianach, zanim zwiąże beton. 3. Ułóż kanały: krótkie, napięte, bez zgnieceń. 4. Zaślep końce. Pył z tynków i gładzi nie może wejść. 5. Zawieś centralę, podłącz czerpnię, wyrzutnię i odpływ skroplin. 6. Po sprzątaniu: kratki, filtry i pomiar w każdym pokoju.](../../assets/schematy/k-rekuperacja.svg)
+
 ## Na zdjęciach
 
 ![Próba szczelności: wentylator w drzwiach wytwarza różnicę ciśnień.](../../assets/foto/blower-door-1.jpg)

@@ -18,6 +18,10 @@ Podłogówka, grzejniki, klimatyzacja: jak oddać ciepło zimą i jak nie dopuś
 | [Sterowanie temperaturą](sterowanie-temperatura.md) | Krzywa grzewcza bez siłowników / Termostaty w wybranych pokojach / Pełne sterowanie pokojowe | Z pompą ciepła i podłogówką zacznij od dobrze ustawionej krzywej grzewczej i wyregulowanych przepływów. Siłowniki w każdym pokoju nie są konieczne. | przed układaniem przewodów |
 | [Chłodzenie domu](chlodzenie-domu.md) | Zacienienie i nocne wietrzenie / Klimatyzacja split / Klimatyzacja kanałowa / Chłodzenie podłogowe / Klimakonwektory | Najpierw zatrzymaj słońce na zewnątrz. Do sypialni przygotuj trasy pod klimatyzację, nawet jeśli dziś jej nie chcesz. | trasy przed tynkami |
 
+## Krok po kroku
+
+![Ciepła podłoga krok po kroku: 1. Sprawdź poziom i odkurz podłoże. 2. Taśma przy ścianach, styropian w dwóch warstwach na mijankę. 3. Folia z zakładami, wywinięta na ściany. 4. Rozłóż rury według planu. Przy oknach gęściej. 5. Napełnij i zostaw pod ciśnieniem. Zrób zdjęcia z miarką. 6. Wylej wylewkę. Manometr nadal pokazuje ciśnienie.](../../assets/schematy/k-podloga.svg)
+
 ## Co jeszcze warto wiedzieć
 
 ### Podłogówka od środka

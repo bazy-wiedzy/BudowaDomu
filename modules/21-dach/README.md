@@ -24,6 +24,10 @@ Kształt, więźba, pokrycie i warstwy pod nim. Dach ma nie przeciekać przez ki
 | [Okap czy dach bez okapu](okap-czy-dach-bez-okapu.md) | Okap 60–90 cm / Bez okapu | Okap chroni elewację i okna przed deszczem oraz słońcem. Brak okapu wymaga lepszych materiałów i detali. | przed wyborem projektu |
 | [Doświetlenie poddasza](doswietlenie-poddasza.md) | Okna dachowe / Lukarny / Okna w ścianach szczytowych | Okna dachowe dają najwięcej światła za najmniejsze pieniądze. Od południa dodaj zewnętrzne rolety. | przed wyborem projektu |
 
+## Krok po kroku
+
+![Dach krok po kroku: 1. Połóż murłatę na izolacji i przykręć ją do wieńca. 2. Ustaw krokwie i stężenia. Czas na odbiór kierownika. 3. Rozwiń membranę od dołu do góry, z zakładami. 4. Przybij kontrłaty wzdłuż krokwi. Tędy płynie powietrze. 5. Łaty w poprzek, w rozstawie z instrukcji pokrycia. 6. Ułóż dachówkę od okapu. Na końcu gąsiory i obróbki.](../../assets/schematy/k-dach.svg)
+
 ## Co jeszcze warto wiedzieć
 
 ### Wentylacja połaci i obróbki

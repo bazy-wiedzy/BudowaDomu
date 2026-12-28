@@ -67,6 +67,7 @@ Teraz jesteś tu codziennie, więc obserwuj. Co miesiąc obejdź dom z telefonem
 - **[Przeglądy rok po roku](../modules/43-utrzymanie-domu/przeglady-rok-po-roku.md):** plan na pierwsze dziesięć lat
 - **[Awarie w domu](../modules/60-awarie-w-domu/README.md):** co robić, gdy leci woda, czuć gaz lub nie ma prądu
 - **[Wilgoć i pleśń](../modules/63-wilgoc-i-plesn/README.md):** co jest normalne w nowym domu, a co nie
+- **[Dom bezpieczny dla dzieci](../modules/67-dom-bezpieczny-dla-dzieci/README.md):** co zabezpieczyć przed pierwszą nocą
 
 ---
 

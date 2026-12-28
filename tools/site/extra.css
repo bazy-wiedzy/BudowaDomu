@@ -6,3 +6,14 @@
 /* schematy SVG i zdjęcia: nie szersze niż kolumna, jasne tło także w trybie ciemnym (schematy mają przezroczyste tło) */
 .md-typeset img { max-width: 100%; height: auto; }
 [data-md-color-scheme="slate"] .md-typeset img[src$=".svg"] { background: #fff; border-radius: 4px; padding: 4px; }
+/* dotknięcie rysunku lub zdjęcia powiększa je (powieksz.js) */
+.md-content img { cursor: zoom-in; }
+.md-content a img { cursor: pointer; }
+.powieksz { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,.88); }
+.powieksz > div { position: absolute; inset: 0; overflow: auto; -webkit-overflow-scrolling: touch; padding: 64px 0 24px; }
+.powieksz img { display: block; margin: 0 auto; max-width: none; height: auto; background: #fff; cursor: zoom-in; }
+.powieksz button { position: absolute; top: 12px; right: 12px; padding: 10px 16px; font-size: 16px; font-weight: 700; color: #111; background: #fff; border-radius: 8px; box-shadow: 0 1px 6px rgba(0,0,0,.5); cursor: pointer; }
+/* telefon: rysunki na pełną szerokość ekranu */
+@media (max-width: 600px) {
+  .md-typeset p > img[src$=".svg"]:only-child { max-width: calc(100% + 1.2rem); width: calc(100% + 1.2rem); margin-left: -.6rem; margin-right: -.6rem; }
+}

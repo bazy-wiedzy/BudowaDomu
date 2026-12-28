@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-256 wyborów i 843 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+265 wyborów i 870 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -612,3 +612,27 @@
 | [Jak oczyścić powietrze](modules/64-dom-dla-alergika/jak-oczyscic-powietrze-dla-alergika.md) | Rekuperacja z filtrem dokładnym / Oczyszczacz w sypialni / Okna i nawiewniki | przed projektem wentylacji |
 | [Jakie podłogi i tkaniny](modules/64-dom-dla-alergika/jakie-podlogi-i-tkaniny-dla-alergika.md) | Płytki, panele lub winyl / Drewno lub korek / Dywany i zasłony do prania | przed wykończeniem |
 | [Jakie farby, kleje i meble](modules/64-dom-dla-alergika/jakie-farby-i-meble-dla-alergika.md) | Zwykłe, dobrze wywietrzone / Niskoemisyjne z oznaczeniem / Naturalne | przed zakupami wykończeniowymi |
+
+### Budowa na odległość
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kto zastąpi Cię na budowie](modules/65-budowa-na-odleglosc/kto-zastapi-cie-na-budowie.md) | Ktoś z rodziny / Inspektor nadzoru / Inwestor zastępczy | przed wyborem wykonawcy |
+| [Jak podejmować decyzje zdalnie](modules/65-budowa-na-odleglosc/jak-podejmowac-decyzje-zdalnie.md) | Telefon, gdy coś się dzieje / Cotygodniowe spotkanie wideo / Wspólna tablica i folder | przed rozpoczęciem budowy |
+| [Jak płacić na odległość](modules/65-budowa-na-odleglosc/jak-placic-na-odleglosc.md) | Po przesłaniu faktury / Po protokole inspektora / Rachunek powierniczy | przed podpisaniem umowy |
+
+### Dom dwupokoleniowy i dwa mieszkania
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak podzielić dom na dwa mieszkania](modules/66-dom-dwupokoleniowy/jak-podzielic-dom-na-dwa-mieszkania.md) | Parter i piętro / Obok siebie / Małe mieszkanie z boku | przed projektem |
+| [Wspólne czy osobne instalacje](modules/66-dom-dwupokoleniowy/wspolne-czy-osobne-instalacje.md) | Wszystko wspólne / Podliczniki / Pełny podział | w trakcie projektowania |
+| [Jak uregulować własność](modules/66-dom-dwupokoleniowy/jak-uregulowac-wlasnosc-domu-z-rodzina.md) | Jeden właściciel / Współwłasność / Dwa odrębne lokale | przed zainwestowaniem pieniędzy |
+
+### Dom bezpieczny dla dzieci
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jaka balustrada przy dzieciach](modules/67-dom-bezpieczny-dla-dzieci/jaka-balustrada-przy-dzieciach.md) | Pionowe szczeble / Szkło bezpieczne / Pełna ścianka | przed zamówieniem schodów |
+| [Jak zabezpieczyć okna](modules/67-dom-bezpieczny-dla-dzieci/jak-zabezpieczyc-okna-przed-dzieckiem.md) | Klamka z kluczykiem / Ogranicznik otwarcia / Wyższy parapet lub stała szyba na dole | przed zamówieniem okien |
+| [Jak uniknąć poparzeń](modules/67-dom-bezpieczny-dla-dzieci/jak-uniknac-poparzen.md) | Bateria termostatyczna / Mieszacz przy zasobniku / Sama ostrożność | przed zakupem baterii |

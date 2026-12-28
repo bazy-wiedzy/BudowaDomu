@@ -20,6 +20,10 @@ Ocieplenie skosów i zabudowa z płyt. Tu najłatwiej o dziury w szczelności, k
 | [Paroizolacja](paroizolacja.md) | Folia PE / Folia aktywna / Płyty OSB z klejonymi stykami | Najważniejsze są ciągłość i taśmy na połączeniach. Rodzaj folii dobiera się do warstw zewnętrznych. | przed zabudową poddasza |
 | [Wykończenie sufitu](wykonczenie-sufitu.md) | Tynk na stropie / Sufit z płyt / Sufit napinany | Podwieszaj tylko tam, gdzie coś ukrywasz: kanały, oświetlenie, klimatyzację. | przed instalacjami |
 
+## Krok po kroku
+
+![Poddasze: od krokwi do płyty: 1. Zmierz wilgotność drewna. Mokrego nie zakrywaj. 2. Włóż wełnę lekko na wcisk, bez szczelin. 3. Zamontuj stelaż i drugą warstwę pod krokwiami. 4. Rozłóż folię od strony pokoju, z zakładami. 5. Zaklej zakłady, kable i styki ze ścianą. Zrób próbę szczelności. 6. Dopiero teraz przykręć płyty.](../../assets/schematy/k-poddasze.svg)
+
 ## Co jeszcze warto wiedzieć
 
 ### Paroizolacja

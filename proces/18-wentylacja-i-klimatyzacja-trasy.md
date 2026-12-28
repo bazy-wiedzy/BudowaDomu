@@ -21,6 +21,10 @@ Kanały są największe, więc zwykle układa się je przed drobniejszymi instal
 5. Ułóż rury i odpływ skroplin do klimatyzacji
 6. Zostaw dostęp do centrali i filtrów
 
+## Krok po kroku
+
+![Rekuperacja krok po kroku: 1. Projekt podaje ilość powietrza dla każdego pokoju. 2. Zostaw otwory w stropie i ścianach, zanim zwiąże beton. 3. Ułóż kanały: krótkie, napięte, bez zgnieceń. 4. Zaślep końce. Pył z tynków i gładzi nie może wejść. 5. Zawieś centralę, podłącz czerpnię, wyrzutnię i odpływ skroplin. 6. Po sprzątaniu: kratki, filtry i pomiar w każdym pokoju.](../assets/schematy/k-rekuperacja.svg)
+
 ## Na zdjęciach
 
 ![Kratka wentylacji na elewacji z zewnątrz. Żaluzje chronią przed deszczem i cofaniem się powietrza.](../assets/foto/wyrzutnia-powietrza.jpg)

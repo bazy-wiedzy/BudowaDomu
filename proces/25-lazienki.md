@@ -22,6 +22,10 @@ Najbardziej pracochłonne metry w domu.
 6. Zamontuj ceramikę, baterie i kabinę
 7. Sprawdź szczelność i odpływ
 
+## Krok po kroku
+
+![Łazienka: co jest pod płytkami: 1. Podłoże suche, równe, ze spadkiem do odpływu. 2. Odkurz i zagruntuj ściany oraz podłogę. 3. Wklej taśmy w narożniki i kołnierz przy odpływie. 4. Pomaluj izolacją dwa razy. Druga warstwa po wyschnięciu pierwszej. 5. Zatkaj odpływ i zalej podłogę na dobę. Szukaj przecieków. 6. Dopiero teraz płytki. W narożniku silikon, a nie fuga.](../assets/schematy/k-lazienka.svg)
+
 ## Na zdjęciach
 
 ![Duża płytka na przyssawce i czarne klipsy, które wyrównują krawędzie, dopóki klej nie zwiąże.](../assets/foto/plytki-poziomowanie.jpg)

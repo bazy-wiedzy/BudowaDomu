@@ -16,6 +16,10 @@ Prace na zewnątrz potrafią kosztować tyle co duży etap domu, a najczęściej
 | [Ogrodzenie](ogrodzenie.md) | Siatka / Panele / Przęsła metalowe lub aluminiowe / Murowane lub gabiony / Drewno | Front reprezentacyjny, boki i tył z paneli lub siatki z żywopłotem to najlepszy stosunek ceny do efektu. | po ciężkim sprzęcie |
 | [Brama wjazdowa](brama-wjazdowa.md) | Przesuwna / Dwuskrzydłowa / Bez bramy | Przesuwna, gdy jest miejsce wzdłuż ogrodzenia. Kabel do napędu połóż w każdym wariancie. | przed fundamentem ogrodzenia |
 
+## Krok po kroku
+
+![Podjazd z kostki krok po kroku: 1. Zdejmij miękką ziemię. Dno od razu ze spadkiem od domu. 2. Pierwsza warstwa kruszywa, najwyżej 15 cm. Ubij. 3. Następne warstwy i obrzeża osadzone w betonie. 4. Równa, cienka podsypka. Po niej już się nie chodzi. 5. Układaj kostkę z kilku palet naraz. 6. Zamieć piasek w szczeliny i zagęść płytą z gumą.](../../assets/schematy/k-kostka.svg)
+
 ## Co jeszcze warto wiedzieć
 
 ### Kable i rury w ogrodzie, zanim powstanie kostka

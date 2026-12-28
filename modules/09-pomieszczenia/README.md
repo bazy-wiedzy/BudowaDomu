@@ -18,6 +18,8 @@ Które pomieszczenia ułatwiają życie, a które tylko zajmują metry.
 | [Pokój na parterze](pokoj-na-parterze.md) | Gabinet i pokój gościnny / Sypialnia główna na parterze / Bez dodatkowego pokoju | Warto mieć na parterze jeden zamykany pokój blisko łazienki z prysznicem. Zmienia funkcję przez całe życie domu. | przed wyborem projektu |
 | [Wiatrołap](wiatrolap.md) | Zamknięty wiatrołap / Otwarty hol / Wejście przez pomieszczenie gospodarcze | Zamknięty wiatrołap ogranicza chłód i błoto. Zaplanuj w nim szafę dla wszystkich domowników. | przed wyborem projektu |
 
+Mieszkacie z rodzicami albo z małymi dziećmi? Zobacz [dom dwupokoleniowy](../66-dom-dwupokoleniowy/README.md) i [dom bezpieczny dla dzieci](../67-dom-bezpieczny-dla-dzieci/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Wymiary, które działają

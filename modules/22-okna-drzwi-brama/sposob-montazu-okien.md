@@ -56,6 +56,10 @@ Okno na konsolach lub systemowych profilach. Okno wysuwa się przed mur, tam gdz
 
 Poproś o ofertę w dwóch wierszach: okna osobno, montaż osobno. Zobaczysz, że dopłata do taśm to niewielka część całości.
 
+## Krok po kroku
+
+![Montaż okna krok po kroku: 1. Wyrównaj i odkurz otwór. Taśma nie przyklei się do pyłu. 2. Ustaw ramę na klinach. Sprawdź poziom i pion. 3. Przykręć ramę kotwami. Sama pianka jej nie trzyma. 4. Wypełnij szczelinę pianką na całej głębokości. 5. Od pokoju taśma szczelna, od dworu taśma, która wypuszcza parę. 6. Ocieplenie zachodzi na ramę. Potem parapety i regulacja.](../../assets/schematy/k-okno.svg)
+
 ## O co zapytać
 
 1. Jakich taśm użyjecie od środka i od zewnątrz?
