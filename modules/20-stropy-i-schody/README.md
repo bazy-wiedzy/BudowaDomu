@@ -47,6 +47,11 @@ Beton twardnieje tygodniami, a w chłodzie wolniej. Datę zdjęcia podpór podaj
 
 Najwyższa część pomieści szafę na kurtki lub odkurzacz, średnia szuflady na buty, a najniższa półkę na rzeczy rzadko używane. Pralka i zasobnik też bywają możliwe, jeśli zostawisz wentylację i dojście. Zaplanuj gniazdko i światło, zanim schody zostaną obudowane.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Ekipa od fundamentów i stanu surowego](../../ekipy/ekipa-od-fundamentow-i-stanu-surowego.md), [Cieśla](../../ekipy/ciesla.md)
+- **Z czego to się robi:** [Beton, stal i roboty ziemne](../../materialy/beton-stal-i-roboty-ziemne.md)
+
 ## Źródła
 
 Podpory stropu usuwa się zwykle po 28 dniach i tylko za zgodą kierownika. Schody: dwie wysokości plus szerokość stopnia to 60–65 cm.

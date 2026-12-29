@@ -104,6 +104,10 @@ Każde przejście, kosze i obróbki przed odjazdem rusztowania.
 - [ ] rynny odprowadzają wodę z dala od domu
 - [ ] zdjęcia i karty gwarancyjne w teczce
 
+## Kto to robi
+
+[Dekarz](../ekipy/dekarz.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Kuny, myszy i owady](../modules/48-ochrona-przed-zwierzetami/README.md):** siatki w okapie i kalenicy, zanim zakryje je dachówka

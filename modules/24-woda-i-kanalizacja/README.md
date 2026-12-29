@@ -53,6 +53,12 @@ Instalację napełnia się i utrzymuje ciśnienie przez czas określony przez pr
 
 Główny zawór jest za wodomierzem, a dodatkowe powinny być przy każdej łazience, kuchni, pralce i ogrodzie. Podpisz je i pokaż domownikom. Raz na pół roku zakręć i odkręć każdy, bo nieużywany się zapieka. Kran ogrodowy zamyka się i opróżnia przed zimą.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Hydraulik i instalator ogrzewania](../../ekipy/hydraulik-i-instalator-ogrzewania.md)
+- **Z czego to się robi:** [Instalacje](../../materialy/instalacje.md)
+- **Zanim ruszy budowa:** [Woda krok po kroku](../../dzialka-od-zera/woda.md), [Ścieki krok po kroku](../../dzialka-od-zera/scieki.md)
+
 ## Źródła
 
 Podejścia kanalizacyjne mają spadek co najmniej 2%, toaleta rurę 110 mm i stoi blisko pionu, a pion kończy się wywiewką nad dachem.

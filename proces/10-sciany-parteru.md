@@ -102,6 +102,10 @@ Pierwsza warstwa, zbrojenie, oparcia nadproży.
 - [ ] nadproża oparte zgodnie z projektem
 - [ ] elektryk i hydraulik wiedzą, gdzie są przejścia
 
+## Kto to robi
+
+[Ekipa od fundamentów i stanu surowego](../ekipy/ekipa-od-fundamentow-i-stanu-surowego.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Technologia ścian](../modules/19-technologia-scian/README.md):** [technologia budowy domu](../modules/19-technologia-scian/technologia-budowy-domu.md), [materiał na ściany nośne](../modules/19-technologia-scian/material-na-sciany-nosne.md), [ile warstw ma mieć ściana](../modules/19-technologia-scian/ile-warstw-ma-miec-sciana.md), [grubość muru nośnego](../modules/19-technologia-scian/grubosc-muru-nosnego.md), [czym murować](../modules/19-technologia-scian/czym-murowac.md), [nadproża](../modules/19-technologia-scian/nadproza.md)

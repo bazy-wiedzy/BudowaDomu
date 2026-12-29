@@ -45,6 +45,10 @@ Przejdź po rzucie palcem od wejścia do łóżka i zaznacz każde miejsce, w kt
 
 Diody nie lubią ciepła. Oprawa bez miejsca na chłodzenie skraca im życie, podobnie jak źle dobrany zasilacz. Wybieraj modele z wymiennym źródłem światła i podanym czasem pracy. Kup jedną lub dwie sztuki więcej z tej samej serii, bo odcień zmienia się między partiami.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Elektryk](../../ekipy/elektryk.md)
+
 ## Źródła
 
 Do odpoczynku poleca się światło 2700–3000 K, a do pracy ok. 4000 K. Niski wskaźnik oddawania barw sprawia, że kolory wyglądają inaczej niż w dzień.

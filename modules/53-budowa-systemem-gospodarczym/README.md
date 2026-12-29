@@ -65,6 +65,12 @@ Zwykła, bezpłatna pomoc bliskich jest czymś innym niż zatrudnienie. Gdy komu
 
 Zdjęcia z miarką przed zakryciem, faktury i etykiety materiałów, instrukcje producentów, wpisy w dzienniku. Protokoły instalacji elektrycznej, gazowej i kominów musi wystawić osoba z uprawnieniami, więc zapytaj ją, zanim zaczniesz układać kable. Wielu elektryków nie podpisze cudzej pracy.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Jak wybrać ekipę krok po kroku](../../ekipy/jak-wybrac.md)
+- **Z czego to się robi:** [Ile materiału idzie na dom](../../materialy/ile-na-dom.md)
+- **Zobacz też:** [Kalendarz zamówień](../../inwestor/kalendarz-zamowien.md), [Dziennik inwestora](../../inwestor/dziennik.md)
+
 ## Źródła
 
 - [Kalkulato: system gospodarczy i VAT](https://kalkulato.pl/blog/budowa/koszt-budowy-domu-ile-kosztuje/)

@@ -59,6 +59,11 @@ Dostawca musi czasem przebudować linię, uzyskać zgodę właściciela drogi lu
 
 - [Od słupa do gniazdka](https://bazy-wiedzy.github.io/elektryka/modules/14-od-slupa-do-gniazdka/)
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Operator koparki](../../ekipy/operator-koparki.md)
+- **Zanim ruszy budowa:** [Prąd krok po kroku](../../dzialka-od-zera/prad.md), [Woda krok po kroku](../../dzialka-od-zera/woda.md), [Ścieki krok po kroku](../../dzialka-od-zera/scieki.md), [Gaz krok po kroku](../../dzialka-od-zera/gaz.md), [Internet i deszczówka](../../dzialka-od-zera/internet-i-deszczowka.md), [Kolizje: linie, rury, dreny, rowy, zabytki](../../dzialka-od-zera/kolizje.md), [Wykopy pod przyłącza](../../dzialka-od-zera/wykopy.md), [Koszty przygotowania działki](../../dzialka-od-zera/koszty.md)
+
 ## Źródła
 
 Warunki przyłączenia dostaniesz zwykle w 21–30 dni, ale na samo przyłącze prądu czeka się czasem wiele miesięcy, a nawet ok. dwóch lat. Nowe warunki dla prądu są ważne rok, a dla wody dwa lata. Stan na grudzień 2026 r.

@@ -54,6 +54,10 @@ Drzwi najlepiej 90–100 cm, minimum 80 cm. Do obrotu potrzebne jest koło 140�
 
 Nie tylko dla seniorów. Skorzysta rodzic z wózkiem, ktoś po operacji kolana, kurier z lodówką i dziecko na hulajnodze. Szerokie drzwi i prysznic bez brodzika nie wyglądają jak w szpitalu. Większość kosztuje niewiele, gdy powstaje razem z domem, a po latach oznacza remont.
 
+## Przydatne strony
+
+- **Zobacz też:** [Dom parterowy: decyzje i powody](../../przyklad/dom-parterowy-decyzje.md)
+
 ## Źródła
 
 - [PFRON: projektowanie bez barier](https://owda.pfron.org.pl/images/publikacje/projektowanie-bez-barier-wytyczne.pdf)

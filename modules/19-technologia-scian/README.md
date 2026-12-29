@@ -64,6 +64,11 @@ Pozioma bruzda osłabia mur znacznie bardziej niż pionowa. Długich, poziomych 
 - [ ] wysokość otworów liczona od gotowej podłogi
 - [ ] osłonięty wierzch muru na czas deszczu
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Ekipa od fundamentów i stanu surowego](../../ekipy/ekipa-od-fundamentow-i-stanu-surowego.md)
+- **Z czego to się robi:** [Materiały na ściany](../../materialy/materialy-na-sciany.md)
+
 ## Źródła
 
 Pierwszą warstwę układa się na zaprawie cementowej i idealnie poziomuje. Spoiny pionowe mijają się o co najmniej 0,4 wysokości bloczka, a pod oknem daje się zbrojenie sięgające 50 cm poza otwór.

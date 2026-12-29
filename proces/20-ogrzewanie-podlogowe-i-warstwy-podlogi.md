@@ -97,6 +97,10 @@ Każde pomieszczenie z góry i z miarką.
 - [ ] taśma przy każdej ścianie
 - [ ] tabela pętli z długościami u Ciebie
 
+## Kto to robi
+
+[Hydraulik i instalator ogrzewania](../ekipy/hydraulik-i-instalator-ogrzewania.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Rozprowadzenie ciepła i chłodzenie](../modules/28-ogrzewanie-i-chlodzenie/README.md):** [jak rozprowadzić ciepło](../modules/28-ogrzewanie-i-chlodzenie/jak-rozprowadzic-cieplo.md), [sterowanie temperaturą](../modules/28-ogrzewanie-i-chlodzenie/sterowanie-temperatura.md), [chłodzenie domu](../modules/28-ogrzewanie-i-chlodzenie/chlodzenie-domu.md)

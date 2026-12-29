@@ -68,6 +68,11 @@ Sprawdź wymiary, przekątne, poziom, ciągłość izolacji, położenie rur i d
 
 - [Przed betonowaniem fundamentów](../../listy-kontrolne/przed-betonowaniem-fundamentow.md)
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Ekipa od fundamentów i stanu surowego](../../ekipy/ekipa-od-fundamentow-i-stanu-surowego.md), [Geotechnik](../../ekipy/geotechnik.md)
+- **Z czego to się robi:** [Beton, stal i roboty ziemne](../../materialy/beton-stal-i-roboty-ziemne.md)
+
 ## Źródła
 
 Beton układa się co najmniej przy ok. 5°C i utrzymuje w wilgoci zwykle przez 7 dni, a przy cemencie hutniczym do 14 dni.

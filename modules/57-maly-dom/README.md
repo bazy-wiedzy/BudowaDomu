@@ -59,6 +59,10 @@ Na wentylacji, ciszy i miejscu na przechowywanie. Para z kuchni i łazienki szyb
 
 Tak, jeśli zostawisz na to miejsce. Przeczytaj [dom gotowy na rozbudowę](../54-rozbudowa-w-przyszlosci/README.md). Rozbudowa to osobna procedura, więc nie licz jej w ramach limitu 70 m².
 
+## Przydatne strony
+
+- **Zobacz też:** [Drugi przykład: dom parterowy 96 m²](../../przyklad/dom-parterowy.md), [Ile materiału idzie na dom](../../materialy/ile-na-dom.md)
+
 ## Źródła
 
 - [Murator: projekt domu bez pozwolenia 2026](https://projekty.muratordom.pl/finanse-przepisy-formalnosci/formalnosci-i-dokumenty/projekt-domu-bez-pozwolenia-co-mozesz-wybudowac-na-zgloszenie-2026-aa-3VBp-Qzfa-eiwr.html)

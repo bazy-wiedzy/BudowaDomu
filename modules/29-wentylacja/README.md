@@ -61,6 +61,11 @@ Szum oznacza zwykle za małe kanały, brak tłumika lub złą regulację. Filtry
 
 Najlepiej zrobić ją dwa razy: gdy paroizolacja i okna są gotowe, ale widoczne, oraz po zakończeniu. Wentylator w drzwiach wytwarza różnicę ciśnień, a dym lub kamera pokazują przecieki. Pierwszy test pozwala je zakleić za grosze.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Instalator wentylacji](../../ekipy/instalator-wentylacji.md)
+- **Z czego to się robi:** [Instalacje](../../materialy/instalacje.md)
+
 ## Źródła
 
 Po montażu instalację mierzy się przy każdej kratce i ustawia zgodnie z projektem, a na koniec dostajesz protokół.

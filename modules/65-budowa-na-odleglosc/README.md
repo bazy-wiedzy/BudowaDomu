@@ -79,6 +79,11 @@ Ustal budżet w złotych i zostaw większą rezerwę, bo kurs może się zmieni�
 
 Zostaw minimalne ogrzewanie i działającą wentylację, zamknij wodę i powiadom ubezpieczyciela, że dom jest niezamieszkany. Czujniki zalania, dymu i temperatury z powiadomieniem na telefon kosztują niewiele. Ktoś powinien wejść do środka co dwa tygodnie. Zobacz też [awarie w domu](../60-awarie-w-domu/README.md).
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Inspektor nadzoru](../../ekipy/inspektor-nadzoru.md)
+- **Zobacz też:** [Plan wizyt](../../inwestor/plan-wizyt.md), [Sygnały dobrej i złej ekipy](../../inwestor/sygnaly.md), [Dom parterowy: budowa i koszty](../../przyklad/dom-parterowy-budowa.md)
+
 ## Źródła
 
 - [Murator: kto może być inwestorem zastępczym](https://muratordom.pl/prawo/formalnosci-budowlane/budowa-domu-z-inwestorem-zastepczym-aa-zbAG-7hNF-vpmm.html)

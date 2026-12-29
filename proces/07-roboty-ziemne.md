@@ -83,6 +83,10 @@ Dno wykopu, warstwy gruntu na skarpie, każda warstwa podsypki z miarką.
 - [ ] głębokość zmierzona, a nie oszacowana
 - [ ] humus leży osobno
 
+## Kto to robi
+
+[Operator koparki](../ekipy/operator-koparki.md), [Geotechnik](../ekipy/geotechnik.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Roboty ziemne](../modules/16-roboty-ziemne/README.md):** [ziemia z wykopu](../modules/16-roboty-ziemne/ziemia-z-wykopu.md), [materiał na podsypkę i zasypkę](../modules/16-roboty-ziemne/material-na-podsypke-i-zasypke.md), [poziom podłogi parteru](../modules/16-roboty-ziemne/poziom-podlogi-parteru.md)

@@ -103,6 +103,11 @@ Po zakupie: [reklamacje i wady](../49-reklamacje-i-wady/README.md).
 
 Dom wymaga większych prac? Kolejność podaje dział [stary dom do remontu](../59-stary-dom-do-remontu/README.md).
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Inspektor nadzoru](../../ekipy/inspektor-nadzoru.md)
+- **Zobacz też:** [Oględziny używanego domu](../../listy-kontrolne/ogledziny-uzywanego-domu.md)
+
 ## Źródła
 
 - [Dokumenty i techniczna weryfikacja — atsep.app](https://atsep.app/jak-sprawdzic-stan-starego-domu-przed-zakupem-przewodnik/)

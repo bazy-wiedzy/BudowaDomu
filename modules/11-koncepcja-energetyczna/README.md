@@ -45,6 +45,10 @@ Zyskujesz mniej przebić dachu, przeglądów i opłat. Musisz za to zapewnić od
 
 Nowy dom może dostać zwrot części kosztów pompy ciepła, ale tylko przy EP do 55 i z wnioskiem do 26 lutego 2027 r. O EP trzeba pomyśleć już w projekcie. Większość programów zwraca pieniądze dopiero po zapłaceniu faktur. Pełna lista z kwotami: [dotacje i ulgi przy nowym domu](../01-budzet-i-finansowanie/dotacje-i-ulgi.md). Nie wpisuj niepewnej dotacji do budżetu.
 
+## Przydatne strony
+
+- **Zobacz też:** [Technologie w pigułce](../../architekt/technologie.md), [Pytania do architekta](../../architekt/pytania.md)
+
 ## Źródła
 
 Nowe warunki techniczne obowiązują od 1 grudnia 2026 r. Dla domów jednorodzinnych nie zmieniły na starcie wymagań: EP 70, U ściany 0,20, dachu 0,15, okna 0,90. Od 2030 r. EP ma spaść do 63. W internecie krążą też błędne, ostrzejsze liczby sprzed publikacji przepisów.

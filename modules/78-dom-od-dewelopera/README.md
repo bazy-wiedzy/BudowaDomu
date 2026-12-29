@@ -101,6 +101,10 @@ Gotowa kartka: [odbiór domu od dewelopera](../../listy-kontrolne/odbior-od-dewe
 
 Tak. Działa rękojmia z Kodeksu cywilnego, przy budynku co do zasady **5 lat** od wydania. Nie obejmuje wad, o których wiedziałeś przy podpisywaniu aktu, dlatego znane usterki załatw albo opisz wcześniej. Zgłaszaj na piśmie, ze zdjęciem. Dalej: [reklamacje i wady](../49-reklamacje-i-wady/README.md).
 
+## Przydatne strony
+
+- **Zobacz też:** [Odbiór domu od dewelopera](../../listy-kontrolne/odbior-od-dewelopera.md), [Narzędzia i pomiary](../../inwestor/narzedzia.md)
+
 ## Źródła
 
 - [Ustawa deweloperska, tekst jednolity z 2026 r. — eli.gov.pl](https://eli.gov.pl/api/acts/DU/2026/880/text/U/D20260880Lj.pdf)

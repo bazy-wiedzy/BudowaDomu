@@ -49,6 +49,12 @@ Zaznacz je na planie działki od razu, nawet jeśli powstaną za kilka lat. Zajm
 - [ ] zebrany gruz i spulchniona ziemia
 - [ ] spadek od domu i miejsce, w którym woda może wsiąknąć
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Brukarz i ogrodnik](../../ekipy/brukarz-i-ogrodnik.md)
+- **Z czego to się robi:** [Otoczenie domu](../../materialy/otoczenie-domu.md)
+- **Zanim ruszy budowa:** [Internet i deszczówka](../../dzialka-od-zera/internet-i-deszczowka.md)
+
 ## Źródła
 
 Nie wolno zmienić odpływu wody ze szkodą dla sąsiada, a gmina może nakazać przywrócenie poprzedniego stanu. Studnia chłonna powinna stać co najmniej 2 m od budynku, a dno skrzynek rozsączających zwykle metr nad wodą gruntową.

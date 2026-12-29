@@ -59,6 +59,10 @@ Poproś notariusza o projekt aktu kilka dni wcześniej. W kancelarii masz prawo 
 
 - [Przed zakupem działki](../../listy-kontrolne/przed-zakupem-dzialki.md)
 
+## Przydatne strony
+
+- **Zanim ruszy budowa:** [Plan, warunki zabudowy, odrolnienie, podział](../../dzialka-od-zera/prawo-i-plan.md), [Wzory pism](../../dzialka-od-zera/wzory-pism.md)
+
 ## Źródła
 
 Księga wieczysta jest dostępna bezpłatnie w internecie, jeśli znasz jej numer. Pokazuje właściciela, hipoteki i służebności. Sprzedający powinien podać numer bez problemu.

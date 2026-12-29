@@ -52,6 +52,11 @@ Szukaj czterech rzeczy: rodzaj i stan gruntu pod fundamentem, poziom wody, ocena
 
 - [Przed zakupem działki](../../listy-kontrolne/przed-zakupem-dzialki.md)
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Geotechnik](../../ekipy/geotechnik.md)
+- **Zanim ruszy budowa:** [Geodeta i badania gruntu](../../dzialka-od-zera/geodeta-i-grunt.md)
+
 ## Źródła
 
 Strefy przemarzania: ok. 0,8 m na zachodzie, 1–1,2 m w środku kraju, 1,4 m w okolicach Suwałk.

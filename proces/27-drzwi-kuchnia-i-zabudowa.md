@@ -64,6 +64,10 @@ Przyjedź, gdy szafki stoją, a blatu jeszcze nie ma. Sprawdź wysokość, gniaz
 - [ ] zmywarka i pralka przeszły pierwszy cykl bez kropli
 - [ ] gwarancje w teczce
 
+## Kto to robi
+
+[Stolarz i kuchnia](../ekipy/stolarz-i-kuchnia.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Kuchnia i zabudowa stała](../modules/36-kuchnia-i-zabudowa/README.md):** [układ kuchni](../modules/36-kuchnia-i-zabudowa/uklad-kuchni.md), [kto wykona kuchnię](../modules/36-kuchnia-i-zabudowa/kto-wykona-kuchnie.md), [blat](../modules/36-kuchnia-i-zabudowa/blat.md), [fronty](../modules/36-kuchnia-i-zabudowa/fronty.md), [okap](../modules/36-kuchnia-i-zabudowa/okap.md), [płyta grzewcza](../modules/36-kuchnia-i-zabudowa/plyta-grzewcza.md)

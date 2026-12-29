@@ -95,6 +95,10 @@ Kotwy murłaty, złącza, wymiany.
 - [ ] wymiary i kąty zgodne z projektem
 - [ ] drewno zabezpieczone przed deszczem
 
+## Kto to robi
+
+[Cieśla](../ekipy/ciesla.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Dach](../modules/21-dach/README.md):** [kształt dachu](../modules/21-dach/ksztalt-dachu.md), [konstrukcja dachu](../modules/21-dach/konstrukcja-dachu.md), [pokrycie dachu](../modules/21-dach/pokrycie-dachu.md), [warstwa pod pokryciem](../modules/21-dach/warstwa-pod-pokryciem.md), [hydroizolacja dachu płaskiego](../modules/21-dach/hydroizolacja-dachu-plaskiego.md), [ocieplenie dachu skośnego](../modules/21-dach/ocieplenie-dachu-skosnego.md)

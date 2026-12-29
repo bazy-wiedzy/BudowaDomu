@@ -53,6 +53,11 @@ Budowa bez wymaganej zgody lub z istotną zmianą bez decyzji może zostać wstr
 | wniosek lub zgłoszenie | Ty albo pełnomocnik | pilnuj wezwań do uzupełnień |
 | zawiadomienie o rozpoczęciu | Ty | przed pierwszym wykopem |
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Geodeta](../../ekipy/geodeta.md)
+- **Zanim ruszy budowa:** [Terminy i dokumenty](../../dzialka-od-zera/terminy-i-dokumenty.md), [Wzory pism](../../dzialka-od-zera/wzory-pism.md)
+
 ## Źródła
 
 Na pozwolenie urząd ma do 65 dni od kompletnego wniosku. Na sprzeciw do zgłoszenia ma 21 dni. Część poradników podaje już 14 dni, ale jednolity tekst ustawy z 2026 r. nadal mówi o 21. Krótszy termin dotyczy tylko wybranych zgłoszeń. Przed złożeniem sprawdź aktualny tekst ustawy.

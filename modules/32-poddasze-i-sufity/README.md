@@ -50,6 +50,11 @@ Zwykle zabierają od kilku do kilkunastu centymetrów, a przy kanałach i klimat
 
 Zwykła klapa ze schodkami bywa zimna i nieszczelna jak otwarte okno. Wybierz ocieploną, z uszczelką, i połącz ją z folią taśmą. Jeśli na strychu ma stać centrala wentylacyjna, przewidź podest, światło i szerokie wejście. Nad ociepleniem zostaw pomost, żeby nie deptać wełny.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Ekipa od poddasza i płyt g-k](../../ekipy/ekipa-od-poddasza-i-plyt-g-k.md)
+- **Z czego to się robi:** [Izolacja cieplna](../../materialy/izolacja-cieplna.md), [Tynki, wylewki i sucha zabudowa](../../materialy/tynki-wylewki-i-sucha-zabudowa.md)
+
 ## Źródła
 
 Wełnę układa się w dwóch warstwach, bez ściskania i szczelin, a pasy paroizolacji skleja. Przy pełnym deskowaniu z papą zostawia się szczelinę wentylacyjną 3–4 cm.

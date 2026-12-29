@@ -62,6 +62,11 @@ Obejrzyj linie z daleka, a detale na zdjęciach lub z rusztowania. Od środka sz
 
 Potrzebny jest wyłaz lub drabina, a od niego stopnie i ława przy kominie. Punkt kotwienia dla liny przyda się też monterowi paneli i osobie czyszczącej rynny. Zaplanuj to razem z pokryciem, bo później trzeba rozbierać dachówki.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Cieśla](../../ekipy/ciesla.md), [Dekarz](../../ekipy/dekarz.md)
+- **Z czego to się robi:** [Dach](../../materialy/dach.md), [Hydroizolacje, folie i taśmy](../../materialy/hydroizolacje-folie-i-tasmy.md)
+
 ## Źródła
 
 Norma dopuszcza dla dachu płaskiego 1% spadku, a fachowcy zalecają 2–3%, dwa wpusty lub wpust z przelewem awaryjnym i przegląd dwa razy w roku.

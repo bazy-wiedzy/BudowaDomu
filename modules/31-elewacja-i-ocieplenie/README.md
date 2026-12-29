@@ -51,6 +51,11 @@ Klej i tynk nie lubią deszczu, mrozu, wiatru ani ostrego słońca. Zwykle pracu
 
 Raz w roku obejdź dom i obejrzyj miejsca pod parapetami, przy rynnach oraz od północy. Kurz spłucz wodą pod małym ciśnieniem. Zielony nalot usuwa się preparatem do elewacji, zgodnie z instrukcją. Dziurę zaklej od razu, bo ptaki i woda szybko ją powiększą. Zachowaj kod koloru.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Ekipa elewacyjna](../../ekipy/ekipa-elewacyjna.md)
+- **Z czego to się robi:** [Izolacja cieplna](../../materialy/izolacja-cieplna.md), [Jak czytać etykiety](../../materialy/jak-czytac-etykiety.md)
+
 ## Źródła
 
 Prace prowadzi się od 5 do 25°C. Klej idzie po obwodzie płyty i plackami w środku, na co najmniej 40% powierzchni (część zaleceń mówi o 60%), a pasy siatki zachodzą na siebie 10 cm.

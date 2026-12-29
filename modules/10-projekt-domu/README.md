@@ -47,6 +47,10 @@ Kwalifikuje je projektant przed wykonaniem. Istotna jest między innymi zmiana p
 
 Powinna wymieniać zakres, liczbę koncepcji i poprawek, branże, uzgodnienia, wersję elektroniczną, prawa do projektu, terminy, płatności i cenę wizyt na budowie. Zapytaj, kto odpowiada za usunięcie uwag urzędu. Więcej w dziale [Rozmowy z architektem](../../architekt/README.md).
 
+## Przydatne strony
+
+- **Zobacz też:** [Przygotowanie do pierwszego spotkania](../../architekt/przygotowanie.md), [Pytania do architekta](../../architekt/pytania.md), [Słowa, które padną](../../architekt/slowa.md), [Jak czytać rysunki projektu](../../architekt/jak-czytac-projekt.md)
+
 ## Źródła
 
 Projekt gotowy kosztuje w 2026 r. zwykle kilka tysięcy złotych, a z adaptacją często 10–12 tys. zł. Przy wielu zmianach lub trudnej działce projekt indywidualny może wyjść korzystniej.

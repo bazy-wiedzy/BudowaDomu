@@ -21,7 +21,7 @@ To trzy porządne domy, a nie jeden dobry i dwa gorsze. Każdy jest ciepły, suc
 | Rezerwa 15% | 116 tys. zł | 175 tys. zł | 269 tys. zł |
 | **Razem bez działki** | **886 tys. zł** | **1 341 tys. zł** | **2 064 tys. zł** |
 
-Kwoty zawierają VAT. Wersja średnia to nasz [dom przykładowy](../../przyklad/koszty.md). Stawki w dwóch pozostałych są założeniem z dolnej i górnej części cenników z 2026 r. Różnice między regionami sięgają kilkunastu procent, więc podstaw własne oferty.
+Kwoty zawierają VAT. Wersja średnia to nasz [dom przykładowy](../../przyklad/koszty.md). Czwarty rachunek, dla [parterowego domu 96 m²](../../przyklad/dom-parterowy-budowa.md), pokazuje, dlaczego mniejszy dom ma droższy metr. Stawki w dwóch pozostałych są założeniem z dolnej i górnej części cenników z 2026 r. Różnice między regionami sięgają kilkunastu procent, więc podstaw własne oferty.
 
 ## Co jest w środku
 

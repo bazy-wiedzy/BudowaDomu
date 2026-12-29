@@ -106,6 +106,10 @@ Całe zbrojenie z góry, wieńce, rury i przepusty w stropie.
 - [ ] wieniec zamknięty, śruby na miejscu
 - [ ] schody zmierzone z grubością podłogi
 
+## Kto to robi
+
+[Ekipa od fundamentów i stanu surowego](../ekipy/ekipa-od-fundamentow-i-stanu-surowego.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Cisza w domu](../modules/45-cisza-w-domu/README.md):** zanim powstaną ściany i strop

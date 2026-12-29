@@ -65,6 +65,11 @@ Najpierw materiał musi wyschnąć, a kierownik go obejrzeć. Potem ściany osł
 
 Pas żwiru szerokości około 50 cm przepuszcza wodę i nie pozwala błotu pryskać na ścianę. Pod spodem układa się geowłókninę, a krawędź trzyma obrzeże. Teren zawsze opada od domu. Trawa podchodząca pod sam tynk oznacza mokry i zielony cokół.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Ekipa od fundamentów i stanu surowego](../../ekipy/ekipa-od-fundamentow-i-stanu-surowego.md)
+- **Z czego to się robi:** [Hydroizolacje, folie i taśmy](../../materialy/hydroizolacje-folie-i-tasmy.md)
+
 ## Źródła
 
 Lekka izolacja wystarcza, gdy woda swobodnie wsiąka. Na glinie i przy wysokiej wodzie potrzebna jest przeciwwodna, a o drenażu decyduje grunt.

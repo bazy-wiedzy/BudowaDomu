@@ -99,6 +99,10 @@ Każda ściana z miarką, sufit i podłoga.
 - [ ] zdjęcia z miarką zapisane w dwóch miejscach
 - [ ] puszki wystają na grubość tynku
 
+## Kto to robi
+
+[Elektryk](../ekipy/elektryk.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Instalacja elektryczna](../modules/25-instalacja-elektryczna/README.md):** [podejście do liczby gniazd](../modules/25-instalacja-elektryczna/podejscie-do-liczby-gniazd.md), [gdzie rozdzielnica i jak duża](../modules/25-instalacja-elektryczna/gdzie-rozdzielnica-i-jak-duza.md), [gdzie poprowadzić przewody](../modules/25-instalacja-elektryczna/gdzie-poprowadzic-przewody.md), [uziom](../modules/25-instalacja-elektryczna/uziom.md), [ochrona odgromowa](../modules/25-instalacja-elektryczna/ochrona-odgromowa.md), [zasilanie awaryjne](../modules/25-instalacja-elektryczna/zasilanie-awaryjne.md)

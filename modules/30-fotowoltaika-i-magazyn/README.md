@@ -61,6 +61,11 @@ Pranie, zmywarkę i grzanie wody ustaw na godziny między 10 a 15. Samochód ła
 
 - [Fotowoltaika, wallboxy i magazyny](https://bazy-wiedzy.github.io/elektryka/modules/26-fotowoltaika-pompy-wallboxy/)
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Elektryk](../../ekipy/elektryk.md)
+- **Z czego to się robi:** [Instalacje](../../materialy/instalacje.md)
+
 ## Źródła
 
 Nadwyżkę sprzedajesz taniej, niż kupujesz prąd, dlatego liczy się zużycie na miejscu: bez magazynu zwykle ok. 20–40% produkcji, z magazynem 10 kWh ok. 65–80%. Stan na grudzień 2026 r.

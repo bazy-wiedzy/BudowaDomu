@@ -64,6 +64,12 @@ Rozstaw na działce krzesła w miejscu przyszłych krawędzi i przejedź swoim s
 
 Zostaw utwardzone miejsce na cztery lub pięć pojemników, z dojściem z domu i na ulicę. Skrzynka na paczki i listy powinna być dostępna bez wchodzenia na posesję. Rowery potrzebują zadaszenia i czegoś, do czego je przypniesz. Kran i gniazdko z przodu domu przydadzą się do mycia auta i światełek.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Brukarz i ogrodnik](../../ekipy/brukarz-i-ogrodnik.md)
+- **Z czego to się robi:** [Otoczenie domu](../../materialy/otoczenie-domu.md)
+- **Zanim ruszy budowa:** [Zjazd i droga](../../dzialka-od-zera/zjazd-i-droga.md)
+
 ## Źródła
 
 Pod podjazdem podbudowa ma zwykle 20–40 cm, a spadek od domu 1,5–2%. Kostka 6 cm wystarcza dla aut do 3,5 tony, choć część źródeł zaleca od razu 8 cm.

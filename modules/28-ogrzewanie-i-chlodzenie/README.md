@@ -64,6 +64,11 @@ Pod stałą zabudową kuchenną, brodzikiem i szafą do podłogi rury zwykle si�
 | garderoba, korytarz | 18–20°C |
 | pomieszczenie techniczne | tyle, ile wyjdzie, byle nie zamarzło |
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Hydraulik i instalator ogrzewania](../../ekipy/hydraulik-i-instalator-ogrzewania.md), [Posadzkarz](../../ekipy/posadzkarz.md)
+- **Z czego to się robi:** [Instalacje](../../materialy/instalacje.md)
+
 ## Źródła
 
 Podłogówka pracuje zwykle z wodą o temperaturze ok. 30–35°C, co jest korzystne dla pompy ciepła.

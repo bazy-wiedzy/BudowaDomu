@@ -59,6 +59,10 @@ Zarezerwuj pół dnia na odbiór w dziennym świetle, bez pośpiechu. Weź łat�
 - [ ] usterki spisane z datami
 - [ ] teczka domu kompletna
 
+## Kto to robi
+
+[Kierownik budowy](../ekipy/kierownik-budowy.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Zakończenie budowy](../modules/41-zakonczenie-budowy/README.md):** [kiedy się wprowadzić](../modules/41-zakonczenie-budowy/kiedy-sie-wprowadzic.md), [kto odbiera prace](../modules/41-zakonczenie-budowy/kto-odbiera-prace.md)

@@ -58,6 +58,11 @@ Czy dom i dobudówki są legalne, zgodne z ewidencją i nie są pod ochroną kon
 
 Od dachu i szczelności, bo dają najwięcej za najmniej. Potem okna razem z wentylacją: szczelne okna w domu bez dopływu powietrza to prosta droga do pleśni. Ściany na końcu, gdy są suche. Zapytaj o dopłaty, zanim podpiszesz umowę z wykonawcą.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Jak wybrać ekipę krok po kroku](../../ekipy/jak-wybrac.md), [Inspektor nadzoru](../../ekipy/inspektor-nadzoru.md)
+- **Zobacz też:** [Sygnały dobrej i złej ekipy](../../inwestor/sygnaly.md)
+
 ## Źródła
 
 - [Budovat: od czego zacząć i ile kosztuje remont](https://budovat.pl/stare-domy-po-remoncie-inspiracje-i-przyklady/)

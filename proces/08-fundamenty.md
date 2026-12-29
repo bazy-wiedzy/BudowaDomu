@@ -111,6 +111,10 @@ Całe zbrojenie, naroża, uziom, każda rura z miarką.
 - [ ] wymiary i przekątne zmierzone
 - [ ] kierownik podał, kiedy można murować
 
+## Kto to robi
+
+[Ekipa od fundamentów i stanu surowego](../ekipy/ekipa-od-fundamentow-i-stanu-surowego.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Fundamenty](../modules/17-fundamenty/README.md):** [płyta fundamentowa czy ławy](../modules/17-fundamenty/plyta-fundamentowa-czy-lawy.md), [ściany fundamentowe](../modules/17-fundamenty/sciany-fundamentowe.md), [beton z wytwórni czy z betoniarki](../modules/17-fundamenty/beton-z-wytworni-czy-z-betoniarki.md), [beton zwykły czy wodoszczelny](../modules/17-fundamenty/beton-zwykly-czy-wodoszczelny.md), [płyta z ogrzewaniem czy bez](../modules/17-fundamenty/plyta-z-ogrzewaniem-czy-bez.md)

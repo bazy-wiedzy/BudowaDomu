@@ -71,6 +71,10 @@ Punkty geodety, ławy drutowe, stan drogi i ogrodzeń sąsiadów.
 - [ ] odległości zgadzają się z projektem
 - [ ] prąd, woda i toaleta działają
 
+## Kto to robi
+
+[Geodeta](../ekipy/geodeta.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Plac budowy, nadzór i bezpieczeństwo](../modules/15-plac-budowy-i-nadzor/README.md):** [kierownik budowy](../modules/15-plac-budowy-i-nadzor/kierownik-budowy.md), [inspektor nadzoru](../modules/15-plac-budowy-i-nadzor/inspektor-nadzoru.md), [ogrodzenie placu](../modules/15-plac-budowy-i-nadzor/ogrodzenie-placu.md), [zaplecze i ochrona budowy](../modules/15-plac-budowy-i-nadzor/zaplecze-i-ochrona-budowy.md)

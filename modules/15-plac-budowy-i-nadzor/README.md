@@ -56,6 +56,12 @@ Najgroźniejsze są upadki z wysokości, zasypanie w wykopie, prąd i spadające
 
 Fotografuj wszystko, co zniknie. Rób jedno zdjęcie całej ściany i drugie z miarką. Zapisuj w folderach: data, pomieszczenie, etap. Trzymaj kopię w chmurze. Po latach te zdjęcia powiedzą, gdzie można wiercić.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Kierownik budowy](../../ekipy/kierownik-budowy.md), [Inspektor nadzoru](../../ekipy/inspektor-nadzoru.md)
+- **Zanim ruszy budowa:** [Zaplecze budowy](../../dzialka-od-zera/zaplecze.md)
+- **Zobacz też:** [Dziennik inwestora](../../inwestor/dziennik.md), [Sygnały dobrej i złej ekipy](../../inwestor/sygnaly.md), [Narzędzia i pomiary](../../inwestor/narzedzia.md)
+
 ## Źródła
 
 Inwestor zawiadamia nadzór o rozpoczęciu robót i dołącza dane kierownika budowy. Kierownik przejmuje obowiązki podpisem jeszcze przed startem prac. Dziennik można prowadzić elektronicznie.

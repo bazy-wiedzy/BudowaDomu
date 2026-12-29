@@ -49,6 +49,11 @@ Najczęściej psują się prowadnice i zawiasy oraz puchną krawędzie przy zlew
 | po montażu szafek | pomiar i montaż blatu |
 | na końcu | podłączenie, silikon, regulacja frontów |
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Stolarz i kuchnia](../../ekipy/stolarz-i-kuchnia.md)
+- **Z czego to się robi:** [Wykończenie](../../materialy/wykonczenie.md)
+
 ## Źródła
 
 Blat ustawia się ok. 10–15 cm poniżej zgiętego łokcia, zwykle na 85–90 cm lub wyżej. Między dwoma rzędami szafek zostaw 120 cm, a przy wyspie co najmniej 90 cm.

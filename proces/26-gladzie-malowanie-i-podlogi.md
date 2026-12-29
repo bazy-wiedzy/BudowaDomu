@@ -71,6 +71,10 @@ Obejrzyj ściany po pierwszej warstwie farby, w południe. Wtedy widać rysy i p
 - [ ] podłoga nie stuka, ma odstęp przy ścianach
 - [ ] resztki farby i desek opisane
 
+## Kto to robi
+
+[Malarz i parkieciarz](../ekipy/malarz-i-parkieciarz.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Podłogi, drzwi wewnętrzne i malowanie](../modules/35-podlogi-drzwi-malowanie/README.md):** [podłoga w pokojach](../modules/35-podlogi-drzwi-malowanie/podloga-w-pokojach.md), [układ jednej podłogi czy podział](../modules/35-podlogi-drzwi-malowanie/uklad-jednej-podlogi-czy-podzial.md), [drzwi wewnętrzne](../modules/35-podlogi-drzwi-malowanie/drzwi-wewnetrzne.md), [farba](../modules/35-podlogi-drzwi-malowanie/farba.md), [gładź](../modules/35-podlogi-drzwi-malowanie/gladz.md), [listwy przypodłogowe](../modules/35-podlogi-drzwi-malowanie/listwy-przypodlogowe.md)

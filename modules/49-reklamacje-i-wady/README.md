@@ -58,6 +58,10 @@ Umów przegląd z inspektorem najpóźniej kilka miesięcy przed upływem 5 lat.
 
 Sklep, a nie ekipa. Za towar kupiony przez konsumenta sprzedawca odpowiada co do zasady przez 2 lata. Zachowaj paragony i po jednym opakowaniu z numerem partii.
 
+## Przydatne strony
+
+- **Zobacz też:** [Gdy coś jest źle](../../inwestor/gdy-cos-jest-zle.md), [24 błędy, które kosztują najwięcej](../../najdrozsze-bledy.md)
+
 ## Źródła
 
 - [Ustawa o prawach konsumenta, art. 7a: 14 dni na odpowiedź](https://lexlege.pl/ustawa-o-prawach-konsumenta/art-7a/)

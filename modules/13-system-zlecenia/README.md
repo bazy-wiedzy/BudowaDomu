@@ -56,6 +56,11 @@ Zapytaj, co budował ostatnio, kto będzie na budowie codziennie i ile robót pr
 5. Nie wpuszczaj następnej ekipy, dopóki stan nie jest opisany.
 6. Przy większej kwocie poradź się prawnika, zanim zerwiesz umowę.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Jak wybrać ekipę krok po kroku](../../ekipy/jak-wybrac.md), [Kierownik budowy](../../ekipy/kierownik-budowy.md)
+- **Zobacz też:** [Plan wizyt](../../inwestor/plan-wizyt.md)
+
 ## Źródła
 
 Najlepszym sprawdzianem ekipy jest wizyta na budowie, którą prowadziła. Jedna firma ułatwia zgranie prac, a system gospodarczy zwykle wydłuża budowę, ale pozwala rozłożyć wydatki.

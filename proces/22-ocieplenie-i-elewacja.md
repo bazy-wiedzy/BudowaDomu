@@ -92,6 +92,10 @@ Płyty przed siatką, naroża okien, kołki.
 - [ ] parapety i obróbki szczelne
 - [ ] kod koloru i nazwa systemu zapisane
 
+## Kto to robi
+
+[Ekipa elewacyjna](../ekipy/ekipa-elewacyjna.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Kuny, myszy i owady](../modules/48-ochrona-przed-zwierzetami/README.md):** dół ocieplenia, kratki, moskitiery

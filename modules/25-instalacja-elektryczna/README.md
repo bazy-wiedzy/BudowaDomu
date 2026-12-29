@@ -59,6 +59,12 @@ Elektryk powinien przekazać protokół z pomiarów, schemat, opis rozdzielnicy 
 - [Uziemienia](https://bazy-wiedzy.github.io/elektryka/modules/13-uziemienia-i-wyrownanie/)
 - [Pomiary](https://bazy-wiedzy.github.io/elektryka/modules/23-pomiary-odbiorcze-i-okresowe/)
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Elektryk](../../ekipy/elektryk.md)
+- **Z czego to się robi:** [Instalacje](../../materialy/instalacje.md)
+- **Zanim ruszy budowa:** [Prąd krok po kroku](../../dzialka-od-zera/prad.md)
+
 ## Źródła
 
 W domu 150 m² planuje się orientacyjnie 80–120 punktów elektrycznych. Każdy obwód ma własny wyłącznik nadprądowy, a duże urządzenia osobne obwody. W rozdzielnicy zostawia się zapas miejsca.

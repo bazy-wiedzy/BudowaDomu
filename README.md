@@ -17,7 +17,7 @@ Kompletny przewodnik dla osoby, która nigdy nic nie budowała: od pierwszego po
 | [**Wybory**](DECYZJE.md) | A, B czy C? 320 wyborów i 1039 opisanych opcji: czym są, plusy, minusy, kiedy warto |
 | [**Rozmowy z architektem**](architekt/README.md) | Jak się przygotować, o co pytać i jak sprawdzić projekt? |
 | [**Wybór ekip**](ekipy/README.md) | Kogo zatrudnić, o co zapytać i jakie są czerwone flagi? 20 specjalności |
-| [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty |
+| [**Przykładowy dom**](przyklad/README.md) | Jak to wygląda w całości? Dom 122 m² od działki do przeprowadzki: rysunki, 30 decyzji, usterki i koszty. Obok [drugi dom](przyklad/dom-parterowy.md): parterowy, na działce szerokiej na 14 m |
 | [**Kontrola inwestora**](inwestor/README.md) | Czy postęp jest prawdziwy i czy ekipa zrobiła to dobrze? |
 | [**Materiały**](materialy/README.md) | Co to jest, co znaczą symbole na etykiecie i co sprawdzić przy dostawie? |
 | [Ile to kosztuje](modules/01-budzet-i-finansowanie/ile-to-kosztuje.md) | Ceny za metr w 2026 roku, przykład budżetu i arkusz |

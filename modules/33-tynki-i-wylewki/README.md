@@ -58,6 +58,11 @@ Mierz łatą 2 m, poziomicą, kątownikiem i laserem. Dopuszczalne odchyłki zal
 
 Dokładne dni podaje karta produktu lub wykonawca.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Tynkarz](../../ekipy/tynkarz.md), [Posadzkarz](../../ekipy/posadzkarz.md)
+- **Z czego to się robi:** [Tynki, wylewki i sucha zabudowa](../../materialy/tynki-wylewki-i-sucha-zabudowa.md)
+
 ## Źródła
 
 Dopuszczalna wilgotność przed podłogą: cementowa 2%, z ogrzewaniem 1,8%; anhydrytowa 0,5%, z ogrzewaniem 0,3%. Wygrzewanie zaczyna się zwykle po 21 dniach (cementowa) lub 7 dniach (anhydrytowa).

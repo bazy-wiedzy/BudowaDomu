@@ -54,6 +54,11 @@ Zapytaj sprzedającego o zgodę na odwierty. Dla zwykłego domu geotechnik robi 
 - po ulewie obejrzyj skarpę, zanim ekipa zacznie pracę
 - zimą sprawdź, czy podjazd nie będzie zjeżdżalnią
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Geotechnik](../../ekipy/geotechnik.md)
+- **Zanim ruszy budowa:** [Trudne działki](../../dzialka-od-zera/trudne-dzialki.md), [Gdy nie ma sieci albo jest odmowa](../../dzialka-od-zera/gdy-nie-ma-sieci.md)
+
 ## Źródła
 
 - [PlansPlace: słaby grunt, koszty 2026](https://plansplace.pl/blog/slaby-grunt-koszt-fundamentow-2026)

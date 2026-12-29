@@ -72,6 +72,11 @@ Przymierz się z miarką we własnej łazience i popraw liczby pod siebie.
 
 - [Strefy w łazience](https://bazy-wiedzy.github.io/elektryka/modules/17-pomieszczenia-szczegolne/)
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Glazurnik](../../ekipy/glazurnik.md)
+- **Z czego to się robi:** [Hydroizolacje, folie i taśmy](../../materialy/hydroizolacje-folie-i-tasmy.md), [Wykończenie](../../materialy/wykonczenie.md)
+
 ## Źródła
 
 Folię w płynie nakłada się w dwóch warstwach, z taśmami w narożnikach i kołnierzami przy rurach. Na niej potrzebny jest elastyczny klej klasy co najmniej C2. Silikon nie zastępuje izolacji.

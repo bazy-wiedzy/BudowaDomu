@@ -55,6 +55,11 @@ Porównaj kierunki, kolory, szyby i liczbę okuć z zamówieniem. Sprawdź pion,
 - [ ] rolety, parapety, poszerzenia i ciepły próg w cenie
 - [ ] termin dostawy i montażu, z karą za opóźnienie
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Monter okien](../../ekipy/monter-okien.md)
+- **Z czego to się robi:** [Okna i szkło](../../materialy/okna-i-szklo.md), [Jak czytać etykiety](../../materialy/jak-czytac-etykiety.md)
+
 ## Źródła
 
 Taśma paroszczelna idzie od środka, paroprzepuszczalna od zewnątrz. Zamiana lub brak tej pierwszej to najczęstszy błąd.

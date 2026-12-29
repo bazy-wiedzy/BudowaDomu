@@ -84,6 +84,10 @@ Hydroizolacja i rury przed płytkami.
 - [ ] brak głuchych płytek
 - [ ] dostęp do syfonu i zaworów
 
+## Kto to robi
+
+[Glazurnik](../ekipy/glazurnik.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Dom na lata](../modules/47-dom-na-lata/README.md):** wzmocnienie ściany pod przyszłe uchwyty

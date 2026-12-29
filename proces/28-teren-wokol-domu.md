@@ -82,6 +82,10 @@ Trasy kabli i rur przed zasypaniem.
 - [ ] nawierzchnia niżej niż izolacja cokołu
 - [ ] zostało kilka sztuk kostki na naprawy
 
+## Kto to robi
+
+[Brukarz i ogrodnik](../ekipy/brukarz-i-ogrodnik.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Podjazd, taras i ogrodzenie](../modules/38-podjazd-taras-ogrodzenie/README.md):** [nawierzchnia podjazdu](../modules/38-podjazd-taras-ogrodzenie/nawierzchnia-podjazdu.md), [taras](../modules/38-podjazd-taras-ogrodzenie/taras.md), [zadaszenie tarasu](../modules/38-podjazd-taras-ogrodzenie/zadaszenie-tarasu.md), [ogrodzenie](../modules/38-podjazd-taras-ogrodzenie/ogrodzenie.md), [brama wjazdowa](../modules/38-podjazd-taras-ogrodzenie/brama-wjazdowa.md)

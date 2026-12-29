@@ -130,6 +130,12 @@ To ogólny wzór. Stałe prawo wejścia, okap lub rury na cudzej działce wymaga
 
 Cena powinna być wyraźnie niższa niż za zwykłą działkę, bo projekt indywidualny i trudniejsza budowa kosztują więcej.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Geodeta](../../ekipy/geodeta.md)
+- **Zanim ruszy budowa:** [Trudne działki](../../dzialka-od-zera/trudne-dzialki.md)
+- **Zobacz też:** [Drugi przykład: dom parterowy 96 m²](../../przyklad/dom-parterowy.md), [Dom parterowy: decyzje i powody](../../przyklad/dom-parterowy-decyzje.md)
+
 ## Źródła
 
 - [Murator: nowe odległości od granicy, grudzień 2026](https://muratordom.pl/przed-budowa/dzialka/odleglosc-od-sasiada-szerokosc-dojazdu-wysokosc-ogrodzenia-obowiazuja-juz-nowe-przepisy-aa-U6KY-QvkF-sE29.html)

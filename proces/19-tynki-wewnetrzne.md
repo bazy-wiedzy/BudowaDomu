@@ -65,6 +65,10 @@ Wybierz się wieczorem z mocną latarką. Światło przyłożone bokiem do ścia
 - [ ] puszki odsłonięte
 - [ ] tynk schnie równo, bez ciemnych plam
 
+## Kto to robi
+
+[Tynkarz](../ekipy/tynkarz.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Tynki i wylewki](../modules/33-tynki-i-wylewki/README.md):** [tynki wewnętrzne](../modules/33-tynki-i-wylewki/tynki-wewnetrzne.md), [wylewka](../modules/33-tynki-i-wylewki/wylewka.md), [izolacja podłogi i akustyka stropu](../modules/33-tynki-i-wylewki/izolacja-podlogi-i-akustyka-stropu.md), [przyspieszanie schnięcia](../modules/33-tynki-i-wylewki/przyspieszanie-schniecia.md)

@@ -81,6 +81,10 @@ Podpory pod ramą, kotwy, taśmy.
 - [ ] taśmy ciągłe, piana osłonięta
 - [ ] szyby obejrzane w dzień
 
+## Kto to robi
+
+[Monter okien](../ekipy/monter-okien.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Zima i przerwa w budowie](../modules/46-zima-i-przerwa-w-budowie/README.md):** zamknięty dom trzeba wietrzyć

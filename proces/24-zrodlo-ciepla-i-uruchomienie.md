@@ -84,6 +84,10 @@ Bądź podczas uruchomienia i nagraj telefonem szkolenie. Poproś, żeby instala
 - [ ] hałas sprawdzony przy granicy i w sypialni
 - [ ] wszystkie pokoje się nagrzewają
 
+## Kto to robi
+
+[Hydraulik i instalator ogrzewania](../ekipy/hydraulik-i-instalator-ogrzewania.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Źródło ciepła](../modules/27-zrodlo-ciepla/README.md):** [czym ogrzewać dom](../modules/27-zrodlo-ciepla/czym-ogrzewac-dom.md), [rodzaj pompy ciepła](../modules/27-zrodlo-ciepla/rodzaj-pompy-ciepla.md), [pompa monoblok czy split](../modules/27-zrodlo-ciepla/pompa-monoblok-czy-split.md), [gdzie postawić jednostkę zewnętrzną](../modules/27-zrodlo-ciepla/gdzie-postawic-jednostke-zewnetrzna.md), [bufor ciepła](../modules/27-zrodlo-ciepla/bufor-ciepla.md)

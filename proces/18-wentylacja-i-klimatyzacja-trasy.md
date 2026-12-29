@@ -97,6 +97,10 @@ Trasy w podłodze i suficie.
 - [ ] kanały w zimnych miejscach ocieplone
 - [ ] skropliny mają dokąd spływać
 
+## Kto to robi
+
+[Instalator wentylacji](../ekipy/instalator-wentylacji.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Wentylacja](../modules/29-wentylacja/README.md):** [rodzaj wentylacji](../modules/29-wentylacja/rodzaj-wentylacji.md), [kanały wentylacyjne](../modules/29-wentylacja/kanaly-wentylacyjne.md), [rodzaj wymiennika](../modules/29-wentylacja/rodzaj-wymiennika.md), [gruntowy wymiennik ciepła](../modules/29-wentylacja/gruntowy-wymiennik-ciepla.md)

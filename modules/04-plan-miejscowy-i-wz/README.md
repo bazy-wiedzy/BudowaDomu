@@ -67,6 +67,10 @@ W Geoportalu wpisz numer działki, włącz granice, uzbrojenie terenu i plany. Z
 
 - [Przed zakupem działki](../../listy-kontrolne/przed-zakupem-dzialki.md)
 
+## Przydatne strony
+
+- **Zanim ruszy budowa:** [Plan, warunki zabudowy, odrolnienie, podział](../../dzialka-od-zera/prawo-i-plan.md)
+
 ## Źródła
 
 Decyzje WZ wydane według nowych zasad są ważne 5 lat od uprawomocnienia. Po wejściu w życie planu ogólnego nową decyzję można dostać tylko w obszarze uzupełnienia zabudowy. Starsza, prawomocna decyzja bezterminowa zwykle nadal działa. Stan na grudzień 2026 r.

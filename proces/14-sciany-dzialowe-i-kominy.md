@@ -70,6 +70,10 @@ Przyjedź, gdy ekipa ustawi tylko pierwszą warstwę. Przejdź po pokojach, otw�
 - [ ] otwory drzwi odmierzone od gotowej podłogi
 - [ ] piony i kanały mają swoje miejsce
 
+## Kto to robi
+
+[Ekipa od fundamentów i stanu surowego](../ekipy/ekipa-od-fundamentow-i-stanu-surowego.md), [Ekipa od poddasza i płyt g-k](../ekipy/ekipa-od-poddasza-i-plyt-g-k.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Cisza w domu](../modules/45-cisza-w-domu/README.md):** ściana sypialni, rury i drzwi

@@ -54,6 +54,12 @@ Dodaj urządzenie, montaż, przyłącze, komin, serwis, paliwo i przewidywaną w
 
 Dla czterech osób często wybiera się około 200–300 litrów, zależnie od wanny i pryszniców. Za mały wymaga częstego dogrzewania, a za duży traci ciepło. Zapytaj o powierzchnię wężownicy, bo pompa ciepła potrzebuje większej niż kocioł. Raz na jakiś czas woda powinna się mocniej podgrzać, żeby ograniczyć bakterie.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Hydraulik i instalator ogrzewania](../../ekipy/hydraulik-i-instalator-ogrzewania.md)
+- **Z czego to się robi:** [Instalacje](../../materialy/instalacje.md)
+- **Zanim ruszy budowa:** [Gaz krok po kroku](../../dzialka-od-zera/gaz.md)
+
 ## Źródła
 
 Moc dobiera się na podstawie obliczeń strat ciepła (OZC), a nie metrażu. Za duża pompa często się włącza, zużywa szybciej i podnosi rachunki.

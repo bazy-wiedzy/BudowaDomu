@@ -50,6 +50,12 @@ Ziemia trzyma się pionowo tylko pozornie, zwłaszcza po deszczu. Głębszy wyko
 - przewód do pompy ciepła i do bramy
 - zdjęcia tego wszystkiego z miarką
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Operator koparki](../../ekipy/operator-koparki.md), [Geodeta](../../ekipy/geodeta.md)
+- **Z czego to się robi:** [Beton, stal i roboty ziemne](../../materialy/beton-stal-i-roboty-ziemne.md)
+- **Zanim ruszy budowa:** [Wykopy pod przyłącza](../../dzialka-od-zera/wykopy.md), [Oczyszczenie i wyrównanie terenu](../../dzialka-od-zera/oczyszczenie-terenu.md)
+
 ## Źródła
 
 Piasek i pospółkę zagęszcza się warstwami, zwykle po 20–30 cm, a pod podłogą nawet po 10–15 cm. Pod podłogą na gruncie wymaga się wskaźnika co najmniej 0,95.

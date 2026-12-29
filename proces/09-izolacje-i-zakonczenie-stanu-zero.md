@@ -93,6 +93,10 @@ Bądź przed zasypaniem. Obejdź cały dom z kierownikiem i zaznacz kredą każd
 - [ ] rury ze spadkiem, bez przecieku
 - [ ] podkład równy, gotowy dla murarza
 
+## Kto to robi
+
+[Ekipa od fundamentów i stanu surowego](../ekipy/ekipa-od-fundamentow-i-stanu-surowego.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Zima i przerwa w budowie](../modules/46-zima-i-przerwa-w-budowie/README.md):** jak zabezpieczyć stan zero

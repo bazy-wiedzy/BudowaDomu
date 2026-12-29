@@ -94,6 +94,10 @@ Wszystkie rury z miarką od naroży.
 - [ ] punkty zgodne z rysunkiem łazienki i kuchni
 - [ ] rury ocieplone, sfotografowane
 
+## Kto to robi
+
+[Hydraulik i instalator ogrzewania](../ekipy/hydraulik-i-instalator-ogrzewania.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Cisza w domu](../modules/45-cisza-w-domu/README.md):** pion z dala od sypialni

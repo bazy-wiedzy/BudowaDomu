@@ -56,6 +56,11 @@ Balustrada, listwy, silikon, drzwiczki rewizyjne i osłony kratek są małe, ale
 
 Podklej filcem krzesła, przy wejściu połóż dużą wycieraczkę i utrzymuj wilgotność powietrza podaną przez producenta. Pierwsze mycie zrób środkiem z jego listy. Zachowaj kilka desek i paczkę płytek z numerem partii, bo za pięć lat takich samych już nie kupisz.
 
+## Przydatne strony
+
+- **Kogo wezwać:** [Malarz i parkieciarz](../../ekipy/malarz-i-parkieciarz.md)
+- **Z czego to się robi:** [Wykończenie](../../materialy/wykonczenie.md)
+
 ## Źródła
 
 Panele i drewno kładzie się dopiero po pomiarze wilgotności wylewki, a przy podłogówce także po jej wygrzaniu.

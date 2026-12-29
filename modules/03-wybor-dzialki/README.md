@@ -62,6 +62,10 @@ Weź mapę, telefon z kompasem i buty na błoto. Sprawdź wilgoć, spadek, drzew
 
 - [Oględziny działki](../../listy-kontrolne/ogledziny-dzialki.md)
 
+## Przydatne strony
+
+- **Zanim ruszy budowa:** [Zjazd i droga](../../dzialka-od-zera/zjazd-i-droga.md), [Oczyszczenie i wyrównanie terenu](../../dzialka-od-zera/oczyszczenie-terenu.md), [Trudne działki](../../dzialka-od-zera/trudne-dzialki.md)
+
 ## Źródła
 
 Sprawdzanie działki zaczyna się od księgi wieczystej i ewidencji gruntów, a potem przechodzi do planu, drogi i mediów. Dokumenty nie zastąpią obejrzenia terenu i rozmowy z dostawcami.

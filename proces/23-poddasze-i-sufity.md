@@ -87,6 +87,10 @@ Cała paroizolacja, stelaż i kable.
 - [ ] brak zimnych przewiewów
 - [ ] płyty równe w bocznym świetle
 
+## Kto to robi
+
+[Ekipa od poddasza i płyt g-k](../ekipy/ekipa-od-poddasza-i-plyt-g-k.md): co ma umieć, o co zapytać i jak sprawdzić pracę.
+
 ## Wybory związane z tym etapem
 
 - **[Poddasze i sufity](../modules/32-poddasze-i-sufity/README.md):** [czym ocieplić poddasze](../modules/32-poddasze-i-sufity/czym-ocieplic-poddasze.md), [paroizolacja](../modules/32-poddasze-i-sufity/paroizolacja.md), [wykończenie sufitu](../modules/32-poddasze-i-sufity/wykonczenie-sufitu.md)
