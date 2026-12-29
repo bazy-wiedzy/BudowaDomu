@@ -63,6 +63,7 @@ Zarezerwuj pół dnia na odbiór w dziennym świetle, bez pośpiechu. Weź łat�
 
 - **[Zakończenie budowy](../modules/41-zakonczenie-budowy/README.md):** [kiedy się wprowadzić](../modules/41-zakonczenie-budowy/kiedy-sie-wprowadzic.md), [kto odbiera prace](../modules/41-zakonczenie-budowy/kto-odbiera-prace.md)
 - **[Reklamacje i wady](../modules/49-reklamacje-i-wady/README.md):** dlaczego kaucji nie zwraca się w dniu odbioru
+- **[Dom od dewelopera](../modules/78-dom-od-dewelopera/README.md):** gdy odbierasz dom, a nie budowę
 
 ---
 

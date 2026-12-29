@@ -2,6 +2,8 @@
 
 Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś przed danym etapem, przejrzyj jego listę do końca.
 
+Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.md).
+
 [← README](README.md) · [Wszystkie wybory według działów](DECYZJE.md)
 
 
@@ -34,6 +36,8 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jak uregulować własność](modules/66-dom-dwupokoleniowy/jak-uregulowac-wlasnosc-domu-z-rodzina.md) | przed zainwestowaniem pieniędzy | Dom dwupokoleniowy i dwa mieszkania |
 | [Komu wynająć](modules/74-dom-na-wynajem/komu-wynajac.md) | przed wyborem działki | Dom na wynajem |
 | [Co zbudować pod wynajem](modules/74-dom-na-wynajem/co-zbudowac-pod-wynajem.md) | przed zakupem działki | Dom na wynajem |
+| [Wolnostojący, bliźniak czy szeregowiec](modules/78-dom-od-dewelopera/wolnostojacy-blizniak-czy-szeregowiec.md) | przed szukaniem oferty | Dom od dewelopera |
+| [Kupić w budowie czy gotowy](modules/78-dom-od-dewelopera/kupic-w-budowie-czy-gotowy.md) | przed umową rezerwacyjną | Dom od dewelopera |
 
 ## Zanim wybierzesz projekt
 
@@ -290,6 +294,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Ciche rury i urządzenia](modules/45-cisza-w-domu/ciche-rury-i-urzadzenia.md) | przed instalacjami | Cisza w domu |
 | [Co zrobić z wilgocią w murach](modules/59-stary-dom-do-remontu/wilgoc-w-starych-murach.md) | przed tynkami | Stary dom zamiast nowego |
 | [Jak uniknąć poparzeń](modules/67-dom-bezpieczny-dla-dzieci/jak-uniknac-poparzen.md) | przed zakupem baterii | Dom bezpieczny dla dzieci |
+| [Zmiany w układzie domu](modules/78-dom-od-dewelopera/zmiany-w-ukladzie.md) | zanim powstaną ścianki i instalacje | Dom od dewelopera |
 
 ## Przy wykończeniu i elewacji
 
@@ -315,6 +320,7 @@ Te same wybory, ale ułożone według ostatniego dobrego momentu. Jeśli jesteś
 | [Jakie podłogi i tkaniny](modules/64-dom-dla-alergika/jakie-podlogi-i-tkaniny-dla-alergika.md) | przed wykończeniem | Dom przyjazny alergikowi |
 | [Jakie farby, kleje i meble](modules/64-dom-dla-alergika/jakie-farby-i-meble-dla-alergika.md) | przed zakupami wykończeniowymi | Dom przyjazny alergikowi |
 | [Jaki standard wykończenia](modules/74-dom-na-wynajem/jaki-standard-pod-wynajem.md) | przed wykończeniem | Dom na wynajem |
+| [Kto idzie na odbiór](modules/78-dom-od-dewelopera/kto-idzie-na-odbior.md) | dwa tygodnie przed odbiorem | Dom od dewelopera |
 
 ## Na zewnątrz domu
 

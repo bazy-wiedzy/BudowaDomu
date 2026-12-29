@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-300 wyborów i 979 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+304 wybory i 991 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -721,3 +721,12 @@
 | [Jak ustawić biurko](modules/77-domowe-biuro-i-warsztat/jak-ustawic-biurko.md) | Bokiem do okna / Przodem do okna / Tyłem do okna | przed rozmieszczeniem gniazd |
 | [Gdzie urządzić warsztat](modules/77-domowe-biuro-i-warsztat/gdzie-urzadzic-warsztat.md) | W garażu / Osobny budynek / W piwnicy | przed projektem garażu |
 | [Prąd do warsztatu](modules/77-domowe-biuro-i-warsztat/prad-do-warsztatu.md) | Kilka gniazd na osobnym obwodzie / Podrozdzielnica w warsztacie / Gniazdo trójfazowe 400 V | przed rozpoczęciem elektryki |
+
+### Dom od dewelopera
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Wolnostojący, bliźniak czy szeregowiec](modules/78-dom-od-dewelopera/wolnostojacy-blizniak-czy-szeregowiec.md) | Wolnostojący / Bliźniak / Szeregowiec | przed szukaniem oferty |
+| [Kupić w budowie czy gotowy](modules/78-dom-od-dewelopera/kupic-w-budowie-czy-gotowy.md) | Przed startem budowy / W trakcie budowy / Gotowy dom | przed umową rezerwacyjną |
+| [Zmiany w układzie domu](modules/78-dom-od-dewelopera/zmiany-w-ukladzie.md) | Deweloper w trakcie budowy / Własna ekipa po odbiorze / Bez zmian | zanim powstaną ścianki i instalacje |
+| [Kto idzie na odbiór](modules/78-dom-od-dewelopera/kto-idzie-na-odbior.md) | Sam, z listą / Z inspektorem / Z pełnymi badaniami | dwa tygodnie przed odbiorem |

@@ -14,6 +14,8 @@ Ile to naprawdę kosztuje, czego nie ma w ofertach i jak nie skończyć budowy n
 
 [Koszty poza domem](koszty-poza-domem.md): projekt, przyłącza, nadzór, ogrodzenie i podjazd z kwotami.
 
+[Dom w trzech budżetach](trzy-budzety.md): wersja oszczędna, średnia i wygodna obok siebie, z rachunkiem, na ile metrów Cię stać.
+
 [Dotacje i ulgi przy nowym domu](dotacje-i-ulgi.md): co przysługuje, ile i do kiedy złożyć wniosek.
 
 ## Wybory

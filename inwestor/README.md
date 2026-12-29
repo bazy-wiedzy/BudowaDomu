@@ -14,6 +14,7 @@ Jak sprawdzać postępy i jakość, gdy nie jest się budowlańcem. Nie musisz u
 | [Gdy coś jest źle](gdy-cos-jest-zle.md) | jak reagować i nie zapłacić za poprawki |
 | [Rozmowa z ekipą](rozmowa-z-ekipa.md) | co znaczy to, co słyszysz, i co odpowiedzieć |
 | [Gdy budowa staje](gdy-budowa-staje.md) | ekipa zniknęła, brak pieniędzy, wypadek, kontrola: pierwszy ruch |
+| [Kalendarz zamówień](kalendarz-zamowien.md) | co zamówić, ile się czeka i na jakim etapie |
 | [Dziennik inwestora](dziennik.md) | gotowy szablon notatek |
 | [Sygnały dobrej i złej ekipy](sygnaly.md) | ocena bez wiedzy technicznej |
 

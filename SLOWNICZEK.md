@@ -87,8 +87,10 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Powierzchnia zabudowy** | Obrys domu widziany z góry | [08](modules/08-uklad-i-bryla-domu/README.md), [12](modules/12-pozwolenie-i-zgloszenie/README.md) |
 | **Prefabrykat** | Element zrobiony w fabryce i tylko składany na budowie, np. cała ściana | [51](modules/51-dom-prefabrykowany/README.md) |
 | **Próba szczelności** | Badanie wentylatorem, ile powietrza ucieka przez nieszczelności domu | [29](modules/29-wentylacja/README.md) |
+| **Prospekt informacyjny** | Dokument, w którym deweloper opisuje siebie, dom, cenę i otoczenie | [78](modules/78-dom-od-dewelopera/README.md) |
 | **Przepompownia** | Urządzenie, które podnosi ścieki lub wodę do wyżej położonej rury | [62](modules/62-piwnica/README.md) |
 | **Punkt rosy** | Temperatura, w której para zamienia się w wodę | [02](modules/02-fizyka-domu/README.md) |
+| **Rachunek powierniczy** | Konto w banku, z którego deweloper dostaje Twoje pieniądze dopiero po spełnieniu warunków | [78](modules/78-dom-od-dewelopera/README.md) |
 | **Rekuperator** | Urządzenie, które wymienia powietrze i oddaje świeżemu ciepło z zużytego | [29](modules/29-wentylacja/README.md) |
 | **Rewizja** | Zamykany otwór w rurze, przez który usuwa się zator | [24](modules/24-woda-i-kanalizacja/README.md) |
 | **Rękojmia** | Odpowiedzialność wykonawcy za wady, wynikająca z ustawy, bez osobnego dokumentu | [49](modules/49-reklamacje-i-wady/README.md) |
@@ -121,6 +123,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Trzpień** | Żelbetowy słupek w murze | [19](modules/19-technologia-scian/README.md) |
 | **U (współczynnik przenikania ciepła)** | Ile ciepła ucieka przez 1 m² przegrody. Im mniej, tym cieplej | [02](modules/02-fizyka-domu/README.md) |
 | **Uziom** | Metalowa taśma w fundamencie, odprowadza prąd do ziemi | [25](modules/25-instalacja-elektryczna/README.md) |
+| **Wada istotna** | Usterka, przez którą z domu nie da się normalnie korzystać | [78](modules/78-dom-od-dewelopera/README.md) |
 | **Wiatroizolacja** | Warstwa od zewnątrz: chroni ocieplenie przed wiatrem i wodą, a wypuszcza parę | [21](modules/21-dach/README.md) |
 | **Wiązar** | Gotowa drewniana kratownica dachowa | [21](modules/21-dach/README.md) |
 | **Wieniec** | Żelbetowa obręcz na ścianach, która spina dom | [19](modules/19-technologia-scian/README.md) |

@@ -103,4 +103,4 @@ Posadzka: żywica lub utwardzony beton łatwo się czyści, a mata pod nogami os
 
 ---
 
-[← Ogród krok po kroku](../76-ogrod-krok-po-kroku/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Ogród krok po kroku](../76-ogrod-krok-po-kroku/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Dom od dewelopera →](../78-dom-od-dewelopera/README.md)

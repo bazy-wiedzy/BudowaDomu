@@ -8,6 +8,8 @@
 
 Tnij w tej kolejności: metraż, skomplikowanie bryły, wykończenie. Nigdy konstrukcję, hydroizolację i ocieplenie w miejscach, do których nie będzie dostępu.
 
+Ile daje każdy ruch w złotówkach: [dom w trzech budżetach](trzy-budzety.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

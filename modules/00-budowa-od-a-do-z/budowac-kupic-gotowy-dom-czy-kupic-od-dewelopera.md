@@ -10,6 +10,8 @@ Buduj, jeśli zależy Ci na konkretnym układzie i miejscu i masz czas na setki 
 
 Są też dwie drogi pośrednie: [przejęcie rozpoczętej budowy](../58-przejecie-rozpoczetej-budowy/README.md) i [stary dom do remontu](../59-stary-dom-do-remontu/README.md).
 
+Wybierasz dewelopera? Umowa, ochrona pieniędzy i odbiór krok po kroku: [dom od dewelopera](../78-dom-od-dewelopera/README.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |
