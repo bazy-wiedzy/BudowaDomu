@@ -113,4 +113,4 @@ Tak. Działa rękojmia z Kodeksu cywilnego, przy budynku co do zasady **5 lat** 
 
 ---
 
-[← Domowe biuro i warsztat](../77-domowe-biuro-i-warsztat/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Domowe biuro i warsztat](../77-domowe-biuro-i-warsztat/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Dom chłodny latem →](../79-dom-chlodny-latem/README.md)

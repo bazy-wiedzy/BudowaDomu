@@ -11,7 +11,7 @@ Wydrukuj rzuty, weź ołówek i zarezerwuj dwa wieczory. [← Rozmowy z architek
 
 ## Każdy pokój
 
-- [ ] Meble w skali mieszczą się i zostają przejścia
+- [ ] Meble w skali mieszczą się i zostają przejścia ([wymiary na rysunkach](../modules/09-pomieszczenia/wymiary-wygodnego-domu.md))
 - [ ] Drzwi nie uderzają o siebie i nie zasłaniają łączników
 - [ ] Parapety pasują do blatu, łóżka i kaloryfera
 - [ ] Okno da się otworzyć i umyć

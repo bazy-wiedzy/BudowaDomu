@@ -78,6 +78,7 @@ Zarezerwuj dwa wieczory na chodzenie po rzucie. Rozrysuj parter kredą na parkin
 - **[Dom bezpieczny dla dzieci](../modules/67-dom-bezpieczny-dla-dzieci/README.md):** co ustalić w projekcie
 - **[Basen i sauna](../modules/75-basen-i-sauna/README.md):** co przewidzieć w projekcie
 - **[Domowe biuro i warsztat](../modules/77-domowe-biuro-i-warsztat/README.md):** gdzie i z jakimi gniazdami
+- **[Dom chłodny latem](../modules/79-dom-chlodny-latem/README.md):** strony świata, osłony i nocne wietrzenie
 
 ---
 

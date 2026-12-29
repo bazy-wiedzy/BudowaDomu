@@ -128,6 +128,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Wiązar** | Gotowa drewniana kratownica dachowa | [21](modules/21-dach/README.md) |
 | **Wieniec** | Żelbetowa obręcz na ścianach, która spina dom | [19](modules/19-technologia-scian/README.md) |
 | **Więźba** | Drewniana konstrukcja dachu | [21](modules/21-dach/README.md) |
+| **Współczynnik g** | Jaka część ciepła słonecznego przechodzi przez okno. Im mniej, tym chłodniej latem | [79](modules/79-dom-chlodny-latem/README.md) |
 | **WT** | Warunki techniczne: rozporządzenie o wymaganiach dla budynków | [11](modules/11-koncepcja-energetyczna/README.md) |
 | **Wylewka, jastrych** | Równa warstwa, na której leży podłoga | [33](modules/33-tynki-i-wylewki/README.md) |
 | **Wysadzina** | Podniesienie gruntu przez mróz | [06](modules/06-grunt-i-woda/README.md), [17](modules/17-fundamenty/README.md) |

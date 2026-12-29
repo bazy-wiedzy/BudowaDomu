@@ -19,6 +19,8 @@ Przeglądy obowiązkowe i te, które po prostu się opłacają.
 
 Co sprawdzać co kwartał, co jest obowiązkowe i co zrobić w pierwszym, czwartym i dziesiątym roku: [Przeglądy rok po roku](przeglady-rok-po-roku.md).
 
+Ile to wszystko kosztuje: [rok życia w domu w złotówkach](ile-kosztuje-rok.md).
+
 Gdy coś się nagle zepsuje: [awarie w domu krok po kroku](../60-awarie-w-domu/README.md).
 
 ## Co jeszcze warto wiedzieć

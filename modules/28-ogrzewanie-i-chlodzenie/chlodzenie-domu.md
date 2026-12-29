@@ -8,6 +8,8 @@
 
 Najpierw zatrzymaj słońce na zewnątrz. Do sypialni przygotuj trasy pod klimatyzację, nawet jeśli dziś jej nie chcesz.
 
+Zanim kupisz urządzenie, zobacz, jak nie wpuścić gorąca: [dom chłodny latem](../79-dom-chlodny-latem/README.md).
+
 ## Opcje na rysunku
 
 ![Jak schłodzić dom: A Zacienienie i nocne wietrzenie, B Klimatyzacja split, C Klimatyzacja kanałowa, D Chłodzenie podłogowe, E Klimakonwektory](../../assets/schematy/abc-chlodzenie-domu.svg)

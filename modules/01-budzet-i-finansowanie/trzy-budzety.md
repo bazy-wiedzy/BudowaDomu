@@ -74,6 +74,10 @@ Przygotuj tanio to, co później byłoby drogie:
 | otwór w ścianie zamknięty płytą | przejście do dobudowanego garażu |
 | proste drzwi i panele | drewno, gdy dzieci podrosną |
 
+## A ile kosztuje mieszkanie w nim
+
+Większy dom to też większe rachunki, podatek i naprawy: [ile kosztuje rok życia w domu](../43-utrzymanie-domu/ile-kosztuje-rok.md).
+
 ## Która wersja jest Twoja
 
 1. Policz, ile możesz wydać razem z kredytem. Odejmij działkę.

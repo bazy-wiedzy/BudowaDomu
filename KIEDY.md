@@ -168,6 +168,7 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Jaka sauna](modules/75-basen-i-sauna/jaka-sauna.md) | przed projektem instalacji | Basen i sauna |
 | [Jak ustawić biurko](modules/77-domowe-biuro-i-warsztat/jak-ustawic-biurko.md) | przed rozmieszczeniem gniazd | Domowe biuro i warsztat |
 | [Gdzie urządzić warsztat](modules/77-domowe-biuro-i-warsztat/gdzie-urzadzic-warsztat.md) | przed projektem garażu | Domowe biuro i warsztat |
+| [Jak wietrzyć nocą](modules/79-dom-chlodny-latem/jak-wietrzyc-noca.md) | przed wyborem okien | Dom chłodny latem |
 
 ## Przed startem budowy
 
@@ -249,6 +250,7 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Jak sterować światłem](modules/71-swiatlo-rolety-cieplo/jak-sterowac-swiatlem.md) | przed rozmieszczeniem łączników | Światło, rolety, ciepło i woda na automacie |
 | [Jaki czujnik do pokoju](modules/71-swiatlo-rolety-cieplo/jaki-czujnik-do-pokoju.md) | przed tynkami, jeśli ma być na kablu | Światło, rolety, ciepło i woda na automacie |
 | [Jak mierzyć zużycie prądu](modules/72-energia-pod-kontrola/jak-mierzyc-zuzycie-pradu.md) | przed zamknięciem projektu rozdzielnicy | Energia pod kontrolą |
+| [Duże okno od zachodu](modules/79-dom-chlodny-latem/duze-okno-od-zachodu.md) | przed zamówieniem okien | Dom chłodny latem |
 
 ## Zanim powstaną tynki i wylewki
 
@@ -321,6 +323,7 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Jakie farby, kleje i meble](modules/64-dom-dla-alergika/jakie-farby-i-meble-dla-alergika.md) | przed zakupami wykończeniowymi | Dom przyjazny alergikowi |
 | [Jaki standard wykończenia](modules/74-dom-na-wynajem/jaki-standard-pod-wynajem.md) | przed wykończeniem | Dom na wynajem |
 | [Kto idzie na odbiór](modules/78-dom-od-dewelopera/kto-idzie-na-odbior.md) | dwa tygodnie przed odbiorem | Dom od dewelopera |
+| [Jak ochronić poddasze](modules/79-dom-chlodny-latem/jak-ochronic-poddasze.md) | przed ocieplaniem dachu | Dom chłodny latem |
 
 ## Na zewnątrz domu
 
@@ -338,6 +341,7 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Kto zrobi ogród](modules/76-ogrod-krok-po-kroku/kto-zrobi-ogrod.md) | razem z planem podjazdu i tarasu | Ogród krok po kroku |
 | [Jaki ogród dla domowników](modules/76-ogrod-krok-po-kroku/jaki-ogrod-dla-domownikow.md) | przed wyznaczeniem ścieżek | Ogród krok po kroku |
 | [Jakie drzewa i gdzie](modules/76-ogrod-krok-po-kroku/jakie-drzewa-i-gdzie.md) | zanim położysz rury i ścieżki | Ogród krok po kroku |
+| [Jak dać cień na tarasie](modules/79-dom-chlodny-latem/jak-dac-cien-na-tarasie.md) | razem z planem tarasu | Dom chłodny latem |
 
 ## Po przeprowadzce
 

@@ -22,13 +22,15 @@ Mieszkacie z rodzicami albo z małymi dziećmi? Zobacz [dom dwupokoleniowy](../6
 
 Pracujesz z domu? Zobacz [domowe biuro i warsztat](../77-domowe-biuro-i-warsztat/README.md).
 
+**[Wymiary wygodnego domu](wymiary-wygodnego-domu.md):** ile miejsca zostawić przy stole, łóżku, szafie i w kuchni, na 12 rysunkach.
+
 ## Co jeszcze warto wiedzieć
 
 ### Wymiary, które działają
 
 *Jak szeroki musi być korytarz, przejście i miejsce przy łóżku?*
 
-Korytarz 110–120 cm, przejście przy łóżku ok. 70 cm, miejsce za krzesłem przy stole ok. 80–90 cm, odstęp między ciągami kuchni ok. 100–120 cm, miejsce przed pralką ok. 90 cm. To wartości wygodne, a nie prawne minimum. Sprawdź je taśmą w obecnym mieszkaniu.
+Korytarz 110–120 cm, przejście przy łóżku ok. 70 cm, miejsce za krzesłem przy stole ok. 80–90 cm, odstęp między ciągami kuchni ok. 100–120 cm, miejsce przed pralką ok. 90 cm. To wartości wygodne, a nie prawne minimum. Sprawdź je taśmą w obecnym mieszkaniu. Rysunki, meble i gotowe rachunki dla pokojów: [wymiary wygodnego domu](wymiary-wygodnego-domu.md).
 
 ### Dzień z życia na rzucie
 

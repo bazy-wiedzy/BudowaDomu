@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-304 wybory i 991 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+308 wyborów i 1003 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -730,3 +730,12 @@
 | [Kupić w budowie czy gotowy](modules/78-dom-od-dewelopera/kupic-w-budowie-czy-gotowy.md) | Przed startem budowy / W trakcie budowy / Gotowy dom | przed umową rezerwacyjną |
 | [Zmiany w układzie domu](modules/78-dom-od-dewelopera/zmiany-w-ukladzie.md) | Deweloper w trakcie budowy / Własna ekipa po odbiorze / Bez zmian | zanim powstaną ścianki i instalacje |
 | [Kto idzie na odbiór](modules/78-dom-od-dewelopera/kto-idzie-na-odbior.md) | Sam, z listą / Z inspektorem / Z pełnymi badaniami | dwa tygodnie przed odbiorem |
+
+### Dom chłodny latem
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Duże okno od zachodu](modules/79-dom-chlodny-latem/duze-okno-od-zachodu.md) | Mniejsze okno / Osłona z zewnątrz / Szyba przeciwsłoneczna | przed zamówieniem okien |
+| [Jak wietrzyć nocą](modules/79-dom-chlodny-latem/jak-wietrzyc-noca.md) | Okna na dole i na górze / Okno w najwyższym punkcie / Wentylacja z obejściem | przed wyborem okien |
+| [Jak ochronić poddasze](modules/79-dom-chlodny-latem/jak-ochronic-poddasze.md) | Grubsze i cięższe ocieplenie / Osłony na oknach dachowych / Klimatyzator w korytarzu | przed ocieplaniem dachu |
+| [Jak dać cień na tarasie](modules/79-dom-chlodny-latem/jak-dac-cien-na-tarasie.md) | Drzewo liściaste / Pergola z pnączem / Markiza lub żagiel | razem z planem tarasu |
