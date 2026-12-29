@@ -143,3 +143,14 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `drzewo-ogrodzone-budowa.jpg` | Giftzwerg 88 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baustelle_Palazzo_T%C3%BCbingen_06.jpg) |
 | `laka-kwietna-ogrod.jpg` | John Sutton | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cambridge_Botanic_Garden,_wildflower_meadow_-_geograph.org.uk_-_6880260.jpg) |
 | `warsztat-wnetrze.jpg` | Shixart1985 | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Garage_workshop_for_metal_work.jpg) |
+| `wichura-komin.jpg` | M J Richardson | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Storm_damaged_chimney_on_Ferniehill_Drive_-_geograph.org.uk_-_2760644.jpg) |
+| `wichura-dach-z-gory.jpg` | Andromeda2064 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sturmschaden_an_einem_Dach.jpg) |
+| `piwnica-pompowanie.jpg` | Lukas Raich | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hochwasser_2024_%C3%96sterreich_Keller_auspumpen_(Asparn).jpg) |
+| `szeregowce-ulica.jpg` | Alan Hughes | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Terraced_Houses_-_geograph.org.uk_-_5479714.jpg) |
+| `zaluzje-elewacja.jpg` | Herzi Pinki | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Facade_Operngasse_8,_Vienna.jpg) |
+| `stara-rozdzielnica.jpg` | Dmitry G | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fuse_box_in_old_apartment_building.JPG) |
+| `rozdzielnica-po-wymianie.jpg` | Dmitry G | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Upgraded_fuse_box_in_old_Soviet_apartment_house,_built_in_1958.JPG) |
+| `stare-bezpieczniki.jpg` | Dmitry G | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paekaare_24_-_old_USSR_fuse_box.JPG) |
+| `salon-jedna-lampa.jpg` | AnemoneProjectors (talk) | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Living_room_(4102748829).jpg) |
+| `salon-ustawienie-mebli.jpg` | Wilfredo Rodríguez (Wilfredor) | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Living_room_in_apartment_of_Condom%C3%ADnio_do_Edif%C3%ADcio_Zaher,_Le_Blond,_Rio_de_Janeiro,_Brazil.jpg) |
+| `proby-koloru.jpg` | Tim Pierce from Berlin, MA, USA | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Railing_paint_color_samples_for_Longfellow_Bridge,_March_2014.jpg) |
