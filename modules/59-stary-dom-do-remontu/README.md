@@ -16,6 +16,11 @@ Stary dom daje ogród, sąsiedztwo i gotowe przyłącza. Czasem jest dobrą okaz
 
 Dopiero oglądasz domy? Plan wizyty, dokumenty i rozmowa o cenie: [kupno używanego domu](../81-kupno-uzywanego-domu/README.md).
 
+## Na zdjęciach
+
+![Stara rozdzielnica w bloku. Mało obwodów i mieszanka aparatów z różnych lat.](../../assets/foto/stara-rozdzielnica.jpg)
+*Stara rozdzielnica w bloku. Mało obwodów i mieszanka aparatów z różnych lat.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Oględziny przed zakupem

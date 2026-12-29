@@ -40,6 +40,11 @@ Dwie wspólne ściany i mały ogródek. Dom jest wąski, więc pokoje w środku 
 - **Minusy:** dwóch sąsiadów, mało okien, trudny dojazd do ogrodu
 - **Wybierz, gdy:** liczy się lokalizacja i mało pracy wokół domu
 
+## Na zdjęciach
+
+![Domy w szeregu. Każdy środkowy ma okna tylko od ulicy i od ogrodu.](../../assets/foto/szeregowce-ulica.jpg)
+*Domy w szeregu. Każdy środkowy ma okna tylko od ulicy i od ogrodu.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

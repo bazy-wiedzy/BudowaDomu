@@ -15,6 +15,11 @@ Wichura, grad i ulewa sprawdzają drobiazgi: klamrę na dachówce, spadek terenu
 | [Dach, panele i grad](dach-i-panele-a-grad.md) | Zwykłe wyroby i polisa / Wyższa klasa odporności / Mniej delikatnych miejsc | Porównaj klasy odporności, zanim wybierzesz model. Potem sprawdź, czy polisa obejmuje grad na panelach i oknach dachowych. | przed zamówieniem pokrycia i paneli |
 | [Jak przygotować dom na suszę](jak-przetrwac-susze.md) | Zbiornik na deszczówkę / Studnia do ogrodu / Ogród, który mało pije | Zmniejsz trawnik i zbieraj deszcz. Studnia pomaga, ale w długiej suszy jej poziom też spada. | przed planem ogrodu |
 
+## Na zdjęciach
+
+![Wiatr przewrócił komin na dach. Cegły rozbiły dachówki.](../../assets/foto/wichura-komin.jpg)
+*Wiatr przewrócił komin na dach. Cegły rozbiły dachówki.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Gdzie wiatr szarpie najmocniej

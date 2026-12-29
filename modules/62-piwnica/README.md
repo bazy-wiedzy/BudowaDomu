@@ -14,6 +14,11 @@ Piwnica to najdroższe metry w domu, ale na skarpie lub małej działce bywają 
 | [Jak uszczelnić piwnicę](jak-uszczelnic-piwnice.md) | Lekka izolacja / Ciężka izolacja przeciwwodna / Biała wanna | Decyduje woda, a nie cena. Gdy badania pokazują wodę blisko podłogi albo glinę wokół domu, wybierz izolację przeciwwodną lub białą wannę. | przed projektem konstrukcji |
 | [Jak wejść do piwnicy](jak-wejsc-do-piwnicy.md) | Schody w domu / Wejście z zewnątrz / Wyjście na ogród | Schody w domu są najwygodniejsze na co dzień. Jeśli masz rowery, opał lub warsztat, dodaj wejście z zewnątrz z dachem i odpływem. | w trakcie projektowania |
 
+## Na zdjęciach
+
+![Zalana piwnica. Wodę wypompowuje się wężem przez wejście z zewnątrz.](../../assets/foto/piwnica-pompowanie.jpg)
+*Zalana piwnica. Wodę wypompowuje się wężem przez wejście z zewnątrz.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Zanim powiesz „tak”

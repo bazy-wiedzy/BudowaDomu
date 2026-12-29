@@ -15,6 +15,11 @@ Dobrze ocieplony dom latem działa jak termos. Trzyma chłód, jeśli nie wpuśc
 | [Jak ochronić poddasze](jak-ochronic-poddasze.md) | Grubsze i cięższe ocieplenie / Osłony na oknach dachowych / Klimatyzator w korytarzu | Zacznij od osłon na oknach dachowych i dokładnego ocieplenia. Trasę pod klimatyzator przygotuj od razu, bo na poddaszu przydaje się najczęściej. | przed ocieplaniem dachu |
 | [Jak dać cień na tarasie](jak-dac-cien-na-tarasie.md) | Drzewo liściaste / Pergola z pnączem / Markiza lub żagiel | Połącz dwie rzeczy: markizę lub żagiel na dziś i drzewo na później. Ocieniony taras to też chłodniejszy salon. | razem z planem tarasu |
 
+## Na zdjęciach
+
+![Osłony na zewnątrz okien. Każdy mieszkaniec ustawia je inaczej, od pełnego cienia po światło.](../../assets/foto/zaluzje-elewacja.jpg)
+*Osłony na zewnątrz okien. Każdy mieszkaniec ustawia je inaczej, od pełnego cienia po światło.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Ile grzeje jedno okno

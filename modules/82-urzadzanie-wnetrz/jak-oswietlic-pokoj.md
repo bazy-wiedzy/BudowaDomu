@@ -40,6 +40,11 @@ Równe, jasne światło. Potrzebuje sufitu podwieszanego i dobrego rozmieszczeni
 - **Minusy:** razi w oczy na sofie, szpitalny efekt przy zimnej barwie
 - **Wybierz, gdy:** lubisz gładki sufit
 
+## Na zdjęciach
+
+![Pokój z jedną lampą na suficie. Kąty są ciemne, więc dostawiono lampkę obok fotela.](../../assets/foto/salon-jedna-lampa.jpg)
+*Pokój z jedną lampą na suficie. Kąty są ciemne, więc dostawiono lampkę obok fotela.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

@@ -40,6 +40,11 @@ Kominiarz do komina, elektryk z miernikiem, kamera w rurze kanalizacyjnej, badan
 - **Minusy:** czas i zgoda sprzedającego
 - **Wybierz, gdy:** coś budzi wątpliwości
 
+## Na zdjęciach
+
+![Bezpieczniki wkręcane. To znak, że instalację powinien obejrzeć elektryk przed zakupem.](../../assets/foto/stare-bezpieczniki.jpg)
+*Bezpieczniki wkręcane. To znak, że instalację powinien obejrzeć elektryk przed zakupem.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

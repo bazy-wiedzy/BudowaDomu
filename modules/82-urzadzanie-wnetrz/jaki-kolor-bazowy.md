@@ -40,6 +40,11 @@ Granat, zieleń, brąz za łóżkiem lub sofą. Reszta zostaje jasna, a światł
 - **Minusy:** widać kurz i poprawki
 - **Wybierz, gdy:** chcesz charakteru w sypialni lub gabinecie
 
+## Na zdjęciach
+
+![Próby koloru zrobione na miejscu. Ten sam odcień wygląda inaczej w słońcu i w cieniu.](../../assets/foto/proby-koloru.jpg)
+*Próby koloru zrobione na miejscu. Ten sam odcień wygląda inaczej w słońcu i w cieniu.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

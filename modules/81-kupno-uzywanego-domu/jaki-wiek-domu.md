@@ -40,6 +40,11 @@ Kamień, cegła, drewno, wysokie pokoje. Możliwe są wilgoć od ziemi, przewody
 - **Minusy:** remont trudny do wyceny przed zakupem
 - **Wybierz, gdy:** szukasz charakteru i masz cierpliwość
 
+## Na zdjęciach
+
+![Nowe wyłączniki w starej skrzynce. Sama wymiana aparatów nie oznacza, że przewody w ścianach też są nowe.](../../assets/foto/rozdzielnica-po-wymianie.jpg)
+*Nowe wyłączniki w starej skrzynce. Sama wymiana aparatów nie oznacza, że przewody w ścianach też są nowe.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

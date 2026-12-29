@@ -40,6 +40,11 @@ Wymieniasz zamki, robisz przegląd instalacji i malujesz. Po roku znasz słońce
 - **Minusy:** późniejszy remont wśród mebli
 - **Wybierz, gdy:** dom jest bezpieczny i suchy
 
+## Na zdjęciach
+
+![Nowe wyłączniki w starej skrzynce. Sama wymiana aparatów nie oznacza, że przewody w ścianach też są nowe.](../../assets/foto/rozdzielnica-po-wymianie.jpg)
+*Nowe wyłączniki w starej skrzynce. Sama wymiana aparatów nie oznacza, że przewody w ścianach też są nowe.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

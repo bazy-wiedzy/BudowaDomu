@@ -45,6 +45,9 @@ Elektrozawór połączony z czujnikami. Zamyka dopływ, choć nikogo nie ma w do
 ![Czujka dymu na suficie. Raz w miesiącu naciśnij przycisk testu.](../../assets/foto/czujka-dymu.jpg)
 *Czujka dymu na suficie. Raz w miesiącu naciśnij przycisk testu.*
 
+![Zdjęcie z drona po wichurze. Brakuje części pokrycia, a po dachu nikt nie musi chodzić.](../../assets/foto/wichura-dach-z-gory.jpg)
+*Zdjęcie z drona po wichurze. Brakuje części pokrycia, a po dachu nikt nie musi chodzić.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

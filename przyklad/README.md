@@ -11,7 +11,7 @@ Jeden wymyślony dom od działki do przeprowadzki. Zobaczysz, jak poszczególne 
 | [Decyzje i powody](decyzje.md) | 30 wyborów: co wybrano, co odrzucono i kiedy byłoby inaczej |
 | [Przebieg budowy](przebieg.md) | kolejność prac, wizyty, usterki i reakcje |
 | [Ile kosztował](koszty.md) | budżet, dwie oferty i to, co poszło inaczej niż w planie |
-| [**Drugi dom: parterowy 96 m²**](dom-parterowy.md) | wąska działka, glina z wodą, dom bez schodów: prawie wszystko wybrano odwrotnie |
+| [**Drugi dom: parterowy 96 m²**](dom-parterowy.md) | wąska działka, glina z wodą, dom bez schodów: wiele rzeczy wybrano odwrotnie |
 
 ## Dla kogo
 

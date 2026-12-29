@@ -44,6 +44,11 @@ Dobór mocy, kątów i scen. Projektant dobiera lampy do mebli i wysokości, a e
 - **Minusy:** koszt projektanta
 - **Wybierz, gdy:** dom jest duży lub otwarty
 
+## Na zdjęciach
+
+![Pokój z jedną lampą na suficie. Kąty są ciemne, więc dostawiono lampkę obok fotela.](../../assets/foto/salon-jedna-lampa.jpg)
+*Pokój z jedną lampą na suficie. Kąty są ciemne, więc dostawiono lampkę obok fotela.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

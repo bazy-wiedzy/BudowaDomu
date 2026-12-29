@@ -15,6 +15,11 @@ Puste ściany kuszą, żeby kupić wszystko naraz. Ładny i wygodny dom powstaje
 | [Jaki kolor bazowy](jaki-kolor-bazowy.md) | Ciepły i jasny / Chłodny i jasny / Ciemny na jednej ścianie | Wybierz ciepłą, jasną bazę na cały dom i kilka mocnych kolorów w dodatkach. Łatwo ją zmienić bez remontu. | przed zakupem podłogi |
 | [Gdzie to wszystko schować](gdzie-przechowywac.md) | Zabudowa do sufitu / Garderoba lub schowek / Meble wolnostojące | Zaplanuj zabudowę do sufitu przy wejściu i w sypialni. Bałagan znika nie od porządków, tylko od miejsca na rzeczy. | przed ustawieniem ścianek działowych |
 
+## Na zdjęciach
+
+![Meble ustawione wokół stolika. Siedzący widzą siebie i okno.](../../assets/foto/salon-ustawienie-mebli.jpg)
+*Meble ustawione wokół stolika. Siedzący widzą siebie i okno.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Trzy światła

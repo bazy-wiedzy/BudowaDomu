@@ -70,6 +70,9 @@ Materiał za szybą. Chronią przed oślepianiem i spojrzeniami. Ciepło jest ju
 ![Żaluzje fasadowe z ustawionymi lamelami: wpuszczają światło, a zatrzymują gorące słońce.](../../assets/foto/zaluzje-fasadowe.jpg)
 *Żaluzje fasadowe z ustawionymi lamelami: wpuszczają światło, a zatrzymują gorące słońce.*
 
+![Osłony na zewnątrz okien. Każdy mieszkaniec ustawia je inaczej, od pełnego cienia po światło.](../../assets/foto/zaluzje-elewacja.jpg)
+*Osłony na zewnątrz okien. Każdy mieszkaniec ustawia je inaczej, od pełnego cienia po światło.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

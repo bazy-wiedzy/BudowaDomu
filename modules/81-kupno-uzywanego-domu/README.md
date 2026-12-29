@@ -17,6 +17,11 @@ Używany dom możesz dotknąć, powąchać i zapytać sąsiadów, jak się w nim
 | [Jak rozmawiać o cenie](jak-negocjowac-cene.md) | Lista napraw z kwotami / Porównanie z innymi domami / Szybka i pewna transakcja | Pokaż listę napraw z kwotami. Konkretny rachunek działa lepiej niż „trochę za drogo”. | po drugiej wizycie |
 | [Co remontować przed wprowadzeniem](co-remontowac-przed-wprowadzeniem.md) | Tylko brudne prace / Pełny remont / Najpierw zamieszkać | Zrób przed przeprowadzką to, co kurzy i wymaga kucia: elektrykę, wodę, podłogi. Kuchnię i ozdoby zostaw na czas, gdy poznasz dom. | przed podpisaniem umowy z ekipą |
 
+## Na zdjęciach
+
+![Stara rozdzielnica w bloku. Mało obwodów i mieszanka aparatów z różnych lat.](../../assets/foto/stara-rozdzielnica.jpg)
+*Stara rozdzielnica w bloku. Mało obwodów i mieszanka aparatów z różnych lat.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Pierwsza wizyta: zmysły

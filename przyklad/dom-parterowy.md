@@ -2,7 +2,7 @@
 
 [← Przykładowy dom 122 m²](README.md)
 
-Inna rodzina, trudniejsza działka i prawie wszystkie decyzje odwrotne niż w pierwszym domu. Porównaj je, a zobaczysz, że „najlepsze rozwiązanie” zależy od miejsca i ludzi.
+Inna rodzina, trudniejsza działka i wiele decyzji odwrotnych niż w pierwszym domu. Porównaj je, a zobaczysz, że „najlepsze rozwiązanie” zależy od miejsca i ludzi.
 
 > To materiał do nauki, a nie projekt. Nie wolno według niego budować. Wszystkie wymiary i warstwy ustala projektant dla konkretnej działki.
 
@@ -10,7 +10,7 @@ Inna rodzina, trudniejsza działka i prawie wszystkie decyzje odwrotne niż w pi
 
 | Strona | Co na niej jest |
 |--------|-----------------|
-| [Decyzje i powody](dom-parterowy-decyzje.md) | 24 wybory i powód, dla którego dom 1 wybrał inaczej |
+| [Decyzje i powody](dom-parterowy-decyzje.md) | 24 wybory, ich powody i to, co zrobiła rodzina z domu 1 |
 | [Budowa i koszty](dom-parterowy-budowa.md) | budżet, dwie oferty, 13 miesięcy, pięć usterek |
 
 ## Dla kogo

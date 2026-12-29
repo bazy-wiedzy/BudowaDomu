@@ -40,6 +40,11 @@ Woda z dachu trafia do zbiornika, a nadmiar do ogrodu deszczowego lub niecki. De
 - **Minusy:** miejsce i koszt robót ziemnych
 - **Wybierz, gdy:** działka jest gliniasta albo płaska
 
+## Na zdjęciach
+
+![Zalana piwnica. Wodę wypompowuje się wężem przez wejście z zewnątrz.](../../assets/foto/piwnica-pompowanie.jpg)
+*Zalana piwnica. Wodę wypompowuje się wężem przez wejście z zewnątrz.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

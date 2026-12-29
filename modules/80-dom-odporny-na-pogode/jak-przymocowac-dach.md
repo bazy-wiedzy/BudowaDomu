@@ -40,6 +40,14 @@ Lekkie pokrycie nie dociąża więźby, więc wiatr próbuje podnieść całoś�
 - **Minusy:** wymaga obliczeń i pilnowania na budowie
 - **Wybierz, gdy:** dach jest lekki, duży okap albo zadaszony taras
 
+## Na zdjęciach
+
+![Wiatr przewrócił komin na dach. Cegły rozbiły dachówki.](../../assets/foto/wichura-komin.jpg)
+*Wiatr przewrócił komin na dach. Cegły rozbiły dachówki.*
+
+![Zdjęcie z drona po wichurze. Brakuje części pokrycia, a po dachu nikt nie musi chodzić.](../../assets/foto/wichura-dach-z-gory.jpg)
+*Zdjęcie z drona po wichurze. Brakuje części pokrycia, a po dachu nikt nie musi chodzić.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

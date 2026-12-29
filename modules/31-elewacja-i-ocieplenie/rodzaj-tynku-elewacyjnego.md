@@ -49,6 +49,11 @@ Sucha mieszanka malowana farbą. Tani i trwały, o ile zabezpieczysz go farbą. 
 - **Minusy:** wymaga malowania
 - **Wybierz, gdy:** chcesz farby silikonowej na wierzchu
 
+## Na zdjęciach
+
+![Próby koloru zrobione na miejscu. Ten sam odcień wygląda inaczej w słońcu i w cieniu.](../../assets/foto/proby-koloru.jpg)
+*Próby koloru zrobione na miejscu. Ten sam odcień wygląda inaczej w słońcu i w cieniu.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |
