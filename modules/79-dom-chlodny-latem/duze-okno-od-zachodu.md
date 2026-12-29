@@ -40,6 +40,11 @@ Szkło z powłoką przepuszcza mniej ciepła przez cały rok. W ofercie szukaj l
 - **Minusy:** zimą też odcina darmowe ciepło, bywa lekko ciemniejsza
 - **Wybierz, gdy:** osłony nie da się zamontować
 
+## Na zdjęciach
+
+![Roleta na zewnątrz ze skrzynką nad oknem. Zatrzymuje słońce, zanim dotknie szyby.](../../assets/foto/roleta-zewnetrzna.jpg)
+*Roleta na zewnątrz ze skrzynką nad oknem. Zatrzymuje słońce, zanim dotknie szyby.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

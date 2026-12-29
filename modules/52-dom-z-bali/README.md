@@ -17,6 +17,11 @@
 | [Jak ocieplić dom z bali](jak-ocieplic-dom-z-bali.md) | Od środka / Od zewnątrz / Podwójna ściana z ociepleniem w środku | Zdecyduj, z której strony chcesz widzieć drewno. Druga strona dostaje ocieplenie. Obliczenia i warstwy musi podać projektant, zwłaszcza przy ociepleniu od środka. | w trakcie projektowania |
 | [Czym zabezpieczyć bale z zewnątrz](czym-zabezpieczyc-bale.md) | Olej z pigmentem / Lazura / Naturalne szarzenie | Najlepszą ochroną jest szeroki okap i wysoki cokół. Do tego lazura w średnim odcieniu, odnawiana, zanim zacznie się łuszczyć. | przed montażem |
 
+## Na zdjęciach
+
+![Drewniany dom na Podlasiu z płytami falistymi na dachu. Trzeba obejrzeć i drewno, i pokrycie.](../../assets/foto/dom-drewniany-eternit.jpg)
+*Drewniany dom na Podlasiu z płytami falistymi na dachu. Trzeba obejrzeć i drewno, i pokrycie.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Kolejność prac

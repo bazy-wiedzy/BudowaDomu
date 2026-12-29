@@ -40,6 +40,11 @@ Masz decyzję z banku lub gotówkę i termin dopasowany do niego. Dla wielu osó
 - **Minusy:** nie rezygnuj przez to ze sprawdzenia domu
 - **Wybierz, gdy:** sprzedającemu się spieszy
 
+## Na zdjęciach
+
+![Pęknięcie idzie schodkami po spoinach i rozszerza się. W domu taki znak musi obejrzeć konstruktor.](../../assets/foto/pekniecie-muru.jpg)
+*Pęknięcie idzie schodkami po spoinach i rozszerza się. W domu taki znak musi obejrzeć konstruktor.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

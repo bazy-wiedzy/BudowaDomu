@@ -45,6 +45,9 @@ Kominiarz do komina, elektryk z miernikiem, kamera w rurze kanalizacyjnej, badan
 ![Bezpieczniki wkręcane. To znak, że instalację powinien obejrzeć elektryk przed zakupem.](../../assets/foto/stare-bezpieczniki.jpg)
 *Bezpieczniki wkręcane. To znak, że instalację powinien obejrzeć elektryk przed zakupem.*
 
+![Pęknięcie idzie schodkami po spoinach i rozszerza się. W domu taki znak musi obejrzeć konstruktor.](../../assets/foto/pekniecie-muru.jpg)
+*Pęknięcie idzie schodkami po spoinach i rozszerza się. W domu taki znak musi obejrzeć konstruktor.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

@@ -45,6 +45,9 @@ Wymieniasz zamki, robisz przegląd instalacji i malujesz. Po roku znasz słońce
 ![Nowe wyłączniki w starej skrzynce. Sama wymiana aparatów nie oznacza, że przewody w ścianach też są nowe.](../../assets/foto/rozdzielnica-po-wymianie.jpg)
 *Nowe wyłączniki w starej skrzynce. Sama wymiana aparatów nie oznacza, że przewody w ścianach też są nowe.*
 
+![Płyty faliste z bliska. Starych nie łam, nie wierć i nie myj pod ciśnieniem, bo mogą zawierać azbest.](../../assets/foto/eternit-z-bliska.jpg)
+*Płyty faliste z bliska. Starych nie łam, nie wierć i nie myj pod ciśnieniem, bo mogą zawierać azbest.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

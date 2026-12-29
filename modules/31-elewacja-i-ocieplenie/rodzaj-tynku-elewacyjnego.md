@@ -54,6 +54,9 @@ Sucha mieszanka malowana farbą. Tani i trwały, o ile zabezpieczysz go farbą. 
 ![Próby koloru zrobione na miejscu. Ten sam odcień wygląda inaczej w słońcu i w cieniu.](../../assets/foto/proby-koloru.jpg)
 *Próby koloru zrobione na miejscu. Ten sam odcień wygląda inaczej w słońcu i w cieniu.*
 
+![Blok po gradobiciu. Tynk na ociepleniu ma dziesiątki dziur, a balustrada jest pogięta.](../../assets/foto/grad-elewacja.jpg)
+*Blok po gradobiciu. Tynk na ociepleniu ma dziesiątki dziur, a balustrada jest pogięta.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

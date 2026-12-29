@@ -40,6 +40,11 @@ Zwijasz ją, gdy słońce jest miłe albo gdy wieje. Mocowanie przez ocieplenie 
 - **Minusy:** nie lubi wiatru i ulewy
 - **Wybierz, gdy:** potrzebujesz cienia tego lata
 
+## Na zdjęciach
+
+![Tkanina napięta nad tarasem. Daje dużo cienia, ale przy silnym wietrze trzeba ją zwinąć.](../../assets/foto/zagle-nad-tarasem.jpg)
+*Tkanina napięta nad tarasem. Daje dużo cienia, ale przy silnym wietrze trzeba ją zwinąć.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

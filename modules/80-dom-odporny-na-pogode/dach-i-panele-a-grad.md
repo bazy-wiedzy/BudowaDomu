@@ -40,6 +40,14 @@ Mniej okien dachowych i świetlików, brak miękkich blach na widocznych fragmen
 - **Minusy:** mniej światła na poddaszu
 - **Wybierz, gdy:** dopiero rysujesz dach
 
+## Na zdjęciach
+
+![Wgniecenia na masce po gradzie. Tak samo wygląda miękka blacha na dachu.](../../assets/foto/grad-samochod.jpg)
+*Wgniecenia na masce po gradzie. Tak samo wygląda miękka blacha na dachu.*
+
+![Blok po gradobiciu. Tynk na ociepleniu ma dziesiątki dziur, a balustrada jest pogięta.](../../assets/foto/grad-elewacja.jpg)
+*Blok po gradobiciu. Tynk na ociepleniu ma dziesiątki dziur, a balustrada jest pogięta.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

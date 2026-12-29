@@ -73,6 +73,9 @@ Materiał za szybą. Chronią przed oślepianiem i spojrzeniami. Ciepło jest ju
 ![Osłony na zewnątrz okien. Każdy mieszkaniec ustawia je inaczej, od pełnego cienia po światło.](../../assets/foto/zaluzje-elewacja.jpg)
 *Osłony na zewnątrz okien. Każdy mieszkaniec ustawia je inaczej, od pełnego cienia po światło.*
 
+![Roleta na zewnątrz ze skrzynką nad oknem. Zatrzymuje słońce, zanim dotknie szyby.](../../assets/foto/roleta-zewnetrzna.jpg)
+*Roleta na zewnątrz ze skrzynką nad oknem. Zatrzymuje słońce, zanim dotknie szyby.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

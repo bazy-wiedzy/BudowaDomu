@@ -45,6 +45,9 @@ Równe, jasne światło. Potrzebuje sufitu podwieszanego i dobrego rozmieszczeni
 ![Pokój z jedną lampą na suficie. Kąty są ciemne, więc dostawiono lampkę obok fotela.](../../assets/foto/salon-jedna-lampa.jpg)
 *Pokój z jedną lampą na suficie. Kąty są ciemne, więc dostawiono lampkę obok fotela.*
 
+![Lampa wisi nisko nad stołem. Oświetla blat i nie razi w oczy.](../../assets/foto/lampa-nad-stolem.jpg)
+*Lampa wisi nisko nad stołem. Oświetla blat i nie razi w oczy.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

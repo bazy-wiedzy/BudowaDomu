@@ -17,6 +17,11 @@ Kuchnię projektuje się przed elektrykiem i hydraulikiem, a zamawia dopiero po 
 | [Okap](okap.md) | Pochłaniacz / Wyciąg na zewnątrz / Okap w płycie | Przy rekuperacji zwykle stosuje się pochłaniacz z filtrem węglowym. Wyciąg wymaga dopływu powietrza z zewnątrz. | przed projektem wentylacji |
 | [Płyta grzewcza](plyta-grzewcza.md) | Indukcja / Gazowa / Ceramiczna | Indukcja jest dziś domyślnym wyborem: szybka, sprawna i nie wymaga gazu. | przed instalacją elektryczną |
 
+## Na zdjęciach
+
+![Otwarta garderoba: drążek na wysokości ramion, półki na buty i miejsce, żeby usiąść.](../../assets/foto/garderoba-otwarta.jpg)
+*Otwarta garderoba: drążek na wysokości ramion, półki na buty i miejsce, żeby usiąść.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Ergonomia kuchni

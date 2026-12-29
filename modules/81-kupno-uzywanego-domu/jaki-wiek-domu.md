@@ -45,6 +45,12 @@ Kamień, cegła, drewno, wysokie pokoje. Możliwe są wilgoć od ziemi, przewody
 ![Nowe wyłączniki w starej skrzynce. Sama wymiana aparatów nie oznacza, że przewody w ścianach też są nowe.](../../assets/foto/rozdzielnica-po-wymianie.jpg)
 *Nowe wyłączniki w starej skrzynce. Sama wymiana aparatów nie oznacza, że przewody w ścianach też są nowe.*
 
+![Polska „kostka”: dwa poziomy i prawie płaski dach. Mury bywają dobre, a ocieplenia zwykle brakuje.](../../assets/foto/dom-kostka.jpg)
+*Polska „kostka”: dwa poziomy i prawie płaski dach. Mury bywają dobre, a ocieplenia zwykle brakuje.*
+
+![Drewniany dom na Podlasiu z płytami falistymi na dachu. Trzeba obejrzeć i drewno, i pokrycie.](../../assets/foto/dom-drewniany-eternit.jpg)
+*Drewniany dom na Podlasiu z płytami falistymi na dachu. Trzeba obejrzeć i drewno, i pokrycie.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

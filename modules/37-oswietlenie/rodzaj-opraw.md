@@ -53,6 +53,11 @@ Linie światła. Podświetlają blat, wnękę lub schody bez widocznej lampy. Al
 - **Minusy:** zasilacze wymagają dostępu
 - **Wybierz, gdy:** podświetlasz blaty lub sufit
 
+## Na zdjęciach
+
+![Lampa wisi nisko nad stołem. Oświetla blat i nie razi w oczy.](../../assets/foto/lampa-nad-stolem.jpg)
+*Lampa wisi nisko nad stołem. Oświetla blat i nie razi w oczy.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

@@ -20,6 +20,12 @@ Wichura, grad i ulewa sprawdzają drobiazgi: klamrę na dachówce, spadek terenu
 ![Wiatr przewrócił komin na dach. Cegły rozbiły dachówki.](../../assets/foto/wichura-komin.jpg)
 *Wiatr przewrócił komin na dach. Cegły rozbiły dachówki.*
 
+![Blok po gradobiciu. Tynk na ociepleniu ma dziesiątki dziur, a balustrada jest pogięta.](../../assets/foto/grad-elewacja.jpg)
+*Blok po gradobiciu. Tynk na ociepleniu ma dziesiątki dziur, a balustrada jest pogięta.*
+
+![Worki pod bramą zatrzymują wodę płynącą z ulicy.](../../assets/foto/worki-przy-bramie.jpg)
+*Worki pod bramą zatrzymują wodę płynącą z ulicy.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Gdzie wiatr szarpie najmocniej

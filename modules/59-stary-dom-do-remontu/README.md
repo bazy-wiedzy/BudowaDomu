@@ -21,6 +21,9 @@ Dopiero oglądasz domy? Plan wizyty, dokumenty i rozmowa o cenie: [kupno używan
 ![Stara rozdzielnica w bloku. Mało obwodów i mieszanka aparatów z różnych lat.](../../assets/foto/stara-rozdzielnica.jpg)
 *Stara rozdzielnica w bloku. Mało obwodów i mieszanka aparatów z różnych lat.*
 
+![Budynek kryty płytami falistymi. Przed zakupem zapytaj, z którego są roku i czy zawierają azbest.](../../assets/foto/eternit-dach.jpg)
+*Budynek kryty płytami falistymi. Przed zakupem zapytaj, z którego są roku i czy zawierają azbest.*
+
 ## Co jeszcze warto wiedzieć
 
 ### Oględziny przed zakupem

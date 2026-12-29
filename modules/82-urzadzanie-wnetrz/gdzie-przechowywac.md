@@ -40,6 +40,11 @@ Komody, regały, szafy z możliwością przestawienia. Po roku zdecydujesz, co z
 - **Minusy:** mniej miejsca, kurz na górze i za szafą
 - **Wybierz, gdy:** wprowadzasz się i jeszcze nie wiesz
 
+## Na zdjęciach
+
+![Otwarta garderoba: drążek na wysokości ramion, półki na buty i miejsce, żeby usiąść.](../../assets/foto/garderoba-otwarta.jpg)
+*Otwarta garderoba: drążek na wysokości ramion, półki na buty i miejsce, żeby usiąść.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

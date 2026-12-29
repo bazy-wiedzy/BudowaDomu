@@ -40,6 +40,11 @@ Kupujesz działkę z przyłączami. Dostajesz nowoczesny układ i ciepłe ścian
 - **Minusy:** koszt rozbiórki, dłużej, obowiązują dzisiejsze przepisy o odległościach
 - **Wybierz, gdy:** fundamenty lub ściany są w złym stanie
 
+## Na zdjęciach
+
+![Polska „kostka”: dwa poziomy i prawie płaski dach. Mury bywają dobre, a ocieplenia zwykle brakuje.](../../assets/foto/dom-kostka.jpg)
+*Polska „kostka”: dwa poziomy i prawie płaski dach. Mury bywają dobre, a ocieplenia zwykle brakuje.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

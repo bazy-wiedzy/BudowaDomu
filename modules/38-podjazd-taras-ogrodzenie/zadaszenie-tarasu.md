@@ -53,6 +53,11 @@ Lekka osłona. Rozwiesisz go w kwadrans i przesuniesz za słońcem. Przed burzą
 - **Minusy:** składanie przed wiatrem
 - **Wybierz, gdy:** testujesz, gdzie potrzebny jest cień
 
+## Na zdjęciach
+
+![Tkanina napięta nad tarasem. Daje dużo cienia, ale przy silnym wietrze trzeba ją zwinąć.](../../assets/foto/zagle-nad-tarasem.jpg)
+*Tkanina napięta nad tarasem. Daje dużo cienia, ale przy silnym wietrze trzeba ją zwinąć.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |

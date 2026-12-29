@@ -45,6 +45,9 @@ Woda z dachu trafia do zbiornika, a nadmiar do ogrodu deszczowego lub niecki. De
 ![Zalana piwnica. Wodę wypompowuje się wężem przez wejście z zewnątrz.](../../assets/foto/piwnica-pompowanie.jpg)
 *Zalana piwnica. Wodę wypompowuje się wężem przez wejście z zewnątrz.*
 
+![Worki z piaskiem przy niskim progu. To ratunek na chwilę, a nie zabezpieczenie domu.](../../assets/foto/worki-przy-drzwiach.jpg)
+*Worki z piaskiem przy niskim progu. To ratunek na chwilę, a nie zabezpieczenie domu.*
+
 ## Twoja sytuacja
 
 | Sytuacja | Od czego zacząć |
