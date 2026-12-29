@@ -154,3 +154,16 @@ Każdy plik z `assets/foto/` ma tu wpis. Schematy z `assets/schematy/` są treś
 | `salon-jedna-lampa.jpg` | AnemoneProjectors (talk) | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Living_room_(4102748829).jpg) |
 | `salon-ustawienie-mebli.jpg` | Wilfredo Rodríguez (Wilfredor) | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Living_room_in_apartment_of_Condom%C3%ADnio_do_Edif%C3%ADcio_Zaher,_Le_Blond,_Rio_de_Janeiro,_Brazil.jpg) |
 | `proby-koloru.jpg` | Tim Pierce from Berlin, MA, USA | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Railing_paint_color_samples_for_Longfellow_Bridge,_March_2014.jpg) |
+| `grad-samochod.jpg` | Chris Olszewski | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Some_cars_are_not_designed_to_survive_a_summer_in_Queensland_due_to_hail.jpg) |
+| `grad-elewacja.jpg` | Nikola | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PosljediceTuce_Pozega20210625.jpg) |
+| `worki-przy-drzwiach.jpg` | Cavaliere grande | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schw%C3%A4bische_Rezat_June_2024_floods_9.jpg) |
+| `worki-przy-bramie.jpg` | Cavaliere grande | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schw%C3%A4bische_Rezat_June_2024_floods_8.jpg) |
+| `zagle-nad-tarasem.jpg` | Michael Gaylard from Horsham, UK | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Madeira_-_Funchal_-_Avenida_do_Infante_DSC_2519_(53371670140).jpg) |
+| `roleta-zewnetrzna.jpg` | Metro Centric | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:YMCA_window_roller_shutter,_Dublin_(48139474717).jpg) |
+| `eternit-z-bliska.jpg` | Karol Pilch (Karol91) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eternit_1.jpg) |
+| `eternit-dach.jpg` | Karol Pilch (Karol91) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eternit_5.jpg) |
+| `pekniecie-muru.jpg` | Kabang Bladina Gideon | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_cracked_wall.jpg) |
+| `garderoba-otwarta.jpg` | Photo credit to Amy Carroll, Anne Sage and California Closets | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Walk-In_Closet.jpg) |
+| `lampa-nad-stolem.jpg` | Mojmir Churavy | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Log_cabin_table_with_blue_printing.jpg) |
+| `dom-kostka.jpg` | Kamil Czaiński | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wodzis%C5%82aw_%C5%9Al%C4%85ski,_Bracka_7,_dom_jednorodzinny_kostka_01.jpg) |
+| `dom-drewniany-eternit.jpg` | Krzysztof Popławski | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drewniany_dom_z_gankiem_za_czerwon%C4%85_furtk%C4%85_w_Supra%C5%9Blu.jpg) |
