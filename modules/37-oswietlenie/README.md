@@ -17,6 +17,8 @@
 
 Czujniki, sceny i ściemnianie: [światło, rolety, ciepło i woda na automacie](../71-swiatlo-rolety-cieplo/README.md).
 
+Trzy rodzaje światła na rysunku i ile lumenów kupić: [urządzanie wnętrz](../82-urzadzanie-wnetrz/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Lumeny, kelwiny, CRI

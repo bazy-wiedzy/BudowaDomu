@@ -43,6 +43,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Kapinos** | Krawędź, z której woda kapie, zamiast płynąć po ścianie | [31](modules/31-elewacja-i-ocieplenie/README.md) |
 | **Karencja** | Okres, w którym spłacasz same odsetki, bez kapitału | [55](modules/55-kredyt-i-transze/README.md) |
 | **Kierownik budowy** | Osoba z uprawnieniami, która prowadzi budowę i odpowiada za nią | [15](modules/15-plac-budowy-i-nadzor/README.md) |
+| **Klamra do dachówki** | Metalowy zaczep, który trzyma dachówkę podczas wichury | [80](modules/80-dom-odporny-na-pogode/README.md) |
 | **Klasa betonu** | Wytrzymałość betonu. W C20/25 większa liczba to wynik badania kostki w MPa | [17](modules/17-fundamenty/README.md) |
 | **KNX** | Wspólny standard automatyki przewodowej, używany przez wielu producentów | [69](modules/69-systemy-automatyki/README.md) |
 | **Kołek** | Długi plastikowy bolec, trzyma ocieplenie w ścianie | [31](modules/31-elewacja-i-ocieplenie/README.md) |
@@ -52,6 +53,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Listwa startowa** | Metalowa podstawa pod pierwszym rzędem ocieplenia | [31](modules/31-elewacja-i-ocieplenie/README.md) |
 | **Łaty i kontrłaty** | Listwy pod dachówką, robią szczelinę na powietrze | [21](modules/21-dach/README.md) |
 | **Ława** | Betonowy pas pod ścianami, który przekazuje ich ciężar na grunt | [17](modules/17-fundamenty/README.md) |
+| **Lumen** | Jednostka ilości światła, podana na pudełku żarówki | [82](modules/82-urzadzanie-wnetrz/README.md) |
 | **Magistrala** | Cienki kabel, którym rozmawiają urządzenia automatyki | [69](modules/69-systemy-automatyki/README.md) |
 | **Mapa do celów projektowych** | Aktualna mapa działki od geodety, na której rysuje się projekt | [10](modules/10-projekt-domu/README.md), [15](modules/15-plac-budowy-i-nadzor/README.md) |
 | **Matter** | Wspólny język urządzeń domowych różnych firm | [69](modules/69-systemy-automatyki/README.md) |
@@ -73,6 +75,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **Pale** | Słupy w ziemi, które przenoszą ciężar domu na głębszą, mocną warstwę | [56](modules/56-trudny-grunt-i-skarpa/README.md) |
 | **Paroizolacja** | Folia od strony wnętrza, która nie wpuszcza pary do ocieplenia | [02](modules/02-fizyka-domu/README.md), [32](modules/32-poddasze-i-sufity/README.md) |
 | **Pas drogowy** | Droga razem z rowem i poboczem, nie jest Twój | [07](modules/07-media-i-przylacza/README.md) |
+| **PCC** | Podatek od kupna rzeczy używanej lub domu, przy nieruchomości 2% | [81](modules/81-kupno-uzywanego-domu/README.md) |
 | **Peszel** | Karbowana rurka w ścianie, chroni przewody | [25](modules/25-instalacja-elektryczna/README.md) |
 | **Pętla** | Jedna ciągła rura podłogówki, od rozdzielacza i z powrotem | [28](modules/28-ogrzewanie-i-chlodzenie/README.md) |
 | **Pion** | Pionowa rura przez piętra, zbiera ścieki z łazienek | [24](modules/24-woda-i-kanalizacja/README.md) |
@@ -135,6 +138,7 @@ Słowa, które padną na budowie, wyjaśnione po ludzku.
 | **WZ, „wuzetka”** | Decyzja o warunkach zabudowy tam, gdzie nie ma planu miejscowego | [04](modules/04-plan-miejscowy-i-wz/README.md) |
 | **Zasobnik** | Zbiornik ciepłej wody do mycia | [27](modules/27-zrodlo-ciepla/README.md) |
 | **Zasypka** | Piasek ubijany warstwami wokół fundamentu | [16](modules/16-roboty-ziemne/README.md) |
+| **Zawór przeciw cofaniu** | Klapa w rurze, która nie wpuszcza ścieków z ulicy z powrotem do domu | [80](modules/80-dom-odporny-na-pogode/README.md) |
 | **Zbrojenie** | Stalowe pręty w betonie. Beton znosi ściskanie, stal rozciąganie | [17](modules/17-fundamenty/README.md) |
 | **Zigbee** | Oszczędna sieć radiowa dla czujników i modułów | [69](modules/69-systemy-automatyki/README.md) |
 | **Zjazd** | Przejazd z drogi na działkę, wymaga zgody | [07](modules/07-media-i-przylacza/README.md) |

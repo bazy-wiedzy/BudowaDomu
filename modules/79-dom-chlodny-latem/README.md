@@ -94,4 +94,4 @@ Ciężkie ściany i strop nagrzewają się powoli i przez noc oddają ciepło. L
 
 ---
 
-[← Dom od dewelopera](../78-dom-od-dewelopera/README.md) · [wszystkie działy](../../README.md#mapa-modułów)
+[← Dom od dewelopera](../78-dom-od-dewelopera/README.md) · [wszystkie działy](../../README.md#mapa-modułów) · [Dom odporny na pogodę →](../80-dom-odporny-na-pogode/README.md)

@@ -17,6 +17,8 @@ Ostatnie warstwy, na które patrzy się codziennie. Kolejność chroni przed mal
 | [Gładź](gladz.md) | Bez gładzi / Gładź szlifowana / Tapeta lub flizelina | Boczne światło z dużych okien pokaże każdą nierówność. Ustal standard przed ofertą i oceniaj go w dziennym świetle. | przed malowaniem |
 | [Listwy przypodłogowe](listwy-przypodlogowe.md) | Listwa MDF lub drewno / Listwa wodoodporna / Cokół zlicowany | Zwykła listwa MDF zakrywa dylatację i wybacza błędy. Ukryty cokół wymaga decyzji przed tynkami. | przed tynkami lub montażem podłogi |
 
+Kolor bazowy i kolejność zakupów: [urządzanie wnętrz](../82-urzadzanie-wnetrz/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Przygotowanie ścian i malowanie

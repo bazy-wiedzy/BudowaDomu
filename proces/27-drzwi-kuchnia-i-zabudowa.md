@@ -68,6 +68,7 @@ Przyjedź, gdy szafki stoją, a blatu jeszcze nie ma. Sprawdź wysokość, gniaz
 
 - **[Kuchnia i zabudowa stała](../modules/36-kuchnia-i-zabudowa/README.md):** [układ kuchni](../modules/36-kuchnia-i-zabudowa/uklad-kuchni.md), [kto wykona kuchnię](../modules/36-kuchnia-i-zabudowa/kto-wykona-kuchnie.md), [blat](../modules/36-kuchnia-i-zabudowa/blat.md), [fronty](../modules/36-kuchnia-i-zabudowa/fronty.md), [okap](../modules/36-kuchnia-i-zabudowa/okap.md), [płyta grzewcza](../modules/36-kuchnia-i-zabudowa/plyta-grzewcza.md)
 - **[Podłogi, drzwi wewnętrzne i malowanie](../modules/35-podlogi-drzwi-malowanie/README.md):** [podłoga w pokojach](../modules/35-podlogi-drzwi-malowanie/podloga-w-pokojach.md), [układ jednej podłogi czy podział](../modules/35-podlogi-drzwi-malowanie/uklad-jednej-podlogi-czy-podzial.md), [drzwi wewnętrzne](../modules/35-podlogi-drzwi-malowanie/drzwi-wewnetrzne.md), [farba](../modules/35-podlogi-drzwi-malowanie/farba.md), [gładź](../modules/35-podlogi-drzwi-malowanie/gladz.md), [listwy przypodłogowe](../modules/35-podlogi-drzwi-malowanie/listwy-przypodlogowe.md)
+- **[Urządzanie wnętrz od zera](../modules/82-urzadzanie-wnetrz/README.md):** światło, kolory, przechowywanie
 
 ---
 

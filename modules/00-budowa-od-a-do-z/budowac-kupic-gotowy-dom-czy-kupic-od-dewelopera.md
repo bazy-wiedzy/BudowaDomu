@@ -12,6 +12,8 @@ Są też dwie drogi pośrednie: [przejęcie rozpoczętej budowy](../58-przejecie
 
 Wybierasz dewelopera? Umowa, ochrona pieniędzy i odbiór krok po kroku: [dom od dewelopera](../78-dom-od-dewelopera/README.md).
 
+Wolisz dom, który już stoi? Oględziny i papiery: [kupno używanego domu](../81-kupno-uzywanego-domu/README.md).
+
 ## Opcje w skrócie
 
 | Opcja | Koszt | Wybierz, gdy |

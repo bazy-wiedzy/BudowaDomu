@@ -71,6 +71,7 @@ Obejrzyj działkę co najmniej trzy razy: po deszczu, w dzień roboczy rano i wi
 - **[Media i przyłącza](../modules/07-media-i-przylacza/README.md):** [woda: wodociąg czy studnia](../modules/07-media-i-przylacza/woda-wodociag-czy-studnia.md), [ścieki: kanalizacja, szambo czy oczyszczalnia](../modules/07-media-i-przylacza/scieki-kanalizacja-szambo-czy-oczyszczalnia.md), [gaz: przyłączać czy zrezygnować](../modules/07-media-i-przylacza/gaz-przylaczac-czy-zrezygnowac.md), [moc przyłączeniowa](../modules/07-media-i-przylacza/moc-przylaczeniowa.md), [prąd na czas budowy](../modules/07-media-i-przylacza/prad-na-czas-budowy.md), [internet](../modules/07-media-i-przylacza/internet.md)
 - **[Trudny grunt i skarpa](../modules/56-trudny-grunt-i-skarpa/README.md):** co zrobić ze słabą ziemią i ze stokiem
 - **[Wąska działka](../modules/61-waska-dzialka/README.md):** ile domu mieści się na 12 m i co sprawdzić przed zakupem
+- **[Kupno używanego domu](../modules/81-kupno-uzywanego-domu/README.md):** jeśli zamiast działki rozważasz gotowy dom
 
 ---
 

@@ -27,6 +27,7 @@ Rysunki w `assets/schematy/` powstają z tych skryptów w Pythonie (bez dodatkow
 | `rys_bledy.py` | koszt tego samego błędu na czterech etapach |
 | `rys_dewel.py` | dom od dewelopera, trzy budżety, kalendarz zamówień |
 | `rys_lato.py` | dom latem, wymiary mebli i przejść, rok rachunków |
+| `rys_pogoda.py` | pogoda, używany dom, wnętrza |
 | `rys_liczby.py` | wymiary do odbiorów: schody, łazienka, mur, komin, beton |
 | `rys_ceny.py` | wykresy cen opcji i sekcje „Ile to kosztuje” |
 | `rys_dzialka.py` | pusta działka: media, zjazd, wykopy, odległości |

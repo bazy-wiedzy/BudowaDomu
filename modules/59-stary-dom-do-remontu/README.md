@@ -14,6 +14,8 @@ Stary dom daje ogród, sąsiedztwo i gotowe przyłącza. Czasem jest dobrą okaz
 | [W jakiej kolejności remontować](kolejnosc-remontu.md) | Najpierw suchy i bezpieczny dom / Najpierw jedna część do mieszkania / Wszystko naraz | Zawsze od góry i od zewnątrz: dach, wilgoć, konstrukcja, okna, instalacje, ocieplenie, a wykończenie na końcu. | przed pierwszą ekipą |
 | [Co zrobić z wilgocią w murach](wilgoc-w-starych-murach.md) | Odprowadzenie wody i wietrzenie / Izolacja pionowa i drenaż / Przepona pozioma w murze | Najpierw znajdź źródło wody. Rynna, spadek terenu i drenaż często dają więcej niż droga iniekcja. | przed tynkami |
 
+Dopiero oglądasz domy? Plan wizyty, dokumenty i rozmowa o cenie: [kupno używanego domu](../81-kupno-uzywanego-domu/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Oględziny przed zakupem

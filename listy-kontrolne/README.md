@@ -9,6 +9,7 @@ Do wydrukowania albo otwarcia w telefonie na miejscu.
 | [Oględziny działki](ogledziny-dzialki.md) | podczas wizyty na działce | [03](../modules/03-wybor-dzialki/README.md) |
 | [Działka od zera](dzialka-od-zera.md) | od zakupu do pierwszego wykopu | [cały dział](../dzialka-od-zera/README.md), [07](../modules/07-media-i-przylacza/README.md), [15](../modules/15-plac-budowy-i-nadzor/README.md) |
 | [Przed zakupem działki](przed-zakupem-dzialki.md) | zanim zapłacisz lub podpiszesz | [04](../modules/04-plan-miejscowy-i-wz/README.md), [05](../modules/05-stan-prawny-i-zakup/README.md), [06](../modules/06-grunt-i-woda/README.md) |
+| [Oględziny używanego domu](ogledziny-uzywanego-domu.md) | podczas pierwszej i drugiej wizyty | [81](../modules/81-kupno-uzywanego-domu/README.md) |
 | [Odbiór domu od dewelopera](odbior-od-dewelopera.md) | w dniu odbioru gotowego domu | [78](../modules/78-dom-od-dewelopera/README.md) |
 | [Przed podpisaniem umowy](przed-podpisaniem-umowy.md) | zanim podpiszesz umowę z wykonawcą | [14](../modules/14-umowy-i-odpowiedzialnosc/README.md) |
 | [Przed betonowaniem fundamentów](przed-betonowaniem-fundamentow.md) | dzień przed przyjazdem betonu | [17](../modules/17-fundamenty/README.md) |
@@ -32,6 +33,7 @@ Kartki A4 z kratkami, miejscem na notatki i rysunkami „dobrze / źle”.
 - [Oględziny działki (PDF, 2 strony)](../pdf/ogledziny-dzialki.pdf)
 - [Działka od zera (PDF)](../pdf/dzialka-od-zera.pdf)
 - [Przed zakupem działki (PDF, 2 strony)](../pdf/przed-zakupem-dzialki.pdf)
+- [Oględziny używanego domu (PDF)](../pdf/ogledziny-uzywanego-domu.pdf)
 - [Odbiór domu od dewelopera (PDF)](../pdf/odbior-od-dewelopera.pdf)
 - [Przed podpisaniem umowy (PDF)](../pdf/przed-podpisaniem-umowy.pdf)
 - [Przed betonowaniem fundamentów (PDF, 2 strony)](../pdf/przed-betonowaniem-fundamentow.pdf)

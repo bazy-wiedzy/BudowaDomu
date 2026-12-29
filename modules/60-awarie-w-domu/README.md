@@ -14,6 +14,8 @@ Przy awarii liczą się pierwsze minuty. Nie trzeba znać się na instalacjach. 
 | [Co, gdy długo nie ma prądu](co-gdy-dlugo-nie-ma-pradu.md) | Zapas podstawowy / Agregat / Magazyn energii z zasilaniem awaryjnym | Większości domów wystarcza latarka, powerbank, woda i sposób na przetrwanie kilku godzin. Agregat lub magazyn wybierz, gdy przerwy są częste albo ktoś zależy od sprzętu medycznego. | w trakcie projektu elektryki |
 | [Kogo wezwać do awarii](kto-naprawia-awarie.md) | Pogotowie sieci / Pomoc z polisy / Własny fachowiec | Najpierw służby, gdy zagrożone są życie, gaz lub sieć. Potem ubezpieczyciel, a dopiero na końcu przypadkowy fachowiec z internetu. | zanim coś się zepsuje |
 
+Jak przygotować dom wcześniej: [dom odporny na pogodę](../80-dom-odporny-na-pogode/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Woda leci

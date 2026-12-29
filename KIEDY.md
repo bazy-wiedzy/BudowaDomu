@@ -38,6 +38,9 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Co zbudować pod wynajem](modules/74-dom-na-wynajem/co-zbudowac-pod-wynajem.md) | przed zakupem działki | Dom na wynajem |
 | [Wolnostojący, bliźniak czy szeregowiec](modules/78-dom-od-dewelopera/wolnostojacy-blizniak-czy-szeregowiec.md) | przed szukaniem oferty | Dom od dewelopera |
 | [Kupić w budowie czy gotowy](modules/78-dom-od-dewelopera/kupic-w-budowie-czy-gotowy.md) | przed umową rezerwacyjną | Dom od dewelopera |
+| [Z jakich lat kupić dom](modules/81-kupno-uzywanego-domu/jaki-wiek-domu.md) | na początku szukania | Kupno używanego domu |
+| [Kto obejrzy dom przed zakupem](modules/81-kupno-uzywanego-domu/kto-obejrzy-dom.md) | przed zadatkiem | Kupno używanego domu |
+| [Jak rozmawiać o cenie](modules/81-kupno-uzywanego-domu/jak-negocjowac-cene.md) | po drugiej wizycie | Kupno używanego domu |
 
 ## Zanim wybierzesz projekt
 
@@ -169,6 +172,8 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Jak ustawić biurko](modules/77-domowe-biuro-i-warsztat/jak-ustawic-biurko.md) | przed rozmieszczeniem gniazd | Domowe biuro i warsztat |
 | [Gdzie urządzić warsztat](modules/77-domowe-biuro-i-warsztat/gdzie-urzadzic-warsztat.md) | przed projektem garażu | Domowe biuro i warsztat |
 | [Jak wietrzyć nocą](modules/79-dom-chlodny-latem/jak-wietrzyc-noca.md) | przed wyborem okien | Dom chłodny latem |
+| [Jak obronić dom przed ulewą](modules/80-dom-odporny-na-pogode/jak-obronic-dom-przed-ulewa.md) | przed ustaleniem poziomu parteru | Dom odporny na pogodę |
+| [Gdzie to wszystko schować](modules/82-urzadzanie-wnetrz/gdzie-przechowywac.md) | przed ustawieniem ścianek działowych | Urządzanie wnętrz od zera |
 
 ## Przed startem budowy
 
@@ -210,6 +215,7 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Co położyć przy łącznikach](modules/70-przewody-pod-automatyke/co-polozyc-przy-lacznikach.md) | przed rozpoczęciem elektryki | Przewody i rozdzielnica pod automatykę |
 | [Jaka rozdzielnica pod automatykę](modules/70-przewody-pod-automatyke/rozdzielnica-pod-automatyke.md) | przed zamknięciem projektu instalacji | Przewody i rozdzielnica pod automatykę |
 | [Prąd do warsztatu](modules/77-domowe-biuro-i-warsztat/prad-do-warsztatu.md) | przed rozpoczęciem elektryki | Domowe biuro i warsztat |
+| [Jak przymocować dach na wichurę](modules/80-dom-odporny-na-pogode/jak-przymocowac-dach.md) | przed umową z dekarzem | Dom odporny na pogodę |
 
 ## Przy stanie zero
 
@@ -251,6 +257,7 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Jaki czujnik do pokoju](modules/71-swiatlo-rolety-cieplo/jaki-czujnik-do-pokoju.md) | przed tynkami, jeśli ma być na kablu | Światło, rolety, ciepło i woda na automacie |
 | [Jak mierzyć zużycie prądu](modules/72-energia-pod-kontrola/jak-mierzyc-zuzycie-pradu.md) | przed zamknięciem projektu rozdzielnicy | Energia pod kontrolą |
 | [Duże okno od zachodu](modules/79-dom-chlodny-latem/duze-okno-od-zachodu.md) | przed zamówieniem okien | Dom chłodny latem |
+| [Dach, panele i grad](modules/80-dom-odporny-na-pogode/dach-i-panele-a-grad.md) | przed zamówieniem pokrycia i paneli | Dom odporny na pogodę |
 
 ## Zanim powstaną tynki i wylewki
 
@@ -297,6 +304,8 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Co zrobić z wilgocią w murach](modules/59-stary-dom-do-remontu/wilgoc-w-starych-murach.md) | przed tynkami | Stary dom zamiast nowego |
 | [Jak uniknąć poparzeń](modules/67-dom-bezpieczny-dla-dzieci/jak-uniknac-poparzen.md) | przed zakupem baterii | Dom bezpieczny dla dzieci |
 | [Zmiany w układzie domu](modules/78-dom-od-dewelopera/zmiany-w-ukladzie.md) | zanim powstaną ścianki i instalacje | Dom od dewelopera |
+| [Kto urządzi wnętrza](modules/82-urzadzanie-wnetrz/kto-urzadzi-wnetrza.md) | przed instalacją elektryczną | Urządzanie wnętrz od zera |
+| [Jak oświetlić pokój](modules/82-urzadzanie-wnetrz/jak-oswietlic-pokoj.md) | przed tynkami | Urządzanie wnętrz od zera |
 
 ## Przy wykończeniu i elewacji
 
@@ -324,6 +333,8 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Jaki standard wykończenia](modules/74-dom-na-wynajem/jaki-standard-pod-wynajem.md) | przed wykończeniem | Dom na wynajem |
 | [Kto idzie na odbiór](modules/78-dom-od-dewelopera/kto-idzie-na-odbior.md) | dwa tygodnie przed odbiorem | Dom od dewelopera |
 | [Jak ochronić poddasze](modules/79-dom-chlodny-latem/jak-ochronic-poddasze.md) | przed ocieplaniem dachu | Dom chłodny latem |
+| [Co remontować przed wprowadzeniem](modules/81-kupno-uzywanego-domu/co-remontowac-przed-wprowadzeniem.md) | przed podpisaniem umowy z ekipą | Kupno używanego domu |
+| [Jaki kolor bazowy](modules/82-urzadzanie-wnetrz/jaki-kolor-bazowy.md) | przed zakupem podłogi | Urządzanie wnętrz od zera |
 
 ## Na zewnątrz domu
 
@@ -342,6 +353,7 @@ Terminy dostaw i zamówień: [kalendarz zamówień](inwestor/kalendarz-zamowien.
 | [Jaki ogród dla domowników](modules/76-ogrod-krok-po-kroku/jaki-ogrod-dla-domownikow.md) | przed wyznaczeniem ścieżek | Ogród krok po kroku |
 | [Jakie drzewa i gdzie](modules/76-ogrod-krok-po-kroku/jakie-drzewa-i-gdzie.md) | zanim położysz rury i ścieżki | Ogród krok po kroku |
 | [Jak dać cień na tarasie](modules/79-dom-chlodny-latem/jak-dac-cien-na-tarasie.md) | razem z planem tarasu | Dom chłodny latem |
+| [Jak przygotować dom na suszę](modules/80-dom-odporny-na-pogode/jak-przetrwac-susze.md) | przed planem ogrodu | Dom odporny na pogodę |
 
 ## Po przeprowadzce
 

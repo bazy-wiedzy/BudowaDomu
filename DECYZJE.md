@@ -1,6 +1,6 @@
 # Wszystkie wybory
 
-308 wyborów i 1003 opisane opcje. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
+320 wyborów i 1039 opisanych opcji. Każda nazwa prowadzi do strony z opisem opcji, plusami, minusami i podpowiedzią, kiedy którą wybrać.
 
 [← README](README.md) · [Kiedy trzeba zdecydować](KIEDY.md) · [Roadmapa](ROADMAP.md)
 
@@ -739,3 +739,30 @@
 | [Jak wietrzyć nocą](modules/79-dom-chlodny-latem/jak-wietrzyc-noca.md) | Okna na dole i na górze / Okno w najwyższym punkcie / Wentylacja z obejściem | przed wyborem okien |
 | [Jak ochronić poddasze](modules/79-dom-chlodny-latem/jak-ochronic-poddasze.md) | Grubsze i cięższe ocieplenie / Osłony na oknach dachowych / Klimatyzator w korytarzu | przed ocieplaniem dachu |
 | [Jak dać cień na tarasie](modules/79-dom-chlodny-latem/jak-dac-cien-na-tarasie.md) | Drzewo liściaste / Pergola z pnączem / Markiza lub żagiel | razem z planem tarasu |
+
+### Dom odporny na pogodę
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Jak przymocować dach na wichurę](modules/80-dom-odporny-na-pogode/jak-przymocowac-dach.md) | Mocowanie brzegów / Klamry na całej połaci / Wzmocnienie liczone przez konstruktora | przed umową z dekarzem |
+| [Jak obronić dom przed ulewą](modules/80-dom-odporny-na-pogode/jak-obronic-dom-przed-ulewa.md) | Wyższy parter i spadek od domu / Zawór przeciw cofaniu / Zbiornik i miejsce na nadmiar | przed ustaleniem poziomu parteru |
+| [Dach, panele i grad](modules/80-dom-odporny-na-pogode/dach-i-panele-a-grad.md) | Zwykłe wyroby i polisa / Wyższa klasa odporności / Mniej delikatnych miejsc | przed zamówieniem pokrycia i paneli |
+| [Jak przygotować dom na suszę](modules/80-dom-odporny-na-pogode/jak-przetrwac-susze.md) | Zbiornik na deszczówkę / Studnia do ogrodu / Ogród, który mało pije | przed planem ogrodu |
+
+### Kupno używanego domu
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Z jakich lat kupić dom](modules/81-kupno-uzywanego-domu/jaki-wiek-domu.md) | Po 2005 roku / Lata 1970–2000 / Przed 1970 rokiem | na początku szukania |
+| [Kto obejrzy dom przed zakupem](modules/81-kupno-uzywanego-domu/kto-obejrzy-dom.md) | Sam, z listą / Inspektor lub konstruktor / Dodatkowo specjaliści | przed zadatkiem |
+| [Jak rozmawiać o cenie](modules/81-kupno-uzywanego-domu/jak-negocjowac-cene.md) | Lista napraw z kwotami / Porównanie z innymi domami / Szybka i pewna transakcja | po drugiej wizycie |
+| [Co remontować przed wprowadzeniem](modules/81-kupno-uzywanego-domu/co-remontowac-przed-wprowadzeniem.md) | Tylko brudne prace / Pełny remont / Najpierw zamieszkać | przed podpisaniem umowy z ekipą |
+
+### Urządzanie wnętrz od zera
+
+| Wybór | Opcje | Najpóźniej |
+|-------|-------|------------|
+| [Kto urządzi wnętrza](modules/82-urzadzanie-wnetrz/kto-urzadzi-wnetrza.md) | Sam / Konsultacja i układ mebli / Pełny projekt z nadzorem | przed instalacją elektryczną |
+| [Jak oświetlić pokój](modules/82-urzadzanie-wnetrz/jak-oswietlic-pokoj.md) | Jedna lampa na środku / Trzy światła / Punkty w suficie w całym domu | przed tynkami |
+| [Jaki kolor bazowy](modules/82-urzadzanie-wnetrz/jaki-kolor-bazowy.md) | Ciepły i jasny / Chłodny i jasny / Ciemny na jednej ścianie | przed zakupem podłogi |
+| [Gdzie to wszystko schować](modules/82-urzadzanie-wnetrz/gdzie-przechowywac.md) | Zabudowa do sufitu / Garderoba lub schowek / Meble wolnostojące | przed ustawieniem ścianek działowych |

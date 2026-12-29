@@ -28,6 +28,8 @@ Kształt, więźba, pokrycie i warstwy pod nim. Dach ma nie przeciekać przez ki
 
 ![Dach krok po kroku: 1. Połóż murłatę na izolacji i przykręć ją do wieńca. 2. Ustaw krokwie i stężenia. Czas na odbiór kierownika. 3. Rozwiń membranę od dołu do góry, z zakładami. 4. Przybij kontrłaty wzdłuż krokwi. Tędy płynie powietrze. 5. Łaty w poprzek, w rozstawie z instrukcji pokrycia. 6. Ułóż dachówkę od okapu. Na końcu gąsiory i obróbki.](../../assets/schematy/k-dach.svg)
 
+Wichura i grad: [dom odporny na pogodę](../80-dom-odporny-na-pogode/README.md).
+
 ## Co jeszcze warto wiedzieć
 
 ### Wentylacja połaci i obróbki
